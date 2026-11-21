@@ -8619,6 +8619,72 @@
       ],
       "placeholders": {}
     },
+    "settings.like_animation.formats_images": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker › Supported formats sheet (ⓘ beside \"Your animation\"): card title for animated image files",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.like_animation.formats_images_types": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker › Supported formats sheet: file types under \"Animated images\"",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.like_animation.formats_lottie": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker › Supported formats sheet: card title for Lottie animation files (Lottie is a brand)",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.like_animation.formats_lottie_types": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker › Supported formats sheet: file extensions under \"Lottie animations\"; keep .json and .lottie",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.like_animation.formats_videos": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker › Supported formats sheet: card title for video files",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.like_animation.formats_videos_types": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker › Supported formats sheet: video formats under \"Videos\"",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.like_animation.formats_videos_length": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker › Supported formats sheet: note under \"Videos\"; only the first 4 seconds of an imported video become the animation",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.like_animation.formats_limit": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker › Supported formats sheet: short badge at the end of each card with the largest file size accepted; keep it short",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {
+        "size": "Whole number of megabytes, e.g. 8 or 48"
+      }
+    },
     "settings.like_animation.replace": {
       "kind": "strings",
       "context": "Feed › Like animation picker: tile that imports another animated WebP or GIF in place of the current one (only one imported animation is kept)",
