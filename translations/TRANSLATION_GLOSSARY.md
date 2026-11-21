@@ -151,3 +151,12 @@ Some labels are drawn in controls that cannot grow: the Navbar / Toolbar / Off a
 - Quick check and Full update are two kinds of Analyzer update. Where “full update” does not fit a 14-character card, the locale names it a full check or pass (da “Fuldtjek”, pl “Pełny test”, hr “Puni prolaz”, el “Πλήρης σάρωση”). Abbreviations (es “Act. completa”, it “Agg. completo”) are used only on tiles, card labels and chips; settings rows, sheet buttons, menus, headings and screen-reader labels use the full wording.
 - Off/On values of settings rows use the catalogue's existing word (fr “Désactivé” / “Activé”), never an English or abbreviated form; only the tiny “Off” under a History tab may be abbreviated.
 - The [2026-11-12 record](review/2026-11-12/README.md) has the per-locale term table; [LENGTH.md](review/2026-11-12/LENGTH.md) lists every abbreviated label and every label kept over its width budget.
+
+## Decisions recorded on 2026-11-21 (v27.1.0 beta 2)
+
+- Media Center is a recognisable “media centre” name built like the catalogue's Download Center, never an unrelated product name (Library, Médiathèque). Locked folder follows Google Photos' Locked Folder name where known; pt-PT keeps the owner's “Ocultos”. Both names are quoted exactly wherever a help text names them.
+- Only the five-button Media Center and viewer bars are fixed width (about 12 Latin / 6 CJK characters): Favourite, Share, Export, Lock, Delete, and Show in the Locked folder bar. The two trash buttons and Copy caption have room for the full wording; Copy caption uses the catalogue's existing Copy caption action.
+- Quick navigation rows grow with the text: they use the catalogue's full labels (Ghost Mode, Unsent Messages, MyInsta settings, History, Analyzer).
+- Typing alerts and Online alerts are worded as a pair, and each settings title equals its row in the chat's MyInsta options.
+- The [2026-11-21 record](review/2026-11-21/README.md) has the per-locale term table.
+

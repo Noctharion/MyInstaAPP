@@ -60,6 +60,14 @@
       ],
       "placeholders": {}
     },
+    "calls.disabled": {
+      "kind": "strings",
+      "context": "Short notice when a call was not started because the Disable calls option is on.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/CallProtection.java"
+      ],
+      "placeholders": {}
+    },
     "common.apply": {
       "kind": "strings",
       "context": "common",
@@ -328,6 +336,16 @@
       ],
       "placeholders": {
         "time": "Clock time in the device format, such as 15:42. Do not rename."
+      }
+    },
+    "direct.seen_at": {
+      "kind": "strings",
+      "context": "Direct chat line under your last message when Exact post dates is on: when the other person saw it, such as Seen 20 Nov 2026, 12:21:05.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/PostDates.java"
+      ],
+      "placeholders": {
+        "time": "Date and time in the format chosen in Date format. Do not rename."
       }
     },
     "direct.cancel": {
@@ -2725,6 +2743,284 @@
       ],
       "placeholders": {}
     },
+    "media.center.caption_copied": {
+      "kind": "strings",
+      "context": "Toast after Copy caption in a Media Center item.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.carousel": {
+      "kind": "plurals",
+      "context": "Media Center: number of items in a carousel post.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.center.codec": {
+      "kind": "strings",
+      "context": "Media Center item details: label of the video codec (H.264, AV1, VP9).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.copy_caption": {
+      "kind": "strings",
+      "context": "Media Center item menu: copies the post caption.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.empty": {
+      "kind": "strings",
+      "context": "Media Center: empty list.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.gallery_date": {
+      "kind": "strings",
+      "context": "Media Center item details: when the file was saved (the date galleries show).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.instagram_date": {
+      "kind": "strings",
+      "context": "Media Center item details: when the post was published on Instagram.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.missing": {
+      "kind": "strings",
+      "context": "Media Center: the saved file cannot be found any more.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.no_app": {
+      "kind": "strings",
+      "context": "Media Center: no app to open or share the file.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.pause": {
+      "kind": "strings",
+      "context": "Media Center audio: pause button.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.remove": {
+      "kind": "strings",
+      "context": "Media Center item menu: forgets the item in the list only.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.remove_note": {
+      "kind": "strings",
+      "context": "Media Center item menu: note under Remove from Media Center.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.retry": {
+      "kind": "strings",
+      "context": "Media Center failed item: downloads it again in the compatible H.264 format.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.retry_gone": {
+      "kind": "strings",
+      "context": "Media Center: a failed item can no longer be retried from here.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.retrying": {
+      "kind": "strings",
+      "context": "Media Center: toast after Retry in H.264.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.search": {
+      "kind": "strings",
+      "context": "Media Center search field hint.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.share": {
+      "kind": "strings",
+      "context": "Media Center: share the saved file.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.stop": {
+      "kind": "strings",
+      "context": "Media Center audio mini-player: stop and close.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.title": {
+      "kind": "strings",
+      "context": "Screen title: list of everything MyInsta downloaded.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.type.audio": {
+      "kind": "strings",
+      "context": "Media Center item type.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.type.dm": {
+      "kind": "strings",
+      "context": "Media Center item type: saved from a direct message.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.type.highlight": {
+      "kind": "strings",
+      "context": "Media Center item type.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.type.post": {
+      "kind": "strings",
+      "context": "Media Center item type.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.type.reel": {
+      "kind": "strings",
+      "context": "Media Center item type.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.type.story": {
+      "kind": "strings",
+      "context": "Media Center item type.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.unavailable": {
+      "kind": "strings",
+      "context": "Media Center item details: unknown date.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.highlight.download": {
+      "kind": "strings",
+      "context": "Highlight long-press menu: queues every item of the highlight.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/experience/HighlightCovers.java"
+      ],
+      "placeholders": {}
+    },
+    "media.highlight.loading": {
+      "kind": "strings",
+      "context": "Toast while Instagram loads the highlight items before they are queued.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/experience/HighlightDownload.java"
+      ],
+      "placeholders": {}
+    },
+    "media.highlight.select": {
+      "kind": "strings",
+      "context": "Highlight long-press menu: starts Mass Selection with this highlight chosen.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/experience/HighlightCovers.java"
+      ],
+      "placeholders": {}
+    },
+    "media.select.button": {
+      "kind": "strings",
+      "context": "Profile top bar button (accessibility label) that starts or ends Mass Selection.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/ProfileSelection.java"
+      ],
+      "placeholders": {}
+    },
+    "media.select.limit": {
+      "kind": "strings",
+      "context": "Toast when the Mass Selection batch is full.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MassSelection.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.select.not_selected": {
+      "kind": "strings",
+      "context": "Accessibility state of a profile grid post in Mass Selection.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/ProfileSelection.java"
+      ],
+      "placeholders": {}
+    },
+    "media.select.selected": {
+      "kind": "strings",
+      "context": "Accessibility state of a profile grid post in Mass Selection.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/ProfileSelection.java"
+      ],
+      "placeholders": {}
+    },
+    "media.select.count": {
+      "kind": "plurals",
+      "context": "Mass Selection bar: how many posts and highlights are selected.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MassSelection.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
     "media.details.action": {
       "kind": "strings",
       "context": "Download menu action that opens available metadata for the selected post or Reel.",
@@ -2965,28 +3261,6 @@
       ],
       "placeholders": {}
     },
-    "media.download.choice.selected": {
-      "kind": "strings",
-      "context": "media / download / choice",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
-      ],
-      "placeholders": {
-        "description": "Runtime value: description. Keep the name intact; move the placeholder to fit the translated sentence.",
-        "title": "Runtime value: title. Keep the name intact; move the placeholder to fit the translated sentence."
-      }
-    },
-    "media.download.choice.unselected": {
-      "kind": "strings",
-      "context": "media / download / choice",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
-      ],
-      "placeholders": {
-        "description": "Runtime value: description. Keep the name intact; move the placeholder to fit the translated sentence.",
-        "title": "Runtime value: title. Keep the name intact; move the placeholder to fit the translated sentence."
-      }
-    },
     "media.download.choose": {
       "kind": "strings",
       "context": "media / download",
@@ -3022,6 +3296,14 @@
     "media.download.complete": {
       "kind": "strings",
       "context": "media / download",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadNotifications.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.complete_fallback": {
+      "kind": "strings",
+      "context": "Download result toast/notification title when the AV1/VP9 download failed and the H.264 version was saved instead.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadNotifications.java"
       ],
@@ -3997,6 +4279,16 @@
       ],
       "placeholders": {}
     },
+    "media.instant.video_trimmed": {
+      "kind": "strings",
+      "context": "media / instant",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/instants/GalleryPicker.java"
+      ],
+      "placeholders": {
+        "seconds": "Runtime value: seconds. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
     "media.like.confirm": {
       "kind": "strings",
       "context": "media / like",
@@ -4591,6 +4883,88 @@
         "release": "Runtime value: release. Keep the name intact; move the placeholder to fit the translated sentence."
       }
     },
+    "media.official.title": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
+    "media.official.subtitle": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
+    "media.official.source.title": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
+    "media.official.source.text": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
+    "media.official.risk.title": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
+    "media.official.risk.text": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
+    "media.official.community.title": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
+    "media.official.community.text": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
+    "media.official.continue": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
+    "media.official.continue_wait": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {
+        "seconds": "Runtime value: seconds. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
     "media.release.verify_failed": {
       "kind": "strings",
       "context": "media / release",
@@ -4726,6 +5100,14 @@
       ],
       "placeholders": {}
     },
+    "media.story.poll_results": {
+      "kind": "strings",
+      "context": "MyInsta v27.1.0 Story menu row, shown only when the Story has a poll sticker: Poll results",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime"
+      ],
+      "placeholders": {}
+    },
     "media.story.profile_failed": {
       "kind": "strings",
       "context": "media / story",
@@ -4750,9 +5132,9 @@
       ],
       "placeholders": {}
     },
-    "media.story.results": {
+    "media.story.quiz_results": {
       "kind": "strings",
-      "context": "MyInsta v27.0.1 source UI: Poll, slider and quiz results",
+      "context": "MyInsta v27.1.0 Story menu row, shown only when the Story has a quiz sticker: Quiz results",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime"
       ],
@@ -4817,6 +5199,14 @@
     "media.story.slider_average": {
       "kind": "strings",
       "context": "MyInsta v27.0.1 source UI: Average response",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime"
+      ],
+      "placeholders": {}
+    },
+    "media.story.slider_results": {
+      "kind": "strings",
+      "context": "MyInsta v27.1.0 Story menu row, shown only when the Story has a slider sticker: Slider results",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime"
       ],
@@ -6183,7 +6573,7 @@
     },
     "navigation.appearance.compact_help": {
       "kind": "strings",
-      "context": "Navbar editor. Global appearance/size preview requires Apply; Cancel never writes. In the separated layout, scrolling can reduce the bar to the selected tab and Search.",
+      "context": "Navbar editor. Global appearance/size preview requires Apply; Cancel never writes. Scrolling reduces the bar to the selected tab, on every tab. In the separated layout, Search keeps its own bubble.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
       ],
@@ -6570,14 +6960,6 @@
       "context": "Navbar editor. Global appearance/size preview requires Apply; Cancel never writes. Tabs",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationSettingsView.java"
-      ],
-      "placeholders": {}
-    },
-    "navigation.appearance.compact_disabled": {
-      "kind": "strings",
-      "context": "Navbar editor presentation. Compacting is available in the separate Search layout. Does not erase stored preferences or claim Android device acceptance.",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
       ],
       "placeholders": {}
     },
@@ -6989,6 +7371,22 @@
       ],
       "placeholders": {}
     },
+    "photo.share": {
+      "kind": "strings",
+      "context": "Profile photo / highlight cover viewer: share the picture with another app.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/ProfilePhotoViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "photo.share_failed": {
+      "kind": "strings",
+      "context": "Toast when sharing the photo failed or no app can receive it.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/ProfilePhotoViewer.java"
+      ],
+      "placeholders": {}
+    },
     "photo.thumbnail": {
       "kind": "strings",
       "context": "photo",
@@ -7002,6 +7400,22 @@
       "context": "photo",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/ProfilePhotoViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "pinned_chats.pinned": {
+      "kind": "strings",
+      "context": "Toast after the inbox menu Pin action pinned a chat on this phone only, because Instagram's own three pins were already used.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/PinnedChats.java"
+      ],
+      "placeholders": {}
+    },
+    "pinned_chats.unpinned": {
+      "kind": "strings",
+      "context": "Toast after the inbox menu Unpin action removed a chat that was pinned on this phone only.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/PinnedChats.java"
       ],
       "placeholders": {}
     },
@@ -7787,6 +8201,22 @@
         "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
       }
     },
+    "settings.comment_gif_name.summary": {
+      "kind": "strings",
+      "context": "Summary of the toggle that adds the name of a comment's GIF or sticker to the comment long-press menu; tapping that row copies the name.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.comment_gif_name.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that shows a comment GIF's or sticker's name in the comment long-press menu. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.comments_without_keyboard.summary": {
       "kind": "strings",
       "context": "Summary of the comments keyboard toggle.",
@@ -7979,6 +8409,70 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.disable_calls.summary": {
+      "kind": "strings",
+      "context": "Summary of the toggle that turns off Instagram voice and video calls: buttons hidden, starts refused, incoming calls ignored locally (no decline sent). Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.disable_calls.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that turns off Instagram voice and video calls completely. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.typing_alerts.summary": {
+      "kind": "strings",
+      "context": "Summary of the toggle that shows a toast when someone starts typing to you (Instagram open only, read-only, per person in the chat options). Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.typing_alerts.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that shows a toast when someone starts typing to you. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.online_alerts.summary": {
+      "kind": "strings",
+      "context": "Summary of the toggle that shows a toast when someone you talk to comes online (Instagram open only, read-only, per person in the chat options). Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.online_alerts.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that shows a toast when someone you talk to comes online. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_alerts_chosen_only.summary": {
+      "kind": "strings",
+      "context": "Summary of the toggle that limits typing/online alerts to people turned on in a chat's options (⋮). Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_alerts_chosen_only.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that limits typing/online alerts to chosen people. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.disable_hdr_boost.summary": {
       "kind": "strings",
       "context": "Summary of the HDR brightness toggle.",
@@ -8109,6 +8603,22 @@
       ],
       "placeholders": {}
     },
+    "settings.like_animation.formats": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker: shown by the ⓘ button beside \"Your animation\"; the file types and size limits accepted by Import",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.like_animation.formats_title": {
+      "kind": "strings",
+      "context": "Feed › Like animation picker: accessibility label of the ⓘ button beside \"Your animation\"",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
+      ],
+      "placeholders": {}
+    },
     "settings.like_animation.replace": {
       "kind": "strings",
       "context": "Feed › Like animation picker: tile that imports another animated WebP or GIF in place of the current one (only one imported animation is kept)",
@@ -8220,6 +8730,46 @@
     "settings.download_name_format.token.posted": {
       "kind": "strings",
       "context": "Downloads › File name format sheet: a row of labels the user taps to add or remove parts of the file name, an example of the resulting name, and the instruction under the title",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_name_format.token.code": {
+      "kind": "strings",
+      "context": "Downloads › File name format sheet: label of a name part. The post's short code from its link (instagram.com/p/CODE), e.g. C9xK2mLp.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_name_format.token.index": {
+      "kind": "strings",
+      "context": "Downloads › File name format sheet: label of a name part. Position of the item in a carousel, written 01, 02, ...",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_name_format.token.time": {
+      "kind": "strings",
+      "context": "Downloads › File name format sheet: label of a name part. Time of the download, written HH_mm_ss; when it is picked, the download date label keeps only the date",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_name_format.token.media": {
+      "kind": "strings",
+      "context": "Downloads › File name format sheet: label of a name part. Kind of the saved file: image, video or audio",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_name_format.token.size": {
+      "kind": "strings",
+      "context": "Downloads › File name format sheet: label of a name part. Width x height of the saved photo or video, for example 1080x1440; left out for audio",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -8507,6 +9057,16 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.download_audio_extraction.requires": {
+      "kind": "strings",
+      "context": "Downloads: toast when the greyed Show audio extraction row is tapped while the advanced download menu is off. {title} is that menu setting's name.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "title": "Runtime value: title. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
     "settings.download_audio_extraction.title": {
       "kind": "strings",
       "context": "settings / download_audio_extraction",
@@ -8561,10 +9121,130 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.download_keep_post_date.summary": {
+      "kind": "strings",
+      "context": "Downloads › FILES: description of the toggle that keeps Instagram's posting date inside saved files instead of the download date (galleries sort by it).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_keep_post_date.title": {
+      "kind": "strings",
+      "context": "Downloads › FILES: toggle label; keeps Instagram's posting date in the saved file's metadata.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_show_in_gallery.summary": {
+      "kind": "strings",
+      "context": "Downloads › FILES: description of the gallery switch; off is hidden mode (files named .mi only the Media Center reads).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_show_in_gallery.title": {
+      "kind": "strings",
+      "context": "Downloads › FILES: switch label; off hides saved media from gallery and media apps, keeping it only in Media Center.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.download_location.title": {
       "kind": "strings",
       "context": "settings / download_location",
       "sources": [],
+      "placeholders": {}
+    },
+    "settings.download_reels_button.summary": {
+      "kind": "strings",
+      "context": "Downloads › MENU: description of the switch for the quick download icon (Reels).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_reels_button.title": {
+      "kind": "strings",
+      "context": "Downloads › MENU: switch label for the quick download icon (Reels).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_story_button.summary": {
+      "kind": "strings",
+      "context": "Downloads › MENU: description of the switch for the quick download icon (Stories).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_story_button.title": {
+      "kind": "strings",
+      "context": "Downloads › MENU: switch label for the quick download icon (Stories).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_highlights.title": {
+      "kind": "strings",
+      "context": "Downloads › MENU: switch label for the Download highlight / Select highlights rows of the highlight hold menu.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_highlights.summary": {
+      "kind": "strings",
+      "context": "Downloads › MENU: description of the highlight downloads switch.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_select_place.title": {
+      "kind": "strings",
+      "context": "Downloads › MENU: label of the choice for where the profile Select (Mass Selection) control sits.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_select_place.summary": {
+      "kind": "strings",
+      "context": "Downloads › MENU: description of the Select placement choice.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_select_place.icon": {
+      "kind": "strings",
+      "context": "Select placement option: an icon in the profile top bar.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_select_place.menu": {
+      "kind": "strings",
+      "context": "Select placement option: a row in the profile ⋮ (more options) menu.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_select_place.hidden": {
+      "kind": "strings",
+      "context": "Select placement option: no Select on profiles.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
       "placeholders": {}
     },
     "settings.download_result_toast.summary": {
@@ -8665,19 +9345,21 @@
     },
     "settings.downloads.paths": {
       "kind": "strings",
-      "context": "settings / downloads",
+      "context": "Download settings: where files are saved when no custom folder is chosen. Keep the folder name Download/MyInsta as is.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
       ],
       "placeholders": {}
     },
-    "settings.downloads.paths29": {
+    "settings.downloads.subfolders": {
       "kind": "strings",
-      "context": "settings / downloads",
+      "context": "Downloads › Download folder row: extra line listing the subfolders created inside MyInsta, e.g. Username / Type.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
-      "placeholders": {}
+      "placeholders": {
+        "path": "Runtime value: path. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
     },
     "settings.downloads_settings.summary": {
       "kind": "strings",
@@ -8739,7 +9421,7 @@
     },
     "settings.exact_post_dates.summary": {
       "kind": "strings",
-      "context": "MyInsta v27.0.1 source UI: Show the original publication date and time using your device language and time zone instead of relative dates.",
+      "context": "MyInsta source UI: Show the exact date and time instead of Instagram's relative times, such as 3m or 2 days ago: posts, comments, Reels, Stories, messages, notes and activity. In your device language and time zone.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],
@@ -8747,9 +9429,129 @@
     },
     "settings.exact_post_dates.title": {
       "kind": "strings",
-      "context": "MyInsta v27.0.1 source UI: Exact post dates",
+      "context": "MyInsta v27.0.1 source UI: Exact dates and times",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.exact_post_date_format.title": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Date format",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.exact_post_date_format.summary": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Choose the date style and whether the time shows minutes or seconds, for every exact date and time.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.title": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Date format",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.help": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Used everywhere Exact dates and times applies, and for the Seen line and Active times in chats. Hours follow your phone's 12 or 24-hour setting.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.example": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Example",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.date": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Date",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.time": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Time",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.date.day_month": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Day and month",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.date.day_month_year": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Day, month and year",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.date.year_month_day": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Year, month and day",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.date.numeric": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Numbers only",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.date.weekday": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: With the weekday",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.time.none": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Date only",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.time.minutes": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Hours and minutes",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.time.seconds": {
+      "kind": "strings",
+      "context": "settings / feed / exact post dates: Hours, minutes and seconds",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
       "placeholders": {}
     },
@@ -8994,6 +9796,22 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.hide_blend_visits.summary": {
+      "kind": "strings",
+      "context": "settings / hide_blend_visits. Ghost Mode option: a Blend is Instagram's shared Reels feed for a DM chat; keep the word Blend as Instagram names it in your language.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.hide_blend_visits.title": {
+      "kind": "strings",
+      "context": "settings / hide_blend_visits. Ghost Mode option: a Blend is Instagram's shared Reels feed for a DM chat; keep the word Blend as Instagram names it in your language.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.hide_caption_words.summary": {
       "kind": "strings",
       "context": "settings / hide_caption_words",
@@ -9109,6 +9927,12 @@
       "placeholders": {}
     },
     "settings.chat_options_place.composer": {
+      "kind": "strings",
+      "context": "settings / chat_options_place",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.chat_options_place.composer_left": {
       "kind": "strings",
       "context": "settings / chat_options_place",
       "sources": [],
@@ -10367,6 +11191,22 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.media_center.summary": {
+      "kind": "strings",
+      "context": "Downloads › MENU: description of the row that opens the Media Center.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.media_center.title": {
+      "kind": "strings",
+      "context": "Downloads › MENU: row that opens the Media Center screen.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.messages_settings.summary": {
       "kind": "strings",
       "context": "Introduction at the top of the Messages page. Ghost and Unsent are the names of other settings pages.",
@@ -10917,6 +11757,50 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.link_handling.title": {
+      "kind": "strings",
+      "context": "Privacy page row: shows whether Android sends Instagram web links from other apps to this app and opens Android's Open by default page.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.link_handling.summary": {
+      "kind": "strings",
+      "context": "Description of the same row in the settings catalogue.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.link_handling.ready": {
+      "kind": "strings",
+      "context": "Row status: link handling allowed and the Instagram addresses selected for this app.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.link_handling.partial": {
+      "kind": "strings",
+      "context": "Row status: some Instagram addresses are not selected; another app (for example the other MyInsta variant) may hold them.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.link_handling.off": {
+      "kind": "strings",
+      "context": "Row status: Android's Open supported links switch is off for this app. Use Android's own wording.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.link_handling.unknown": {
+      "kind": "strings",
+      "context": "Row status before Android 12 or when Android does not report the state. Use Android's own wording for Open by default.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
     "settings.options_description": {
       "kind": "strings",
       "context": "settings",
@@ -10966,6 +11850,18 @@
     "settings.ota_include_beta.title": {
       "kind": "strings",
       "context": "settings / ota_include_beta",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.ota_official_source.summary": {
+      "kind": "strings",
+      "context": "settings / ota_official_source",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.ota_official_source.title": {
+      "kind": "strings",
+      "context": "settings / ota_official_source",
       "sources": [],
       "placeholders": {}
     },
@@ -12344,7 +13240,7 @@
     },
     "settings.story.timestamp_default": {
       "kind": "strings",
-      "context": "settings / story",
+      "context": "settings / story: Story timestamp choice that follows Exact dates and times (exact when it is on, else Instagram's relative time).",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -12601,6 +13497,22 @@
       "placeholders": {
         "title": "Runtime value: title. Keep the name intact; move the placeholder to fit the translated sentence."
       }
+    },
+    "settings.unlimited_pinned_chats.summary": {
+      "kind": "strings",
+      "context": "Summary of the toggle that pins chats on the phone only once Instagram's limit of 3 pinned chats is reached. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.unlimited_pinned_chats.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that allows more than 3 pinned Direct chats by pinning the extra ones on the phone only. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
     },
     "settings.unlimited_view_once_replays.summary": {
       "kind": "strings",
@@ -16969,6 +17881,134 @@
       ],
       "placeholders": {}
     },
+    "navigation.quick.analyzer": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.double_tap": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.double_tap_summary": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.ghost": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.ghost_off": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.ghost_on": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.history": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.media_center": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.opens_with": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.settings": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.shortcuts": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.summary": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.swipe": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.swipe_summary": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.title": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.unsent": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
     "navigation.screen.title": {
       "kind": "strings",
       "context": "Navigation › Layout editor: placement of navbar and Home toolbar items",
@@ -19882,6 +20922,38 @@
       ],
       "placeholders": {}
     },
+    "analyzer.reminder.channel": {
+      "kind": "strings",
+      "context": "Name of the Android notification channel for Analyzer's Full update reminder, shown in the system notification settings.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerReminder.java"
+      ],
+      "placeholders": {}
+    },
+    "analyzer.reminder.notifications_off": {
+      "kind": "strings",
+      "context": "Toast after turning on the Full update reminder while Android notifications for the app are off.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerReminder.java"
+      ],
+      "placeholders": {}
+    },
+    "analyzer.reminder.text": {
+      "kind": "strings",
+      "context": "Body of the notification that says Full update can run again. Tapping it opens the update sheet; nothing starts automatically.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerReminder.java"
+      ],
+      "placeholders": {}
+    },
+    "analyzer.reminder.title": {
+      "kind": "strings",
+      "context": "Title of the notification posted when Analyzer's Full update can run again.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerReminder.java"
+      ],
+      "placeholders": {}
+    },
     "analyzer.result.compared": {
       "kind": "strings",
       "context": "Result fact after a complete full update.",
@@ -20550,6 +21622,14 @@
       ],
       "placeholders": {}
     },
+    "analyzer.update.notify": {
+      "kind": "strings",
+      "context": "Switch on the update sheet, below the options, when today's Full update was already used. Turns on a notification for when it is available again.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerScreen.java"
+      ],
+      "placeholders": {}
+    },
     "analyzer.update.quick_help": {
       "kind": "strings",
       "context": "Description of the Quick check option.",
@@ -21021,6 +22101,14 @@
     "history.filter.liked": {
       "kind": "strings",
       "context": "Filter chip in History: only items the user liked.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "history.filter.likes_reactions": {
+      "kind": "strings",
+      "context": "Filter chip on the Stories tab of History: Stories the user liked, replied to or reacted to.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
       ],
@@ -21503,6 +22591,15 @@
     "history.mark.not_seen": {
       "kind": "strings",
       "context": "Mark on a History Story that Ghost Mode kept unseen; also a filter chip.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreenCells.java"
+      ],
+      "placeholders": {}
+    },
+    "history.mark.reacted": {
+      "kind": "strings",
+      "context": "Mark on a History Story the user replied to or reacted to (emoji or message).",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreenCells.java"
@@ -22061,6 +23158,22 @@
       "placeholders": {}
     },
     "settings.analyzer_clear_account.title": {
+      "kind": "strings",
+      "context": "Title of a row on the Analyzer settings page. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.analyzer_full_ready_notify.summary": {
+      "kind": "strings",
+      "context": "Description of a row on the Analyzer settings page. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.analyzer_full_ready_notify.title": {
       "kind": "strings",
       "context": "Title of a row on the Analyzer settings page. Derived from the Node title.",
       "sources": [
@@ -24012,6 +25125,1307 @@
       "kind": "strings",
       "context": "settings / ota_auto_install",
       "sources": [],
+      "placeholders": {}
+    },
+    "media.gallery.hide.title": {
+      "kind": "strings",
+      "context": "Sheet after turning the gallery switch off: title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {}
+    },
+    "media.gallery.show.title": {
+      "kind": "strings",
+      "context": "Sheet after turning the gallery switch on: title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {}
+    },
+    "media.gallery.hide.message": {
+      "kind": "plurals",
+      "context": "Sheet after turning hidden mode on: how many saved files are still visible in the gallery.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.gallery.show.message": {
+      "kind": "plurals",
+      "context": "Sheet after turning hidden mode off: how many saved files are still hidden.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.gallery.only_new": {
+      "kind": "strings",
+      "context": "Gallery switch sheet: leave saved files as they are (recommended).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {}
+    },
+    "media.gallery.hide.only_new_help": {
+      "kind": "strings",
+      "context": "Gallery switch sheet (hiding): help under Only new downloads.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {}
+    },
+    "media.gallery.show.only_new_help": {
+      "kind": "strings",
+      "context": "Gallery switch sheet (showing): help under Only new downloads.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {}
+    },
+    "media.gallery.hide.existing": {
+      "kind": "plurals",
+      "context": "Gallery switch sheet: hide the already saved files too.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.gallery.show.existing": {
+      "kind": "plurals",
+      "context": "Gallery switch sheet: show the already hidden files too.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.gallery.hide.existing_help": {
+      "kind": "strings",
+      "context": "Gallery switch sheet: what hiding the saved files does.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {}
+    },
+    "media.gallery.show.existing_help": {
+      "kind": "strings",
+      "context": "Gallery switch sheet: what showing the hidden files does; Ocultos is the Media Center's encrypted vault (keep the word).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {}
+    },
+    "media.gallery.working": {
+      "kind": "strings",
+      "context": "Toast while saved files are hidden or shown.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {}
+    },
+    "media.gallery.done": {
+      "kind": "plurals",
+      "context": "Toast after hiding or showing saved files.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.gallery.partial": {
+      "kind": "strings",
+      "context": "Toast when some saved files could not be hidden or shown.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaFiles.java"
+      ],
+      "placeholders": {
+        "done": "Number of files changed. Do not rename.",
+        "failed": "Number of files that stayed as they were. Do not rename."
+      }
+    },
+    "media.center.menu": {
+      "kind": "strings",
+      "context": "Media Center: accessibility label of the menu button that opens the side bar.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.more": {
+      "kind": "strings",
+      "context": "Media Center: accessibility label of the ⋮ button.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.sort_posted_action": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu: order the grid by Instagram's posting date.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.sort_downloaded_action": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu: order the grid by download date.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.gallery_on": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu: state under the gallery switch row.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.gallery_off": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu: state under the gallery switch row.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.recover": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu: rescan the MyInsta folders and add files the Media Center does not know.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.recover_help": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu: help under Find saved files.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.recovering": {
+      "kind": "strings",
+      "context": "Toast while rescanning the folders.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.recovered": {
+      "kind": "plurals",
+      "context": "Toast after rescanning the folders: how many files were added (can be 0).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.center.view.all": {
+      "kind": "strings",
+      "context": "Media Center side bar / chip: everything.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.view.photos": {
+      "kind": "strings",
+      "context": "Media Center side bar / chip: photos only.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.view.videos": {
+      "kind": "strings",
+      "context": "Media Center side bar / chip: videos only.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.view.audio": {
+      "kind": "strings",
+      "context": "Media Center side bar / chip: audio only.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.view.favorites": {
+      "kind": "strings",
+      "context": "Media Center side bar / chip: items marked as favourite.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.view.trash": {
+      "kind": "strings",
+      "context": "Media Center side bar: deleted items kept for 30 days.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.view.failed": {
+      "kind": "strings",
+      "context": "Media Center side bar: downloads that failed.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.view.vault": {
+      "kind": "strings",
+      "context": "Media Center side bar: the locked, encrypted vault of items the user chose to hide. Daniel's name for it; keep \"Ocultos\" unless the language has a natural word for hidden/private.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.users": {
+      "kind": "strings",
+      "context": "Media Center side bar section: one folder per Instagram user.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types": {
+      "kind": "strings",
+      "context": "Media Center side bar section: posts, Reels, Stories, highlights, messages.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.summary": {
+      "kind": "plurals",
+      "context": "Media Center subtitle: number of items in the view and their total size.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {
+        "size": "Total size, already formatted (e.g. 3.2 GB). Do not rename.",
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.center.hidden_mode": {
+      "kind": "strings",
+      "context": "Media Center subtitle suffix when the gallery switch is off.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.today": {
+      "kind": "strings",
+      "context": "Media Center grid day heading.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.yesterday": {
+      "kind": "strings",
+      "context": "Media Center grid day heading.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.selected": {
+      "kind": "plurals",
+      "context": "Media Center selection bar: number of selected items.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.viewer.speed": {
+      "kind": "strings",
+      "context": "Media Center viewer: accessibility label of the speed button (0.5x, 1.0x, 1.5x, 2.0x).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.lock": {
+      "kind": "strings",
+      "context": "Media Center video player: hide the controls and ignore touches until unlocked.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.unlock": {
+      "kind": "strings",
+      "context": "Media Center video player: show the controls again.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.rotate": {
+      "kind": "strings",
+      "context": "Media Center video player: switch between portrait and landscape.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.favorite": {
+      "kind": "strings",
+      "context": "Media Center action: mark or unmark as favourite.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.export": {
+      "kind": "strings",
+      "context": "Media Center action (hidden mode): put a normal copy beside the hidden .mi file, which the phone's gallery shows.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.vault": {
+      "kind": "strings",
+      "context": "Media Center action: move to Ocultos, the locked, encrypted vault. Daniel's word; translate as the verb 'hide away'.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.delete": {
+      "kind": "strings",
+      "context": "Media Center action: move to the trash (kept 30 days).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.saved": {
+      "kind": "strings",
+      "context": "Media Center viewer subtitle: when the file was downloaded.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "date": "Formatted date and time. Do not rename."
+      }
+    },
+    "media.viewer.posted": {
+      "kind": "strings",
+      "context": "Media Center viewer subtitle: Instagram's posting date.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "date": "Formatted date and time. Do not rename."
+      }
+    },
+    "media.viewer.user": {
+      "kind": "strings",
+      "context": "Media Center details: Instagram username row.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.length": {
+      "kind": "strings",
+      "context": "Media Center details: video length row.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.exported": {
+      "kind": "strings",
+      "context": "Media Center details: whether a visible copy exists for the phone's gallery.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.exported_yes": {
+      "kind": "strings",
+      "context": "Media Center details: value when the hidden file has an exported copy.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.open_instagram": {
+      "kind": "strings",
+      "context": "Media Center details: open the post, Reel, Story or the highlight owner's profile in Instagram.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.story_expired": {
+      "kind": "strings",
+      "context": "Media Center details: disabled button for a Story that no longer exists in Instagram (24 h, 48 h for Plus).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.trash.restore": {
+      "kind": "strings",
+      "context": "Media Center trash: put the selected items back.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.trash.delete_forever": {
+      "kind": "strings",
+      "context": "Media Center trash: delete files permanently.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.trash.delete_note": {
+      "kind": "strings",
+      "context": "Media Center trash: confirmation note before deleting for good.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.trash.delete_title": {
+      "kind": "plurals",
+      "context": "Media Center trash: confirmation title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.trash.moved": {
+      "kind": "plurals",
+      "context": "Toast after moving items to the trash (kept 30 days).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.trash.restored": {
+      "kind": "plurals",
+      "context": "Toast after restoring items from the trash.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.trash.deleted": {
+      "kind": "plurals",
+      "context": "Toast after deleting files for good.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.actions.working": {
+      "kind": "strings",
+      "context": "Toast while a Media Center action runs on several items.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.actions.partial": {
+      "kind": "strings",
+      "context": "Toast when some items of a Media Center action failed.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "done": "Number of items done. Do not rename.",
+        "failed": "Number of items that failed. Do not rename."
+      }
+    },
+    "media.actions.export_none": {
+      "kind": "strings",
+      "context": "Toast: Export only applies to hidden (.mi) files without a copy yet.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.actions.export_vault": {
+      "kind": "strings",
+      "context": "Toast: a vault item cannot be exported directly. Ocultos is the vault's name.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.actions.exported": {
+      "kind": "plurals",
+      "context": "Toast after exporting hidden files.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.vault.title": {
+      "kind": "strings",
+      "context": "Title of the vault (prompt and first-use sheet). Daniel's name for it; keep \"Ocultos\" unless the language has a natural word for hidden/private.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.vault.unlock": {
+      "kind": "strings",
+      "context": "Fingerprint/PIN prompt subtitle when opening the vault.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.vault.no_lock": {
+      "kind": "strings",
+      "context": "Toast: the vault needs a phone screen lock (PIN, pattern, password or biometrics).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.vault.unsupported": {
+      "kind": "strings",
+      "context": "Toast when the phone cannot show the unlock prompt.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.vault.leave": {
+      "kind": "strings",
+      "context": "Vault action: take items out of Ocultos (decrypted back).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.vault.explain": {
+      "kind": "strings",
+      "context": "First-use sheet of the vault: what it does and the uninstall warning.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.vault.move": {
+      "kind": "plurals",
+      "context": "First-use sheet of the vault: confirm button.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.vault.moved_in": {
+      "kind": "plurals",
+      "context": "Toast after encrypting items into the vault.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.vault.moved_out": {
+      "kind": "plurals",
+      "context": "Toast after decrypting items out of the vault.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.center.gather": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu row: moves files saved by earlier versions in Pictures, Movies, Music or DCIM into the main folder. Keep the folder name as is.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.gather_help": {
+      "kind": "strings",
+      "context": "Explanation under the 'Move old files' row. Pictures, Movies and Music are Android folder names; keep them.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.gathered": {
+      "kind": "plurals",
+      "context": "Toast after moving old files into Download/MyInsta: how many moved (can be 0).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.center.gather_refused": {
+      "kind": "plurals",
+      "context": "Appended to the moved-files toast: files of an earlier install that Android did not let the app move.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.center.type.instant": {
+      "kind": "strings",
+      "context": "Media Center item type: saved from Instants.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.type.comment": {
+      "kind": "strings",
+      "context": "Media Center item type: a picture or video attached to a comment.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.type.profile": {
+      "kind": "strings",
+      "context": "Media Center item type: a saved profile photo.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types.post": {
+      "kind": "strings",
+      "context": "Media Center group of items by source (side bar and filter chips): feed posts.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types.reel": {
+      "kind": "strings",
+      "context": "Media Center group of items by source: Reels.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types.story": {
+      "kind": "strings",
+      "context": "Media Center group of items by source: Stories.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types.highlight": {
+      "kind": "strings",
+      "context": "Media Center group of items by source: story highlights.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types.dm": {
+      "kind": "strings",
+      "context": "Media Center group of items by source: direct messages.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types.instant": {
+      "kind": "strings",
+      "context": "Media Center group of items by source: Instants.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types.comment": {
+      "kind": "strings",
+      "context": "Media Center group of items by source: media attached to comments.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types.profile": {
+      "kind": "strings",
+      "context": "Media Center group of items by source: saved profile photos.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.types.audio": {
+      "kind": "strings",
+      "context": "Media Center group of items by source: extracted audio.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.users_all": {
+      "kind": "strings",
+      "context": "Media Center side bar row that opens the list of every user with saved media.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.users_sort.recent": {
+      "kind": "strings",
+      "context": "Media Center users list sort chip: most recently saved first.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.users_sort.most": {
+      "kind": "strings",
+      "context": "Media Center users list sort chip: users with most saved items first.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.users_sort.name": {
+      "kind": "strings",
+      "context": "Media Center users list sort chip: alphabetical.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.profile": {
+      "kind": "strings",
+      "context": "Media Center user screen: short button that opens the user's Instagram profile.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.profile_open": {
+      "kind": "strings",
+      "context": "Media Center user screen: accessibility label of the Profile button.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.highlights": {
+      "kind": "strings",
+      "context": "Media Center user screen: heading of the row of the user's saved highlights.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.sort": {
+      "kind": "strings",
+      "context": "Media Center: title of the sort choice sheet.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.sort.posted": {
+      "kind": "strings",
+      "context": "Media Center sort choice: by the date the post was published on Instagram.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.sort.downloaded": {
+      "kind": "strings",
+      "context": "Media Center sort choice: by the date it was downloaded.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.rewind": {
+      "kind": "strings",
+      "context": "Media Center video player button.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.forward": {
+      "kind": "strings",
+      "context": "Media Center video player button.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.frame_previous": {
+      "kind": "strings",
+      "context": "Media Center video player: step back one video frame (shown while paused).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.frame_next": {
+      "kind": "strings",
+      "context": "Media Center video player: step forward one video frame (shown while paused).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.play": {
+      "kind": "strings",
+      "context": "Media Center video player button.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.items": {
+      "kind": "plurals",
+      "context": "Media Center: number of saved items of a user or highlight.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.center.users_count": {
+      "kind": "plurals",
+      "context": "Media Center users list subtitle: number of users with saved media.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.center.users_sort.size": {
+      "kind": "strings",
+      "context": "Media Center users list sort chip: users whose saved files take most storage first.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.capture": {
+      "kind": "strings",
+      "context": "Media Center video player button: saves the frame on screen as a photo.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.captured": {
+      "kind": "strings",
+      "context": "Media Center toast after capturing a video frame.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.capture_failed": {
+      "kind": "strings",
+      "context": "Media Center toast when a video frame could not be saved.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.empty_filter": {
+      "kind": "strings",
+      "context": "Media Center user screen: shown when a filter chip leaves no items for that user.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.show_names": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu row: show people by their display name instead of @username.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.show_names_on": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu row subtitle when names are shown.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.show_names_off": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu row subtitle when usernames are shown.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.mini_player": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu row: keep a playing video in a small picture-in-picture window when leaving the app.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.mini_player_on": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu row subtitle when the mini player is on.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.mini_player_off": {
+      "kind": "strings",
+      "context": "Media Center ⋮ menu row subtitle when the mini player is off.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.title": {
+      "kind": "strings",
+      "context": "Title of the per-conversation notification sound sheet and its row in the chat's MyInsta options menu (⋮).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/experience/ChatSeenHeader.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.alerts.typing_row": {
+      "kind": "strings",
+      "context": "Row in a chat's MyInsta options menu (⋮) that turns typing alerts on or off for this person; shown inside \"{title}: on/off\".",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/experience/ChatSeenHeader.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.alerts.typing_toast": {
+      "kind": "strings",
+      "context": "Short toast, while Instagram is open, when this person starts typing to you. {name} is their username.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ActivityAlerts.java"
+      ],
+      "placeholders": {
+        "name": "Runtime value: name. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "direct.alerts.online_row": {
+      "kind": "strings",
+      "context": "Row in a chat's MyInsta options menu (⋮) that turns online alerts on or off for this person; shown inside \"{title}: on/off\".",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/experience/ChatSeenHeader.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.alerts.online_toast": {
+      "kind": "strings",
+      "context": "Short toast, while Instagram is open, when this person comes online. {name} is their username.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ActivityAlerts.java"
+      ],
+      "placeholders": {
+        "name": "Runtime value: name. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "direct.sounds.unnamed": {
+      "kind": "strings",
+      "context": "Fallback name of a conversation whose name is unknown, in the sound list and as the Android channel name.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.channel_description": {
+      "kind": "strings",
+      "context": "Description of the Android notification channel MyInsta creates for one conversation; shown in Android's notification settings.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.silent": {
+      "kind": "strings",
+      "context": "The conversation's channel was set to no sound in Android settings.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.unknown": {
+      "kind": "strings",
+      "context": "The chosen sound file no longer exists or has no name.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.hidden_discreet": {
+      "kind": "strings",
+      "context": "Shown in the sound sheet when the chat is in Hidden chats with discreet notifications.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.blocked": {
+      "kind": "strings",
+      "context": "The user blocked this conversation's MyInsta channel in Android's notification settings.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.blocked_short": {
+      "kind": "strings",
+      "context": "Short status in the sound list when the conversation's channel is blocked in Android.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.default": {
+      "kind": "strings",
+      "context": "Choice: use Instagram's normal Direct notification sound (removes the conversation's own sound).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.default_summary": {
+      "kind": "strings",
+      "context": "Subtitle of the Instagram's sound choice.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.own": {
+      "kind": "strings",
+      "context": "Choice: pick one of the phone's notification sounds with Android's sound picker. When set, its subtitle shows the chosen sound.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.own_summary": {
+      "kind": "strings",
+      "context": "Subtitle of the Phone sound choice when no sound is set yet.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.file": {
+      "kind": "strings",
+      "context": "Row: pick an audio file to use as this conversation's sound.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.file_summary": {
+      "kind": "strings",
+      "context": "Explains where the chosen audio file is copied, so Android can always play it.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.preview": {
+      "kind": "strings",
+      "context": "Row: plays the conversation's current sound once.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.reset_done": {
+      "kind": "strings",
+      "context": "Toast after removing a conversation's own sound.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {
+        "name": "Conversation or person name. Do not rename."
+      }
+    },
+    "direct.sounds.assigned": {
+      "kind": "strings",
+      "context": "Toast after choosing a sound for a conversation.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {
+        "name": "Conversation or person name. Do not rename.",
+        "sound": "Name of the chosen sound. Do not rename."
+      }
+    },
+    "direct.sounds.list_title": {
+      "kind": "strings",
+      "context": "Title of the settings sheet listing the conversations that have their own notification sound.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.list_summary": {
+      "kind": "strings",
+      "context": "Subtitle of the conversation sounds list.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.list_empty": {
+      "kind": "strings",
+      "context": "Empty state of the conversation sounds list.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.remove_all": {
+      "kind": "strings",
+      "context": "Button removing every conversation's own sound.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.remove_all_title": {
+      "kind": "strings",
+      "context": "Confirmation title before removing every conversation sound.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.remove_all_summary": {
+      "kind": "strings",
+      "context": "Confirmation text before removing every conversation sound.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.removed_all": {
+      "kind": "strings",
+      "context": "Toast after removing every conversation sound.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.picker_unavailable": {
+      "kind": "strings",
+      "context": "Error when Android's sound or file picker cannot open.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.not_audio": {
+      "kind": "strings",
+      "context": "Error when the chosen file is not audio.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.too_large": {
+      "kind": "strings",
+      "context": "Error when the chosen audio file is over 10 MB.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "direct.sounds.copy_failed": {
+      "kind": "strings",
+      "context": "Error when copying the chosen audio file into Notifications/MyInsta failed.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ConversationSounds.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.conversation_sounds.title": {
+      "kind": "strings",
+      "context": "Messages settings action opening the list of conversations with their own notification sound.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.conversation_sounds.summary": {
+      "kind": "strings",
+      "context": "Summary of the Conversation sounds settings row. Works on this phone only, no server.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.section.notifications": {
+      "kind": "strings",
+      "context": "Messages page section heading: Direct notification options.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
       "placeholders": {}
     }
   }
