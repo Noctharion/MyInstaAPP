@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ms",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Batal",
     "appearance.common.done": "Selesai",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Cegah segar semula dengan leretan ke bawah dalam Suapan, Teroka dan Reels. Penatalan biasa masih berfungsi.",
     "settings.disable_pull_to_refresh.title": "Lumpuhkan tarik untuk segar semula",
     "media.download.open_external": "Buka dalam apl lain",
+    "media.collection.action": "Muat turun ke koleksi",
+    "media.collection.pick_title": "Koleksi",
+    "media.collection.pick_help": "Pilih tempat untuk menyimpan siaran ini.",
+    "media.collection.new": "Koleksi baharu",
+    "media.collection.manage_title": "Koleksi anda",
+    "media.collection.manage_help": "Ketik koleksi untuk membukanya, menyuntingnya atau memadamnya.",
+    "media.collection.none": "Belum ada koleksi. Cipta satu untuk menyimpan siaran dalam folder tersendiri.",
+    "media.collection.private_short": "Peribadi",
+    "media.collection.open_center": "Buka dalam Pusat Media",
+    "media.collection.open_folder": "Buka dalam pengurus fail",
+    "media.collection.edit": "Sunting koleksi",
+    "media.collection.delete": "Padam koleksi",
+    "media.collection.delete_title": "Padam {name}?",
+    "media.collection.delete_message": "Pautan pencipta dialih keluar. Pilih apa yang berlaku pada fail yang disimpan di dalamnya.",
+    "media.collection.delete_keep": "Padam koleksi sahaja",
+    "media.collection.delete_keep_help": "Fail kekal dalam folder dan dalam Pusat Media.",
+    "media.collection.delete_trash": "Padam koleksi dan fail",
+    "media.collection.delete_trash_help": "Fail dialihkan ke sampah Pusat Media selama 30 hari.",
+    "media.collection.folder_at": "Tiada pengurus fail dapat membukanya. Folder: {path}",
+    "media.collection.name_hint": "Nama koleksi",
+    "media.collection.private": "Peribadi",
+    "media.collection.private_help": "Apl galeri tidak akan menunjukkannya. Buka dalam Pusat Media atau pengurus fail.",
+    "media.collection.rules": "Peraturan isih automatik",
+    "media.collection.rules_help": "\"Muat turun ke koleksi\" pada siaran pencipta ini terus menyimpan di sini, tanpa bertanya.",
+    "media.collection.rules_none": "Belum ada pencipta ditambah.",
+    "media.collection.rule_remove": "Alih keluar",
+    "media.collection.rule_remove_description": "Alih keluar @{user}",
+    "media.collection.rule_add": "Tambah pencipta",
+    "media.collection.rule_add_help": "Taip nama pengguna pencipta dengan tepat.",
+    "media.collection.rule_add_action": "Tambah",
+    "media.collection.rule_invalid": "Nama pengguna itu tidak sah",
+    "media.collection.rule_moves": "@{user} dipautkan kepada koleksi {name}. Ketik \"Tambah\" sekali lagi untuk memindahkannya ke sini.",
+    "media.collection.save": "Simpan",
+    "media.collection.name_empty": "Beri nama kepada koleksi",
+    "media.collection.name_taken": "Koleksi dengan nama ini sudah wujud",
     "media.download.open_external_none": "Tiada apl pada telefon ini yang boleh memainkan video ini",
     "settings.like_animation.yours": "Animasi anda",
     "settings.like_animation.custom": "Diimport",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Butang muat turun pada Cerita",
     "settings.download_highlights.title": "Muat turun untuk sorotan",
     "settings.download_highlights.summary": "Tambah Muat turun sorotan dan Pilih sorotan pada menu yang muncul apabila anda menahan sorotan. Muat turun sorotan memaparkan ceritanya sebagai imej kecil supaya anda boleh menyahtanda yang tidak diingini.",
+    "settings.download_collections.title": "Muat turun ke koleksi",
+    "settings.download_collections.summary": "Tambah \"Muat turun ke koleksi\" pada menu siaran, Reels dan Cerita. Ia menyimpan ke folder yang anda namakan; siaran daripada pencipta yang anda pautkan pada koleksi terus disimpan di sana.",
+    "settings.download_collections_manage.title": "Urus koleksi",
+    "settings.download_collections_manage.summary": "Cipta, namakan semula, jadikan peribadi atau padam koleksi dan pautkan pencipta kepadanya.",
     "settings.profile_select_place.title": "Pilih pada profil",
     "settings.profile_select_place.summary": "Kedudukan Pilih pada profil, untuk memilih beberapa siaran dan sorotan lalu memuat turunnya bersama: ikon dalam bar atas, baris dalam menu ⋮, atau mati. Profil anda sendiri tiada menu ⋮, jadi ia mengekalkan ikon.",
     "settings.profile_select_place.icon": "Ikon dalam bar atas",
@@ -3681,6 +3720,15 @@
     },
     "navigation.quick.unsent_new": {
       "other": "{count} mesej ditarik balik yang baharu"
+    },
+    "media.collection.items": {
+      "other": "{count} item"
+    },
+    "media.collection.refused": {
+      "other": "Android tidak membenarkan MyInsta mengubah {count} fail daripada pemasangan terdahulu"
+    },
+    "media.collection.saving": {
+      "other": "Menyimpan {count} item ke {name}"
     }
   }
 }

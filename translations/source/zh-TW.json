@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "zh-TW",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "取消",
     "appearance.common.done": "完成",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "禁止在動態消息、探索和 Reels 中下滑重新整理。正常捲動仍然可用。",
     "settings.disable_pull_to_refresh.title": "停用下拉重新整理",
     "media.download.open_external": "在其他應用程式中開啟",
+    "media.collection.action": "下載到合集",
+    "media.collection.pick_title": "合集",
+    "media.collection.pick_help": "選擇此貼文的儲存位置。",
+    "media.collection.new": "新增合集",
+    "media.collection.manage_title": "我的合集",
+    "media.collection.manage_help": "輕觸合集即可開啟、編輯或刪除。",
+    "media.collection.none": "尚未有合集。建立一個，即可將貼文儲存到專屬資料夾。",
+    "media.collection.private_short": "私密",
+    "media.collection.open_center": "在媒體中心開啟",
+    "media.collection.open_folder": "在檔案管理員中開啟",
+    "media.collection.edit": "編輯合集",
+    "media.collection.delete": "刪除合集",
+    "media.collection.delete_title": "要刪除合集「{name}」嗎？",
+    "media.collection.delete_message": "已連結到此合集的創作者會被取消連結。請選擇如何處理其中已儲存的檔案。",
+    "media.collection.delete_keep": "僅刪除合集",
+    "media.collection.delete_keep_help": "檔案會保留在原資料夾和媒體中心中。",
+    "media.collection.delete_trash": "刪除合集和檔案",
+    "media.collection.delete_trash_help": "檔案將在媒體中心的垃圾桶中保留 30 天。",
+    "media.collection.folder_at": "沒有檔案管理員能開啟它。資料夾：{path}",
+    "media.collection.name_hint": "合集名稱",
+    "media.collection.private": "私密",
+    "media.collection.private_help": "相簿類應用程式不會顯示它。可在媒體中心或檔案管理員中開啟。",
+    "media.collection.rules": "自動歸類規則",
+    "media.collection.rules_help": "對這些創作者的貼文使用「下載到合集」，會立即儲存到此處，無需詢問。",
+    "media.collection.rules_none": "尚未新增創作者。",
+    "media.collection.rule_remove": "移除",
+    "media.collection.rule_remove_description": "移除 @{user}",
+    "media.collection.rule_add": "新增創作者",
+    "media.collection.rule_add_help": "請輸入創作者的準確使用者名稱。",
+    "media.collection.rule_add_action": "新增",
+    "media.collection.rule_invalid": "使用者名稱無效",
+    "media.collection.rule_moves": "@{user} 已連結到合集「{name}」。再次輕觸「新增」即可將其移到此處。",
+    "media.collection.save": "儲存",
+    "media.collection.name_empty": "請為合集命名",
+    "media.collection.name_taken": "已有同名合集",
     "media.download.open_external_none": "這部手機上沒有任何應用程式可以播放此影片",
     "settings.like_animation.yours": "你的動畫",
     "settings.like_animation.custom": "已匯入",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "限時動態下載按鈕",
     "settings.download_highlights.title": "精選動態下載",
     "settings.download_highlights.summary": "在長按精選動態時出現的選單中加入「下載精選動態」和「選擇精選動態」。「下載精選動態」會以縮圖顯示其中的限時動態，你可以取消勾選不需要的項目。",
+    "settings.download_collections.title": "下載到合集",
+    "settings.download_collections.summary": "在貼文、Reels 和限時動態的選單中加入「下載到合集」。內容會儲存到你命名的資料夾；已連結到某個合集的創作者，其內容會直接儲存到該合集。",
+    "settings.download_collections_manage.title": "管理合集",
+    "settings.download_collections_manage.summary": "建立、重新命名合集，將其設為私密或刪除，並為合集連結創作者。",
     "settings.profile_select_place.title": "個人檔案上的「選擇」",
     "settings.profile_select_place.summary": "「選擇」在個人檔案上的位置，用來選取多則貼文和精選動態並一起下載：頂端列中的圖示、⋮ 選單中的項目，或關閉。你自己的個人檔案沒有 ⋮ 選單，因此會保留圖示。",
     "settings.profile_select_place.icon": "頂端列圖示",
@@ -3681,6 +3720,15 @@
     },
     "navigation.quick.unsent_new": {
       "other": "{count} 則新的已收回訊息"
+    },
+    "media.collection.items": {
+      "other": "{count} 個項目"
+    },
+    "media.collection.refused": {
+      "other": "Android 不允許 MyInsta 修改先前安裝留下的 {count} 個檔案"
+    },
+    "media.collection.saving": {
+      "other": "正在將 {count} 個項目儲存到 {name}"
     }
   }
 }

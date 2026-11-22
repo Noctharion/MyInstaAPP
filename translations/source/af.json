@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "af",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Kanselleer",
     "appearance.common.done": "Klaar",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Voorkom aftrek om te verfris in Stroom, Verken en Reels. Gewone blaai werk steeds.",
     "settings.disable_pull_to_refresh.title": "Deaktiveer aftrek om te verfris",
     "media.download.open_external": "Maak in 'n ander toepassing oop",
+    "media.collection.action": "Laai af na versameling",
+    "media.collection.pick_title": "Versamelings",
+    "media.collection.pick_help": "Kies waar om hierdie plasing te stoor.",
+    "media.collection.new": "Nuwe versameling",
+    "media.collection.manage_title": "Jou versamelings",
+    "media.collection.manage_help": "Tik op 'n versameling om dit oop te maak, te wysig of uit te vee.",
+    "media.collection.none": "Nog geen versamelings nie. Skep een om plasings in 'n eie vouer te stoor.",
+    "media.collection.private_short": "Privaat",
+    "media.collection.open_center": "Maak in Mediasentrum oop",
+    "media.collection.open_folder": "Maak in lêerbestuurder oop",
+    "media.collection.edit": "Wysig versameling",
+    "media.collection.delete": "Vee versameling uit",
+    "media.collection.delete_title": "Vee {name} uit?",
+    "media.collection.delete_message": "Die skeppers wat daaraan gekoppel is, word ontkoppel. Kies wat met die lêers daarin gebeur.",
+    "media.collection.delete_keep": "Vee net die versameling uit",
+    "media.collection.delete_keep_help": "Die lêers bly in hul vouer en in die Mediasentrum.",
+    "media.collection.delete_trash": "Vee versameling en lêers uit",
+    "media.collection.delete_trash_help": "Die lêers gaan vir 30 dae na die asblik van die Mediasentrum.",
+    "media.collection.folder_at": "Geen lêerbestuurder kon die vouer oopmaak nie. Vouer: {path}",
+    "media.collection.name_hint": "Naam van die versameling",
+    "media.collection.private": "Privaat",
+    "media.collection.private_help": "Galery-toepassings wys dit nie. Maak dit oop in die Mediasentrum of in 'n lêerbestuurder.",
+    "media.collection.rules": "Outomatiese sorteerreëls",
+    "media.collection.rules_help": "\"Laai af na versameling\" op hierdie skeppers se plasings stoor dadelik hier, sonder om te vra.",
+    "media.collection.rules_none": "Nog geen skeppers bygevoeg nie.",
+    "media.collection.rule_remove": "Verwyder",
+    "media.collection.rule_remove_description": "Verwyder @{user}",
+    "media.collection.rule_add": "Voeg skepper by",
+    "media.collection.rule_add_help": "Tik die skepper se presiese gebruikernaam in.",
+    "media.collection.rule_add_action": "Voeg by",
+    "media.collection.rule_invalid": "Dit is nie 'n geldige gebruikernaam nie",
+    "media.collection.rule_moves": "@{user} is aan {name} gekoppel. Tik weer op \"Voeg by\" om hulle hierheen te skuif.",
+    "media.collection.save": "Stoor",
+    "media.collection.name_empty": "Gee die versameling 'n naam",
+    "media.collection.name_taken": "'n Versameling met hierdie naam bestaan reeds",
     "media.download.open_external_none": "Geen toepassing op hierdie foon kan hierdie video speel nie",
     "settings.like_animation.yours": "Jou animasie",
     "settings.like_animation.custom": "Ingevoer",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Aflaaiknoppie op Stories",
     "settings.download_highlights.title": "Hoogtepunt-aflaaie",
     "settings.download_highlights.summary": "Voeg Laai hoogtepunt af en Kies hoogtepunte by die kieslys wat jy kry deur 'n hoogtepunt in te hou. Laai hoogtepunt af wys sy Stories as duimnaels sodat jy dié wat jy nie wil hê nie, kan ontmerk.",
+    "settings.download_collections.title": "Laai af na versameling",
+    "settings.download_collections.summary": "Voeg \"Laai af na versameling\" by die kieslyste van plasings, Reels en Stories. Dit stoor in 'n vouer wat jy self noem; skeppers wat jy aan 'n versameling koppel, gaan reguit soontoe.",
+    "settings.download_collections_manage.title": "Bestuur versamelings",
+    "settings.download_collections_manage.summary": "Skep, hernoem, maak privaat of vee versamelings uit en koppel skeppers daaraan.",
     "settings.profile_select_place.title": "Kies op profiele",
     "settings.profile_select_place.summary": "Waar Kies op profiele sit, om verskeie plasings en hoogtepunte te kies en saam af te laai: ikoon in die boonste balk, ry in die ⋮-kieslys, of af. Jou eie profiel het geen ⋮-kieslys nie, so dit behou die ikoon.",
     "settings.profile_select_place.icon": "Ikoon in die boonste balk",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} nuwe teruggetrekte boodskap",
       "other": "{count} nuwe teruggetrekte boodskappe"
+    },
+    "media.collection.items": {
+      "one": "{count} item",
+      "other": "{count} items"
+    },
+    "media.collection.refused": {
+      "one": "Android het nie MyInsta toegelaat om {count} lêer van 'n vorige installasie te verander nie",
+      "other": "Android het nie MyInsta toegelaat om {count} lêers van 'n vorige installasie te verander nie"
+    },
+    "media.collection.saving": {
+      "one": "Stoor tans {count} item in {name}",
+      "other": "Stoor tans {count} items in {name}"
     }
   }
 }

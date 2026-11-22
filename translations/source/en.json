@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "en",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Cancel",
     "appearance.common.done": "Done",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Prevents swipe-down refresh in Feed, Explore and Reels. Normal scrolling still works.",
     "settings.disable_pull_to_refresh.title": "Disable Pull to Refresh",
     "media.download.open_external": "Open in another app",
+    "media.collection.action": "Download to collection",
+    "media.collection.pick_title": "Collections",
+    "media.collection.pick_help": "Choose where to save this post.",
+    "media.collection.new": "New collection",
+    "media.collection.manage_title": "Your collections",
+    "media.collection.manage_help": "Tap a collection to open, edit or delete it.",
+    "media.collection.none": "No collections yet. Create one to save posts into their own folder.",
+    "media.collection.private_short": "Private",
+    "media.collection.open_center": "Open in Media Center",
+    "media.collection.open_folder": "Open in file manager",
+    "media.collection.edit": "Edit collection",
+    "media.collection.delete": "Delete collection",
+    "media.collection.delete_title": "Delete {name}?",
+    "media.collection.delete_message": "Its creator links are removed. Choose what happens to the files saved in it.",
+    "media.collection.delete_keep": "Delete only the collection",
+    "media.collection.delete_keep_help": "Files stay in their folder and in the Media Center.",
+    "media.collection.delete_trash": "Delete collection and files",
+    "media.collection.delete_trash_help": "Files go to the Media Center trash for 30 days.",
+    "media.collection.folder_at": "No file manager could open it. Folder: {path}",
+    "media.collection.name_hint": "Collection name",
+    "media.collection.private": "Private",
+    "media.collection.private_help": "Gallery apps won't show it. Open it in the Media Center or a file manager.",
+    "media.collection.rules": "Auto-sort rules",
+    "media.collection.rules_help": "Download to collection on these creators' posts saves here at once, without asking.",
+    "media.collection.rules_none": "No creators added yet.",
+    "media.collection.rule_remove": "Remove",
+    "media.collection.rule_remove_description": "Remove @{user}",
+    "media.collection.rule_add": "Add creator",
+    "media.collection.rule_add_help": "Type the creator's exact username.",
+    "media.collection.rule_add_action": "Add",
+    "media.collection.rule_invalid": "That isn't a valid username",
+    "media.collection.rule_moves": "@{user} is linked to {name}. Tap Add again to move them here.",
+    "media.collection.save": "Save",
+    "media.collection.name_empty": "Give the collection a name",
+    "media.collection.name_taken": "A collection with this name already exists",
     "media.download.open_external_none": "No app on this phone can play this video",
     "settings.like_animation.yours": "Your animation",
     "settings.like_animation.custom": "Imported",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Download button on Stories",
     "settings.download_highlights.title": "Highlight downloads",
     "settings.download_highlights.summary": "Add Download highlight and Select highlights to the menu you get by holding a highlight. Download highlight shows its stories as thumbnails so you can untick the ones you don't want.",
+    "settings.download_collections.title": "Download to collection",
+    "settings.download_collections.summary": "Add Download to collection to the menus of posts, Reels and Stories. It saves into a folder you name; creators you link to a collection go straight there.",
+    "settings.download_collections_manage.title": "Manage collections",
+    "settings.download_collections_manage.summary": "Create, rename, make private or delete collections and link creators to them.",
     "settings.profile_select_place.title": "Select on profiles",
     "settings.profile_select_place.summary": "Where Select sits on profiles, to choose several posts and highlights and download them together: icon in the top bar, row in the ⋮ menu, or off. Your own profile has no ⋮ menu, so it keeps the icon.",
     "settings.profile_select_place.icon": "Icon in the top bar",
@@ -3786,6 +3825,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} new unsent message",
       "other": "{count} new unsent messages"
+    },
+    "media.collection.items": {
+      "one": "{count} item",
+      "other": "{count} items"
+    },
+    "media.collection.refused": {
+      "one": "Android didn't let MyInsta change {count} file of an earlier install",
+      "other": "Android didn't let MyInsta change {count} files of an earlier install"
+    },
+    "media.collection.saving": {
+      "one": "Saving {count} item to {name}",
+      "other": "Saving {count} items to {name}"
     }
   }
 }

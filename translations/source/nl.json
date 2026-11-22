@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "nl",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Annuleren",
     "appearance.common.done": "Gereed",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Voorkomt vernieuwen door omlaag te vegen in Feed, Ontdekken en Reels. Normaal scrollen blijft werken.",
     "settings.disable_pull_to_refresh.title": "Omlaag trekken om te vernieuwen uitschakelen",
     "media.download.open_external": "Openen in een andere app",
+    "media.collection.action": "Downloaden naar collectie",
+    "media.collection.pick_title": "Collecties",
+    "media.collection.pick_help": "Kies waar je dit bericht wilt opslaan.",
+    "media.collection.new": "Nieuwe collectie",
+    "media.collection.manage_title": "Je collecties",
+    "media.collection.manage_help": "Tik op een collectie om die te openen, te bewerken of te verwijderen.",
+    "media.collection.none": "Nog geen collecties. Maak er een om berichten in een eigen map op te slaan.",
+    "media.collection.private_short": "Privé",
+    "media.collection.open_center": "Openen in Mediacentrum",
+    "media.collection.open_folder": "Openen in bestandsbeheer",
+    "media.collection.edit": "Collectie bewerken",
+    "media.collection.delete": "Collectie verwijderen",
+    "media.collection.delete_title": "{name} verwijderen?",
+    "media.collection.delete_message": "De koppelingen met makers worden verwijderd. Kies wat er gebeurt met de bestanden die erin staan.",
+    "media.collection.delete_keep": "Alleen de collectie verwijderen",
+    "media.collection.delete_keep_help": "De bestanden blijven in hun map en in het Mediacentrum.",
+    "media.collection.delete_trash": "Collectie en bestanden verwijderen",
+    "media.collection.delete_trash_help": "De bestanden staan 30 dagen in de prullenbak van het Mediacentrum.",
+    "media.collection.folder_at": "Geen bestandsbeheer-app kon de map openen. Map: {path}",
+    "media.collection.name_hint": "Naam van de collectie",
+    "media.collection.private": "Privé",
+    "media.collection.private_help": "Verborgen voor galerij-apps. Open de collectie in het Mediacentrum of in een bestandsbeheer-app.",
+    "media.collection.rules": "Automatische sorteerregels",
+    "media.collection.rules_help": "\"Downloaden naar collectie\" bij berichten van deze makers slaat meteen hier op, zonder te vragen.",
+    "media.collection.rules_none": "Nog geen makers toegevoegd.",
+    "media.collection.rule_remove": "Verwijderen",
+    "media.collection.rule_remove_description": "@{user} verwijderen",
+    "media.collection.rule_add": "Maker toevoegen",
+    "media.collection.rule_add_help": "Typ de exacte gebruikersnaam van de maker.",
+    "media.collection.rule_add_action": "Toevoegen",
+    "media.collection.rule_invalid": "Dat is geen geldige gebruikersnaam",
+    "media.collection.rule_moves": "@{user} is gekoppeld aan {name}. Tik nogmaals op \"Toevoegen\" om de maker hierheen te verplaatsen.",
+    "media.collection.save": "Opslaan",
+    "media.collection.name_empty": "Geef de collectie een naam",
+    "media.collection.name_taken": "Er bestaat al een collectie met deze naam",
     "media.download.open_external_none": "Geen enkele app op deze telefoon kan deze video afspelen",
     "settings.like_animation.yours": "Jouw animatie",
     "settings.like_animation.custom": "Geïmporteerd",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Downloadknop bij verhalen",
     "settings.download_highlights.title": "Hoogtepunten downloaden",
     "settings.download_highlights.summary": "Voeg Hoogtepunt downloaden en Hoogtepunten selecteren toe aan het menu dat je krijgt door een hoogtepunt ingedrukt te houden. Hoogtepunt downloaden toont de verhalen als miniaturen, zodat je de verhalen die je niet wilt kunt uitvinken.",
+    "settings.download_collections.title": "Downloaden naar collectie",
+    "settings.download_collections.summary": "Voeg \"Downloaden naar collectie\" toe aan de menu's van berichten, Reels en verhalen. Het slaat op in een map die je zelf een naam geeft; makers die je aan een collectie koppelt, gaan direct daarheen.",
+    "settings.download_collections_manage.title": "Collecties beheren",
+    "settings.download_collections_manage.summary": "Maak collecties, wijzig hun naam, maak ze privé of verwijder ze en koppel er makers aan.",
     "settings.profile_select_place.title": "Selecteren op profielen",
     "settings.profile_select_place.summary": "Waar Selecteren op profielen staat, om meerdere berichten en hoogtepunten te kiezen en samen te downloaden: pictogram in de bovenbalk, rij in het ⋮-menu of uit. Je eigen profiel heeft geen ⋮-menu en houdt dus het pictogram.",
     "settings.profile_select_place.icon": "Pictogram in de bovenbalk",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} nieuw ingetrokken bericht",
       "other": "{count} nieuwe ingetrokken berichten"
+    },
+    "media.collection.items": {
+      "one": "{count} item",
+      "other": "{count} items"
+    },
+    "media.collection.refused": {
+      "one": "Android liet MyInsta {count} bestand van een eerdere installatie niet wijzigen",
+      "other": "Android liet MyInsta {count} bestanden van een eerdere installatie niet wijzigen"
+    },
+    "media.collection.saving": {
+      "one": "{count} item wordt opgeslagen in {name}",
+      "other": "{count} items worden opgeslagen in {name}"
     }
   }
 }

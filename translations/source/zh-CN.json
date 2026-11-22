@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "zh-CN",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "取消",
     "appearance.common.done": "完成",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "禁止在动态流、探索和 Reels 中下滑刷新。正常滚动仍然可用。",
     "settings.disable_pull_to_refresh.title": "禁用下拉刷新",
     "media.download.open_external": "在其他应用中打开",
+    "media.collection.action": "下载到合集",
+    "media.collection.pick_title": "合集",
+    "media.collection.pick_help": "选择此帖子的保存位置。",
+    "media.collection.new": "新建合集",
+    "media.collection.manage_title": "我的合集",
+    "media.collection.manage_help": "点按合集即可打开、编辑或删除。",
+    "media.collection.none": "还没有合集。创建一个，即可将帖子保存到专属文件夹。",
+    "media.collection.private_short": "私密",
+    "media.collection.open_center": "在媒体中心打开",
+    "media.collection.open_folder": "在文件管理器中打开",
+    "media.collection.edit": "编辑合集",
+    "media.collection.delete": "删除合集",
+    "media.collection.delete_title": "要删除合集“{name}”吗？",
+    "media.collection.delete_message": "与其关联的创作者将解除关联。请选择如何处理其中已保存的文件。",
+    "media.collection.delete_keep": "仅删除合集",
+    "media.collection.delete_keep_help": "文件会保留在原文件夹和媒体中心中。",
+    "media.collection.delete_trash": "删除合集和文件",
+    "media.collection.delete_trash_help": "文件将在媒体中心的回收站中保留 30 天。",
+    "media.collection.folder_at": "没有文件管理器能打开它。文件夹：{path}",
+    "media.collection.name_hint": "合集名称",
+    "media.collection.private": "私密",
+    "media.collection.private_help": "相册类应用不会显示它。可在媒体中心或文件管理器中打开。",
+    "media.collection.rules": "自动归类规则",
+    "media.collection.rules_help": "对这些创作者的帖子使用“下载到合集”，会立即保存到此处，无需询问。",
+    "media.collection.rules_none": "尚未添加创作者。",
+    "media.collection.rule_remove": "移除",
+    "media.collection.rule_remove_description": "移除 @{user}",
+    "media.collection.rule_add": "添加创作者",
+    "media.collection.rule_add_help": "请输入创作者的准确用户名。",
+    "media.collection.rule_add_action": "添加",
+    "media.collection.rule_invalid": "用户名无效",
+    "media.collection.rule_moves": "@{user} 已关联到合集“{name}”。再次点按“添加”即可将其移到此处。",
+    "media.collection.save": "保存",
+    "media.collection.name_empty": "请为合集命名",
+    "media.collection.name_taken": "已有同名合集",
     "media.download.open_external_none": "此手机上没有可播放该视频的应用",
     "settings.like_animation.yours": "你的动画",
     "settings.like_animation.custom": "已导入",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "快拍下载按钮",
     "settings.download_highlights.title": "精选快拍下载",
     "settings.download_highlights.summary": "在长按精选快拍时出现的菜单中添加“下载精选快拍”和“选择精选快拍”。“下载精选快拍”会以缩略图显示其中的快拍，你可以取消勾选不需要的。",
+    "settings.download_collections.title": "下载到合集",
+    "settings.download_collections.summary": "在帖子、Reels 和快拍的菜单中添加“下载到合集”。内容会保存到你命名的文件夹；已关联到某个合集的创作者，其内容会直接保存到该合集。",
+    "settings.download_collections_manage.title": "管理合集",
+    "settings.download_collections_manage.summary": "创建、重命名合集，将其设为私密或删除，并为合集关联创作者。",
     "settings.profile_select_place.title": "主页上的“选择”",
     "settings.profile_select_place.summary": "“选择”在主页上的位置，用于选中多个帖子和精选快拍并一起下载：顶部栏中的图标、⋮ 菜单中的选项，或关闭。你自己的主页没有 ⋮ 菜单，因此会保留图标。",
     "settings.profile_select_place.icon": "顶部栏图标",
@@ -3681,6 +3720,15 @@
     },
     "navigation.quick.unsent_new": {
       "other": "{count} 条新的已撤回消息"
+    },
+    "media.collection.items": {
+      "other": "{count} 项"
+    },
+    "media.collection.refused": {
+      "other": "Android 不允许 MyInsta 修改之前安装留下的 {count} 个文件"
+    },
+    "media.collection.saving": {
+      "other": "正在将 {count} 项保存到 {name}"
     }
   }
 }

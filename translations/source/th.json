@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "th",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "ยกเลิก",
     "appearance.common.done": "เสร็จสิ้น",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "ป้องกันการปัดลงเพื่อรีเฟรชในฟีด สำรวจ และรีลส์ ยังเลื่อนตามปกติได้",
     "settings.disable_pull_to_refresh.title": "ปิดดึงเพื่อรีเฟรช",
     "media.download.open_external": "เปิดในแอปอื่น",
+    "media.collection.action": "ดาวน์โหลดไปยังคอลเลกชัน",
+    "media.collection.pick_title": "คอลเลกชัน",
+    "media.collection.pick_help": "เลือกที่บันทึกโพสต์นี้",
+    "media.collection.new": "คอลเลกชันใหม่",
+    "media.collection.manage_title": "คอลเลกชันของคุณ",
+    "media.collection.manage_help": "แตะคอลเลกชันเพื่อเปิด แก้ไข หรือลบ",
+    "media.collection.none": "ยังไม่มีคอลเลกชัน สร้างสักอันเพื่อบันทึกโพสต์ลงโฟลเดอร์ของตัวเอง",
+    "media.collection.private_short": "ส่วนตัว",
+    "media.collection.open_center": "เปิดในศูนย์สื่อ",
+    "media.collection.open_folder": "เปิดในแอปจัดการไฟล์",
+    "media.collection.edit": "แก้ไขคอลเลกชัน",
+    "media.collection.delete": "ลบคอลเลกชัน",
+    "media.collection.delete_title": "ลบ {name} ไหม",
+    "media.collection.delete_message": "ลิงก์ครีเอเตอร์จะถูกลบออก เลือกว่าจะให้ไฟล์ที่บันทึกไว้ในนั้นเป็นอย่างไร",
+    "media.collection.delete_keep": "ลบเฉพาะคอลเลกชัน",
+    "media.collection.delete_keep_help": "ไฟล์ยังอยู่ในโฟลเดอร์ของตัวเองและในศูนย์สื่อ",
+    "media.collection.delete_trash": "ลบคอลเลกชันและไฟล์",
+    "media.collection.delete_trash_help": "ไฟล์จะย้ายไปที่ถังขยะของศูนย์สื่อเป็นเวลา 30 วัน",
+    "media.collection.folder_at": "ไม่มีแอปจัดการไฟล์ใดเปิดได้ โฟลเดอร์: {path}",
+    "media.collection.name_hint": "ชื่อคอลเลกชัน",
+    "media.collection.private": "ส่วนตัว",
+    "media.collection.private_help": "แอปแกลเลอรีจะไม่แสดงคอลเลกชันนี้ เปิดได้ในศูนย์สื่อหรือแอปจัดการไฟล์",
+    "media.collection.rules": "กฎจัดเรียงอัตโนมัติ",
+    "media.collection.rules_help": "เมื่อใช้ “ดาวน์โหลดไปยังคอลเลกชัน” กับโพสต์ของครีเอเตอร์เหล่านี้ จะบันทึกที่นี่ทันทีโดยไม่ถาม",
+    "media.collection.rules_none": "ยังไม่ได้เพิ่มครีเอเตอร์",
+    "media.collection.rule_remove": "ลบ",
+    "media.collection.rule_remove_description": "ลบ @{user}",
+    "media.collection.rule_add": "เพิ่มครีเอเตอร์",
+    "media.collection.rule_add_help": "พิมพ์ชื่อผู้ใช้ของครีเอเตอร์ให้ตรงทุกตัว",
+    "media.collection.rule_add_action": "เพิ่ม",
+    "media.collection.rule_invalid": "ชื่อผู้ใช้นี้ไม่ถูกต้อง",
+    "media.collection.rule_moves": "@{user} ลิงก์อยู่กับ {name} แตะ “เพิ่ม” อีกครั้งเพื่อย้ายมาที่นี่",
+    "media.collection.save": "บันทึก",
+    "media.collection.name_empty": "ตั้งชื่อให้คอลเลกชัน",
+    "media.collection.name_taken": "มีคอลเลกชันชื่อนี้อยู่แล้ว",
     "media.download.open_external_none": "ไม่มีแอปในโทรศัพท์เครื่องนี้ที่เล่นวิดีโอนี้ได้",
     "settings.like_animation.yours": "แอนิเมชันของคุณ",
     "settings.like_animation.custom": "นำเข้าแล้ว",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "ปุ่มดาวน์โหลดบนสตอรี่",
     "settings.download_highlights.title": "การดาวน์โหลดไฮไลต์",
     "settings.download_highlights.summary": "เพิ่ม “ดาวน์โหลดไฮไลต์” และ “เลือกไฮไลต์” ในเมนูที่ได้เมื่อแตะไฮไลต์ค้างไว้ “ดาวน์โหลดไฮไลต์” จะแสดงสตอรี่เป็นภาพย่อ เพื่อให้คุณเอาเครื่องหมายออกจากรายการที่ไม่ต้องการ",
+    "settings.download_collections.title": "ดาวน์โหลดไปยังคอลเลกชัน",
+    "settings.download_collections.summary": "เพิ่ม “ดาวน์โหลดไปยังคอลเลกชัน” ในเมนูของโพสต์ รีลส์ และสตอรี่ จะบันทึกลงโฟลเดอร์ที่คุณตั้งชื่อ ส่วนโพสต์ของครีเอเตอร์ที่คุณลิงก์กับคอลเลกชันจะไปที่นั่นโดยตรง",
+    "settings.download_collections_manage.title": "จัดการคอลเลกชัน",
+    "settings.download_collections_manage.summary": "สร้าง เปลี่ยนชื่อ ตั้งเป็นส่วนตัว หรือลบคอลเลกชัน และลิงก์ครีเอเตอร์กับคอลเลกชัน",
     "settings.profile_select_place.title": "เลือกบนโปรไฟล์",
     "settings.profile_select_place.summary": "ตำแหน่งของ “เลือก” บนโปรไฟล์ สำหรับเลือกหลายโพสต์และไฮไลต์แล้วดาวน์โหลดพร้อมกัน: ไอคอนในแถบด้านบน แถวในเมนู ⋮ หรือปิด โปรไฟล์ของคุณเองไม่มีเมนู ⋮ จึงใช้ไอคอน",
     "settings.profile_select_place.icon": "ไอคอนในแถบด้านบน",
@@ -3681,6 +3720,15 @@
     },
     "navigation.quick.unsent_new": {
       "other": "ข้อความที่ยกเลิกการส่งใหม่ {count} ข้อความ"
+    },
+    "media.collection.items": {
+      "other": "{count} รายการ"
+    },
+    "media.collection.refused": {
+      "other": "Android ไม่อนุญาตให้ MyInsta แก้ไขไฟล์ {count} ไฟล์จากการติดตั้งครั้งก่อน"
+    },
+    "media.collection.saving": {
+      "other": "กำลังบันทึก {count} รายการลงใน {name}"
     }
   }
 }

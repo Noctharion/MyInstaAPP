@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "nb",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Avbryt",
     "appearance.common.done": "Ferdig",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Hindrer oppdatering ved å sveipe ned i Feed, Utforsk og Reels. Vanlig rulling fungerer fortsatt.",
     "settings.disable_pull_to_refresh.title": "Deaktiver dra for å oppdatere",
     "media.download.open_external": "Åpne i en annen app",
+    "media.collection.action": "Last ned til samling",
+    "media.collection.pick_title": "Samlinger",
+    "media.collection.pick_help": "Velg hvor dette innlegget skal lagres.",
+    "media.collection.new": "Ny samling",
+    "media.collection.manage_title": "Samlingene dine",
+    "media.collection.manage_help": "Trykk på en samling for å åpne, redigere eller slette den.",
+    "media.collection.none": "Ingen samlinger ennå. Opprett en for å lagre innlegg i en egen mappe.",
+    "media.collection.private_short": "Privat",
+    "media.collection.open_center": "Åpne i Mediesenter",
+    "media.collection.open_folder": "Åpne i filbehandler",
+    "media.collection.edit": "Rediger samling",
+    "media.collection.delete": "Slett samling",
+    "media.collection.delete_title": "Slette {name}?",
+    "media.collection.delete_message": "Skaperkoblingene fjernes. Velg hva som skjer med filene som er lagret i den.",
+    "media.collection.delete_keep": "Slett bare samlingen",
+    "media.collection.delete_keep_help": "Filene blir liggende i mappen sin og i Mediesenter.",
+    "media.collection.delete_trash": "Slett samling og filer",
+    "media.collection.delete_trash_help": "Filene ligger i papirkurven i Mediesenter i 30 dager.",
+    "media.collection.folder_at": "Ingen filbehandler kunne åpne mappen. Mappe: {path}",
+    "media.collection.name_hint": "Navn på samlingen",
+    "media.collection.private": "Privat",
+    "media.collection.private_help": "Galleriapper viser den ikke. Åpne den i Mediesenter eller i en filbehandler.",
+    "media.collection.rules": "Automatiske sorteringsregler",
+    "media.collection.rules_help": "\"Last ned til samling\" på innlegg fra disse skaperne lagrer rett her, uten å spørre.",
+    "media.collection.rules_none": "Ingen skapere lagt til ennå.",
+    "media.collection.rule_remove": "Fjern",
+    "media.collection.rule_remove_description": "Fjern @{user}",
+    "media.collection.rule_add": "Legg til skaper",
+    "media.collection.rule_add_help": "Skriv inn skaperens nøyaktige brukernavn.",
+    "media.collection.rule_add_action": "Legg til",
+    "media.collection.rule_invalid": "Det er ikke et gyldig brukernavn",
+    "media.collection.rule_moves": "@{user} er koblet til {name}. Trykk på \"Legg til\" igjen for å flytte skaperen hit.",
+    "media.collection.save": "Lagre",
+    "media.collection.name_empty": "Gi samlingen et navn",
+    "media.collection.name_taken": "Det finnes allerede en samling med dette navnet",
     "media.download.open_external_none": "Ingen app på denne telefonen kan spille av denne videoen",
     "settings.like_animation.yours": "Din animasjon",
     "settings.like_animation.custom": "Importert",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Nedlastingsknapp på historier",
     "settings.download_highlights.title": "Nedlasting av høydepunkter",
     "settings.download_highlights.summary": "Legg til Last ned høydepunkt og Velg høydepunkter i menyen du får ved å holde inne et høydepunkt. Last ned høydepunkt viser historiene som miniatyrbilder, så du kan fjerne haken på dem du ikke vil ha.",
+    "settings.download_collections.title": "Last ned til samling",
+    "settings.download_collections.summary": "Legg til \"Last ned til samling\" i menyene for innlegg, Reels og historier. Det lagrer i en mappe du selv navngir; skapere du kobler til en samling, havner rett der.",
+    "settings.download_collections_manage.title": "Administrer samlinger",
+    "settings.download_collections_manage.summary": "Opprett, gi nytt navn, gjør private eller slett samlinger, og koble skapere til dem.",
     "settings.profile_select_place.title": "Velg på profiler",
     "settings.profile_select_place.summary": "Hvor Velg sitter på profiler, for å velge flere innlegg og høydepunkter og laste dem ned samtidig: ikon i toppfeltet, rad i ⋮-menyen eller av. Din egen profil har ingen ⋮-meny, så den beholder ikonet.",
     "settings.profile_select_place.icon": "Ikon i toppfeltet",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} ny tilbakekalt melding",
       "other": "{count} nye tilbakekalte meldinger"
+    },
+    "media.collection.items": {
+      "one": "{count} element",
+      "other": "{count} elementer"
+    },
+    "media.collection.refused": {
+      "one": "Android lot ikke MyInsta endre {count} fil fra en tidligere installasjon",
+      "other": "Android lot ikke MyInsta endre {count} filer fra en tidligere installasjon"
+    },
+    "media.collection.saving": {
+      "one": "Lagrer {count} element i {name}",
+      "other": "Lagrer {count} elementer i {name}"
     }
   }
 }

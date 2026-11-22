@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "pt-PT",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Cancelar",
     "appearance.common.done": "Concluído",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Impede atualizar ao deslizar para baixo no feed, Explorar e Reels. O deslocamento normal continua a funcionar.",
     "settings.disable_pull_to_refresh.title": "Desativar deslize para atualizar",
     "media.download.open_external": "Abrir noutra app",
+    "media.collection.action": "Transferir para coleção",
+    "media.collection.pick_title": "Coleções",
+    "media.collection.pick_help": "Escolhe onde guardar esta publicação.",
+    "media.collection.new": "Nova coleção",
+    "media.collection.manage_title": "As tuas coleções",
+    "media.collection.manage_help": "Toca numa coleção para a abrir, editar ou apagar.",
+    "media.collection.none": "Ainda não tens coleções. Cria uma para guardar publicações numa pasta própria.",
+    "media.collection.private_short": "Privada",
+    "media.collection.open_center": "Abrir no Media Center",
+    "media.collection.open_folder": "Abrir no gestor de ficheiros",
+    "media.collection.edit": "Editar coleção",
+    "media.collection.delete": "Apagar coleção",
+    "media.collection.delete_title": "Apagar {name}?",
+    "media.collection.delete_message": "As ligações a criadores são removidas. Escolhe o que acontece aos ficheiros guardados nela.",
+    "media.collection.delete_keep": "Apagar só a coleção",
+    "media.collection.delete_keep_help": "Os ficheiros ficam na pasta e no Media Center.",
+    "media.collection.delete_trash": "Apagar coleção e ficheiros",
+    "media.collection.delete_trash_help": "Os ficheiros vão para o lixo do Media Center durante 30 dias.",
+    "media.collection.folder_at": "Nenhum gestor de ficheiros a abriu. Pasta: {path}",
+    "media.collection.name_hint": "Nome da coleção",
+    "media.collection.private": "Privada",
+    "media.collection.private_help": "As apps de galeria não a mostram. Abre-a no Media Center ou num gestor de ficheiros.",
+    "media.collection.rules": "Regras automáticas",
+    "media.collection.rules_help": "Transferir para coleção nas publicações destes criadores guarda aqui de imediato, sem perguntar.",
+    "media.collection.rules_none": "Ainda não adicionaste criadores.",
+    "media.collection.rule_remove": "Remover",
+    "media.collection.rule_remove_description": "Remover @{user}",
+    "media.collection.rule_add": "Adicionar criador",
+    "media.collection.rule_add_help": "Escreve o nome de utilizador exato do criador.",
+    "media.collection.rule_add_action": "Adicionar",
+    "media.collection.rule_invalid": "Esse nome de utilizador não é válido",
+    "media.collection.rule_moves": "@{user} está ligado a {name}. Toca em Adicionar outra vez para o mudar para aqui.",
+    "media.collection.save": "Guardar",
+    "media.collection.name_empty": "Dá um nome à coleção",
+    "media.collection.name_taken": "Já existe uma coleção com este nome",
     "media.download.open_external_none": "Nenhuma app deste telemóvel consegue reproduzir este vídeo",
     "settings.like_animation.yours": "A tua animação",
     "settings.like_animation.custom": "Importada",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Botão de transferência nas Stories",
     "settings.download_highlights.title": "Transferir destaques",
     "settings.download_highlights.summary": "Acrescenta Transferir destaque e Selecionar destaques ao menu que aparece ao manter premido um destaque. Transferir destaque mostra as histórias em miniatura para desmarcares as que não queres.",
+    "settings.download_collections.title": "Transferir para coleção",
+    "settings.download_collections.summary": "Adiciona Transferir para coleção aos menus de publicações, Reels e Stories. Guarda numa pasta com o nome que escolheres; os criadores que ligares a uma coleção vão direto para lá.",
+    "settings.download_collections_manage.title": "Gerir coleções",
+    "settings.download_collections_manage.summary": "Cria, muda o nome, torna privadas ou apaga coleções e liga-lhes criadores.",
     "settings.profile_select_place.title": "Selecionar nos perfis",
     "settings.profile_select_place.summary": "Onde fica Selecionar nos perfis, para escolher várias publicações e destaques e transferi-los de uma vez: ícone na barra de topo, linha no menu ⋮, ou desligado. O teu perfil não tem menu ⋮, por isso mantém o ícone.",
     "settings.profile_select_place.icon": "Ícone na barra de topo",
@@ -3884,6 +3923,21 @@
     "navigation.quick.unsent_new": {
       "one": "{count} nova mensagem anulada",
       "other": "{count} novas mensagens anuladas"
+    },
+    "media.collection.items": {
+      "one": "{count} item",
+      "other": "{count} itens",
+      "many": "{count} itens"
+    },
+    "media.collection.refused": {
+      "one": "O Android não deixou o MyInsta alterar {count} ficheiro de uma instalação anterior",
+      "other": "O Android não deixou o MyInsta alterar {count} ficheiros de uma instalação anterior",
+      "many": "O Android não deixou o MyInsta alterar {count} ficheiros de uma instalação anterior"
+    },
+    "media.collection.saving": {
+      "one": "A guardar {count} item em {name}",
+      "other": "A guardar {count} itens em {name}",
+      "many": "A guardar {count} itens em {name}"
     }
   }
 }

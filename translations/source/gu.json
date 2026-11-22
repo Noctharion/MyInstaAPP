@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "gu",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "રદ કરો",
     "appearance.common.done": "થઈ ગયું",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "ફીડ, અન્વેષણ અને રિલ્સમાં નીચે સ્વાઇપ કરી રિફ્રેશ થતું અટકાવો. સામાન્ય સ્ક્રોલિંગ ચાલુ રહે છે.",
     "settings.disable_pull_to_refresh.title": "ખેંચીને રિફ્રેશ કરવાનું બંધ કરો",
     "media.download.open_external": "બીજી ઍપમાં ખોલો",
+    "media.collection.action": "કલેક્શનમાં ડાઉનલોડ કરો",
+    "media.collection.pick_title": "કલેક્શન",
+    "media.collection.pick_help": "આ પોસ્ટ ક્યાં સાચવવી તે પસંદ કરો.",
+    "media.collection.new": "નવું કલેક્શન",
+    "media.collection.manage_title": "તમારાં કલેક્શન",
+    "media.collection.manage_help": "ખોલવા, સંપાદિત કરવા અથવા કાઢી નાખવા માટે કલેક્શન પર દબાવો.",
+    "media.collection.none": "હજી કોઈ કલેક્શન નથી. પોસ્ટ અલગ ફોલ્ડરમાં સાચવવા માટે એક બનાવો.",
+    "media.collection.private_short": "ખાનગી",
+    "media.collection.open_center": "મીડિયા કેન્દ્રમાં ખોલો",
+    "media.collection.open_folder": "ફાઇલ મેનેજરમાં ખોલો",
+    "media.collection.edit": "કલેક્શન સંપાદિત કરો",
+    "media.collection.delete": "કલેક્શન કાઢી નાખો",
+    "media.collection.delete_title": "“{name}” કાઢી નાખીએ?",
+    "media.collection.delete_message": "તેની સાથે જોડેલી સર્જકોની લિંક દૂર થશે. તેમાં સાચવેલી ફાઇલોનું શું કરવું તે પસંદ કરો.",
+    "media.collection.delete_keep": "ફક્ત કલેક્શન કાઢી નાખો",
+    "media.collection.delete_keep_help": "ફાઇલો તેમના ફોલ્ડરમાં અને મીડિયા કેન્દ્રમાં રહેશે.",
+    "media.collection.delete_trash": "કલેક્શન અને ફાઇલો કાઢી નાખો",
+    "media.collection.delete_trash_help": "ફાઇલો 30 દિવસ સુધી મીડિયા કેન્દ્રની કચરાપેટીમાં રહેશે.",
+    "media.collection.folder_at": "કોઈ ફાઇલ મેનેજર તેને ખોલી શક્યું નહીં. ફોલ્ડર: {path}",
+    "media.collection.name_hint": "કલેક્શનનું નામ",
+    "media.collection.private": "ખાનગી",
+    "media.collection.private_help": "ગૅલેરી ઍપ તેને બતાવશે નહીં. તેને મીડિયા કેન્દ્રમાં અથવા ફાઇલ મેનેજરમાં ખોલો.",
+    "media.collection.rules": "આપમેળે ગોઠવવાના નિયમો",
+    "media.collection.rules_help": "આ સર્જકોની પોસ્ટ પર “કલેક્શનમાં ડાઉનલોડ કરો” દબાવતાં પૂછ્યા વિના સીધું અહીં સાચવાય છે.",
+    "media.collection.rules_none": "હજી કોઈ સર્જક ઉમેર્યા નથી.",
+    "media.collection.rule_remove": "દૂર કરો",
+    "media.collection.rule_remove_description": "દૂર કરો: @{user}",
+    "media.collection.rule_add": "સર્જક ઉમેરો",
+    "media.collection.rule_add_help": "સર્જકનું ચોક્કસ વપરાશકર્તાનું નામ લખો.",
+    "media.collection.rule_add_action": "ઉમેરો",
+    "media.collection.rule_invalid": "આ માન્ય વપરાશકર્તાનું નામ નથી",
+    "media.collection.rule_moves": "@{user} પહેલેથી “{name}” કલેક્શન સાથે જોડાયેલા છે. તેમને અહીં ખસેડવા ફરી “ઉમેરો” દબાવો.",
+    "media.collection.save": "સાચવો",
+    "media.collection.name_empty": "કલેક્શનને નામ આપો",
+    "media.collection.name_taken": "આ નામનું કલેક્શન પહેલેથી છે",
     "media.download.open_external_none": "આ ફોન પરની કોઈ પણ ઍપ આ વિડિયો ચલાવી શકતી નથી",
     "settings.like_animation.yours": "તમારું ઍનિમેશન",
     "settings.like_animation.custom": "આયાત કરેલું",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "સ્ટોરી પર ડાઉનલોડ બટન",
     "settings.download_highlights.title": "હાઇલાઇટ ડાઉનલોડ",
     "settings.download_highlights.summary": "હાઇલાઇટ દબાવી રાખવાથી ખૂલતા મેનુમાં “હાઇલાઇટ ડાઉનલોડ કરો” અને “હાઇલાઇટ પસંદ કરો” ઉમેરો. “હાઇલાઇટ ડાઉનલોડ કરો” તેની સ્ટોરી થમ્બનેલ તરીકે બતાવે છે, જેથી ન જોઈતી સ્ટોરી પરથી ટિક હટાવી શકો.",
+    "settings.download_collections.title": "કલેક્શનમાં ડાઉનલોડ કરો",
+    "settings.download_collections.summary": "પોસ્ટ, રિલ્સ અને સ્ટોરીના મેનુમાં “કલેક્શનમાં ડાઉનલોડ કરો” ઉમેરો. તે તમે નામ આપેલા ફોલ્ડરમાં સાચવે છે; કલેક્શન સાથે જોડેલા સર્જકોની પોસ્ટ સીધી ત્યાં જાય છે.",
+    "settings.download_collections_manage.title": "કલેક્શનનું સંચાલન કરો",
+    "settings.download_collections_manage.summary": "કલેક્શન બનાવો, તેમનાં નામ બદલો, ખાનગી બનાવો કે કાઢી નાખો અને તેમની સાથે સર્જકોને જોડો.",
     "settings.profile_select_place.title": "પ્રોફાઇલ પર પસંદ કરો",
     "settings.profile_select_place.summary": "ઘણી પોસ્ટ અને હાઇલાઇટ પસંદ કરીને એકસાથે ડાઉનલોડ કરવા માટે પ્રોફાઇલ પર “પસંદ કરો” ક્યાં રહે: ઉપરની બારમાં આઇકન, ⋮ મેનુમાં પંક્તિ, અથવા બંધ. તમારી પોતાની પ્રોફાઇલમાં ⋮ મેનુ હોતું નથી, તેથી ત્યાં આઇકન જ રહે છે.",
     "settings.profile_select_place.icon": "ઉપરની બારમાં આઇકન",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "મોકલવાનું રદ કરેલા {count} નવા સંદેશ",
       "other": "મોકલવાનું રદ કરેલા {count} નવા સંદેશ"
+    },
+    "media.collection.items": {
+      "one": "{count} આઇટમ",
+      "other": "{count} આઇટમ"
+    },
+    "media.collection.refused": {
+      "one": "Androidએ MyInstaને પાછલા ઇન્સ્ટૉલની {count} ફાઇલ બદલવા દીધી નહીં",
+      "other": "Androidએ MyInstaને પાછલા ઇન્સ્ટૉલની {count} ફાઇલો બદલવા દીધી નહીં"
+    },
+    "media.collection.saving": {
+      "one": "{count} આઇટમ “{name}” કલેક્શનમાં સાચવી રહ્યા છીએ",
+      "other": "{count} આઇટમ “{name}” કલેક્શનમાં સાચવી રહ્યા છીએ"
     }
   }
 }

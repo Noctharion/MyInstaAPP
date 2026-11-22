@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ja",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "キャンセル",
     "appearance.common.done": "完了",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "フィード、発見、リールで下にスワイプして更新する操作を防ぎます。通常のスクロールは引き続き使えます。",
     "settings.disable_pull_to_refresh.title": "引っ張って更新を無効にする",
     "media.download.open_external": "他のアプリで開く",
+    "media.collection.action": "コレクションにダウンロード",
+    "media.collection.pick_title": "コレクション",
+    "media.collection.pick_help": "この投稿の保存先を選んでください。",
+    "media.collection.new": "新しいコレクション",
+    "media.collection.manage_title": "マイコレクション",
+    "media.collection.manage_help": "コレクションをタップすると、開く・編集・削除ができます。",
+    "media.collection.none": "コレクションはまだありません。作成すると、投稿を専用のフォルダーに保存できます。",
+    "media.collection.private_short": "非公開",
+    "media.collection.open_center": "メディアセンターで開く",
+    "media.collection.open_folder": "ファイル管理アプリで開く",
+    "media.collection.edit": "コレクションを編集",
+    "media.collection.delete": "コレクションを削除",
+    "media.collection.delete_title": "コレクション「{name}」を削除しますか？",
+    "media.collection.delete_message": "クリエイターのリンクは解除されます。保存されているファイルをどうするか選んでください。",
+    "media.collection.delete_keep": "コレクションのみ削除",
+    "media.collection.delete_keep_help": "ファイルはフォルダーとメディアセンターに残ります。",
+    "media.collection.delete_trash": "コレクションとファイルを削除",
+    "media.collection.delete_trash_help": "ファイルはメディアセンターのゴミ箱に30日間保管されます。",
+    "media.collection.folder_at": "開けるファイル管理アプリがありませんでした。フォルダー：{path}",
+    "media.collection.name_hint": "コレクション名",
+    "media.collection.private": "非公開",
+    "media.collection.private_help": "ギャラリーアプリには表示されません。メディアセンターまたはファイル管理アプリで開けます。",
+    "media.collection.rules": "自動振り分けルール",
+    "media.collection.rules_help": "これらのクリエイターの投稿で「コレクションにダウンロード」を使うと、確認なしですぐにここへ保存されます。",
+    "media.collection.rules_none": "クリエイターはまだ追加されていません。",
+    "media.collection.rule_remove": "削除",
+    "media.collection.rule_remove_description": "@{user}を削除",
+    "media.collection.rule_add": "クリエイターを追加",
+    "media.collection.rule_add_help": "クリエイターの正確なユーザーネームを入力してください。",
+    "media.collection.rule_add_action": "追加",
+    "media.collection.rule_invalid": "無効なユーザーネームです",
+    "media.collection.rule_moves": "@{user}はすでにコレクション「{name}」にリンクされています。もう一度「追加」をタップすると、こちらに移動します。",
+    "media.collection.save": "保存",
+    "media.collection.name_empty": "コレクションに名前を付けてください",
+    "media.collection.name_taken": "この名前のコレクションはすでにあります",
     "media.download.open_external_none": "この端末には、この動画を再生できるアプリがありません",
     "settings.like_animation.yours": "自分のアニメーション",
     "settings.like_animation.custom": "インポート済み",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "ストーリーズのダウンロードボタン",
     "settings.download_highlights.title": "ハイライトのダウンロード",
     "settings.download_highlights.summary": "ハイライトを長押しすると表示されるメニューに「ハイライトをダウンロード」と「ハイライトを選択」を追加します。「ハイライトをダウンロード」ではストーリーズがサムネイルで表示されるので、不要なもののチェックを外せます。",
+    "settings.download_collections.title": "コレクションにダウンロード",
+    "settings.download_collections.summary": "投稿、リール、ストーリーズのメニューに「コレクションにダウンロード」を追加します。指定した名前のフォルダーに保存され、コレクションにリンクしたクリエイターの投稿はそのコレクションに直接保存されます。",
+    "settings.download_collections_manage.title": "コレクションを管理",
+    "settings.download_collections_manage.summary": "コレクションの作成・名前の変更・非公開化・削除と、クリエイターのリンクができます。",
     "settings.profile_select_place.title": "プロフィールでの選択",
     "settings.profile_select_place.summary": "プロフィールで「選択」を置く場所です。複数の投稿とハイライトを選んでまとめてダウンロードできます：上部バーのアイコン、⋮メニューの項目、またはオフ。自分のプロフィールには⋮メニューがないため、アイコンのままです。",
     "settings.profile_select_place.icon": "上部バーのアイコン",
@@ -3681,6 +3720,15 @@
     },
     "navigation.quick.unsent_new": {
       "other": "新しい送信取り消しメッセージ{count}件"
+    },
+    "media.collection.items": {
+      "other": "{count}件"
+    },
+    "media.collection.refused": {
+      "other": "AndroidがMyInstaに以前のインストールのファイル{count}件の変更を許可しませんでした"
+    },
+    "media.collection.saving": {
+      "other": "{count}件を「{name}」に保存中"
     }
   }
 }

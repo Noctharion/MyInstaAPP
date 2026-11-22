@@ -9126,6 +9126,331 @@
       ],
       "placeholders": {}
     },
+    "media.collection.action": {
+      "kind": "strings",
+      "context": "Downloads › row in the post, Reel and Story ⋯ menus: saves the post into a named folder (a collection) the person chose",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadHooks.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.pick_title": {
+      "kind": "strings",
+      "context": "Download to collection › title of the sheet that lists the collections to save into; also the Media Center side bar section heading",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.pick_help": {
+      "kind": "strings",
+      "context": "Download to collection › subtitle of the collection picker",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.new": {
+      "kind": "strings",
+      "context": "Download to collection › button and sheet title that create a collection (a named download folder)",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.manage_title": {
+      "kind": "strings",
+      "context": "Settings › Downloads › Manage collections: sheet title listing every collection",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.manage_help": {
+      "kind": "strings",
+      "context": "Manage collections sheet subtitle",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.none": {
+      "kind": "strings",
+      "context": "Collection picker / manager when there are no collections",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.private_short": {
+      "kind": "strings",
+      "context": "Collection row summary: the collection is hidden from gallery apps",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.open_center": {
+      "kind": "strings",
+      "context": "Collection options › opens the collection's items in the Media Center",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.open_folder": {
+      "kind": "strings",
+      "context": "Collection options › opens the collection's folder in a file manager app",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.edit": {
+      "kind": "strings",
+      "context": "Collection options › row and sheet title for changing name, private switch and creators",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.delete": {
+      "kind": "strings",
+      "context": "Collection options › destructive row",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.delete_title": {
+      "kind": "strings",
+      "context": "Delete collection confirmation title; {name} is the collection name",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {
+        "name": "The collection name the person typed. Do not rename."
+      }
+    },
+    "media.collection.delete_message": {
+      "kind": "strings",
+      "context": "Delete collection confirmation message",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.delete_keep": {
+      "kind": "strings",
+      "context": "Delete collection › option that keeps the files",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.delete_keep_help": {
+      "kind": "strings",
+      "context": "Help text of Delete only the collection",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.delete_trash": {
+      "kind": "strings",
+      "context": "Delete collection › option that also trashes its files",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.delete_trash_help": {
+      "kind": "strings",
+      "context": "Help text of Delete collection and files",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.folder_at": {
+      "kind": "strings",
+      "context": "Toast when no app opens the collection folder; {path} is the folder path",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {
+        "path": "A folder path. Do not rename."
+      }
+    },
+    "media.collection.name_hint": {
+      "kind": "strings",
+      "context": "Edit collection › hint of the name field",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.private": {
+      "kind": "strings",
+      "context": "Edit collection › switch label: hide this collection from gallery apps",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.private_help": {
+      "kind": "strings",
+      "context": "Edit collection › help under the Private switch",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.rules": {
+      "kind": "strings",
+      "context": "Edit collection › section heading for creators whose posts go straight into this collection",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.rules_help": {
+      "kind": "strings",
+      "context": "Edit collection › help of the auto-sort rules section",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.rules_none": {
+      "kind": "strings",
+      "context": "Edit collection › empty rules list",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.rule_remove": {
+      "kind": "strings",
+      "context": "Edit collection › button that removes a creator from the rules",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.rule_remove_description": {
+      "kind": "strings",
+      "context": "Accessibility label of the Remove button of one creator",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {
+        "user": "An Instagram username. Do not rename."
+      }
+    },
+    "media.collection.rule_add": {
+      "kind": "strings",
+      "context": "Edit collection › row and sheet title for linking a creator username",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.rule_add_help": {
+      "kind": "strings",
+      "context": "Add creator sheet subtitle",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.rule_add_action": {
+      "kind": "strings",
+      "context": "Add creator sheet primary button",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.rule_invalid": {
+      "kind": "strings",
+      "context": "Toast when the typed username has invalid characters",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.rule_moves": {
+      "kind": "strings",
+      "context": "Add creator › note when the creator already belongs to another collection",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {
+        "user": "An Instagram username. Do not rename.",
+        "name": "Another collection's name. Do not rename."
+      }
+    },
+    "media.collection.save": {
+      "kind": "strings",
+      "context": "Edit collection › primary button",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.name_empty": {
+      "kind": "strings",
+      "context": "Toast when saving a collection without a usable name",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.name_taken": {
+      "kind": "strings",
+      "context": "Toast when the name is used by another collection",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.items": {
+      "kind": "plurals",
+      "context": "Collection row summary: number of saved items",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.collection.refused": {
+      "kind": "plurals",
+      "context": "Toast after renaming or changing a collection when some files could not be moved",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionStore.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.collection.saving": {
+      "kind": "plurals",
+      "context": "Toast when Download to collection starts; {name} is the collection",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadCenter.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename.",
+        "name": "The collection name. Do not rename."
+      }
+    },
     "media.download.open_external_none": {
       "kind": "strings",
       "context": "Downloads › toast when no installed app can play the video handed over by Open in another app",
@@ -9847,6 +10172,38 @@
     "settings.download_highlights.summary": {
       "kind": "strings",
       "context": "Downloads › MENU: description of the highlight downloads switch.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_collections.title": {
+      "kind": "strings",
+      "context": "Downloads › MENU: switch for the Download to collection rows",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_collections.summary": {
+      "kind": "strings",
+      "context": "Downloads › MENU: description of the Download to collection switch",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_collections_manage.title": {
+      "kind": "strings",
+      "context": "Downloads › MENU: opens the list of collections",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_collections_manage.summary": {
+      "kind": "strings",
+      "context": "Downloads › MENU: description of Manage collections",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "bg",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Отказ",
     "appearance.common.done": "Готово",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Предотвратява опресняването с издърпване надолу в Емисия, Разглеждане и Reels. Нормалното превъртане продължава да работи.",
     "settings.disable_pull_to_refresh.title": "Изключване на опресняването с издърпване",
     "media.download.open_external": "Отваряне в друго приложение",
+    "media.collection.action": "Изтегляне в колекция",
+    "media.collection.pick_title": "Колекции",
+    "media.collection.pick_help": "Изберете къде да се запази тази публикация.",
+    "media.collection.new": "Нова колекция",
+    "media.collection.manage_title": "Вашите колекции",
+    "media.collection.manage_help": "Докоснете колекция, за да я отворите, редактирате или изтриете.",
+    "media.collection.none": "Още нямате колекции. Създайте една, за да запазвате публикации в отделна папка.",
+    "media.collection.private_short": "Частна",
+    "media.collection.open_center": "Отваряне в Медийния център",
+    "media.collection.open_folder": "Отваряне във файлов мениджър",
+    "media.collection.edit": "Редактиране на колекцията",
+    "media.collection.delete": "Изтриване на колекцията",
+    "media.collection.delete_title": "Да се изтрие ли колекцията „{name}“?",
+    "media.collection.delete_message": "Връзките със създатели ще бъдат премахнати. Изберете какво да стане със запазените в нея файлове.",
+    "media.collection.delete_keep": "Изтриване само на колекцията",
+    "media.collection.delete_keep_help": "Файловете остават в своята папка и в Медийния център.",
+    "media.collection.delete_trash": "Изтриване на колекцията и файловете",
+    "media.collection.delete_trash_help": "Файловете се преместват в кошчето на Медийния център за 30 дни.",
+    "media.collection.folder_at": "Никой файлов мениджър не можа да я отвори. Папка: {path}",
+    "media.collection.name_hint": "Име на колекцията",
+    "media.collection.private": "Частна",
+    "media.collection.private_help": "Приложенията за галерия няма да я показват. Отворете я в Медийния център или във файлов мениджър.",
+    "media.collection.rules": "Правила за автоматично сортиране",
+    "media.collection.rules_help": "„Изтегляне в колекция“ при публикации на тези създатели запазва тук веднага, без да пита.",
+    "media.collection.rules_none": "Още няма добавени създатели.",
+    "media.collection.rule_remove": "Премахване",
+    "media.collection.rule_remove_description": "Премахване на @{user}",
+    "media.collection.rule_add": "Добавяне на създател",
+    "media.collection.rule_add_help": "Въведете точното потребителско име на създателя.",
+    "media.collection.rule_add_action": "Добавяне",
+    "media.collection.rule_invalid": "Това не е валидно потребителско име",
+    "media.collection.rule_moves": "Профилът @{user} е свързан с колекцията „{name}“. Докоснете „Добавяне“ отново, за да го преместите тук.",
+    "media.collection.save": "Запазване",
+    "media.collection.name_empty": "Дайте име на колекцията",
+    "media.collection.name_taken": "Колекция с това име вече съществува",
     "media.download.open_external_none": "На този телефон няма приложение, което да може да възпроизведе това видео",
     "settings.like_animation.yours": "Вашата анимация",
     "settings.like_animation.custom": "Импортирана",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Бутон за изтегляне в Истории",
     "settings.download_highlights.title": "Изтегляне на акценти",
     "settings.download_highlights.summary": "Добавяне на „Изтегляне на акцента“ и „Избор на акценти“ в менюто, което се отваря със задържане на акцент. „Изтегляне на акцента“ показва историите му като миниатюри, за да махнете отметката от ненужните.",
+    "settings.download_collections.title": "Изтегляне в колекция",
+    "settings.download_collections.summary": "Добавя „Изтегляне в колекция“ към менютата на публикации, Reels и Истории. Запазва в папка с име по ваш избор, а публикациите на създатели, свързани с колекция, отиват направо в нея.",
+    "settings.download_collections_manage.title": "Управление на колекции",
+    "settings.download_collections_manage.summary": "Създавайте колекции, преименувайте ги, правете ги частни или ги изтривайте и свързвайте с тях създатели.",
     "settings.profile_select_place.title": "Избор в профилите",
     "settings.profile_select_place.summary": "Къде е бутонът за избор в профилите, с който избирате няколко публикации и акценти и ги изтегляте заедно: икона в горната лента, ред в менюто ⋮ или изключено. Собственият ви профил няма меню ⋮, затова запазва иконата.",
     "settings.profile_select_place.icon": "Икона в горната лента",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} ново оттеглено съобщение",
       "other": "{count} нови оттеглени съобщения"
+    },
+    "media.collection.items": {
+      "one": "{count} елемент",
+      "other": "{count} елемента"
+    },
+    "media.collection.refused": {
+      "one": "Android не позволи на MyInsta да промени {count} файл от предишна инсталация",
+      "other": "Android не позволи на MyInsta да промени {count} файла от предишна инсталация"
+    },
+    "media.collection.saving": {
+      "one": "Запазване на {count} елемент в колекция „{name}“",
+      "other": "Запазване на {count} елемента в колекция „{name}“"
     }
   }
 }

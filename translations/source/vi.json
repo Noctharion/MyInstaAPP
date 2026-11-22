@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "vi",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Hủy",
     "appearance.common.done": "Xong",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Ngăn kéo xuống để làm mới trong Bảng tin, Khám phá và Reels. Cuộn bình thường vẫn hoạt động.",
     "settings.disable_pull_to_refresh.title": "Tắt kéo để làm mới",
     "media.download.open_external": "Mở trong ứng dụng khác",
+    "media.collection.action": "Tải xuống vào bộ sưu tập",
+    "media.collection.pick_title": "Bộ sưu tập",
+    "media.collection.pick_help": "Chọn nơi lưu bài viết này.",
+    "media.collection.new": "Bộ sưu tập mới",
+    "media.collection.manage_title": "Bộ sưu tập của bạn",
+    "media.collection.manage_help": "Chạm vào một bộ sưu tập để mở, sửa hoặc xóa.",
+    "media.collection.none": "Chưa có bộ sưu tập nào. Hãy tạo một bộ để lưu bài viết vào thư mục riêng.",
+    "media.collection.private_short": "Riêng tư",
+    "media.collection.open_center": "Mở trong Trung tâm đa phương tiện",
+    "media.collection.open_folder": "Mở trong trình quản lý tệp",
+    "media.collection.edit": "Sửa bộ sưu tập",
+    "media.collection.delete": "Xóa bộ sưu tập",
+    "media.collection.delete_title": "Xóa “{name}”?",
+    "media.collection.delete_message": "Các liên kết người sáng tạo sẽ bị gỡ. Chọn việc cần làm với các tệp đã lưu trong đó.",
+    "media.collection.delete_keep": "Chỉ xóa bộ sưu tập",
+    "media.collection.delete_keep_help": "Tệp vẫn nằm trong thư mục của chúng và trong Trung tâm đa phương tiện.",
+    "media.collection.delete_trash": "Xóa bộ sưu tập và tệp",
+    "media.collection.delete_trash_help": "Tệp sẽ vào thùng rác của Trung tâm đa phương tiện trong 30 ngày.",
+    "media.collection.folder_at": "Không có trình quản lý tệp nào mở được. Thư mục: {path}",
+    "media.collection.name_hint": "Tên bộ sưu tập",
+    "media.collection.private": "Riêng tư",
+    "media.collection.private_help": "Ứng dụng thư viện sẽ không hiển thị bộ sưu tập này. Hãy mở trong Trung tâm đa phương tiện hoặc trình quản lý tệp.",
+    "media.collection.rules": "Quy tắc tự động phân loại",
+    "media.collection.rules_help": "“Tải xuống vào bộ sưu tập” trên bài viết của những người sáng tạo này sẽ lưu thẳng vào đây, không cần hỏi.",
+    "media.collection.rules_none": "Chưa thêm người sáng tạo nào.",
+    "media.collection.rule_remove": "Xóa",
+    "media.collection.rule_remove_description": "Xóa @{user}",
+    "media.collection.rule_add": "Thêm người sáng tạo",
+    "media.collection.rule_add_help": "Nhập chính xác tên người dùng của người sáng tạo.",
+    "media.collection.rule_add_action": "Thêm",
+    "media.collection.rule_invalid": "Tên người dùng đó không hợp lệ",
+    "media.collection.rule_moves": "@{user} đang được liên kết với “{name}”. Chạm lại vào “Thêm” để chuyển họ sang đây.",
+    "media.collection.save": "Lưu",
+    "media.collection.name_empty": "Hãy đặt tên cho bộ sưu tập",
+    "media.collection.name_taken": "Đã có bộ sưu tập với tên này",
     "media.download.open_external_none": "Không có ứng dụng nào trên điện thoại này phát được video này",
     "settings.like_animation.yours": "Hiệu ứng của bạn",
     "settings.like_animation.custom": "Đã nhập",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Nút tải xuống trên Tin",
     "settings.download_highlights.title": "Tải Tin nổi bật",
     "settings.download_highlights.summary": "Thêm Tải Tin nổi bật và Chọn Tin nổi bật vào menu hiện ra khi bạn nhấn giữ một Tin nổi bật. Tải Tin nổi bật hiện các tin dưới dạng ảnh thu nhỏ để bạn bỏ chọn những tin không muốn.",
+    "settings.download_collections.title": "Tải xuống vào bộ sưu tập",
+    "settings.download_collections.summary": "Thêm “Tải xuống vào bộ sưu tập” vào menu của bài viết, Reels và Tin. Nội dung được lưu vào thư mục do bạn đặt tên; bài viết của người sáng tạo mà bạn liên kết với một bộ sưu tập sẽ được lưu thẳng vào đó.",
+    "settings.download_collections_manage.title": "Quản lý bộ sưu tập",
+    "settings.download_collections_manage.summary": "Tạo, đổi tên, đặt riêng tư hoặc xóa bộ sưu tập và liên kết người sáng tạo với chúng.",
     "settings.profile_select_place.title": "Chọn trên trang cá nhân",
     "settings.profile_select_place.summary": "Vị trí nút Chọn trên trang cá nhân, để chọn nhiều bài viết và Tin nổi bật rồi tải xuống cùng lúc: biểu tượng trên thanh trên, mục trong menu ⋮, hoặc tắt. Trang cá nhân của bạn không có menu ⋮ nên vẫn giữ biểu tượng.",
     "settings.profile_select_place.icon": "Biểu tượng trên thanh trên",
@@ -3681,6 +3720,15 @@
     },
     "navigation.quick.unsent_new": {
       "other": "{count} tin nhắn thu hồi mới"
+    },
+    "media.collection.items": {
+      "other": "{count} mục"
+    },
+    "media.collection.refused": {
+      "other": "Android không cho MyInsta thay đổi {count} tệp từ bản cài đặt trước"
+    },
+    "media.collection.saving": {
+      "other": "Đang lưu {count} mục vào “{name}”"
     }
   }
 }

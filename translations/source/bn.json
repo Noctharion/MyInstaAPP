@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "bn",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "বাতিল",
     "appearance.common.done": "সম্পন্ন",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "ফিড, অন্বেষণ ও রিলসে নিচে টেনে রিফ্রেশ আটকায়। স্বাভাবিক স্ক্রল চলবে।",
     "settings.disable_pull_to_refresh.title": "টেনে রিফ্রেশ বন্ধ করুন",
     "media.download.open_external": "অন্য অ্যাপে খুলুন",
+    "media.collection.action": "সংগ্রহে ডাউনলোড করুন",
+    "media.collection.pick_title": "সংগ্রহ",
+    "media.collection.pick_help": "এই পোস্ট কোথায় সংরক্ষণ হবে বাছুন।",
+    "media.collection.new": "নতুন সংগ্রহ",
+    "media.collection.manage_title": "আপনার সংগ্রহ",
+    "media.collection.manage_help": "খুলতে, সম্পাদনা করতে বা মুছতে কোনো সংগ্রহে চাপুন।",
+    "media.collection.none": "এখনও কোনো সংগ্রহ নেই। পোস্ট আলাদা ফোল্ডারে রাখতে একটি তৈরি করুন।",
+    "media.collection.private_short": "ব্যক্তিগত",
+    "media.collection.open_center": "মিডিয়া কেন্দ্রে খুলুন",
+    "media.collection.open_folder": "ফাইল ম্যানেজারে খুলুন",
+    "media.collection.edit": "সংগ্রহ সম্পাদনা করুন",
+    "media.collection.delete": "সংগ্রহ মুছুন",
+    "media.collection.delete_title": "{name} মুছবেন?",
+    "media.collection.delete_message": "এর সঙ্গে যুক্ত নির্মাতাদের লিংক সরে যাবে। এতে সংরক্ষিত ফাইলগুলোর কী হবে বাছুন।",
+    "media.collection.delete_keep": "শুধু সংগ্রহ মুছুন",
+    "media.collection.delete_keep_help": "ফাইলগুলো নিজের ফোল্ডারে ও মিডিয়া কেন্দ্রে থেকে যাবে।",
+    "media.collection.delete_trash": "সংগ্রহ ও ফাইল মুছুন",
+    "media.collection.delete_trash_help": "ফাইলগুলো 30 দিন মিডিয়া কেন্দ্রের ট্র্যাশে থাকবে।",
+    "media.collection.folder_at": "কোনো ফাইল ম্যানেজার এটি খুলতে পারেনি। ফোল্ডার: {path}",
+    "media.collection.name_hint": "সংগ্রহের নাম",
+    "media.collection.private": "ব্যক্তিগত",
+    "media.collection.private_help": "গ্যালারি অ্যাপে এটি দেখা যাবে না। মিডিয়া কেন্দ্র বা ফাইল ম্যানেজারে খুলুন।",
+    "media.collection.rules": "স্বয়ংক্রিয় সাজানোর নিয়ম",
+    "media.collection.rules_help": "এই নির্মাতাদের পোস্টে “সংগ্রহে ডাউনলোড করুন” চাপলে না জিজ্ঞেস করেই সরাসরি এখানে সংরক্ষণ হয়।",
+    "media.collection.rules_none": "এখনও কোনো নির্মাতা যোগ করা হয়নি।",
+    "media.collection.rule_remove": "সরান",
+    "media.collection.rule_remove_description": "@{user} সরান",
+    "media.collection.rule_add": "নির্মাতা যোগ করুন",
+    "media.collection.rule_add_help": "নির্মাতার সঠিক ব্যবহারকারীর নাম লিখুন।",
+    "media.collection.rule_add_action": "যোগ করুন",
+    "media.collection.rule_invalid": "এটি সঠিক ব্যবহারকারীর নাম নয়",
+    "media.collection.rule_moves": "@{user} আগে থেকেই {name}-এর সঙ্গে যুক্ত। তাঁকে এখানে আনতে আবার “যোগ করুন” চাপুন।",
+    "media.collection.save": "সংরক্ষণ করুন",
+    "media.collection.name_empty": "সংগ্রহের একটি নাম দিন",
+    "media.collection.name_taken": "এই নামে একটি সংগ্রহ আগে থেকেই আছে",
     "media.download.open_external_none": "এই ফোনে এমন কোনো অ্যাপ নেই যা এই ভিডিও চালাতে পারে",
     "settings.like_animation.yours": "আপনার অ্যানিমেশন",
     "settings.like_animation.custom": "আমদানি করা",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "স্টোরিতে ডাউনলোড বোতাম",
     "settings.download_highlights.title": "হাইলাইট ডাউনলোড",
     "settings.download_highlights.summary": "হাইলাইট চেপে ধরলে যে মেনু আসে, তাতে “হাইলাইট ডাউনলোড করুন” ও “হাইলাইট বাছুন” যোগ করুন। “হাইলাইট ডাউনলোড করুন” তার স্টোরিগুলো থাম্বনেইল হিসেবে দেখায়, যাতে অপ্রয়োজনীয়গুলো থেকে টিক সরাতে পারেন।",
+    "settings.download_collections.title": "সংগ্রহে ডাউনলোড করুন",
+    "settings.download_collections.summary": "পোস্ট, রিলস ও স্টোরির মেনুতে “সংগ্রহে ডাউনলোড করুন” যোগ করুন। এটি আপনার দেওয়া নামের ফোল্ডারে সংরক্ষণ করে; সংগ্রহের সঙ্গে যুক্ত নির্মাতাদের পোস্ট সরাসরি সেখানে যায়।",
+    "settings.download_collections_manage.title": "সংগ্রহ পরিচালনা করুন",
+    "settings.download_collections_manage.summary": "সংগ্রহ তৈরি করুন, নাম বদলান, ব্যক্তিগত করুন বা মুছুন, আর নির্মাতাদের তাতে যুক্ত করুন।",
     "settings.profile_select_place.title": "প্রোফাইলে বাছাই",
     "settings.profile_select_place.summary": "একাধিক পোস্ট ও হাইলাইট বেছে একসাথে ডাউনলোড করার জন্য প্রোফাইলে “বাছুন” কোথায় থাকবে: উপরের বারে আইকন, ⋮ মেনুতে সারি, বা বন্ধ। আপনার নিজের প্রোফাইলে ⋮ মেনু নেই, তাই সেখানে আইকনই থাকে।",
     "settings.profile_select_place.icon": "উপরের বারে আইকন",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "পাঠানো বাতিল হওয়া {count}টি নতুন বার্তা",
       "other": "পাঠানো বাতিল হওয়া {count}টি নতুন বার্তা"
+    },
+    "media.collection.items": {
+      "one": "{count}টি আইটেম",
+      "other": "{count}টি আইটেম"
+    },
+    "media.collection.refused": {
+      "one": "Android আগের ইনস্টলের {count}টি ফাইল MyInsta-কে বদলাতে দেয়নি",
+      "other": "Android আগের ইনস্টলের {count}টি ফাইল MyInsta-কে বদলাতে দেয়নি"
+    },
+    "media.collection.saving": {
+      "one": "{count}টি আইটেম {name}-এ সংরক্ষণ করা হচ্ছে",
+      "other": "{count}টি আইটেম {name}-এ সংরক্ষণ করা হচ্ছে"
     }
   }
 }

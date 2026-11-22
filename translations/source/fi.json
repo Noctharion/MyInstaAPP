@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "fi",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Peruuta",
     "appearance.common.done": "Valmis",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Estä alaspäin pyyhkäisemällä päivittäminen Syötteessä, Tutki-osiossa ja Reels-videoissa. Tavallinen vieritys toimii edelleen.",
     "settings.disable_pull_to_refresh.title": "Poista vetämällä päivittäminen käytöstä",
     "media.download.open_external": "Avaa toisessa sovelluksessa",
+    "media.collection.action": "Lataa kokoelmaan",
+    "media.collection.pick_title": "Kokoelmat",
+    "media.collection.pick_help": "Valitse, mihin tämä julkaisu tallennetaan.",
+    "media.collection.new": "Uusi kokoelma",
+    "media.collection.manage_title": "Kokoelmasi",
+    "media.collection.manage_help": "Avaa, muokkaa tai poista kokoelma napauttamalla sitä.",
+    "media.collection.none": "Ei vielä kokoelmia. Luo yksi, niin voit tallentaa julkaisuja omaan kansioon.",
+    "media.collection.private_short": "Yksityinen",
+    "media.collection.open_center": "Avaa Mediakeskuksessa",
+    "media.collection.open_folder": "Avaa tiedostonhallinnassa",
+    "media.collection.edit": "Muokkaa kokoelmaa",
+    "media.collection.delete": "Poista kokoelma",
+    "media.collection.delete_title": "Poistetaanko {name}?",
+    "media.collection.delete_message": "Sisällöntuottajalinkit poistetaan. Valitse, mitä kokoelmaan tallennetuille tiedostoille tapahtuu.",
+    "media.collection.delete_keep": "Poista vain kokoelma",
+    "media.collection.delete_keep_help": "Tiedostot pysyvät kansiossaan ja Mediakeskuksessa.",
+    "media.collection.delete_trash": "Poista kokoelma ja tiedostot",
+    "media.collection.delete_trash_help": "Tiedostot siirtyvät Mediakeskuksen roskakoriin 30 päiväksi.",
+    "media.collection.folder_at": "Mikään tiedostonhallinta ei voinut avata kansiota. Kansio: {path}",
+    "media.collection.name_hint": "Kokoelman nimi",
+    "media.collection.private": "Yksityinen",
+    "media.collection.private_help": "Galleriasovellukset eivät näytä sitä. Avaa se Mediakeskuksessa tai tiedostonhallinnassa.",
+    "media.collection.rules": "Automaattiset lajittelusäännöt",
+    "media.collection.rules_help": "”Lataa kokoelmaan” näiden sisällöntuottajien julkaisuissa tallentaa tänne heti kysymättä.",
+    "media.collection.rules_none": "Sisällöntuottajia ei ole vielä lisätty.",
+    "media.collection.rule_remove": "Poista",
+    "media.collection.rule_remove_description": "Poista @{user}",
+    "media.collection.rule_add": "Lisää sisällöntuottaja",
+    "media.collection.rule_add_help": "Kirjoita sisällöntuottajan tarkka käyttäjänimi.",
+    "media.collection.rule_add_action": "Lisää",
+    "media.collection.rule_invalid": "Tämä ei ole kelvollinen käyttäjänimi",
+    "media.collection.rule_moves": "@{user} on linkitetty kokoelmaan {name}. Napauta uudelleen ”Lisää”, niin sisällöntuottaja siirtyy tänne.",
+    "media.collection.save": "Tallenna",
+    "media.collection.name_empty": "Anna kokoelmalle nimi",
+    "media.collection.name_taken": "Tämän niminen kokoelma on jo olemassa",
     "media.download.open_external_none": "Tässä puhelimessa ei ole sovellusta, joka voisi toistaa tämän videon",
     "settings.like_animation.yours": "Oma animaatiosi",
     "settings.like_animation.custom": "Tuotu",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Latauspainike tarinoissa",
     "settings.download_highlights.title": "Kohokohtien lataus",
     "settings.download_highlights.summary": "Lisää Lataa kohokohta ja Valitse kohokohtia -toiminnot valikkoon, joka avautuu kohokohtaa painettaessa pitkään. Lataa kohokohta näyttää sen tarinat pikkukuvina, joten voit poistaa valinnan niistä, joita et halua.",
+    "settings.download_collections.title": "Lataa kokoelmaan",
+    "settings.download_collections.summary": "Lisää ”Lataa kokoelmaan” julkaisujen, Reels-videoiden ja tarinoiden valikkoihin. Se tallentaa itse nimeämääsi kansioon; kokoelmaan linkittämäsi sisällöntuottajat menevät suoraan sinne.",
+    "settings.download_collections_manage.title": "Hallitse kokoelmia",
+    "settings.download_collections_manage.summary": "Luo, nimeä uudelleen, tee yksityisiksi tai poista kokoelmia ja linkitä niihin sisällöntuottajia.",
     "settings.profile_select_place.title": "Valinta profiileissa",
     "settings.profile_select_place.summary": "Missä Valitse-painike on profiileissa, kun haluat valita useita julkaisuja ja kohokohtia ja ladata ne yhdessä: kuvake yläpalkissa, rivi ⋮-valikossa tai pois. Omassa profiilissasi ei ole ⋮-valikkoa, joten siinä säilyy kuvake.",
     "settings.profile_select_place.icon": "Kuvake yläpalkissa",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} uusi peruttu viesti",
       "other": "{count} uutta peruttua viestiä"
+    },
+    "media.collection.items": {
+      "one": "{count} kohde",
+      "other": "{count} kohdetta"
+    },
+    "media.collection.refused": {
+      "one": "Android ei antanut MyInstan muuttaa {count} tiedoston aiemmasta asennuksesta",
+      "other": "Android ei antanut MyInstan muuttaa {count} tiedostoa aiemmasta asennuksesta"
+    },
+    "media.collection.saving": {
+      "one": "Tallennetaan kokoelmaan {name}: {count} kohde",
+      "other": "Tallennetaan kokoelmaan {name}: {count} kohdetta"
     }
   }
 }

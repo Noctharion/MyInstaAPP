@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "fa",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "لغو",
     "appearance.common.done": "انجام شد",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "جلوگیری از نوسازی با کشیدن به پایین در فید، کاوش و Reels. پیمایش معمولی همچنان کار می‌کند.",
     "settings.disable_pull_to_refresh.title": "غیرفعال‌کردن کشیدن برای نوسازی",
     "media.download.open_external": "باز کردن در برنامهٔ دیگر",
+    "media.collection.action": "بارگیری در مجموعه",
+    "media.collection.pick_title": "مجموعه‌ها",
+    "media.collection.pick_help": "انتخاب کنید این پست کجا ذخیره شود.",
+    "media.collection.new": "مجموعهٔ جدید",
+    "media.collection.manage_title": "مجموعه‌های شما",
+    "media.collection.manage_help": "برای باز کردن، ویرایش یا حذف یک مجموعه آن را لمس کنید.",
+    "media.collection.none": "هنوز مجموعه‌ای ندارید. یکی بسازید تا پست‌ها را در پوشهٔ خودش ذخیره کنید.",
+    "media.collection.private_short": "خصوصی",
+    "media.collection.open_center": "باز کردن در مرکز رسانه",
+    "media.collection.open_folder": "باز کردن در مدیر فایل",
+    "media.collection.edit": "ویرایش مجموعه",
+    "media.collection.delete": "حذف مجموعه",
+    "media.collection.delete_title": "{name} حذف شود؟",
+    "media.collection.delete_message": "پیوند سازندگان برداشته می‌شود. انتخاب کنید فایل‌های ذخیره‌شده در آن چه شوند.",
+    "media.collection.delete_keep": "فقط حذف مجموعه",
+    "media.collection.delete_keep_help": "فایل‌ها در پوشهٔ خود و در مرکز رسانه می‌مانند.",
+    "media.collection.delete_trash": "حذف مجموعه و فایل‌ها",
+    "media.collection.delete_trash_help": "فایل‌ها به مدت 30 روز به زباله‌دان مرکز رسانه می‌روند.",
+    "media.collection.folder_at": "هیچ مدیر فایلی نتوانست آن را باز کند. پوشه: {path}",
+    "media.collection.name_hint": "نام مجموعه",
+    "media.collection.private": "خصوصی",
+    "media.collection.private_help": "برنامه‌های گالری آن را نشان نمی‌دهند. آن را در مرکز رسانه یا یک مدیر فایل باز کنید.",
+    "media.collection.rules": "قانون‌های مرتب‌سازی خودکار",
+    "media.collection.rules_help": "«بارگیری در مجموعه» روی پست‌های این سازندگان بلافاصله و بدون پرسش اینجا ذخیره می‌کند.",
+    "media.collection.rules_none": "هنوز سازنده‌ای افزوده نشده است.",
+    "media.collection.rule_remove": "حذف",
+    "media.collection.rule_remove_description": "حذف @{user}",
+    "media.collection.rule_add": "افزودن سازنده",
+    "media.collection.rule_add_help": "نام کاربری دقیق سازنده را بنویسید.",
+    "media.collection.rule_add_action": "افزودن",
+    "media.collection.rule_invalid": "این نام کاربری معتبر نیست",
+    "media.collection.rule_moves": "@{user} به مجموعهٔ {name} پیوند دارد. برای انتقال او به اینجا دوباره «افزودن» را لمس کنید.",
+    "media.collection.save": "ذخیره",
+    "media.collection.name_empty": "برای مجموعه یک نام بگذارید",
+    "media.collection.name_taken": "مجموعه‌ای با این نام از قبل وجود دارد",
     "media.download.open_external_none": "هیچ برنامه‌ای در این گوشی نمی‌تواند این ویدیو را پخش کند",
     "settings.like_animation.yours": "پویانمایی شما",
     "settings.like_animation.custom": "درون‌ریزی‌شده",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "دکمهٔ بارگیری در داستان‌ها",
     "settings.download_highlights.title": "بارگیری هایلایت‌ها",
     "settings.download_highlights.summary": "«بارگیری هایلایت» و «انتخاب هایلایت‌ها» را به منویی اضافه می‌کند که با نگه‌داشتن یک هایلایت باز می‌شود. «بارگیری هایلایت» داستان‌هایش را به‌صورت تصویر بندانگشتی نشان می‌دهد تا بتوانید تیک موارد ناخواسته را بردارید.",
+    "settings.download_collections.title": "بارگیری در مجموعه",
+    "settings.download_collections.summary": "«بارگیری در مجموعه» را به منوهای پست‌ها، Reels و داستان‌ها اضافه می‌کند. در پوشه‌ای با نامی که تعیین می‌کنید ذخیره می‌کند؛ پست‌های سازندگانی که به یک مجموعه پیوند دهید مستقیم در آن ذخیره می‌شوند.",
+    "settings.download_collections_manage.title": "مدیریت مجموعه‌ها",
+    "settings.download_collections_manage.summary": "مجموعه‌ها را بسازید، تغییر نام دهید، خصوصی کنید یا حذف کنید و سازندگان را به آن‌ها پیوند دهید.",
     "settings.profile_select_place.title": "انتخاب در نمایه‌ها",
     "settings.profile_select_place.summary": "جای «انتخاب» در نمایه‌ها، برای برگزیدن چند پست و هایلایت و بارگیری هم‌زمان آن‌ها: نماد در نوار بالا، ردیف در منوی ⋮، یا خاموش. نمایهٔ خودتان منوی ⋮ ندارد، پس نماد را نگه می‌دارد.",
     "settings.profile_select_place.icon": "نماد در نوار بالا",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} پیام لغو ارسال‌شدهٔ جدید",
       "other": "{count} پیام لغو ارسال‌شدهٔ جدید"
+    },
+    "media.collection.items": {
+      "one": "{count} مورد",
+      "other": "{count} مورد"
+    },
+    "media.collection.refused": {
+      "one": "سیستم Android به MyInsta اجازه نداد {count} فایل از نصب قبلی را تغییر دهد",
+      "other": "سیستم Android به MyInsta اجازه نداد {count} فایل از نصب قبلی را تغییر دهد"
+    },
+    "media.collection.saving": {
+      "one": "در حال ذخیرهٔ {count} مورد در {name}",
+      "other": "در حال ذخیرهٔ {count} مورد در {name}"
     }
   }
 }

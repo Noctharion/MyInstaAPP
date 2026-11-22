@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "id",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Batal",
     "appearance.common.done": "Selesai",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Cegah penyegaran dengan mengusap ke bawah di Feed, Jelajahi, dan Reels. Pengguliran biasa tetap berfungsi.",
     "settings.disable_pull_to_refresh.title": "Nonaktifkan tarik untuk menyegarkan",
     "media.download.open_external": "Buka di aplikasi lain",
+    "media.collection.action": "Unduh ke koleksi",
+    "media.collection.pick_title": "Koleksi",
+    "media.collection.pick_help": "Pilih tempat menyimpan postingan ini.",
+    "media.collection.new": "Koleksi baru",
+    "media.collection.manage_title": "Koleksi Anda",
+    "media.collection.manage_help": "Ketuk koleksi untuk membuka, mengedit, atau menghapusnya.",
+    "media.collection.none": "Belum ada koleksi. Buat satu untuk menyimpan postingan ke folder tersendiri.",
+    "media.collection.private_short": "Privat",
+    "media.collection.open_center": "Buka di Pusat Media",
+    "media.collection.open_folder": "Buka di pengelola file",
+    "media.collection.edit": "Edit koleksi",
+    "media.collection.delete": "Hapus koleksi",
+    "media.collection.delete_title": "Hapus {name}?",
+    "media.collection.delete_message": "Tautan kreator dihapus. Pilih apa yang terjadi pada file yang tersimpan di dalamnya.",
+    "media.collection.delete_keep": "Hapus koleksinya saja",
+    "media.collection.delete_keep_help": "File tetap berada di foldernya dan di Pusat Media.",
+    "media.collection.delete_trash": "Hapus koleksi dan file",
+    "media.collection.delete_trash_help": "File masuk ke sampah Pusat Media selama 30 hari.",
+    "media.collection.folder_at": "Tidak ada pengelola file yang bisa membukanya. Folder: {path}",
+    "media.collection.name_hint": "Nama koleksi",
+    "media.collection.private": "Privat",
+    "media.collection.private_help": "Aplikasi galeri tidak akan menampilkannya. Buka di Pusat Media atau pengelola file.",
+    "media.collection.rules": "Aturan pengurutan otomatis",
+    "media.collection.rules_help": "\"Unduh ke koleksi\" pada postingan kreator ini langsung menyimpan di sini, tanpa bertanya.",
+    "media.collection.rules_none": "Belum ada kreator yang ditambahkan.",
+    "media.collection.rule_remove": "Hapus",
+    "media.collection.rule_remove_description": "Hapus @{user}",
+    "media.collection.rule_add": "Tambah kreator",
+    "media.collection.rule_add_help": "Ketik nama pengguna kreator dengan tepat.",
+    "media.collection.rule_add_action": "Tambah",
+    "media.collection.rule_invalid": "Nama pengguna itu tidak valid",
+    "media.collection.rule_moves": "@{user} terhubung ke koleksi {name}. Ketuk \"Tambah\" lagi untuk memindahkannya ke sini.",
+    "media.collection.save": "Simpan",
+    "media.collection.name_empty": "Beri nama untuk koleksi",
+    "media.collection.name_taken": "Koleksi dengan nama ini sudah ada",
     "media.download.open_external_none": "Tidak ada aplikasi di ponsel ini yang dapat memutar video ini",
     "settings.like_animation.yours": "Animasi Anda",
     "settings.like_animation.custom": "Diimpor",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Tombol unduh di Cerita",
     "settings.download_highlights.title": "Unduhan sorotan",
     "settings.download_highlights.summary": "Tambahkan Unduh sorotan dan Pilih sorotan ke menu yang muncul saat Anda menahan sorotan. Unduh sorotan menampilkan ceritanya sebagai gambar mini agar Anda dapat menghapus centang yang tidak diinginkan.",
+    "settings.download_collections.title": "Unduh ke koleksi",
+    "settings.download_collections.summary": "Tambahkan \"Unduh ke koleksi\" ke menu postingan, Reels, dan Cerita. Disimpan ke folder yang Anda beri nama; postingan dari kreator yang Anda tautkan ke koleksi langsung masuk ke sana.",
+    "settings.download_collections_manage.title": "Kelola koleksi",
+    "settings.download_collections_manage.summary": "Buat, ganti nama, jadikan privat, atau hapus koleksi, lalu tautkan kreator ke koleksi tersebut.",
     "settings.profile_select_place.title": "Pilih di profil",
     "settings.profile_select_place.summary": "Letak Pilih di profil, untuk memilih beberapa postingan dan sorotan lalu mengunduhnya sekaligus: ikon di bilah atas, baris di menu ⋮, atau nonaktif. Profil Anda sendiri tidak punya menu ⋮, jadi tetap memakai ikon.",
     "settings.profile_select_place.icon": "Ikon di bilah atas",
@@ -3681,6 +3720,15 @@
     },
     "navigation.quick.unsent_new": {
       "other": "{count} pesan ditarik yang baru"
+    },
+    "media.collection.items": {
+      "other": "{count} item"
+    },
+    "media.collection.refused": {
+      "other": "Android tidak mengizinkan MyInsta mengubah {count} file dari penginstalan sebelumnya"
+    },
+    "media.collection.saving": {
+      "other": "Menyimpan {count} item ke {name}"
     }
   }
 }

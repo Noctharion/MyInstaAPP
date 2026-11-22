@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ko",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "취소",
     "appearance.common.done": "완료",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "피드, 탐색, 릴스에서 아래로 당겨 새로고침을 막습니다. 일반 스크롤은 계속 사용할 수 있습니다.",
     "settings.disable_pull_to_refresh.title": "당겨서 새로고침 끄기",
     "media.download.open_external": "다른 앱에서 열기",
+    "media.collection.action": "컬렉션에 다운로드",
+    "media.collection.pick_title": "컬렉션",
+    "media.collection.pick_help": "이 게시물을 저장할 위치를 선택하세요.",
+    "media.collection.new": "새 컬렉션",
+    "media.collection.manage_title": "내 컬렉션",
+    "media.collection.manage_help": "컬렉션을 탭하면 열기, 편집, 삭제를 할 수 있습니다.",
+    "media.collection.none": "아직 컬렉션이 없습니다. 컬렉션을 만들어 게시물을 전용 폴더에 저장하세요.",
+    "media.collection.private_short": "비공개",
+    "media.collection.open_center": "미디어 센터에서 열기",
+    "media.collection.open_folder": "파일 관리자에서 열기",
+    "media.collection.edit": "컬렉션 편집",
+    "media.collection.delete": "컬렉션 삭제",
+    "media.collection.delete_title": "‘{name}’ 컬렉션을 삭제할까요?",
+    "media.collection.delete_message": "크리에이터 연결이 해제됩니다. 컬렉션에 저장된 파일을 어떻게 할지 선택하세요.",
+    "media.collection.delete_keep": "컬렉션만 삭제",
+    "media.collection.delete_keep_help": "파일은 해당 폴더와 미디어 센터에 그대로 남습니다.",
+    "media.collection.delete_trash": "컬렉션과 파일 삭제",
+    "media.collection.delete_trash_help": "파일은 미디어 센터 휴지통에 30일간 보관됩니다.",
+    "media.collection.folder_at": "열 수 있는 파일 관리자가 없습니다. 폴더: {path}",
+    "media.collection.name_hint": "컬렉션 이름",
+    "media.collection.private": "비공개",
+    "media.collection.private_help": "갤러리 앱에 표시되지 않습니다. 미디어 센터나 파일 관리자에서 열 수 있습니다.",
+    "media.collection.rules": "자동 분류 규칙",
+    "media.collection.rules_help": "이 크리에이터들의 게시물에서 ‘컬렉션에 다운로드’를 누르면 묻지 않고 바로 여기에 저장됩니다.",
+    "media.collection.rules_none": "추가된 크리에이터가 없습니다.",
+    "media.collection.rule_remove": "제거",
+    "media.collection.rule_remove_description": "@{user} 제거",
+    "media.collection.rule_add": "크리에이터 추가",
+    "media.collection.rule_add_help": "크리에이터의 정확한 사용자 이름을 입력하세요.",
+    "media.collection.rule_add_action": "추가",
+    "media.collection.rule_invalid": "올바른 사용자 이름이 아닙니다",
+    "media.collection.rule_moves": "@{user} 계정은 이미 ‘{name}’ 컬렉션에 연결되어 있습니다. ‘추가’를 다시 탭하면 이 컬렉션으로 옮겨집니다.",
+    "media.collection.save": "저장",
+    "media.collection.name_empty": "컬렉션 이름을 입력하세요",
+    "media.collection.name_taken": "이름이 같은 컬렉션이 이미 있습니다",
     "media.download.open_external_none": "이 휴대전화에는 이 동영상을 재생할 수 있는 앱이 없습니다",
     "settings.like_animation.yours": "내 애니메이션",
     "settings.like_animation.custom": "가져옴",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "스토리 다운로드 버튼",
     "settings.download_highlights.title": "하이라이트 다운로드",
     "settings.download_highlights.summary": "하이라이트를 길게 누르면 나오는 메뉴에 ‘하이라이트 다운로드’와 ‘하이라이트 선택’을 추가합니다. ‘하이라이트 다운로드’는 스토리를 미리보기 이미지로 보여 주므로 원하지 않는 항목의 체크를 해제할 수 있습니다.",
+    "settings.download_collections.title": "컬렉션에 다운로드",
+    "settings.download_collections.summary": "게시물, 릴스, 스토리 메뉴에 ‘컬렉션에 다운로드’를 추가합니다. 지정한 이름의 폴더에 저장되며, 컬렉션에 연결한 크리에이터의 게시물은 바로 그곳에 저장됩니다.",
+    "settings.download_collections_manage.title": "컬렉션 관리",
+    "settings.download_collections_manage.summary": "컬렉션을 만들고, 이름을 바꾸고, 비공개로 전환하거나 삭제하며, 크리에이터를 연결합니다.",
     "settings.profile_select_place.title": "프로필에서 선택",
     "settings.profile_select_place.summary": "여러 게시물과 하이라이트를 골라 한꺼번에 다운로드하는 ‘선택’이 프로필에서 놓이는 위치: 상단바 아이콘, ⋮ 메뉴 항목 또는 꺼짐. 내 프로필에는 ⋮ 메뉴가 없으므로 아이콘이 유지됩니다.",
     "settings.profile_select_place.icon": "상단바 아이콘",
@@ -3681,6 +3720,15 @@
     },
     "navigation.quick.unsent_new": {
       "other": "전송이 취소된 새 메시지 {count}개"
+    },
+    "media.collection.items": {
+      "other": "항목 {count}개"
+    },
+    "media.collection.refused": {
+      "other": "Android가 이전 설치의 파일 {count}개를 MyInsta가 변경하지 못하게 했습니다"
+    },
+    "media.collection.saving": {
+      "other": "항목 {count}개를 ‘{name}’ 컬렉션에 저장 중"
     }
   }
 }

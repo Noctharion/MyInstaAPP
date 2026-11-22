@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "el",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Ακύρωση",
     "appearance.common.done": "Τέλος",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Αποτρέπει την ανανέωση με σύρσιμο προς τα κάτω στη Ροή, την Εξερεύνηση και τα Reels. Η κανονική κύλιση συνεχίζει να λειτουργεί.",
     "settings.disable_pull_to_refresh.title": "Απενεργοποίηση ανανέωσης με σύρσιμο",
     "media.download.open_external": "Άνοιγμα σε άλλη εφαρμογή",
+    "media.collection.action": "Λήψη σε άλμπουμ",
+    "media.collection.pick_title": "Άλμπουμ",
+    "media.collection.pick_help": "Επιλέξτε πού θα αποθηκευτεί αυτή η δημοσίευση.",
+    "media.collection.new": "Νέο άλμπουμ",
+    "media.collection.manage_title": "Τα άλμπουμ σας",
+    "media.collection.manage_help": "Πατήστε ένα άλμπουμ για να το ανοίξετε, να το επεξεργαστείτε ή να το διαγράψετε.",
+    "media.collection.none": "Δεν υπάρχουν ακόμη άλμπουμ. Δημιουργήστε ένα για να αποθηκεύετε δημοσιεύσεις στον δικό του φάκελο.",
+    "media.collection.private_short": "Ιδιωτικό",
+    "media.collection.open_center": "Άνοιγμα στο Κέντρο πολυμέσων",
+    "media.collection.open_folder": "Άνοιγμα στη διαχείριση αρχείων",
+    "media.collection.edit": "Επεξεργασία άλμπουμ",
+    "media.collection.delete": "Διαγραφή άλμπουμ",
+    "media.collection.delete_title": "Να διαγραφεί το {name};",
+    "media.collection.delete_message": "Οι συνδέσεις με δημιουργούς αφαιρούνται. Επιλέξτε τι θα γίνει με τα αρχεία που είναι αποθηκευμένα σε αυτό.",
+    "media.collection.delete_keep": "Διαγραφή μόνο του άλμπουμ",
+    "media.collection.delete_keep_help": "Τα αρχεία μένουν στον φάκελό τους και στο Κέντρο πολυμέσων.",
+    "media.collection.delete_trash": "Διαγραφή άλμπουμ και αρχείων",
+    "media.collection.delete_trash_help": "Τα αρχεία πηγαίνουν στον κάδο του Κέντρου πολυμέσων για 30 ημέρες.",
+    "media.collection.folder_at": "Καμία διαχείριση αρχείων δεν μπόρεσε να το ανοίξει. Φάκελος: {path}",
+    "media.collection.name_hint": "Όνομα άλμπουμ",
+    "media.collection.private": "Ιδιωτικό",
+    "media.collection.private_help": "Οι εφαρμογές συλλογής δεν το εμφανίζουν. Ανοίξτε το στο Κέντρο πολυμέσων ή σε μια διαχείριση αρχείων.",
+    "media.collection.rules": "Κανόνες αυτόματης ταξινόμησης",
+    "media.collection.rules_help": "Η «Λήψη σε άλμπουμ» στις δημοσιεύσεις αυτών των δημιουργών αποθηκεύει εδώ αμέσως, χωρίς ερώτηση.",
+    "media.collection.rules_none": "Δεν έχουν προστεθεί ακόμη δημιουργοί.",
+    "media.collection.rule_remove": "Κατάργηση",
+    "media.collection.rule_remove_description": "Κατάργηση του @{user}",
+    "media.collection.rule_add": "Προσθήκη δημιουργού",
+    "media.collection.rule_add_help": "Πληκτρολογήστε το ακριβές όνομα χρήστη του δημιουργού.",
+    "media.collection.rule_add_action": "Προσθήκη",
+    "media.collection.rule_invalid": "Αυτό το όνομα χρήστη δεν είναι έγκυρο",
+    "media.collection.rule_moves": "Ο @{user} είναι συνδεδεμένος με το άλμπουμ {name}. Πατήστε ξανά «Προσθήκη» για να τον μετακινήσετε εδώ.",
+    "media.collection.save": "Αποθήκευση",
+    "media.collection.name_empty": "Δώστε όνομα στο άλμπουμ",
+    "media.collection.name_taken": "Υπάρχει ήδη άλμπουμ με αυτό το όνομα",
     "media.download.open_external_none": "Καμία εφαρμογή σε αυτό το τηλέφωνο δεν μπορεί να αναπαράγει αυτό το βίντεο",
     "settings.like_animation.yours": "Το κινούμενο σχέδιό σας",
     "settings.like_animation.custom": "Εισαγόμενο",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Κουμπί λήψης στις Ιστορίες",
     "settings.download_highlights.title": "Λήψη αναδείξεων",
     "settings.download_highlights.summary": "Προσθήκη των «Λήψη ανάδειξης» και «Επιλογή αναδείξεων» στο μενού που ανοίγει με παρατεταμένο πάτημα σε μια ανάδειξη. Το «Λήψη ανάδειξης» δείχνει τις ιστορίες της ως μικρογραφίες, ώστε να αποεπιλέξετε όσες δεν θέλετε.",
+    "settings.download_collections.title": "Λήψη σε άλμπουμ",
+    "settings.download_collections.summary": "Προσθέτει τη «Λήψη σε άλμπουμ» στα μενού των δημοσιεύσεων, των Reels και των ιστοριών. Αποθηκεύει σε φάκελο με το όνομα που θα επιλέξετε· οι δημιουργοί που συνδέετε με ένα άλμπουμ πηγαίνουν κατευθείαν εκεί.",
+    "settings.download_collections_manage.title": "Διαχείριση άλμπουμ",
+    "settings.download_collections_manage.summary": "Δημιουργήστε, μετονομάστε, κάντε ιδιωτικά ή διαγράψτε άλμπουμ και συνδέστε δημιουργούς σε αυτά.",
     "settings.profile_select_place.title": "Επιλογή στα προφίλ",
     "settings.profile_select_place.summary": "Πού βρίσκεται η Επιλογή στα προφίλ, για να διαλέγετε πολλές δημοσιεύσεις και αναδείξεις και να τις κατεβάζετε μαζί: εικονίδιο στην επάνω γραμμή, γραμμή στο μενού ⋮ ή ανενεργό. Το δικό σας προφίλ δεν έχει μενού ⋮, οπότε κρατά το εικονίδιο.",
     "settings.profile_select_place.icon": "Εικονίδιο στην επάνω γραμμή",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} νέο μήνυμα με ανάκληση αποστολής",
       "other": "{count} νέα μηνύματα με ανάκληση αποστολής"
+    },
+    "media.collection.items": {
+      "one": "{count} στοιχείο",
+      "other": "{count} στοιχεία"
+    },
+    "media.collection.refused": {
+      "one": "Το Android δεν επέτρεψε στο MyInsta να αλλάξει {count} αρχείο προηγούμενης εγκατάστασης",
+      "other": "Το Android δεν επέτρεψε στο MyInsta να αλλάξει {count} αρχεία προηγούμενης εγκατάστασης"
+    },
+    "media.collection.saving": {
+      "one": "Αποθήκευση {count} στοιχείου στο άλμπουμ {name}",
+      "other": "Αποθήκευση {count} στοιχείων στο άλμπουμ {name}"
     }
   }
 }

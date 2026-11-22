@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "sv",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Avbryt",
     "appearance.common.done": "Klart",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Förhindrar uppdatering genom att svepa ned i Flöde, Utforska och Reels. Vanlig rullning fungerar fortfarande.",
     "settings.disable_pull_to_refresh.title": "Inaktivera dra för att uppdatera",
     "media.download.open_external": "Öppna i en annan app",
+    "media.collection.action": "Hämta till samling",
+    "media.collection.pick_title": "Samlingar",
+    "media.collection.pick_help": "Välj var det här inlägget ska sparas.",
+    "media.collection.new": "Ny samling",
+    "media.collection.manage_title": "Dina samlingar",
+    "media.collection.manage_help": "Tryck på en samling för att öppna, redigera eller radera den.",
+    "media.collection.none": "Inga samlingar än. Skapa en för att spara inlägg i en egen mapp.",
+    "media.collection.private_short": "Privat",
+    "media.collection.open_center": "Öppna i Mediecenter",
+    "media.collection.open_folder": "Öppna i filhanteraren",
+    "media.collection.edit": "Redigera samling",
+    "media.collection.delete": "Radera samling",
+    "media.collection.delete_title": "Radera {name}?",
+    "media.collection.delete_message": "Kreatörslänkarna tas bort. Välj vad som händer med filerna som är sparade i den.",
+    "media.collection.delete_keep": "Radera bara samlingen",
+    "media.collection.delete_keep_help": "Filerna ligger kvar i sin mapp och i Mediecenter.",
+    "media.collection.delete_trash": "Radera samling och filer",
+    "media.collection.delete_trash_help": "Filerna ligger i Mediecenters papperskorg i 30 dagar.",
+    "media.collection.folder_at": "Ingen filhanterare kunde öppna mappen. Mapp: {path}",
+    "media.collection.name_hint": "Samlingens namn",
+    "media.collection.private": "Privat",
+    "media.collection.private_help": "Galleriappar visar den inte. Öppna den i Mediecenter eller i en filhanterare.",
+    "media.collection.rules": "Automatiska sorteringsregler",
+    "media.collection.rules_help": "”Hämta till samling” på de här kreatörernas inlägg sparar direkt här, utan att fråga.",
+    "media.collection.rules_none": "Inga kreatörer har lagts till än.",
+    "media.collection.rule_remove": "Ta bort",
+    "media.collection.rule_remove_description": "Ta bort @{user}",
+    "media.collection.rule_add": "Lägg till kreatör",
+    "media.collection.rule_add_help": "Skriv kreatörens exakta användarnamn.",
+    "media.collection.rule_add_action": "Lägg till",
+    "media.collection.rule_invalid": "Det är inte ett giltigt användarnamn",
+    "media.collection.rule_moves": "@{user} är kopplad till {name}. Tryck på ”Lägg till” igen för att flytta kreatören hit.",
+    "media.collection.save": "Spara",
+    "media.collection.name_empty": "Ge samlingen ett namn",
+    "media.collection.name_taken": "Det finns redan en samling med det här namnet",
     "media.download.open_external_none": "Ingen app på den här telefonen kan spela upp den här videon",
     "settings.like_animation.yours": "Din animation",
     "settings.like_animation.custom": "Importerad",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Nedladdningsknapp i händelser",
     "settings.download_highlights.title": "Nedladdning av höjdpunkter",
     "settings.download_highlights.summary": "Lägg till Hämta höjdpunkt och Välj höjdpunkter i menyn du får när du håller in en höjdpunkt. Hämta höjdpunkt visar dess händelser som miniatyrer så att du kan avmarkera dem du inte vill ha.",
+    "settings.download_collections.title": "Hämta till samling",
+    "settings.download_collections.summary": "Lägg till ”Hämta till samling” i menyerna för inlägg, Reels och händelser. Det sparar i en mapp du själv namnger; kreatörer du kopplar till en samling hamnar direkt där.",
+    "settings.download_collections_manage.title": "Hantera samlingar",
+    "settings.download_collections_manage.summary": "Skapa, byt namn på, gör privata eller radera samlingar och koppla kreatörer till dem.",
     "settings.profile_select_place.title": "Välj på profiler",
     "settings.profile_select_place.summary": "Var Välj sitter på profiler, för att välja flera inlägg och höjdpunkter och hämta dem samtidigt: ikon i övre fältet, rad i ⋮-menyn eller av. Din egen profil har ingen ⋮-meny, så den behåller ikonen.",
     "settings.profile_select_place.icon": "Ikon i övre fältet",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} nytt återkallat meddelande",
       "other": "{count} nya återkallade meddelanden"
+    },
+    "media.collection.items": {
+      "one": "{count} objekt",
+      "other": "{count} objekt"
+    },
+    "media.collection.refused": {
+      "one": "Android lät inte MyInsta ändra {count} fil från en tidigare installation",
+      "other": "Android lät inte MyInsta ändra {count} filer från en tidigare installation"
+    },
+    "media.collection.saving": {
+      "one": "Sparar {count} objekt i {name}",
+      "other": "Sparar {count} objekt i {name}"
     }
   }
 }

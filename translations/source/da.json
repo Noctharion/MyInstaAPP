@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "da",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Annuller",
     "appearance.common.done": "Færdig",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Forhindrer opdatering ved at stryge ned i Feed, Udforsk og Reels. Normal rulning virker stadig.",
     "settings.disable_pull_to_refresh.title": "Deaktivér træk for at opdatere",
     "media.download.open_external": "Åbn i en anden app",
+    "media.collection.action": "Hent til samling",
+    "media.collection.pick_title": "Samlinger",
+    "media.collection.pick_help": "Vælg, hvor dette opslag skal gemmes.",
+    "media.collection.new": "Ny samling",
+    "media.collection.manage_title": "Dine samlinger",
+    "media.collection.manage_help": "Tryk på en samling for at åbne, redigere eller slette den.",
+    "media.collection.none": "Ingen samlinger endnu. Opret en for at gemme opslag i en separat mappe.",
+    "media.collection.private_short": "Privat",
+    "media.collection.open_center": "Åbn i Mediecenter",
+    "media.collection.open_folder": "Åbn i filhåndtering",
+    "media.collection.edit": "Redigér samling",
+    "media.collection.delete": "Slet samling",
+    "media.collection.delete_title": "Slet {name}?",
+    "media.collection.delete_message": "Kreatørlinkene fjernes. Vælg, hvad der sker med de filer, der er gemt i den.",
+    "media.collection.delete_keep": "Slet kun samlingen",
+    "media.collection.delete_keep_help": "Filerne bliver i deres mappe og i Mediecenter.",
+    "media.collection.delete_trash": "Slet samling og filer",
+    "media.collection.delete_trash_help": "Filerne ligger i Mediecenters papirkurv i 30 dage.",
+    "media.collection.folder_at": "Ingen filhåndtering kunne åbne mappen. Mappe: {path}",
+    "media.collection.name_hint": "Samlingens navn",
+    "media.collection.private": "Privat",
+    "media.collection.private_help": "Galleriapps viser den ikke. Åbn den i Mediecenter eller i en filhåndtering.",
+    "media.collection.rules": "Automatiske sorteringsregler",
+    "media.collection.rules_help": "\"Hent til samling\" på disse kreatørers opslag gemmer med det samme her uden at spørge.",
+    "media.collection.rules_none": "Ingen kreatører tilføjet endnu.",
+    "media.collection.rule_remove": "Fjern",
+    "media.collection.rule_remove_description": "Fjern @{user}",
+    "media.collection.rule_add": "Tilføj kreatør",
+    "media.collection.rule_add_help": "Skriv kreatørens præcise brugernavn.",
+    "media.collection.rule_add_action": "Tilføj",
+    "media.collection.rule_invalid": "Det er ikke et gyldigt brugernavn",
+    "media.collection.rule_moves": "@{user} er knyttet til {name}. Tryk på \"Tilføj\" igen for at flytte kreatøren hertil.",
+    "media.collection.save": "Gem",
+    "media.collection.name_empty": "Giv samlingen et navn",
+    "media.collection.name_taken": "Der findes allerede en samling med dette navn",
     "media.download.open_external_none": "Ingen app på denne telefon kan afspille denne video",
     "settings.like_animation.yours": "Din animation",
     "settings.like_animation.custom": "Importeret",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Downloadknap på historier",
     "settings.download_highlights.title": "Download af højdepunkter",
     "settings.download_highlights.summary": "Tilføj Hent højdepunkt og Vælg højdepunkter til menuen, du får ved at holde et højdepunkt nede. Hent højdepunkt viser historierne som miniaturer, så du kan fjerne flueben fra dem, du ikke vil have.",
+    "settings.download_collections.title": "Hent til samling",
+    "settings.download_collections.summary": "Føj \"Hent til samling\" til menuerne for opslag, Reels og historier. Det gemmer i en mappe, du selv navngiver; kreatører, du knytter til en samling, går direkte dertil.",
+    "settings.download_collections_manage.title": "Administrer samlinger",
+    "settings.download_collections_manage.summary": "Opret, omdøb, gør private eller slet samlinger, og knyt kreatører til dem.",
     "settings.profile_select_place.title": "Vælg på profiler",
     "settings.profile_select_place.summary": "Hvor Vælg sidder på profiler, så du kan vælge flere opslag og højdepunkter og hente dem samlet: ikon i topbjælken, række i ⋮-menuen eller fra. Din egen profil har ingen ⋮-menu, så den beholder ikonet.",
     "settings.profile_select_place.icon": "Ikon i topbjælken",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} ny tilbagekaldt besked",
       "other": "{count} nye tilbagekaldte beskeder"
+    },
+    "media.collection.items": {
+      "one": "{count} element",
+      "other": "{count} elementer"
+    },
+    "media.collection.refused": {
+      "one": "Android lod ikke MyInsta ændre {count} fil fra en tidligere installation",
+      "other": "Android lod ikke MyInsta ændre {count} filer fra en tidligere installation"
+    },
+    "media.collection.saving": {
+      "one": "Gemmer {count} element i {name}",
+      "other": "Gemmer {count} elementer i {name}"
     }
   }
 }

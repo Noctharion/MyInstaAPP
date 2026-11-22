@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "de",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Abbrechen",
     "appearance.common.done": "Fertig",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Verhindert das Aktualisieren durch Herunterziehen im Feed, in Entdecken und Reels. Normales Scrollen funktioniert weiterhin.",
     "settings.disable_pull_to_refresh.title": "Aktualisieren durch Herunterziehen deaktivieren",
     "media.download.open_external": "In anderer App öffnen",
+    "media.collection.action": "In Sammlung herunterladen",
+    "media.collection.pick_title": "Sammlungen",
+    "media.collection.pick_help": "Wähle, wo dieser Beitrag gespeichert werden soll.",
+    "media.collection.new": "Neue Sammlung",
+    "media.collection.manage_title": "Deine Sammlungen",
+    "media.collection.manage_help": "Tippe auf eine Sammlung, um sie zu öffnen, zu bearbeiten oder zu löschen.",
+    "media.collection.none": "Noch keine Sammlungen. Erstelle eine, um Beiträge in einem eigenen Ordner zu speichern.",
+    "media.collection.private_short": "Privat",
+    "media.collection.open_center": "Im Mediencenter öffnen",
+    "media.collection.open_folder": "Im Dateimanager öffnen",
+    "media.collection.edit": "Sammlung bearbeiten",
+    "media.collection.delete": "Sammlung löschen",
+    "media.collection.delete_title": "{name} löschen?",
+    "media.collection.delete_message": "Die Creator-Verknüpfungen werden entfernt. Wähle, was mit den darin gespeicherten Dateien passiert.",
+    "media.collection.delete_keep": "Nur die Sammlung löschen",
+    "media.collection.delete_keep_help": "Die Dateien bleiben in ihrem Ordner und im Mediencenter.",
+    "media.collection.delete_trash": "Sammlung und Dateien löschen",
+    "media.collection.delete_trash_help": "Die Dateien liegen 30 Tage im Papierkorb des Mediencenters.",
+    "media.collection.folder_at": "Kein Dateimanager konnte den Ordner öffnen: {path}",
+    "media.collection.name_hint": "Name der Sammlung",
+    "media.collection.private": "Privat",
+    "media.collection.private_help": "Galerie-Apps zeigen sie nicht an. Öffne sie im Mediencenter oder in einem Dateimanager.",
+    "media.collection.rules": "Automatische Sortierregeln",
+    "media.collection.rules_help": "„In Sammlung herunterladen“ bei Beiträgen dieser Creator speichert sofort hier, ohne nachzufragen.",
+    "media.collection.rules_none": "Noch keine Creator hinzugefügt.",
+    "media.collection.rule_remove": "Entfernen",
+    "media.collection.rule_remove_description": "@{user} entfernen",
+    "media.collection.rule_add": "Creator hinzufügen",
+    "media.collection.rule_add_help": "Gib den genauen Nutzernamen des Creators ein.",
+    "media.collection.rule_add_action": "Hinzufügen",
+    "media.collection.rule_invalid": "Das ist kein gültiger Nutzername",
+    "media.collection.rule_moves": "@{user} ist mit {name} verknüpft. Tippe noch einmal auf „Hinzufügen“, um den Creator hierher zu verschieben.",
+    "media.collection.save": "Speichern",
+    "media.collection.name_empty": "Gib der Sammlung einen Namen",
+    "media.collection.name_taken": "Eine Sammlung mit diesem Namen gibt es bereits",
     "media.download.open_external_none": "Keine App auf diesem Telefon kann dieses Video abspielen",
     "settings.like_animation.yours": "Deine Animation",
     "settings.like_animation.custom": "Importiert",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Download-Button bei Stories",
     "settings.download_highlights.title": "Highlight-Downloads",
     "settings.download_highlights.summary": "Fügt „Highlight herunterladen“ und „Highlights auswählen“ zu dem Menü hinzu, das du durch Gedrückthalten eines Highlights öffnest. „Highlight herunterladen“ zeigt die Stories als Miniaturen, damit du die abwählen kannst, die du nicht willst.",
+    "settings.download_collections.title": "In Sammlung herunterladen",
+    "settings.download_collections.summary": "Füge „In Sammlung herunterladen“ zu den Menüs von Beiträgen, Reels und Stories hinzu. Damit speicherst du in einen Ordner, den du benennst; Downloads von Creatorn, die du mit einer Sammlung verknüpfst, landen direkt dort.",
+    "settings.download_collections_manage.title": "Sammlungen verwalten",
+    "settings.download_collections_manage.summary": "Erstelle Sammlungen, benenne sie um, mache sie privat oder lösche sie und verknüpfe Creator mit ihnen.",
     "settings.profile_select_place.title": "Auswahl in Profilen",
     "settings.profile_select_place.summary": "Wo sich „Auswählen“ in Profilen befindet, um mehrere Beiträge und Highlights zu wählen und zusammen herunterzuladen: Symbol in der oberen Leiste, Zeile im ⋮-Menü oder aus. Dein eigenes Profil hat kein ⋮-Menü und behält daher das Symbol.",
     "settings.profile_select_place.icon": "Symbol in der oberen Leiste",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} neue zurückgerufene Nachricht",
       "other": "{count} neue zurückgerufene Nachrichten"
+    },
+    "media.collection.items": {
+      "one": "{count} Element",
+      "other": "{count} Elemente"
+    },
+    "media.collection.refused": {
+      "one": "Android hat MyInsta nicht erlaubt, {count} Datei einer früheren Installation zu ändern",
+      "other": "Android hat MyInsta nicht erlaubt, {count} Dateien einer früheren Installation zu ändern"
+    },
+    "media.collection.saving": {
+      "one": "{count} Element wird in {name} gespeichert",
+      "other": "{count} Elemente werden in {name} gespeichert"
     }
   }
 }

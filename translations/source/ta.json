@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ta",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "ரத்துசெய்",
     "appearance.common.done": "முடிந்தது",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "ஊட்டம், ஆராய் மற்றும் ரீல்ஸில் கீழே இழுத்துப் புதுப்பிப்பதைத் தடுக்கும். இயல்பான உருட்டல் தொடர்ந்து செயல்படும்.",
     "settings.disable_pull_to_refresh.title": "இழுத்துப் புதுப்பிப்பதை முடக்கு",
     "media.download.open_external": "வேறொரு செயலியில் திற",
+    "media.collection.action": "தொகுப்பில் பதிவிறக்கு",
+    "media.collection.pick_title": "தொகுப்புகள்",
+    "media.collection.pick_help": "இந்த இடுகையை எங்கே சேமிப்பது என்பதைத் தேர்ந்தெடுக்கவும்.",
+    "media.collection.new": "புதிய தொகுப்பு",
+    "media.collection.manage_title": "உங்கள் தொகுப்புகள்",
+    "media.collection.manage_help": "திறக்க, திருத்த அல்லது நீக்க ஒரு தொகுப்பைத் தட்டவும்.",
+    "media.collection.none": "இன்னும் தொகுப்புகள் இல்லை. இடுகைகளைத் தனிக் கோப்புறையில் சேமிக்க ஒன்றை உருவாக்கவும்.",
+    "media.collection.private_short": "தனிப்பட்டது",
+    "media.collection.open_center": "மீடியா மையத்தில் திற",
+    "media.collection.open_folder": "கோப்பு மேலாளரில் திற",
+    "media.collection.edit": "தொகுப்பைத் திருத்து",
+    "media.collection.delete": "தொகுப்பை நீக்கு",
+    "media.collection.delete_title": "{name} என்பதை நீக்கவா?",
+    "media.collection.delete_message": "இதனுடன் இணைத்த படைப்பாளர்கள் அகற்றப்படுவார்கள். இதில் சேமித்த கோப்புகளுக்கு என்ன நடக்க வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும்.",
+    "media.collection.delete_keep": "தொகுப்பை மட்டும் நீக்கு",
+    "media.collection.delete_keep_help": "கோப்புகள் அவற்றின் கோப்புறையிலும் மீடியா மையத்திலும் இருக்கும்.",
+    "media.collection.delete_trash": "தொகுப்பையும் கோப்புகளையும் நீக்கு",
+    "media.collection.delete_trash_help": "கோப்புகள் 30 நாட்களுக்கு மீடியா மையத்தின் குப்பையில் இருக்கும்.",
+    "media.collection.folder_at": "எந்தக் கோப்பு மேலாளராலும் இதைத் திறக்க முடியவில்லை. கோப்புறை: {path}",
+    "media.collection.name_hint": "தொகுப்பின் பெயர்",
+    "media.collection.private": "தனிப்பட்டது",
+    "media.collection.private_help": "கேலரி செயலிகள் இதைக் காட்டாது. மீடியா மையத்திலோ கோப்பு மேலாளரிலோ திறக்கவும்.",
+    "media.collection.rules": "தானாக வரிசைப்படுத்தும் விதிகள்",
+    "media.collection.rules_help": "இந்தப் படைப்பாளர்களின் இடுகைகளில் “தொகுப்பில் பதிவிறக்கு” என்பதை அழுத்தினால், கேட்காமல் நேரடியாக இங்கே சேமிக்கப்படும்.",
+    "media.collection.rules_none": "இன்னும் படைப்பாளர்கள் யாரும் சேர்க்கப்படவில்லை.",
+    "media.collection.rule_remove": "அகற்று",
+    "media.collection.rule_remove_description": "@{user}-ஐ அகற்று",
+    "media.collection.rule_add": "படைப்பாளரைச் சேர்",
+    "media.collection.rule_add_help": "படைப்பாளரின் சரியான பயனர்பெயரை உள்ளிடவும்.",
+    "media.collection.rule_add_action": "சேர்",
+    "media.collection.rule_invalid": "இது சரியான பயனர்பெயர் அல்ல",
+    "media.collection.rule_moves": "@{user} ஏற்கெனவே {name} உடன் இணைக்கப்பட்டுள்ளார். அவரை இங்கே மாற்ற மீண்டும் “சேர்” என்பதைத் தட்டவும்.",
+    "media.collection.save": "சேமி",
+    "media.collection.name_empty": "தொகுப்புக்கு ஒரு பெயர் கொடுக்கவும்",
+    "media.collection.name_taken": "இந்தப் பெயரில் ஒரு தொகுப்பு ஏற்கெனவே உள்ளது",
     "media.download.open_external_none": "இந்தத் தொலைபேசியில் இந்த வீடியோவை இயக்கக்கூடிய செயலி எதுவும் இல்லை",
     "settings.like_animation.yours": "உங்கள் அனிமேஷன்",
     "settings.like_animation.custom": "இறக்குமதி செய்யப்பட்டது",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "ஸ்டோரிகளில் பதிவிறக்கப் பொத்தான்",
     "settings.download_highlights.title": "ஹைலைட் பதிவிறக்கங்கள்",
     "settings.download_highlights.summary": "ஹைலைட்டை அழுத்திப் பிடிக்கும்போது வரும் மெனுவில் “ஹைலைட்டைப் பதிவிறக்கு”, “ஹைலைட்களைத் தேர்ந்தெடு” ஆகியவற்றைச் சேர்க்கும். “ஹைலைட்டைப் பதிவிறக்கு” அதன் ஸ்டோரிகளைச் சிறுபடங்களாகக் காட்டும், எனவே வேண்டாதவற்றின் தேர்வை நீக்கலாம்.",
+    "settings.download_collections.title": "தொகுப்பில் பதிவிறக்கு",
+    "settings.download_collections.summary": "இடுகைகள், ரீல்ஸ், ஸ்டோரிகளின் மெனுக்களில் “தொகுப்பில் பதிவிறக்கு” என்பதைச் சேர்க்கும். நீங்கள் பெயரிடும் கோப்புறையில் சேமிக்கும்; ஒரு தொகுப்புடன் இணைத்த படைப்பாளர்களின் இடுகைகள் நேரடியாக அங்கே செல்லும்.",
+    "settings.download_collections_manage.title": "தொகுப்புகளை நிர்வகி",
+    "settings.download_collections_manage.summary": "தொகுப்புகளை உருவாக்கவும், பெயர்மாற்றவும், தனிப்பட்டதாக்கவும் அல்லது நீக்கவும், படைப்பாளர்களை அவற்றுடன் இணைக்கவும்.",
     "settings.profile_select_place.title": "சுயவிவரங்களில் தேர்வு",
     "settings.profile_select_place.summary": "பல இடுகைகளையும் ஹைலைட்களையும் தேர்ந்தெடுத்து ஒன்றாகப் பதிவிறக்க, சுயவிவரங்களில் “தேர்வு” எங்கே இருக்கும்: மேல் பட்டியில் ஐகான், ⋮ மெனுவில் வரிசை, அல்லது முடக்கம். உங்கள் சொந்தச் சுயவிவரத்தில் ⋮ மெனு இல்லை, அதனால் அங்கே ஐகான் இருக்கும்.",
     "settings.profile_select_place.icon": "மேல் பட்டியில் ஐகான்",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "திரும்பப் பெறப்பட்ட புதிய செய்திகள்: {count}",
       "other": "திரும்பப் பெறப்பட்ட புதிய செய்திகள்: {count}"
+    },
+    "media.collection.items": {
+      "one": "{count} உருப்படி",
+      "other": "{count} உருப்படிகள்"
+    },
+    "media.collection.refused": {
+      "one": "முந்தைய நிறுவலின் {count} கோப்பை மாற்ற MyInsta-வை Android அனுமதிக்கவில்லை",
+      "other": "முந்தைய நிறுவலின் {count} கோப்புகளை மாற்ற MyInsta-வை Android அனுமதிக்கவில்லை"
+    },
+    "media.collection.saving": {
+      "one": "{count} உருப்படி “{name}” தொகுப்பில் சேமிக்கப்படுகிறது",
+      "other": "{count} உருப்படிகள் “{name}” தொகுப்பில் சேமிக்கப்படுகின்றன"
     }
   }
 }

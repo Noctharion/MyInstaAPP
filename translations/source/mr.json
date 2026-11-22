@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "mr",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "रद्द करा",
     "appearance.common.done": "झाले",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "फीड, एक्सप्लोर आणि रील्समध्ये खाली स्वाइप करून रिफ्रेश होणे रोखा. नेहमीचे स्क्रोलिंग चालते.",
     "settings.disable_pull_to_refresh.title": "ओढून रिफ्रेश करणे बंद करा",
     "media.download.open_external": "दुसऱ्या अ‍ॅपमध्ये उघडा",
+    "media.collection.action": "कलेक्शनमध्ये डाउनलोड करा",
+    "media.collection.pick_title": "कलेक्शन",
+    "media.collection.pick_help": "ही पोस्ट कुठे जतन करायची ते निवडा.",
+    "media.collection.new": "नवीन कलेक्शन",
+    "media.collection.manage_title": "तुमची कलेक्शन",
+    "media.collection.manage_help": "उघडण्यासाठी, संपादित करण्यासाठी किंवा हटवण्यासाठी कलेक्शनवर टॅप करा.",
+    "media.collection.none": "अजून एकही कलेक्शन नाही. पोस्ट स्वतंत्र फोल्डरमध्ये जतन करण्यासाठी एक तयार करा.",
+    "media.collection.private_short": "खाजगी",
+    "media.collection.open_center": "मीडिया केंद्रात उघडा",
+    "media.collection.open_folder": "फाइल मॅनेजरमध्ये उघडा",
+    "media.collection.edit": "कलेक्शन संपादित करा",
+    "media.collection.delete": "कलेक्शन हटवा",
+    "media.collection.delete_title": "“{name}” हटवायचे?",
+    "media.collection.delete_message": "त्याच्याशी जोडलेल्या निर्मात्यांच्या लिंक काढल्या जातील. त्यात जतन केलेल्या फाइलचे काय करायचे ते निवडा.",
+    "media.collection.delete_keep": "फक्त कलेक्शन हटवा",
+    "media.collection.delete_keep_help": "फाइल त्यांच्या फोल्डरमध्ये आणि मीडिया केंद्रात राहतील.",
+    "media.collection.delete_trash": "कलेक्शन आणि फाइल हटवा",
+    "media.collection.delete_trash_help": "फाइल 30 दिवस मीडिया केंद्राच्या कचरापेटीत राहतील.",
+    "media.collection.folder_at": "कोणत्याही फाइल मॅनेजरला तो उघडता आला नाही. फोल्डर: {path}",
+    "media.collection.name_hint": "कलेक्शनचे नाव",
+    "media.collection.private": "खाजगी",
+    "media.collection.private_help": "गॅलरी अॅप्स ते दाखवणार नाहीत. ते मीडिया केंद्रात किंवा फाइल मॅनेजरमध्ये उघडा.",
+    "media.collection.rules": "ऑटो-सॉर्ट नियम",
+    "media.collection.rules_help": "या निर्मात्यांच्या पोस्टवर “कलेक्शनमध्ये डाउनलोड करा” दाबल्यास विचारल्याशिवाय लगेच इथे जतन होते.",
+    "media.collection.rules_none": "अजून कोणताही निर्माता जोडलेला नाही.",
+    "media.collection.rule_remove": "काढा",
+    "media.collection.rule_remove_description": "@{user} काढा",
+    "media.collection.rule_add": "निर्माता जोडा",
+    "media.collection.rule_add_help": "निर्मात्याचे अचूक वापरकर्त्याचे नाव टाका.",
+    "media.collection.rule_add_action": "जोडा",
+    "media.collection.rule_invalid": "हे वापरकर्त्याचे नाव वैध नाही",
+    "media.collection.rule_moves": "@{user} आधीच “{name}” कलेक्शनशी जोडलेले आहेत. त्यांना इथे हलवण्यासाठी पुन्हा “जोडा” वर टॅप करा.",
+    "media.collection.save": "जतन करा",
+    "media.collection.name_empty": "कलेक्शनला नाव द्या",
+    "media.collection.name_taken": "या नावाचे कलेक्शन आधीच आहे",
     "media.download.open_external_none": "या फोनवर हा व्हिडिओ चालवू शकेल असे कोणतेही अ‍ॅप नाही",
     "settings.like_animation.yours": "तुमचे अ‍ॅनिमेशन",
     "settings.like_animation.custom": "आयात केलेले",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "स्टोरीवर डाउनलोड बटण",
     "settings.download_highlights.title": "हायलाइट डाउनलोड",
     "settings.download_highlights.summary": "हायलाइट दाबून धरल्यावर येणाऱ्या मेनूमध्ये “हायलाइट डाउनलोड करा” आणि “हायलाइट निवडा” जोडा. “हायलाइट डाउनलोड करा” त्याच्या स्टोरी लघुप्रतिमांच्या रूपात दाखवते, म्हणजे नको असलेल्या स्टोरीवरील खूण काढता येते.",
+    "settings.download_collections.title": "कलेक्शनमध्ये डाउनलोड करा",
+    "settings.download_collections.summary": "पोस्ट, रील्स आणि स्टोरीच्या मेनूमध्ये “कलेक्शनमध्ये डाउनलोड करा” जोडा. ते तुम्ही दिलेल्या नावाच्या फोल्डरमध्ये जतन करते; कलेक्शनशी जोडलेल्या निर्मात्यांच्या पोस्ट थेट तिथे जातात.",
+    "settings.download_collections_manage.title": "कलेक्शन व्यवस्थापित करा",
+    "settings.download_collections_manage.summary": "कलेक्शन तयार करा, त्यांची नावे बदला, खाजगी करा किंवा हटवा आणि त्यांना निर्माते जोडा.",
     "settings.profile_select_place.title": "प्रोफाइलवर निवडा",
     "settings.profile_select_place.summary": "अनेक पोस्ट आणि हायलाइट निवडून एकत्र डाउनलोड करण्यासाठी प्रोफाइलवर “निवडा” कुठे असेल: वरच्या बारमध्ये चिन्ह, ⋮ मेनूमध्ये ओळ, किंवा बंद. तुमच्या स्वतःच्या प्रोफाइलवर ⋮ मेनू नसतो, त्यामुळे तिथे चिन्ह राहते.",
     "settings.profile_select_place.icon": "वरच्या बारमध्ये चिन्ह",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "मागे घेतलेले {count} नवीन संदेश",
       "other": "मागे घेतलेले {count} नवीन संदेश"
+    },
+    "media.collection.items": {
+      "one": "{count} आयटम",
+      "other": "{count} आयटम"
+    },
+    "media.collection.refused": {
+      "one": "Android ने MyInsta ला मागील इंस्टॉलमधील {count} फाइल बदलू दिली नाही",
+      "other": "Android ने MyInsta ला मागील इंस्टॉलमधील {count} फाइल बदलू दिल्या नाहीत"
+    },
+    "media.collection.saving": {
+      "one": "{count} आयटम “{name}” कलेक्शनमध्ये जतन केला जात आहे",
+      "other": "{count} आयटम “{name}” कलेक्शनमध्ये जतन केले जात आहेत"
     }
   }
 }

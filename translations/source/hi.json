@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "hi",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "रद्द करें",
     "appearance.common.done": "हो गया",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "फ़ीड, एक्सप्लोर और रील्स में नीचे खींचकर रीफ़्रेश करने से रोकें। सामान्य स्क्रॉल काम करता रहेगा।",
     "settings.disable_pull_to_refresh.title": "खींचकर रीफ़्रेश करना बंद करें",
     "media.download.open_external": "दूसरे ऐप में खोलें",
+    "media.collection.action": "कलेक्शन में डाउनलोड करें",
+    "media.collection.pick_title": "कलेक्शन",
+    "media.collection.pick_help": "चुनें कि इस पोस्ट को कहाँ सहेजना है।",
+    "media.collection.new": "नया कलेक्शन",
+    "media.collection.manage_title": "आपके कलेक्शन",
+    "media.collection.manage_help": "किसी कलेक्शन को खोलने, बदलाव करने या मिटाने के लिए उस पर टैप करें।",
+    "media.collection.none": "अभी तक कोई कलेक्शन नहीं है। पोस्ट को अलग फ़ोल्डर में सहेजने के लिए एक बनाएँ।",
+    "media.collection.private_short": "निजी",
+    "media.collection.open_center": "मीडिया केंद्र में खोलें",
+    "media.collection.open_folder": "फ़ाइल मैनेजर में खोलें",
+    "media.collection.edit": "कलेक्शन में बदलाव करें",
+    "media.collection.delete": "कलेक्शन मिटाएँ",
+    "media.collection.delete_title": "{name} को मिटाएँ?",
+    "media.collection.delete_message": "इससे जुड़े क्रिएटर के लिंक हट जाएँगे। चुनें कि इसमें सहेजी गई फ़ाइलों का क्या होगा।",
+    "media.collection.delete_keep": "सिर्फ़ कलेक्शन मिटाएँ",
+    "media.collection.delete_keep_help": "फ़ाइलें अपने फ़ोल्डर और मीडिया केंद्र में बनी रहेंगी।",
+    "media.collection.delete_trash": "कलेक्शन और फ़ाइलें मिटाएँ",
+    "media.collection.delete_trash_help": "फ़ाइलें 30 दिन तक मीडिया केंद्र के ट्रैश में रहेंगी।",
+    "media.collection.folder_at": "कोई फ़ाइल मैनेजर इसे खोल नहीं सका। फ़ोल्डर: {path}",
+    "media.collection.name_hint": "कलेक्शन का नाम",
+    "media.collection.private": "निजी",
+    "media.collection.private_help": "गैलरी ऐप इसे नहीं दिखाएँगे। इसे मीडिया केंद्र या फ़ाइल मैनेजर में खोलें।",
+    "media.collection.rules": "ऑटो-सॉर्ट नियम",
+    "media.collection.rules_help": "इन क्रिएटर की पोस्ट पर “कलेक्शन में डाउनलोड करें” दबाने पर वह बिना पूछे सीधे यहीं सहेजी जाती है।",
+    "media.collection.rules_none": "अभी तक कोई क्रिएटर नहीं जोड़ा गया।",
+    "media.collection.rule_remove": "हटाएँ",
+    "media.collection.rule_remove_description": "@{user} को हटाएँ",
+    "media.collection.rule_add": "क्रिएटर जोड़ें",
+    "media.collection.rule_add_help": "क्रिएटर का सटीक यूज़रनेम लिखें।",
+    "media.collection.rule_add_action": "जोड़ें",
+    "media.collection.rule_invalid": "यह यूज़रनेम मान्य नहीं है",
+    "media.collection.rule_moves": "@{user} पहले से “{name}” कलेक्शन से जुड़े हैं। उन्हें यहाँ लाने के लिए फिर से “जोड़ें” पर टैप करें।",
+    "media.collection.save": "सहेजें",
+    "media.collection.name_empty": "कलेक्शन को कोई नाम दें",
+    "media.collection.name_taken": "इस नाम का कलेक्शन पहले से मौजूद है",
     "media.download.open_external_none": "इस फ़ोन में ऐसा कोई ऐप नहीं है जो यह वीडियो चला सके",
     "settings.like_animation.yours": "आपका एनिमेशन",
     "settings.like_animation.custom": "इंपोर्ट किया गया",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "स्टोरीज़ पर डाउनलोड बटन",
     "settings.download_highlights.title": "हाइलाइट डाउनलोड",
     "settings.download_highlights.summary": "हाइलाइट को दबाकर रखने पर खुलने वाले मेन्यू में “हाइलाइट डाउनलोड करें” और “हाइलाइट चुनें” जोड़ें। “हाइलाइट डाउनलोड करें” उसकी स्टोरीज़ को थंबनेल के रूप में दिखाता है, ताकि आप अनचाही स्टोरीज़ से टिक हटा सकें।",
+    "settings.download_collections.title": "कलेक्शन में डाउनलोड करें",
+    "settings.download_collections.summary": "पोस्ट, रील्स और स्टोरीज़ के मेनू में “कलेक्शन में डाउनलोड करें” जोड़ें। यह आपके दिए नाम वाले फ़ोल्डर में सहेजता है; कलेक्शन से जोड़े गए क्रिएटर की पोस्ट सीधे वहीं जाती हैं।",
+    "settings.download_collections_manage.title": "कलेक्शन प्रबंधित करें",
+    "settings.download_collections_manage.summary": "कलेक्शन बनाएँ, उनका नाम बदलें, उन्हें निजी करें या मिटाएँ, और उनसे क्रिएटर जोड़ें।",
     "settings.profile_select_place.title": "प्रोफ़ाइल पर चुनें",
     "settings.profile_select_place.summary": "प्रोफ़ाइल पर “चुनें” कहाँ रहे, ताकि आप कई पोस्ट और हाइलाइट चुनकर एक साथ डाउनलोड कर सकें: ऊपरी बार में आइकन, ⋮ मेन्यू में पंक्ति, या बंद। आपकी अपनी प्रोफ़ाइल पर ⋮ मेन्यू नहीं होता, इसलिए वहाँ आइकन ही रहता है।",
     "settings.profile_select_place.icon": "ऊपरी बार में आइकन",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "वापस लिए गए {count} नए संदेश",
       "other": "वापस लिए गए {count} नए संदेश"
+    },
+    "media.collection.items": {
+      "one": "{count} आइटम",
+      "other": "{count} आइटम"
+    },
+    "media.collection.refused": {
+      "one": "Android ने MyInsta को पिछले इंस्टॉल की {count} फ़ाइल बदलने नहीं दिया",
+      "other": "Android ने MyInsta को पिछले इंस्टॉल की {count} फ़ाइलें बदलने नहीं दीं"
+    },
+    "media.collection.saving": {
+      "one": "{count} आइटम {name} में सहेजा जा रहा है",
+      "other": "{count} आइटम {name} में सहेजे जा रहे हैं"
     }
   }
 }

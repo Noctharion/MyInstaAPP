@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "hu",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Mégse",
     "appearance.common.done": "Kész",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Megakadályozza a lehúzásos frissítést a Hírfolyamban, a Felfedezésben és a Reelsben. A szokásos görgetés továbbra is működik.",
     "settings.disable_pull_to_refresh.title": "Lehúzásos frissítés letiltása",
     "media.download.open_external": "Megnyitás másik alkalmazásban",
+    "media.collection.action": "Letöltés gyűjteménybe",
+    "media.collection.pick_title": "Gyűjtemények",
+    "media.collection.pick_help": "Válaszd ki, hová kerüljön ez a bejegyzés.",
+    "media.collection.new": "Új gyűjtemény",
+    "media.collection.manage_title": "Gyűjteményeid",
+    "media.collection.manage_help": "Koppints egy gyűjteményre a megnyitáshoz, szerkesztéshez vagy törléshez.",
+    "media.collection.none": "Még nincs gyűjteményed. Hozz létre egyet, hogy a bejegyzések saját mappába kerüljenek.",
+    "media.collection.private_short": "Privát",
+    "media.collection.open_center": "Megnyitás a Médiaközpontban",
+    "media.collection.open_folder": "Megnyitás fájlkezelőben",
+    "media.collection.edit": "Gyűjtemény szerkesztése",
+    "media.collection.delete": "Gyűjtemény törlése",
+    "media.collection.delete_title": "Törlöd a(z) {name} gyűjteményt?",
+    "media.collection.delete_message": "A hozzá kapcsolt alkotók leválnak róla. Válaszd ki, mi legyen a benne mentett fájlokkal.",
+    "media.collection.delete_keep": "Csak a gyűjtemény törlése",
+    "media.collection.delete_keep_help": "A fájlok a mappájukban és a Médiaközpontban maradnak.",
+    "media.collection.delete_trash": "Gyűjtemény és fájlok törlése",
+    "media.collection.delete_trash_help": "A fájlok 30 napra a Médiaközpont kukájába kerülnek.",
+    "media.collection.folder_at": "Egy fájlkezelő sem tudta megnyitni. Mappa: {path}",
+    "media.collection.name_hint": "Gyűjtemény neve",
+    "media.collection.private": "Privát",
+    "media.collection.private_help": "A galériaalkalmazások nem jelenítik meg. Nyisd meg a Médiaközpontban vagy egy fájlkezelőben.",
+    "media.collection.rules": "Automatikus rendezési szabályok",
+    "media.collection.rules_help": "A „Letöltés gyűjteménybe” ezeknek az alkotóknak a bejegyzésein azonnal ide ment, kérdezés nélkül.",
+    "media.collection.rules_none": "Még nem adtál hozzá alkotót.",
+    "media.collection.rule_remove": "Eltávolítás",
+    "media.collection.rule_remove_description": "@{user} eltávolítása",
+    "media.collection.rule_add": "Alkotó hozzáadása",
+    "media.collection.rule_add_help": "Írd be az alkotó pontos felhasználónevét.",
+    "media.collection.rule_add_action": "Hozzáadás",
+    "media.collection.rule_invalid": "Ez nem érvényes felhasználónév",
+    "media.collection.rule_moves": "@{user} a(z) {name} gyűjteményhez van kapcsolva. Koppints újra a „Hozzáadás” gombra, hogy ide kerüljön.",
+    "media.collection.save": "Mentés",
+    "media.collection.name_empty": "Adj nevet a gyűjteménynek",
+    "media.collection.name_taken": "Már van ilyen nevű gyűjtemény",
     "media.download.open_external_none": "Ezen a telefonon egyetlen alkalmazás sem tudja lejátszani ezt a videót",
     "settings.like_animation.yours": "Saját animáció",
     "settings.like_animation.custom": "Importált",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Letöltés gomb a történetekben",
     "settings.download_highlights.title": "Kiemelések letöltése",
     "settings.download_highlights.summary": "A Kiemelés letöltése és a Kiemelések kijelölése hozzáadása a kiemelés nyomva tartásakor megjelenő menühöz. A Kiemelés letöltése bélyegképként mutatja a történeteit, így kiveheted a pipát azokból, amelyeket nem kérsz.",
+    "settings.download_collections.title": "Letöltés gyűjteménybe",
+    "settings.download_collections.summary": "A „Letöltés gyűjteménybe” elemet adja a bejegyzések, Reelsek és történetek menüihez. Az általad elnevezett mappába ment; azok az alkotók, akiket egy gyűjteményhez kapcsolsz, közvetlenül oda kerülnek.",
+    "settings.download_collections_manage.title": "Gyűjtemények kezelése",
+    "settings.download_collections_manage.summary": "Hozz létre, nevezz át, tegyél priváttá vagy törölj gyűjteményeket, és kapcsolj hozzájuk alkotókat.",
     "settings.profile_select_place.title": "Kijelölés a profilokon",
     "settings.profile_select_place.summary": "Hol legyen a Kijelölés a profilokon, amellyel több bejegyzést és kiemelést választhatsz ki és tölthetsz le egyszerre: ikon a felső sávban, sor a ⋮ menüben, vagy ki. A saját profilodon nincs ⋮ menü, ezért ott az ikon marad.",
     "settings.profile_select_place.icon": "Ikon a felső sávban",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} új visszavont üzenet",
       "other": "{count} új visszavont üzenet"
+    },
+    "media.collection.items": {
+      "one": "{count} elem",
+      "other": "{count} elem"
+    },
+    "media.collection.refused": {
+      "one": "Az Android nem engedte, hogy a MyInsta módosítson {count} fájlt egy korábbi telepítésből",
+      "other": "Az Android nem engedte, hogy a MyInsta módosítson {count} fájlt egy korábbi telepítésből"
+    },
+    "media.collection.saving": {
+      "one": "{count} elem mentése ide: {name}",
+      "other": "{count} elem mentése ide: {name}"
     }
   }
 }

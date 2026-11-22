@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "te",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "రద్దు చేయండి",
     "appearance.common.done": "పూర్తయింది",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "ఫీడ్, అన్వేషణ, Reelsలో కిందికి లాగి రిఫ్రెష్ చేయడాన్ని నిరోధిస్తుంది. సాధారణ స్క్రోలింగ్ పని చేస్తూనే ఉంటుంది.",
     "settings.disable_pull_to_refresh.title": "లాగి రిఫ్రెష్ చేయడాన్ని ఆపండి",
     "media.download.open_external": "మరొక యాప్‌లో తెరవండి",
+    "media.collection.action": "కలెక్షన్‌కు డౌన్‌లోడ్ చేయండి",
+    "media.collection.pick_title": "కలెక్షన్‌లు",
+    "media.collection.pick_help": "ఈ పోస్ట్‌ను ఎక్కడ సేవ్ చేయాలో ఎంచుకోండి.",
+    "media.collection.new": "కొత్త కలెక్షన్",
+    "media.collection.manage_title": "మీ కలెక్షన్‌లు",
+    "media.collection.manage_help": "తెరవడానికి, సవరించడానికి లేదా తొలగించడానికి కలెక్షన్‌ను నొక్కండి.",
+    "media.collection.none": "ఇంకా కలెక్షన్‌లు లేవు. పోస్ట్‌లను ప్రత్యేక ఫోల్డర్‌లో సేవ్ చేయడానికి ఒకదాన్ని సృష్టించండి.",
+    "media.collection.private_short": "ప్రైవేట్",
+    "media.collection.open_center": "మీడియా కేంద్రంలో తెరవండి",
+    "media.collection.open_folder": "ఫైల్ మేనేజర్‌లో తెరవండి",
+    "media.collection.edit": "కలెక్షన్‌ను సవరించండి",
+    "media.collection.delete": "కలెక్షన్‌ను తొలగించండి",
+    "media.collection.delete_title": "“{name}” కలెక్షన్‌ను తొలగించాలా?",
+    "media.collection.delete_message": "దీనికి లింక్ చేసిన క్రియేటర్‌లు దీని నుండి తీసివేయబడతారు. ఇందులో సేవ్ చేసిన ఫైల్‌లకు ఏమి జరగాలో ఎంచుకోండి.",
+    "media.collection.delete_keep": "కలెక్షన్‌ను మాత్రమే తొలగించండి",
+    "media.collection.delete_keep_help": "ఫైల్‌లు వాటి ఫోల్డర్‌లో, మీడియా కేంద్రంలో అలాగే ఉంటాయి.",
+    "media.collection.delete_trash": "కలెక్షన్‌ను, ఫైల్‌లను తొలగించండి",
+    "media.collection.delete_trash_help": "ఫైల్‌లు 30 రోజుల పాటు మీడియా కేంద్రం ట్రాష్‌లో ఉంటాయి.",
+    "media.collection.folder_at": "ఏ ఫైల్ మేనేజర్ కూడా దీన్ని తెరవలేకపోయింది. ఫోల్డర్: {path}",
+    "media.collection.name_hint": "కలెక్షన్ పేరు",
+    "media.collection.private": "ప్రైవేట్",
+    "media.collection.private_help": "గ్యాలరీ యాప్‌లు దీన్ని చూపవు. మీడియా కేంద్రంలో లేదా ఫైల్ మేనేజర్‌లో తెరవండి.",
+    "media.collection.rules": "ఆటో-సార్ట్ నియమాలు",
+    "media.collection.rules_help": "ఈ క్రియేటర్‌ల పోస్ట్‌లపై “కలెక్షన్‌కు డౌన్‌లోడ్ చేయండి” నొక్కితే అడగకుండా నేరుగా ఇక్కడే సేవ్ అవుతుంది.",
+    "media.collection.rules_none": "ఇంకా ఏ క్రియేటర్‌నూ జోడించలేదు.",
+    "media.collection.rule_remove": "తీసివేయండి",
+    "media.collection.rule_remove_description": "తీసివేయండి: @{user}",
+    "media.collection.rule_add": "క్రియేటర్‌ను జోడించండి",
+    "media.collection.rule_add_help": "క్రియేటర్ ఖచ్చితమైన వినియోగదారు పేరును టైప్ చేయండి.",
+    "media.collection.rule_add_action": "జోడించండి",
+    "media.collection.rule_invalid": "ఇది చెల్లుబాటు అయ్యే వినియోగదారు పేరు కాదు",
+    "media.collection.rule_moves": "@{user} ఇప్పటికే “{name}” కలెక్షన్‌కు లింక్ అయి ఉన్నారు. వారిని ఇక్కడికి మార్చడానికి మళ్లీ “జోడించండి” నొక్కండి.",
+    "media.collection.save": "సేవ్ చేయండి",
+    "media.collection.name_empty": "కలెక్షన్‌కు ఒక పేరు ఇవ్వండి",
+    "media.collection.name_taken": "ఈ పేరుతో కలెక్షన్ ఇప్పటికే ఉంది",
     "media.download.open_external_none": "ఈ ఫోన్‌లో ఈ వీడియోను ప్లే చేయగల యాప్ ఏదీ లేదు",
     "settings.like_animation.yours": "మీ యానిమేషన్",
     "settings.like_animation.custom": "దిగుమతి చేసినది",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "స్టోరీలలో డౌన్‌లోడ్ బటన్",
     "settings.download_highlights.title": "హైలైట్ డౌన్‌లోడ్‌లు",
     "settings.download_highlights.summary": "హైలైట్‌ను నొక్కి పట్టుకున్నప్పుడు వచ్చే మెనూకు “హైలైట్‌ను డౌన్‌లోడ్ చేయండి”, “హైలైట్‌లను ఎంచుకోండి” జోడించండి. “హైలైట్‌ను డౌన్‌లోడ్ చేయండి” దాని స్టోరీలను థంబ్‌నెయిల్‌లుగా చూపుతుంది, కాబట్టి వద్దనుకున్నవాటి టిక్ తీసేయవచ్చు.",
+    "settings.download_collections.title": "కలెక్షన్‌కు డౌన్‌లోడ్ చేయండి",
+    "settings.download_collections.summary": "పోస్ట్‌లు, Reels, స్టోరీల మెనూలకు “కలెక్షన్‌కు డౌన్‌లోడ్ చేయండి” జోడించండి. ఇది మీరు పేరు పెట్టిన ఫోల్డర్‌లో సేవ్ చేస్తుంది; కలెక్షన్‌కు లింక్ చేసిన క్రియేటర్‌ల పోస్ట్‌లు నేరుగా అక్కడికే వెళ్తాయి.",
+    "settings.download_collections_manage.title": "కలెక్షన్‌లను నిర్వహించండి",
+    "settings.download_collections_manage.summary": "కలెక్షన్‌లను సృష్టించండి, పేరు మార్చండి, ప్రైవేట్ చేయండి లేదా తొలగించండి, వాటికి క్రియేటర్‌లను లింక్ చేయండి.",
     "settings.profile_select_place.title": "ప్రొఫైల్‌లలో ఎంపిక",
     "settings.profile_select_place.summary": "అనేక పోస్ట్‌లు, హైలైట్‌లను ఎంచుకుని ఒకేసారి డౌన్‌లోడ్ చేయడానికి ప్రొఫైల్‌లలో “ఎంపిక” ఎక్కడ ఉంటుంది: పై బార్‌లో ఐకాన్, ⋮ మెనూలో వరుస, లేదా ఆఫ్. మీ స్వంత ప్రొఫైల్‌లో ⋮ మెనూ లేదు, కాబట్టి అక్కడ ఐకాన్ ఉంటుంది.",
     "settings.profile_select_place.icon": "పై బార్‌లో ఐకాన్",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "కొత్త వెనక్కి తీసుకున్న సందేశాలు: {count}",
       "other": "కొత్త వెనక్కి తీసుకున్న సందేశాలు: {count}"
+    },
+    "media.collection.items": {
+      "one": "{count} అంశం",
+      "other": "{count} అంశాలు"
+    },
+    "media.collection.refused": {
+      "one": "మునుపటి ఇన్‌స్టాల్‌లోని {count} ఫైల్‌ను మార్చడానికి MyInstaను Android అనుమతించలేదు",
+      "other": "మునుపటి ఇన్‌స్టాల్‌లోని {count} ఫైల్‌లను మార్చడానికి MyInstaను Android అనుమతించలేదు"
+    },
+    "media.collection.saving": {
+      "one": "{count} అంశాన్ని “{name}” కలెక్షన్‌కు సేవ్ చేస్తున్నాం",
+      "other": "{count} అంశాలను “{name}” కలెక్షన్‌కు సేవ్ చేస్తున్నాం"
     }
   }
 }

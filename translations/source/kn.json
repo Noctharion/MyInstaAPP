@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "kn",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "ರದ್ದುಮಾಡಿ",
     "appearance.common.done": "ಮುಗಿದಿದೆ",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "ಫೀಡ್, ಅನ್ವೇಷಣೆ ಮತ್ತು ರೀಲ್ಸ್‌ನಲ್ಲಿ ಕೆಳಕ್ಕೆ ಎಳೆದು ರಿಫ್ರೆಶ್ ಮಾಡುವುದನ್ನು ತಡೆಯುತ್ತದೆ. ಸಾಮಾನ್ಯ ಸ್ಕ್ರೋಲಿಂಗ್ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
     "settings.disable_pull_to_refresh.title": "ಎಳೆದು ರಿಫ್ರೆಶ್ ಮಾಡುವುದನ್ನು ಆಫ್ ಮಾಡಿ",
     "media.download.open_external": "ಬೇರೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ",
+    "media.collection.action": "ಕಲೆಕ್ಷನ್‌ಗೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "media.collection.pick_title": "ಕಲೆಕ್ಷನ್‌ಗಳು",
+    "media.collection.pick_help": "ಈ ಪೋಸ್ಟ್ ಎಲ್ಲಿ ಉಳಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆ ಮಾಡಿ.",
+    "media.collection.new": "ಹೊಸ ಕಲೆಕ್ಷನ್",
+    "media.collection.manage_title": "ನಿಮ್ಮ ಕಲೆಕ್ಷನ್‌ಗಳು",
+    "media.collection.manage_help": "ತೆರೆಯಲು, ಸಂಪಾದಿಸಲು ಅಥವಾ ಅಳಿಸಲು ಕಲೆಕ್ಷನ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.",
+    "media.collection.none": "ಇನ್ನೂ ಯಾವುದೇ ಕಲೆಕ್ಷನ್‌ಗಳಿಲ್ಲ. ಪೋಸ್ಟ್‌ಗಳನ್ನು ಪ್ರತ್ಯೇಕ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಉಳಿಸಲು ಒಂದನ್ನು ರಚಿಸಿ.",
+    "media.collection.private_short": "ಖಾಸಗಿ",
+    "media.collection.open_center": "ಮಾಧ್ಯಮ ಕೇಂದ್ರದಲ್ಲಿ ತೆರೆಯಿರಿ",
+    "media.collection.open_folder": "ಫೈಲ್ ಮ್ಯಾನೇಜರ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ",
+    "media.collection.edit": "ಕಲೆಕ್ಷನ್ ಸಂಪಾದಿಸಿ",
+    "media.collection.delete": "ಕಲೆಕ್ಷನ್ ಅಳಿಸಿ",
+    "media.collection.delete_title": "“{name}” ಅಳಿಸಬೇಕೇ?",
+    "media.collection.delete_message": "ಇದಕ್ಕೆ ಜೋಡಿಸಿದ ರಚನೆಕಾರರ ಲಿಂಕ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ. ಇದರಲ್ಲಿ ಉಳಿಸಿದ ಫೈಲ್‌ಗಳಿಗೆ ಏನಾಗಬೇಕು ಎಂದು ಆಯ್ಕೆ ಮಾಡಿ.",
+    "media.collection.delete_keep": "ಕಲೆಕ್ಷನ್ ಅನ್ನು ಮಾತ್ರ ಅಳಿಸಿ",
+    "media.collection.delete_keep_help": "ಫೈಲ್‌ಗಳು ತಮ್ಮ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಮತ್ತು ಮಾಧ್ಯಮ ಕೇಂದ್ರದಲ್ಲಿ ಉಳಿಯುತ್ತವೆ.",
+    "media.collection.delete_trash": "ಕಲೆಕ್ಷನ್ ಮತ್ತು ಫೈಲ್‌ಗಳನ್ನು ಅಳಿಸಿ",
+    "media.collection.delete_trash_help": "ಫೈಲ್‌ಗಳು 30 ದಿನಗಳವರೆಗೆ ಮಾಧ್ಯಮ ಕೇಂದ್ರದ ಅನುಪಯುಕ್ತದಲ್ಲಿ ಇರುತ್ತವೆ.",
+    "media.collection.folder_at": "ಯಾವುದೇ ಫೈಲ್ ಮ್ಯಾನೇಜರ್‌ಗೆ ಇದನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಫೋಲ್ಡರ್: {path}",
+    "media.collection.name_hint": "ಕಲೆಕ್ಷನ್ ಹೆಸರು",
+    "media.collection.private": "ಖಾಸಗಿ",
+    "media.collection.private_help": "ಗ್ಯಾಲರಿ ಆ್ಯಪ್‌ಗಳು ಇದನ್ನು ತೋರಿಸುವುದಿಲ್ಲ. ಮಾಧ್ಯಮ ಕೇಂದ್ರ ಅಥವಾ ಫೈಲ್ ಮ್ಯಾನೇಜರ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ.",
+    "media.collection.rules": "ಸ್ವಯಂ-ವಿಂಗಡಣೆ ನಿಯಮಗಳು",
+    "media.collection.rules_help": "ಈ ರಚನೆಕಾರರ ಪೋಸ್ಟ್‌ಗಳಲ್ಲಿ “ಕಲೆಕ್ಷನ್‌ಗೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ” ಒತ್ತಿದರೆ ಕೇಳದೆ ನೇರವಾಗಿ ಇಲ್ಲಿ ಉಳಿಯುತ್ತದೆ.",
+    "media.collection.rules_none": "ಇನ್ನೂ ಯಾವ ರಚನೆಕಾರರನ್ನೂ ಸೇರಿಸಿಲ್ಲ.",
+    "media.collection.rule_remove": "ತೆಗೆದುಹಾಕಿ",
+    "media.collection.rule_remove_description": "@{user} ತೆಗೆದುಹಾಕಿ",
+    "media.collection.rule_add": "ರಚನೆಕಾರರನ್ನು ಸೇರಿಸಿ",
+    "media.collection.rule_add_help": "ರಚನೆಕಾರರ ನಿಖರವಾದ ಬಳಕೆದಾರ ಹೆಸರನ್ನು ಟೈಪ್ ಮಾಡಿ.",
+    "media.collection.rule_add_action": "ಸೇರಿಸಿ",
+    "media.collection.rule_invalid": "ಇದು ಮಾನ್ಯವಾದ ಬಳಕೆದಾರ ಹೆಸರಲ್ಲ",
+    "media.collection.rule_moves": "@{user} ಈಗಾಗಲೇ “{name}” ಕಲೆಕ್ಷನ್‌ಗೆ ಜೋಡಣೆಯಾಗಿದ್ದಾರೆ. ಅವರನ್ನು ಇಲ್ಲಿಗೆ ಸರಿಸಲು ಮತ್ತೊಮ್ಮೆ “ಸೇರಿಸಿ” ಟ್ಯಾಪ್ ಮಾಡಿ.",
+    "media.collection.save": "ಉಳಿಸಿ",
+    "media.collection.name_empty": "ಕಲೆಕ್ಷನ್‌ಗೆ ಹೆಸರು ನೀಡಿ",
+    "media.collection.name_taken": "ಈ ಹೆಸರಿನ ಕಲೆಕ್ಷನ್ ಈಗಾಗಲೇ ಇದೆ",
     "media.download.open_external_none": "ಈ ಫೋನ್‌ನಲ್ಲಿರುವ ಯಾವುದೇ ಆ್ಯಪ್ ಈ ವೀಡಿಯೊವನ್ನು ಪ್ಲೇ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ",
     "settings.like_animation.yours": "ನಿಮ್ಮ ಅನಿಮೇಶನ್",
     "settings.like_animation.custom": "ಆಮದು ಮಾಡಿದ್ದು",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "ಸ್ಟೋರಿಗಳಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಬಟನ್",
     "settings.download_highlights.title": "ಹೈಲೈಟ್ ಡೌನ್‌ಲೋಡ್‌ಗಳು",
     "settings.download_highlights.summary": "ಹೈಲೈಟ್ ಅನ್ನು ಒತ್ತಿಹಿಡಿದಾಗ ಬರುವ ಮೆನುವಿಗೆ “ಹೈಲೈಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ” ಮತ್ತು “ಹೈಲೈಟ್‌ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ” ಸೇರಿಸಿ. “ಹೈಲೈಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ” ಅದರ ಸ್ಟೋರಿಗಳನ್ನು ಥಂಬ್‌ನೇಲ್‌ಗಳಾಗಿ ತೋರಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಬೇಡವಾದವುಗಳ ಗುರುತು ತೆಗೆಯಬಹುದು.",
+    "settings.download_collections.title": "ಕಲೆಕ್ಷನ್‌ಗೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "settings.download_collections.summary": "ಪೋಸ್ಟ್‌ಗಳು, ರೀಲ್ಸ್ ಮತ್ತು ಸ್ಟೋರಿಗಳ ಮೆನುಗಳಿಗೆ “ಕಲೆಕ್ಷನ್‌ಗೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ” ಸೇರಿಸಿ. ಇದು ನೀವು ಹೆಸರಿಸಿದ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಉಳಿಸುತ್ತದೆ; ಕಲೆಕ್ಷನ್‌ಗೆ ಜೋಡಿಸಿದ ರಚನೆಕಾರರ ಪೋಸ್ಟ್‌ಗಳು ನೇರವಾಗಿ ಅಲ್ಲಿಗೆ ಹೋಗುತ್ತವೆ.",
+    "settings.download_collections_manage.title": "ಕಲೆಕ್ಷನ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
+    "settings.download_collections_manage.summary": "ಕಲೆಕ್ಷನ್‌ಗಳನ್ನು ರಚಿಸಿ, ಹೆಸರು ಬದಲಿಸಿ, ಖಾಸಗಿಯಾಗಿಸಿ ಅಥವಾ ಅಳಿಸಿ, ಮತ್ತು ಅವುಗಳಿಗೆ ರಚನೆಕಾರರನ್ನು ಜೋಡಿಸಿ.",
     "settings.profile_select_place.title": "ಪ್ರೊಫೈಲ್‌ಗಳಲ್ಲಿ ಆಯ್ಕೆ",
     "settings.profile_select_place.summary": "ಹಲವು ಪೋಸ್ಟ್ ಮತ್ತು ಹೈಲೈಟ್‌ಗಳನ್ನು ಆಯ್ದು ಒಟ್ಟಿಗೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಪ್ರೊಫೈಲ್‌ಗಳಲ್ಲಿ “ಆಯ್ಕೆ” ಎಲ್ಲಿರಬೇಕು: ಮೇಲಿನ ಬಾರ್‌ನಲ್ಲಿ ಐಕಾನ್, ⋮ ಮೆನುವಿನಲ್ಲಿ ಸಾಲು, ಅಥವಾ ಆಫ್. ನಿಮ್ಮ ಸ್ವಂತ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ⋮ ಮೆನು ಇಲ್ಲ, ಆದ್ದರಿಂದ ಅಲ್ಲಿ ಐಕಾನ್ ಉಳಿಯುತ್ತದೆ.",
     "settings.profile_select_place.icon": "ಮೇಲಿನ ಬಾರ್‌ನಲ್ಲಿ ಐಕಾನ್",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "ಹೊಸ ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು: {count}",
       "other": "ಹೊಸ ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು: {count}"
+    },
+    "media.collection.items": {
+      "one": "{count} ಐಟಂ",
+      "other": "{count} ಐಟಂಗಳು"
+    },
+    "media.collection.refused": {
+      "one": "ಹಿಂದಿನ ಇನ್‌ಸ್ಟಾಲ್‌ನ {count} ಫೈಲ್ ಅನ್ನು ಬದಲಾಯಿಸಲು Android MyInstaಗೆ ಅನುಮತಿಸಲಿಲ್ಲ",
+      "other": "ಹಿಂದಿನ ಇನ್‌ಸ್ಟಾಲ್‌ನ {count} ಫೈಲ್‌ಗಳನ್ನು ಬದಲಾಯಿಸಲು Android MyInstaಗೆ ಅನುಮತಿಸಲಿಲ್ಲ"
+    },
+    "media.collection.saving": {
+      "one": "{count} ಐಟಂ ಅನ್ನು “{name}” ಕಲೆಕ್ಷನ್‌ಗೆ ಉಳಿಸಲಾಗುತ್ತಿದೆ",
+      "other": "{count} ಐಟಂಗಳನ್ನು “{name}” ಕಲೆಕ್ಷನ್‌ಗೆ ಉಳಿಸಲಾಗುತ್ತಿದೆ"
     }
   }
 }

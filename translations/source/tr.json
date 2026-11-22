@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "tr",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "İptal",
     "appearance.common.done": "Bitti",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Akış, Keşfet ve Reels'te aşağı çekerek yenilemeyi önler. Normal kaydırma çalışmaya devam eder.",
     "settings.disable_pull_to_refresh.title": "Çekerek yenilemeyi kapat",
     "media.download.open_external": "Başka uygulamada aç",
+    "media.collection.action": "Koleksiyona indir",
+    "media.collection.pick_title": "Koleksiyonlar",
+    "media.collection.pick_help": "Bu gönderiyi nereye kaydedeceğinizi seçin.",
+    "media.collection.new": "Yeni koleksiyon",
+    "media.collection.manage_title": "Koleksiyonlarınız",
+    "media.collection.manage_help": "Bir koleksiyonu açmak, düzenlemek veya silmek için dokunun.",
+    "media.collection.none": "Henüz koleksiyon yok. Gönderileri kendi klasörüne kaydetmek için bir tane oluşturun.",
+    "media.collection.private_short": "Özel",
+    "media.collection.open_center": "Medya Merkezi'nde aç",
+    "media.collection.open_folder": "Dosya yöneticisinde aç",
+    "media.collection.edit": "Koleksiyonu düzenle",
+    "media.collection.delete": "Koleksiyonu sil",
+    "media.collection.delete_title": "{name} silinsin mi?",
+    "media.collection.delete_message": "İçerik üreticisi bağlantıları kaldırılır. İçindeki dosyalara ne olacağını seçin.",
+    "media.collection.delete_keep": "Yalnızca koleksiyonu sil",
+    "media.collection.delete_keep_help": "Dosyalar klasöründe ve Medya Merkezi'nde kalır.",
+    "media.collection.delete_trash": "Koleksiyonu ve dosyaları sil",
+    "media.collection.delete_trash_help": "Dosyalar 30 gün boyunca Medya Merkezi çöp kutusuna gider.",
+    "media.collection.folder_at": "Hiçbir dosya yöneticisi açamadı. Klasör: {path}",
+    "media.collection.name_hint": "Koleksiyon adı",
+    "media.collection.private": "Özel",
+    "media.collection.private_help": "Galeri uygulamaları göstermez. Medya Merkezi'nde veya bir dosya yöneticisinde açın.",
+    "media.collection.rules": "Otomatik ayırma kuralları",
+    "media.collection.rules_help": "Bu içerik üreticilerinin gönderilerinde \"Koleksiyona indir\" hemen, sormadan buraya kaydeder.",
+    "media.collection.rules_none": "Henüz içerik üreticisi eklenmedi.",
+    "media.collection.rule_remove": "Kaldır",
+    "media.collection.rule_remove_description": "@{user} kullanıcısını kaldır",
+    "media.collection.rule_add": "İçerik üreticisi ekle",
+    "media.collection.rule_add_help": "İçerik üreticisinin tam kullanıcı adını yazın.",
+    "media.collection.rule_add_action": "Ekle",
+    "media.collection.rule_invalid": "Bu geçerli bir kullanıcı adı değil",
+    "media.collection.rule_moves": "@{user}, {name} koleksiyonuna bağlı. Buraya taşımak için \"Ekle\" düğmesine tekrar dokunun.",
+    "media.collection.save": "Kaydet",
+    "media.collection.name_empty": "Koleksiyona bir ad verin",
+    "media.collection.name_taken": "Bu adda bir koleksiyon zaten var",
     "media.download.open_external_none": "Bu telefondaki hiçbir uygulama bu videoyu oynatamıyor",
     "settings.like_animation.yours": "Animasyonun",
     "settings.like_animation.custom": "İçe aktarıldı",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Hikâyelerde indirme düğmesi",
     "settings.download_highlights.title": "Öne çıkanları indirme",
     "settings.download_highlights.summary": "Bir öne çıkana basılı tutunca açılan menüye \"Öne çıkanı indir\" ve \"Öne çıkanları seç\" ekler. \"Öne çıkanı indir\", istemediklerinizin işaretini kaldırabilmeniz için hikâyelerini küçük resimler olarak gösterir.",
+    "settings.download_collections.title": "Koleksiyona indir",
+    "settings.download_collections.summary": "Gönderi, Reels ve Hikâye menülerine \"Koleksiyona indir\" ekleyin. Adını verdiğiniz bir klasöre kaydeder; bir koleksiyona bağladığınız içerik üreticilerinin gönderileri doğrudan oraya kaydedilir.",
+    "settings.download_collections_manage.title": "Koleksiyonları yönet",
+    "settings.download_collections_manage.summary": "Koleksiyon oluşturun, adlarını değiştirin, özel yapın veya silin ve içerik üreticilerini bunlara bağlayın.",
     "settings.profile_select_place.title": "Profillerde seçim",
     "settings.profile_select_place.summary": "Birden fazla gönderi ve öne çıkanı seçip birlikte indirmek için Seç'in profillerdeki yeri: üst çubukta simge, ⋮ menüsünde satır veya kapalı. Kendi profilinizde ⋮ menüsü olmadığından simge kalır.",
     "settings.profile_select_place.icon": "Üst çubukta simge",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "Gönderimi geri alınan {count} yeni mesaj",
       "other": "Gönderimi geri alınan {count} yeni mesaj"
+    },
+    "media.collection.items": {
+      "one": "{count} öğe",
+      "other": "{count} öğe"
+    },
+    "media.collection.refused": {
+      "one": "Android, MyInsta'nın önceki bir kurulumdan kalan {count} dosyayı değiştirmesine izin vermedi",
+      "other": "Android, MyInsta'nın önceki bir kurulumdan kalan {count} dosyayı değiştirmesine izin vermedi"
+    },
+    "media.collection.saving": {
+      "one": "{name} koleksiyonuna {count} öğe kaydediliyor",
+      "other": "{name} koleksiyonuna {count} öğe kaydediliyor"
     }
   }
 }

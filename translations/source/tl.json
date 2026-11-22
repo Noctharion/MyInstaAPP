@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "tl",
-  "revision": 9,
+  "revision": 10,
   "strings": {
     "appearance.common.cancel": "Kanselahin",
     "appearance.common.done": "Tapos na",
@@ -1078,6 +1078,41 @@
     "settings.disable_pull_to_refresh.summary": "Pinipigilan ang pag-refresh sa paghila pababa sa Feed, Explore at Reels. Gumagana pa rin ang normal na pag-scroll.",
     "settings.disable_pull_to_refresh.title": "I-off ang paghila para mag-refresh",
     "media.download.open_external": "Buksan sa ibang app",
+    "media.collection.action": "I-download sa koleksyon",
+    "media.collection.pick_title": "Mga koleksyon",
+    "media.collection.pick_help": "Piliin kung saan ise-save ang post na ito.",
+    "media.collection.new": "Bagong koleksyon",
+    "media.collection.manage_title": "Mga koleksyon mo",
+    "media.collection.manage_help": "I-tap ang koleksyon para buksan, i-edit, o burahin ito.",
+    "media.collection.none": "Wala pang koleksyon. Gumawa ng isa para mag-save ng mga post sa sarili nitong folder.",
+    "media.collection.private_short": "Pribado",
+    "media.collection.open_center": "Buksan sa Sentro ng media",
+    "media.collection.open_folder": "Buksan sa file manager",
+    "media.collection.edit": "I-edit ang koleksyon",
+    "media.collection.delete": "Burahin ang koleksyon",
+    "media.collection.delete_title": "Burahin ang “{name}”?",
+    "media.collection.delete_message": "Aalisin ang mga link ng creator. Piliin kung ano ang mangyayari sa mga file na naka-save rito.",
+    "media.collection.delete_keep": "Burahin lang ang koleksyon",
+    "media.collection.delete_keep_help": "Mananatili ang mga file sa folder nila at sa Sentro ng media.",
+    "media.collection.delete_trash": "Burahin ang koleksyon at mga file",
+    "media.collection.delete_trash_help": "Mapupunta ang mga file sa basura ng Sentro ng media sa loob ng 30 araw.",
+    "media.collection.folder_at": "Walang file manager na nakapagbukas nito. Folder: {path}",
+    "media.collection.name_hint": "Pangalan ng koleksyon",
+    "media.collection.private": "Pribado",
+    "media.collection.private_help": "Hindi ito ipapakita ng mga gallery app. Buksan ito sa Sentro ng media o sa file manager.",
+    "media.collection.rules": "Mga panuntunan sa auto-sort",
+    "media.collection.rules_help": "Kapag ginamit ang “I-download sa koleksyon” sa mga post ng mga creator na ito, agad itong sine-save dito nang hindi nagtatanong.",
+    "media.collection.rules_none": "Wala pang naidagdag na creator.",
+    "media.collection.rule_remove": "Alisin",
+    "media.collection.rule_remove_description": "Alisin si @{user}",
+    "media.collection.rule_add": "Magdagdag ng creator",
+    "media.collection.rule_add_help": "I-type ang eksaktong username ng creator.",
+    "media.collection.rule_add_action": "Idagdag",
+    "media.collection.rule_invalid": "Hindi valid ang username na iyon",
+    "media.collection.rule_moves": "Naka-link si @{user} sa “{name}”. I-tap ulit ang “Idagdag” para ilipat siya rito.",
+    "media.collection.save": "I-save",
+    "media.collection.name_empty": "Bigyan ng pangalan ang koleksyon",
+    "media.collection.name_taken": "May koleksyon nang may ganitong pangalan",
     "media.download.open_external_none": "Walang app sa teleponong ito na kayang mag-play ng video na ito",
     "settings.like_animation.yours": "Animation mo",
     "settings.like_animation.custom": "Na-import",
@@ -1177,6 +1212,10 @@
     "settings.download_story_button.title": "Button ng download sa Story",
     "settings.download_highlights.title": "Pag-download ng highlight",
     "settings.download_highlights.summary": "Idagdag ang I-download ang highlight at Pumili ng highlight sa menu na lumalabas kapag pinindot nang matagal ang highlight. Ipinapakita ng I-download ang highlight ang mga story nito bilang thumbnail para ma-uncheck mo ang mga ayaw mo.",
+    "settings.download_collections.title": "I-download sa koleksyon",
+    "settings.download_collections.summary": "Idagdag ang “I-download sa koleksyon” sa mga menu ng post, Reels at Story. Nagse-save ito sa folder na pinangalanan mo; direktang napupunta roon ang mga post ng mga creator na ili-link mo sa isang koleksyon.",
+    "settings.download_collections_manage.title": "Pamahalaan ang mga koleksyon",
+    "settings.download_collections_manage.summary": "Gumawa, palitan ang pangalan, gawing pribado, o burahin ang mga koleksyon at i-link ang mga creator sa mga ito.",
     "settings.profile_select_place.title": "Pagpili sa mga profile",
     "settings.profile_select_place.summary": "Kung saan nakalagay ang Pumili sa mga profile, para pumili ng ilang post at highlight at i-download nang sabay: icon sa itaas na bar, row sa menu na ⋮, o naka-off. Walang menu na ⋮ ang sarili mong profile, kaya icon pa rin ito roon.",
     "settings.profile_select_place.icon": "Icon sa itaas na bar",
@@ -3788,6 +3827,18 @@
     "navigation.quick.unsent_new": {
       "one": "{count} bagong binawing mensahe",
       "other": "{count} bagong binawing mensahe"
+    },
+    "media.collection.items": {
+      "one": "{count} item",
+      "other": "{count} item"
+    },
+    "media.collection.refused": {
+      "one": "Hindi pinayagan ng Android ang MyInsta na baguhin ang {count} file mula sa naunang pag-install",
+      "other": "Hindi pinayagan ng Android ang MyInsta na baguhin ang {count} file mula sa naunang pag-install"
+    },
+    "media.collection.saving": {
+      "one": "Sine-save ang {count} item sa “{name}”",
+      "other": "Sine-save ang {count} item sa “{name}”"
     }
   }
 }
