@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "th",
-  "revision": 8,
+  "revision": 9,
   "strings": {
     "appearance.common.cancel": "ยกเลิก",
     "appearance.common.done": "เสร็จสิ้น",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "te",
-  "revision": 8,
+  "revision": 9,
   "strings": {
     "appearance.common.cancel": "రద్దు చేయండి",
     "appearance.common.done": "పూర్తయింది",

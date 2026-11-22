@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "uk",
-  "revision": 8,
+  "revision": 9,
   "strings": {
     "appearance.common.cancel": "Скасувати",
     "appearance.common.done": "Готово",

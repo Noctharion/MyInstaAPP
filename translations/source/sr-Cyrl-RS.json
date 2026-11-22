@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "sr-Cyrl-RS",
-  "revision": 8,
+  "revision": 9,
   "strings": {
     "appearance.common.cancel": "Откажи",
     "appearance.common.done": "Готово",
