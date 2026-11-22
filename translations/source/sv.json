@@ -922,7 +922,7 @@
     "settings.advanced_settings.summary": "Instagrams utvecklarinställningar och begränsade MyInsta-medlemsverktyg.",
     "settings.advanced_settings.title": "Avancerade alternativ",
     "settings.allow_screenshots_dms.aliases": "skärmbild skärmdump skärmfångst skärminspelning spela in video recording",
-    "settings.allow_screenshots_dms.summary": "Ta skärmbilder och spela in skärmen överallt i Instagram, även i direktmeddelanden, media som visas en gång och händelser. Instagram får inte veta det.",
+    "settings.allow_screenshots_dms.summary": "Ta skärmbilder och spela in skärmen överallt i Instagram, även i direktmeddelanden, medier för engångsvisning och händelser. Instagram får inte veta det.",
     "settings.allow_screenshots_dms.title": "Tillåt skärmbilder och skärminspelning",
     "settings.auto_ota_update.summary": "Kontrollera när Instagram öppnas eller åter blir aktivt. Avisera och visa nya versionsanteckningar på Hem. Nedladdningar är fortfarande manuella.",
     "settings.auto_ota_update.title": "Automatiska kontroller",

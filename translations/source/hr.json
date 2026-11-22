@@ -922,7 +922,7 @@
     "settings.advanced_settings.summary": "Postavke za razvojne programere Instagrama i ograničeni alati za članove MyInsta.",
     "settings.advanced_settings.title": "Napredne opcije",
     "settings.allow_screenshots_dms.aliases": "snimka zaslona snimanje screenshot snimanje zaslona video recording",
-    "settings.allow_screenshots_dms.summary": "Snimajte zaslon i radite snimke zaslona bilo gdje u Instagramu, uključujući osobne poruke, medije za jednokratni pregled i priče. Instagram o tome ne saznaje.",
+    "settings.allow_screenshots_dms.summary": "Snimajte zaslon i radite snimke zaslona bilo gdje u Instagramu, uključujući osobne poruke, medije za jednokratni prikaz i priče. Instagram o tome ne saznaje.",
     "settings.allow_screenshots_dms.title": "Dopustiti snimke i snimanje zaslona",
     "settings.auto_ota_update.summary": "Provjeravati pri otvaranju Instagrama ili povratku u njega. Obavijestiti i prikazati nove bilješke o izdanju na Početnoj. Preuzimanje ostaje ručno.",
     "settings.auto_ota_update.title": "Automatske provjere",

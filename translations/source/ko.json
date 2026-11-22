@@ -922,7 +922,7 @@
     "settings.advanced_settings.summary": "Instagram 개발자 설정과 사용이 제한된 MyInsta 회원 도구.",
     "settings.advanced_settings.title": "고급 옵션",
     "settings.allow_screenshots_dms.aliases": "스크린샷 화면 캡처 화면 녹화 녹화 동영상 screenshot recording",
-    "settings.allow_screenshots_dms.summary": "DM, 한 번만 볼 수 있는 미디어, 스토리를 포함해 Instagram 어디서나 스크린샷을 찍고 화면을 녹화합니다. Instagram에는 알려지지 않습니다.",
+    "settings.allow_screenshots_dms.summary": "DM, 1회 보기 미디어, 스토리를 포함해 Instagram 어디서나 스크린샷을 찍고 화면을 녹화합니다. Instagram에는 알려지지 않습니다.",
     "settings.allow_screenshots_dms.title": "스크린샷 및 화면 녹화 허용",
     "settings.auto_ota_update.summary": "Instagram을 열거나 돌아올 때 확인합니다. 홈에서 새 릴리스 노트를 표시하고 알립니다. 다운로드는 직접 해야 합니다.",
     "settings.auto_ota_update.title": "자동 확인",

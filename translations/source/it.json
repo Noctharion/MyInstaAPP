@@ -922,7 +922,7 @@
     "settings.advanced_settings.summary": "Impostazioni sviluppatore di Instagram e strumenti MyInsta riservati ai membri.",
     "settings.advanced_settings.title": "Opzioni avanzate",
     "settings.allow_screenshots_dms.aliases": "screenshot cattura schermo registrazione registra video recording",
-    "settings.allow_screenshots_dms.summary": "Fai screenshot e registra lo schermo ovunque in Instagram, inclusi i messaggi Direct, i contenuti visualizzabili una volta e le storie. Instagram non viene avvisato.",
+    "settings.allow_screenshots_dms.summary": "Fai screenshot e registra lo schermo ovunque in Instagram, inclusi i messaggi Direct, i contenuti visualizzabili una sola volta e le storie. Instagram non viene avvisato.",
     "settings.allow_screenshots_dms.title": "Consenti screenshot e registrazione dello schermo",
     "settings.auto_ota_update.summary": "Controlla all'apertura o al ritorno in Instagram. Invia notifiche e mostra le nuove note di rilascio nella Home. I download restano manuali.",
     "settings.auto_ota_update.title": "Controlli automatici",

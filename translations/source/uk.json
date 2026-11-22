@@ -922,7 +922,7 @@
     "settings.advanced_settings.summary": "Налаштування розробника Instagram та інструменти MyInsta з обмеженим доступом для учасників.",
     "settings.advanced_settings.title": "Розширені параметри",
     "settings.allow_screenshots_dms.aliases": "скриншот знімок екрана запис екрана записати відео recording",
-    "settings.allow_screenshots_dms.summary": "Робіть знімки й записуйте екран будь-де в Instagram, зокрема в особистих повідомленнях, медіа для одноразового перегляду та історіях. Instagram про це не дізнається.",
+    "settings.allow_screenshots_dms.summary": "Робіть знімки й записуйте екран будь-де в Instagram, зокрема в особистих повідомленнях, одноразових медіа та історіях. Instagram про це не дізнається.",
     "settings.allow_screenshots_dms.title": "Дозволити знімки й запис екрана",
     "settings.auto_ota_update.summary": "Перевіряти під час відкриття або повернення в Instagram. Сповіщати й показувати новий опис випуску на Головній. Завантаження залишається ручним.",
     "settings.auto_ota_update.title": "Автоматичні перевірки",

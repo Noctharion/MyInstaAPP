@@ -922,7 +922,7 @@
     "settings.advanced_settings.summary": "Instagramin kehittäjäasetukset ja rajatut MyInstan jäsentyökalut.",
     "settings.advanced_settings.title": "Lisäasetukset",
     "settings.allow_screenshots_dms.aliases": "kuvakaappaus näyttökuva näytön kaappaus näytön tallennus tallenna video recording",
-    "settings.allow_screenshots_dms.summary": "Ota kuvakaappauksia ja tallenna näyttöä kaikkialla Instagramissa, myös yksityisviesteissä, kerran katsottavassa mediassa ja tarinoissa. Instagramille ei kerrota.",
+    "settings.allow_screenshots_dms.summary": "Ota kuvakaappauksia ja tallenna näyttöä kaikkialla Instagramissa, myös yksityisviesteissä, kertakatselumediassa ja tarinoissa. Instagramille ei kerrota.",
     "settings.allow_screenshots_dms.title": "Salli kuvakaappaukset ja näytön tallennus",
     "settings.auto_ota_update.summary": "Tarkista, kun Instagram avataan tai siihen palataan. Ilmoita uusista versioista ja näytä niiden julkaisutiedot Etusivulla. Lataukset pysyvät manuaalisina.",
     "settings.auto_ota_update.title": "Automaattiset tarkistukset",

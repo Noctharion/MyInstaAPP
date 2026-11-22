@@ -922,7 +922,7 @@
     "settings.advanced_settings.summary": "การตั้งค่านักพัฒนา Instagram และเครื่องมือสมาชิก MyInsta ที่จำกัดการเข้าถึง",
     "settings.advanced_settings.title": "ตัวเลือกขั้นสูง",
     "settings.allow_screenshots_dms.aliases": "ภาพหน้าจอ จับภาพหน้าจอ บันทึกหน้าจอ อัดหน้าจอ วิดีโอ screenshot recording",
-    "settings.allow_screenshots_dms.summary": "จับภาพหน้าจอและบันทึกหน้าจอได้ทุกที่ใน Instagram รวมถึงข้อความส่วนตัว สื่อที่ดูได้ครั้งเดียว และสตอรี่ โดย Instagram จะไม่ได้รับแจ้ง",
+    "settings.allow_screenshots_dms.summary": "จับภาพหน้าจอและบันทึกหน้าจอได้ทุกที่ใน Instagram รวมถึงข้อความส่วนตัว สื่อแบบดูครั้งเดียว และสตอรี่ โดย Instagram จะไม่ได้รับแจ้ง",
     "settings.allow_screenshots_dms.title": "อนุญาตภาพหน้าจอและการบันทึกหน้าจอ",
     "settings.auto_ota_update.summary": "ตรวจสอบเมื่อเปิดหรือกลับมาที่ Instagram แจ้งเตือนและแสดงบันทึกประจำรุ่นใหม่บนหน้าหลัก การดาวน์โหลดยังต้องทำด้วยตนเอง",
     "settings.auto_ota_update.title": "ตรวจสอบอัตโนมัติ",

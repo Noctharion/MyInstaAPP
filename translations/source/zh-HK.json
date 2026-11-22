@@ -922,7 +922,7 @@
     "settings.advanced_settings.summary": "Instagram 開發人員設定及僅限獲授權成員使用的 MyInsta 工具。",
     "settings.advanced_settings.title": "高級選項",
     "settings.allow_screenshots_dms.aliases": "截圖 擷取畫面 螢幕捕獲 螢幕錄影 錄影 影片 screenshot recording",
-    "settings.allow_screenshots_dms.summary": "在 Instagram 任何地方截圖和錄影螢幕，包括私訊、只限檢視一次的媒體和限時動態。Instagram 不會收到通知。",
+    "settings.allow_screenshots_dms.summary": "在 Instagram 任何地方截圖和錄影螢幕，包括私訊、單次查看媒體和限時動態。Instagram 不會收到通知。",
     "settings.allow_screenshots_dms.title": "允許截圖和螢幕錄影",
     "settings.auto_ota_update.summary": "開啟或返回 Instagram 時檢查更新。在首頁通知並顯示新版本說明。下載仍需手動操作。",
     "settings.auto_ota_update.title": "自動檢查",
