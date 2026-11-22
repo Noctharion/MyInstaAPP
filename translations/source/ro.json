@@ -356,6 +356,20 @@
     "media.highlight.download": "Descarcă povestea evidențiată",
     "media.highlight.loading": "Se încarcă povestea evidențiată…",
     "media.highlight.select": "Selectează povești evidențiate",
+    "media.release.collapsed": "Restrâns",
+    "media.release.expanded": "Extins",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Compilare",
+    "media.release.footer.channel": "Canal",
+    "media.release.footer.version": "Versiune",
+    "media.release.heading": "Versiunea {version} — {channel}, compilarea {build}",
+    "media.release.section.added": "Adăugat ({count})",
+    "media.release.section.fixed": "Remediat ({count})",
+    "media.release.section.gestures": "Gesturi ascunse ({count})",
+    "media.release.section.improved": "Îmbunătățit ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Eliminat ({count})",
+    "media.release.section.security": "Securitate ({count})",
     "media.select.button": "Selectează postări și povești evidențiate",
     "media.select.limit": "Până la {count} elemente odată",
     "media.select.not_selected": "Neselectat",
@@ -692,6 +706,7 @@
     "media.unsent.on": "CAPTURARE PORNITĂ",
     "media.unsent.once": "Vizualizare unică",
     "media.unsent.open_conversation": "Deschide conversația",
+    "media.unsent.other_account": "Primit pe alt cont · Nu a ajuns niciodată pe acest telefon",
     "media.unsent.pause": "Întrerupe temporar redarea",
     "media.unsent.photo": "Fotografie",
     "media.unsent.photos": "Fotografii",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Clasică",
     "navigation.appearance.compact": "Compactă la derulare",
     "navigation.appearance.compact_help": "Derularea reduce bara la fila selectată, în toate filele. În structura separată, Căutare își păstrează propria bulă.",
+    "navigation.appearance.compact_reels": "Ascunde bara pe Reels",
+    "navigation.appearance.compact_reels_help": "Pe Reels, derularea ascunde toată bara, ca videoclipul să umple ecranul. Dezactivat: bara rămâne pe Reels cât timp derulezi.",
     "navigation.appearance.continue": "Continuă editarea",
     "navigation.appearance.contrast": "Unele culori ale pictogramelor pot avea contrast scăzut pe conținut luminos sau închis. Mărește opacitatea sau ajustează culorile de navigare în Teme.",
     "navigation.appearance.dimensions": "Mărime și spațiere",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Indicatorul relației de urmărire pe profil",
     "settings.advanced_settings.summary": "Setări Instagram pentru dezvoltatori și instrumente restricționate pentru membrii MyInsta.",
     "settings.advanced_settings.title": "Opțiuni avansate",
-    "settings.allow_screenshots_dms.aliases": "captură ecran screenshot capturare",
-    "settings.allow_screenshots_dms.summary": "Permite capturile de ecran în mesajele directe unde Instagram le blochează în mod normal.",
-    "settings.allow_screenshots_dms.title": "Permite capturile de ecran în mesajele directe",
+    "settings.allow_screenshots_dms.aliases": "captură ecran screenshot capturare înregistrare înregistrează video recording",
+    "settings.allow_screenshots_dms.summary": "Fă capturi și înregistrează ecranul oriunde în Instagram, inclusiv în mesajele directe, conținutul vizibil o singură dată și povești. Instagram nu este anunțat.",
+    "settings.allow_screenshots_dms.title": "Permite capturile și înregistrarea ecranului",
     "settings.auto_ota_update.summary": "Verifică la deschiderea Instagram sau la revenire. Notifică și afișează notele noii versiuni în Acasă. Descărcările rămân manuale.",
     "settings.auto_ota_update.title": "Verificări automate",
     "settings.back.instagram": "Înapoi la Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Alege unde salvezi copia de siguranță.",
     "settings.backup.export_failed": "Export eșuat: {reason}",
     "settings.backup.export_flags": "Salvează și indicatorii pentru dezvoltatori modificați ai contului curent.",
-    "settings.backup.export_help": "Salvează setările MyInsta într-o copie de siguranță JSON. Indicatorii pentru dezvoltatori sunt opționali.",
+    "settings.backup.export_help": "Salvează o copie de siguranță MyInsta ca un singur fișier ZIP. Alege ce conține.",
     "settings.backup.file_failed": "Fișierul selectat nu a putut fi procesat",
     "settings.backup.flags": "Include indicatorii pentru dezvoltatori",
     "settings.backup.flags_import_unavailable": "Indicatorii pentru dezvoltatori nu pot fi importați în acest APK.",
     "settings.backup.flags_missing": "Acest fișier nu conține indicatori pentru dezvoltatori.",
     "settings.backup.flags_session_changed": "Sesiunea Instagram activă s-a schimbat sau nu a putut fi păstrată. Selectează fișierul din nou pentru a include DevFlags. Setările MyInsta pot fi restabilite în continuare fără ei.",
     "settings.backup.flags_unavailable": "Indicatorii pentru dezvoltatori nu sunt disponibili în acest APK.",
+    "settings.backup.area_locked": "Deschide și deblochează mai întâi această secțiune ca s-o incluzi.",
+    "settings.backup.part.history": "Istoric",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Previzualizări din Istoric",
+    "settings.backup.part.previews_detail": "Previzualizări salvate: {files} · {size}",
+    "settings.backup.part.analyzer": "Analizor",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Se calculează dimensiunea…",
+    "settings.backup.full": "Copie completă",
+    "settings.backup.full_help": "Tot ce e mai jos și există pe acest telefon.",
+    "settings.backup.part.settings": "Setări și teme",
+    "settings.backup.part.settings_detail": "Setările MyInsta și temele salvate · {size}",
+    "settings.backup.part.pins": "Conversații fixate",
+    "settings.backup.part.unsent": "Mesaje retrase",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Conversațiile ascunse nu sunt incluse.",
+    "settings.backup.part.media": "Media din mesajele retrase",
+    "settings.backup.part.media_detail": "Fotografii, videoclipuri și mesaje vocale salvate: {files} · {size}",
+    "settings.backup.part_unavailable": "Indisponibil în acest APK.",
+    "settings.backup.size_unknown": "Dimensiune indisponibilă.",
+    "settings.backup.export_private": "Fișierul nu este criptat. Oricine îl are poate citi mesajele din el.",
+    "settings.backup.nothing_selected": "Alege cel puțin o parte.",
+    "settings.backup.import_parts": "Alege ce să restabilești.",
+    "settings.backup.import_parts_dated": "Copie din {date}. Alege ce să restabilești.",
+    "settings.backup.import_merge": "Conversațiile fixate, mesajele retrase și Istoricul se adaugă la cele de pe acest telefon și nu se șterge nimic. Analizorul revine doar pentru conturile fără date de Analizor aici. Setările înlocuiesc setările MyInsta actuale.",
+    "settings.backup.restoring": "Se restabilește copia…",
+    "settings.backup.restored_title": "Copie restabilită",
+    "settings.backup.restored_partly": "Copie restabilită parțial",
+    "settings.backup.nothing_new": "Tot ce ai ales era deja pe acest telefon.",
+    "settings.backup.part_failed": "„{part}” nu a putut fi restabilit: {reason}",
     "settings.backup.import_failed": "Import eșuat: {reason}",
     "settings.backup.import_flags": "Aplică și indicatorii pentru dezvoltatori din acest fișier contului curent.",
     "settings.backup.import_help": "Setările MyInsta sunt importate întotdeauna. Indicatorii pentru dezvoltatori sunt importați doar când sunt selectați.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Salvează setările experimentale modificate într-o copie de siguranță JSON care poate fi importată.",
     "settings.backup_experiments.title": "Exportă setările personalizate",
     "settings.backup_settings.aliases": "copie siguranță restabilire setări backup",
-    "settings.backup_settings.summary": "Exportă sau restabilește setările MyInsta. Instagram DevFlags au un importator separat.",
+    "settings.backup_settings.summary": "Exportă sau restabilește setările MyInsta, conversațiile fixate, mesajele retrase, Istoricul și Analizorul. Instagram DevFlags au un importator separat.",
     "settings.backup_settings.title": "Copie de siguranță",
     "settings.biometric_device_credential.summary": "Permite explicit PIN-ul, modelul sau parola dispozitivului ca alternativă la biometrie. Configurează mai întâi blocarea dispozitivului.",
     "settings.biometric_device_credential.title": "Permite blocarea ecranului dispozitivului",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Mod fantomă",
     "settings.ghostmod_status_navbar.summary": "Afișează pictograma fantomă cât timp o opțiune de confidențialitate Mod fantomă este activă.",
     "settings.ghostmod_status_navbar.title": "Pictograma stării fantomă",
+    "settings.ghostmod_status_quick_only.summary": "Afișează pictograma fantomă doar cât timp o opțiune cu fulger este activă. Opțiunile fără fulger rămân active fără pictogramă.",
+    "settings.ghostmod_status_quick_only.title": "Doar opțiunile cu fulger",
     "settings.help_settings.summary": "Ghiduri, raportări de erori și comunitatea MyInsta.",
     "settings.help_settings.title": "Ajutor",
     "settings.help_settings.aliases": "Ajutor și asistență",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta și oamenii din spatele lui",
     "settings.home.advanced": "Instagram DevFlags și instrumente restricționate",
     "settings.home.appearance": "Teme, fonturi, emojiuri, pictogramă și navigare",
-    "settings.home.backup": "Exportă sau restabilește setările MyInsta",
+    "settings.home.backup": "Exportă sau restabilește copia ta MyInsta",
     "settings.home.distraction": "Blochează conținut, sugestii și Meta AI",
     "settings.home.downloads": "Salvare, calitate video și cache",
     "settings.home.feed": "Acasă, postări, aprecieri și gesturi",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Văzut după răspuns",
     "settings.selected_description": "Selectat · {description}",
     "settings.settings_export.aliases": "copie siguranță export setări",
-    "settings.settings_export.summary": "Salvează setările MyInsta, cu o alegere explicită și opțională pentru Instagram DevFlags.",
-    "settings.settings_export.title": "Exportă setările MyInsta",
+    "settings.settings_export.summary": "Alege ce să salvezi: setări, conversații fixate, mesaje retrase, Istoric, Analizor și media lor.",
+    "settings.settings_export.title": "Exportă copia de siguranță",
     "settings.settings_import.aliases": "copie siguranță import restabilire setări",
-    "settings.settings_import.summary": "Previzualizează și restabilește o copie MyInsta. Pentru fișierele Instagram DevFlags independente folosește Opțiuni avansate.",
-    "settings.settings_import.title": "Importă setările MyInsta",
+    "settings.settings_import.summary": "Restabilește o copie MyInsta sau un fișier de setări dintr-o versiune mai veche. Pentru fișierele Instagram DevFlags independente folosește Opțiuni avansate.",
+    "settings.settings_import.title": "Importă copia de siguranță",
     "settings.settings_page.summary": "Confidențialitate, media și un Instagram mai personal.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Salvează postările, reels, poveștile, mesajele și Instants în foldere separate (posts, reels, stories, dm, instants), în folderul cu numele de utilizator când acesta este activ.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Probleme cunoscute",
     "settings.update.not_checked": "Încă neverificat",
     "settings.update.notes_label": "{version} · Note de lansare",
-    "settings.update.notes_missing": "Nu au fost furnizate note de lansare.",
     "settings.update.page": "Pagina versiunii",
     "settings.update.rollback": "Revenire la versiunea anterioară",
     "settings.update.security": "Securitate",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Resetează tot",
     "navigation.reset_all_confirm": "Bara de navigare și bara de instrumente ale fiecărui tip de ecran revin la ordinea Instagram, iar tipul de ecran revine la opțiunea implicită Instagram. Devflagurile tale rămân neschimbate. Apoi Instagram repornește.",
     "navigation.quick.analyzer": "Analizor",
+    "navigation.quick.analyzer_summary": "Urmăritori și modificări ale contului",
+    "navigation.quick.analyzer_week": "Săptămâna aceasta: {new} urmăritori noi, {lost} pierduți",
     "navigation.quick.double_tap": "Atingere dublă pe Acasă",
     "navigation.quick.double_tap_summary": "A doua atingere deschide meniul în locul celei de-a doua atingeri a Instagram.",
     "navigation.quick.ghost": "Mod fantomă",
     "navigation.quick.ghost_off": "Dezactivat",
     "navigation.quick.ghost_on": "Activat",
     "navigation.quick.history": "Istoric",
+    "navigation.quick.history_summary": "Postări, Reels și povești pe care le-ai văzut",
     "navigation.quick.media_center": "Centrul media",
+    "navigation.quick.media_center_summary": "Descărcări și favorite",
     "navigation.quick.opens_with": "Se deschide cu",
     "navigation.quick.settings": "Setări MyInsta",
+    "navigation.quick.settings_summary": "Teme, Glass, gesturi și copie de siguranță",
     "navigation.quick.shortcuts": "Scurtături",
     "navigation.quick.summary": "Glisează de pe Acasă spre ecran pentru scurtături MyInsta. Atingerea și apăsarea lungă pe Acasă funcționează ca înainte.",
     "navigation.quick.swipe": "Glisare de pe Acasă",
     "navigation.quick.swipe_summary": "Glisează pe o scurtătură și ridică degetul ca s-o deschizi.",
     "navigation.quick.title": "Navigare rapidă",
     "navigation.quick.unsent": "Mesaje retrase",
+    "navigation.quick.unsent_summary": "Mesaje șterse păstrate pe acest telefon",
     "navigation.screen.title": "Tip de ecran",
     "navigation.screen.help": "Instagram construiește filele și bara de instrumente ale ecranului ales după o repornire. Opțiunea implicită Instagram elimină devflagurile tipului de ecran, așa că revine ecranul propriu al contului tău.",
     "navigation.screen.default": "Implicit Instagram",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Limita de azi de pagini de listă a fost atinsă. Încearcă mâine.",
     "analyzer.run.refuse.quick_budget": "Ai folosit verificările rapide de azi. Încearcă mâine.",
     "analyzer.run.refuse.running": "O actualizare rulează deja.",
-    "analyzer.run.refuse.too_large": "Listele tale sunt prea mari pentru o actualizare completă. Funcționează până la 3.000 de conturi pe listă.",
     "analyzer.run.stop.account": "Actualizare oprită deoarece contul s-a schimbat.",
     "analyzer.run.stop.arm_timeout": "Actualizare anulată deoarece lista nu a fost deschisă la timp.",
     "analyzer.run.stop.cancelled": "Actualizare anulată.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Urmărești nu a fost deschis la timp. Urmăritori este salvat.",
     "analyzer.run.stop.incomplete": "Lista nu corespundea cifrei Instagram, așa că nimeni nu a fost marcat ca pierdut.",
     "analyzer.run.stop.interrupted": "Actualizare oprită deoarece ai părăsit lista. Ce s-a citit este salvat.",
-    "analyzer.run.stop.limit": "Actualizare oprită la limita zilnică. Ce s-a citit este salvat.",
+    "analyzer.run.stop.limit": "Actualizare oprită la o limită. Ce s-a citit este salvat.",
     "analyzer.run.stop.page_timeout": "O pagină nu s-a încărcat în 20 de secunde, așa că actualizarea s-a oprit. Actualizările sunt în pauză o vreme.",
     "analyzer.run.stop.safety": "Actualizare oprită pentru a-ți ține contul în siguranță. Actualizările sunt în pauză o vreme.",
     "analyzer.run.stop.stalled": "Lista nu s-a mai încărcat, așa că actualizarea s-a oprit. Actualizările sunt în pauză o vreme.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Lista {list} a fost citită până la capăt.",
     "analyzer.outcome.incomplete": "Lista {list} a fost citită până la capăt, dar nu corespundea cifrei Instagram, așa că nimeni nu a fost marcat ca pierdut.",
     "analyzer.outcome.interrupted": "Ai părăsit lista, așa că actualizarea s-a oprit. Ce s-a citit este salvat.",
-    "analyzer.outcome.limit": "S-a atins limita zilnică de pagini de listă. Continuă mâine.",
+    "analyzer.outcome.limit": "S-a atins o limită: paginile de listă de azi sau 3.000 de conturi într-o listă. Ce s-a citit este salvat și nimeni nu e marcat ca plecat.",
     "analyzer.outcome.other": "Actualizarea s-a încheiat.",
     "analyzer.outcome.page_timeout": "O pagină din lista {list} nu s-a încărcat în 20 de secunde. Asta poate însemna că Instagram încetinește cererile de listă, așa că MyInsta s-a oprit imediat.",
     "analyzer.outcome.quick_done": "Cei mai noi urmăritori au fost citiți până au apărut conturi cunoscute.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Indisponibil acum",
     "analyzer.update.none_left": "Niciuna azi",
     "analyzer.update.not_now": "Indisponibil",
+    "analyzer.update.partial": "O listă are peste 3.000 de conturi: această actualizare o citește de sus până la o limită. Păstrează numele noi și schimbările de nume de utilizator ale conturilor citite, dar nu poate ști cine a plecat sau cine nu te urmărește.",
     "analyzer.update.notify": "Anunță-mă când e disponibilă",
     "analyzer.update.quick_help": "Citește începutul listei Urmăritori, unde sunt cei mai noi, până dă de conturi pe care le știe deja. Găsește urmăritori noi.",
     "analyzer.update.quick_pages": "1–3 pagini",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Redă",
     "media.center.users_sort.size": "Mai mult spațiu",
     "media.viewer.capture": "Capturează cadrul",
+    "media.viewer.details": "Detalii",
+    "media.viewer.chat_missing": "Această conversație nu mai este pe acest telefon",
+    "media.center.select_none": "Deselectează tot",
     "media.viewer.captured": "Cadru salvat ca fotografie",
     "media.viewer.capture_failed": "Nu s-a putut salva acest cadru",
     "media.center.empty_filter": "Nimic aici cu acest filtru.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Fișierul audio nu a putut fi copiat",
     "settings.conversation_sounds.title": "Sunetele conversațiilor",
     "settings.conversation_sounds.summary": "Un sunet de notificare diferit pentru fiecare conversație sau grup, ca să știi cine a scris fără să deschizi Instagram. Setează-l într-o conversație din butonul de opțiuni MyInsta (⋮); această listă arată conversațiile care au unul.",
-    "settings.section.notifications": "NOTIFICĂRI"
+    "settings.section.notifications": "NOTIFICĂRI",
+    "settings.update.notes_missing": "Nu au fost furnizate note de lansare.",
+    "analyzer.run.refuse.too_large": "Listele tale sunt prea mari pentru o actualizare completă. Funcționează până la 3.000 de conturi pe listă."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3418,6 +3476,91 @@
       "few": "S-au importat {count} indicatori pentru dezvoltatori.",
       "other": "S-au importat {count} de indicatori pentru dezvoltatori."
     },
+    "settings.backup.items": {
+      "one": "{count} element",
+      "few": "{count} elemente",
+      "other": "{count} de elemente"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} cont",
+      "few": "{count} conturi",
+      "other": "{count} de conturi"
+    },
+    "settings.backup.people": {
+      "one": "{count} persoană în liste",
+      "few": "{count} persoane în liste",
+      "other": "{count} de persoane în liste"
+    },
+    "settings.backup.import_history": {
+      "one": "Elemente adăugate în Istoric: {count}. Elementele care sunt deja aici rămân.",
+      "few": "Elemente adăugate în Istoric: {count}. Elementele care sunt deja aici rămân.",
+      "other": "Elemente adăugate în Istoric: {count}. Elementele care sunt deja aici rămân."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Conturi pentru care se restabilește Analizorul: {count}. Un cont care are deja date de Analizor pe acest telefon le păstrează pe ale sale.",
+      "few": "Conturi pentru care se restabilește Analizorul: {count}. Un cont care are deja date de Analizor pe acest telefon le păstrează pe ale sale.",
+      "other": "Conturi pentru care se restabilește Analizorul: {count}. Un cont care are deja date de Analizor pe acest telefon le păstrează pe ale sale."
+    },
+    "settings.backup.imported_history": {
+      "one": "Elemente adăugate în Istoric: {count}.",
+      "few": "Elemente adăugate în Istoric: {count}.",
+      "other": "Elemente adăugate în Istoric: {count}."
+    },
+    "settings.backup.imported_previews": {
+      "one": "Previzualizări adăugate în Istoric: {count}.",
+      "few": "Previzualizări adăugate în Istoric: {count}.",
+      "other": "Previzualizări adăugate în Istoric: {count}."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Analizor restabilit pentru conturi: {count}.",
+      "few": "Analizor restabilit pentru conturi: {count}.",
+      "other": "Analizor restabilit pentru conturi: {count}."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "Conturi care aveau deja date de Analizor pe acest telefon și le-au păstrat: {count}.",
+      "few": "Conturi care aveau deja date de Analizor pe acest telefon și le-au păstrat: {count}.",
+      "other": "Conturi care aveau deja date de Analizor pe acest telefon și le-au păstrat: {count}."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "Conversații fixate pe acest telefon: {count}",
+      "few": "Conversații fixate pe acest telefon: {count}",
+      "other": "Conversații fixate pe acest telefon: {count}"
+    },
+    "settings.backup.messages": {
+      "one": "{count} mesaj",
+      "few": "{count} mesaje",
+      "other": "{count} de mesaje"
+    },
+    "settings.backup.files": {
+      "one": "{count} fișier",
+      "few": "{count} fișiere",
+      "other": "{count} de fișiere"
+    },
+    "settings.backup.import_pins": {
+      "one": "Conversații fixate adăugate la cele de pe acest telefon: {count}.",
+      "few": "Conversații fixate adăugate la cele de pe acest telefon: {count}.",
+      "other": "Conversații fixate adăugate la cele de pe acest telefon: {count}."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Mesaje adăugate în arhiva ta: {count}. Mesajele care sunt deja aici rămân.",
+      "few": "Mesaje adăugate în arhiva ta: {count}. Mesajele care sunt deja aici rămân.",
+      "other": "Mesaje adăugate în arhiva ta: {count}. Mesajele care sunt deja aici rămân."
+    },
+    "settings.backup.imported_pins": {
+      "one": "Conversații fixate adăugate: {count}.",
+      "few": "Conversații fixate adăugate: {count}.",
+      "other": "Conversații fixate adăugate: {count}."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "Mesaje retrase adăugate: {count}.",
+      "few": "Mesaje retrase adăugate: {count}.",
+      "other": "Mesaje retrase adăugate: {count}."
+    },
+    "settings.backup.imported_files": {
+      "one": "Fotografii, videoclipuri și mesaje vocale salvate adăugate: {count}.",
+      "few": "Fotografii, videoclipuri și mesaje vocale salvate adăugate: {count}.",
+      "other": "Fotografii, videoclipuri și mesaje vocale salvate adăugate: {count}."
+    },
     "settings.content_filters.entries": {
       "one": "{count} intrare",
       "few": "{count} intrări",
@@ -3472,6 +3615,11 @@
       "one": "{count} urmărit",
       "few": "{count} urmăriți",
       "other": "{count} de urmăriți"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Persoane care nu te mai urmăresc din {date}, cel puțin: {count}. Ai prea mulți urmăritori pentru a citi toată lista, așa că MyInsta nu poate spune cine.",
+      "few": "Persoane care nu te mai urmăresc din {date}, cel puțin: {count}. Ai prea mulți urmăritori pentru a citi toată lista, așa că MyInsta nu poate spune cine.",
+      "other": "Persoane care nu te mai urmăresc din {date}, cel puțin: {count}. Ai prea mulți urmăritori pentru a citi toată lista, așa că MyInsta nu poate spune cine."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram arată {count} urmăritor, iar lista ta salvată are {known}. O verificare rapidă găsește cine e nou; doar o actualizare completă poate spune cine a plecat.",
@@ -3737,6 +3885,16 @@
       "one": "{count} cont",
       "few": "{count} conturi",
       "other": "{count} de conturi"
+    },
+    "navigation.quick.new": {
+      "one": "Noi: {count}",
+      "few": "Noi: {count}",
+      "other": "Noi: {count}"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "Mesaje retrase noi: {count}",
+      "few": "Mesaje retrase noi: {count}",
+      "other": "Mesaje retrase noi: {count}"
     }
   }
 }

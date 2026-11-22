@@ -356,6 +356,20 @@
     "media.highlight.download": "ஹைலைட்டைப் பதிவிறக்கு",
     "media.highlight.loading": "ஹைலைட் ஏற்றப்படுகிறது…",
     "media.highlight.select": "ஹைலைட்களைத் தேர்ந்தெடு",
+    "media.release.collapsed": "சுருக்கப்பட்டது",
+    "media.release.expanded": "விரிக்கப்பட்டது",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "கட்டமைப்பு",
+    "media.release.footer.channel": "சேனல்",
+    "media.release.footer.version": "பதிப்பு",
+    "media.release.heading": "பதிப்பு {version} — {channel} கட்டமைப்பு {build}",
+    "media.release.section.added": "சேர்க்கப்பட்டவை ({count})",
+    "media.release.section.fixed": "சரிசெய்யப்பட்டவை ({count})",
+    "media.release.section.gestures": "மறைந்த சைகைகள் ({count})",
+    "media.release.section.improved": "மேம்படுத்தப்பட்டவை ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "அகற்றப்பட்டவை ({count})",
+    "media.release.section.security": "பாதுகாப்பு ({count})",
     "media.select.button": "இடுகைகளையும் ஹைலைட்களையும் தேர்ந்தெடு",
     "media.select.limit": "ஒரே நேரத்தில் அதிகபட்சம் {count} உருப்படிகள்",
     "media.select.not_selected": "தேர்ந்தெடுக்கப்படவில்லை",
@@ -692,6 +706,7 @@
     "media.unsent.on": "சேகரிப்பு இயக்கப்பட்டுள்ளது",
     "media.unsent.once": "ஒருமுறை பார்",
     "media.unsent.open_conversation": "உரையாடலைத் திற",
+    "media.unsent.other_account": "வேறு கணக்கில் பெறப்பட்டது · இந்த ஃபோனுக்கு ஒருபோதும் வரவில்லை",
     "media.unsent.pause": "இயக்கத்தை இடைநிறுத்து",
     "media.unsent.photo": "புகைப்படம்",
     "media.unsent.photos": "புகைப்படங்கள்",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "கிளாசிக்",
     "navigation.appearance.compact": "ஸ்க்ரோல் செய்யும்போது சுருக்கம்",
     "navigation.appearance.compact_help": "ஸ்க்ரோல் செய்யும்போது ஒவ்வொரு தாவலிலும் பட்டி தேர்ந்தெடுத்த தாவலுக்குச் சுருங்கும். பிரிக்கப்பட்ட தளவமைப்பில், தேடலுக்குத் தனிக் குமிழி இருக்கும்.",
+    "navigation.appearance.compact_reels": "ரீல்ஸில் பட்டியை மறை",
+    "navigation.appearance.compact_reels_help": "ரீல்ஸில் ஸ்க்ரோல் செய்தால் முழுப் பட்டியும் மறைந்து, வீடியோ திரையை நிரப்பும். முடக்கம்: ஸ்க்ரோல் செய்யும்போது பட்டி ரீல்ஸில் இருக்கும்.",
     "navigation.appearance.continue": "திருத்துவதைத் தொடர்",
     "navigation.appearance.contrast": "சில ஐகான் நிறங்கள் பிரகாசமான அல்லது அடர் உள்ளடக்கத்தின் மேல் குறைந்த மாறுபாட்டுடன் தெரியலாம். ஒளிபுகாமையை அதிகரிக்கவும் அல்லது தீம்களில் வழிசெலுத்தல் நிறங்களைச் சரிசெய்யவும்.",
     "navigation.appearance.dimensions": "அளவும் இடைவெளியும்",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "சுயவிவர உறவுநிலைக் குறி",
     "settings.advanced_settings.summary": "Instagram உருவாக்குநர் அமைப்புகளும் MyInsta உறுப்பினர்களுக்கான கட்டுப்படுத்தப்பட்ட கருவிகளும்.",
     "settings.advanced_settings.title": "மேம்பட்ட விருப்பங்கள்",
-    "settings.allow_screenshots_dms.aliases": "திரைப்பிடிப்பு திரைப் படம் பதிவு",
-    "settings.allow_screenshots_dms.summary": "Instagram வழக்கமாகத் தடுக்கும் Direct செய்திகளில் திரைப்பிடிப்புகளை அனுமதிக்கும்.",
-    "settings.allow_screenshots_dms.title": "Direct செய்திகளில் திரைப்பிடிப்புகளை அனுமதி",
+    "settings.allow_screenshots_dms.aliases": "திரைப்பிடிப்பு திரைப் படம் பதிவு திரைப் பதிவு பதிவுசெய் வீடியோ screenshot recording",
+    "settings.allow_screenshots_dms.summary": "Direct செய்திகள், ஒருமுறை பார்க்கும் மீடியா, ஸ்டோரிகள் உட்பட Instagram முழுவதும் திரைப்பிடிப்பு எடுக்கவும் திரையைப் பதிவுசெய்யவும் அனுமதிக்கும். Instagram-க்குத் தெரிவிக்கப்படாது.",
+    "settings.allow_screenshots_dms.title": "திரைப்பிடிப்பு, திரைப் பதிவை அனுமதி",
     "settings.auto_ota_update.summary": "Instagram-ஐத் திறக்கும்போதோ திரும்பும்போதோ சரிபார்க்கும். புதிய வெளியீட்டுக் குறிப்புகளை முகப்பில் காட்டி அறிவிக்கும். பதிவிறக்கங்கள் கைமுறையாகவே இருக்கும்.",
     "settings.auto_ota_update.title": "தானியக்கச் சரிபார்ப்புகள்",
     "settings.back.instagram": "Instagram-க்குத் திரும்பு",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "காப்புப்பிரதியைச் சேமிக்கும் இடத்தைத் தேர்ந்தெடுக்கவும்.",
     "settings.backup.export_failed": "ஏற்றுமதி தோல்வியடைந்தது: {reason}",
     "settings.backup.export_flags": "தற்போதைய கணக்கில் மாற்றிய உருவாக்குநர் கொடிகளையும் சேமி.",
-    "settings.backup.export_help": "MyInsta அமைப்புகளை JSON காப்புப்பிரதியாகச் சேமிக்கவும். உருவாக்குநர் கொடிகளைச் சேர்ப்பது விருப்பமானது.",
+    "settings.backup.export_help": "MyInsta காப்புப்பிரதியை ஒரே ZIP கோப்பாகச் சேமிக்கவும். அதில் எவை இருக்க வேண்டும் எனத் தேர்ந்தெடுக்கவும்.",
     "settings.backup.file_failed": "தேர்ந்தெடுத்த கோப்பைச் செயலாக்க முடியவில்லை",
     "settings.backup.flags": "உருவாக்குநர் கொடிகளைச் சேர்",
     "settings.backup.flags_import_unavailable": "இந்த APK-இல் உருவாக்குநர் கொடிகளை இறக்குமதி செய்ய முடியாது.",
     "settings.backup.flags_missing": "இந்தக் கோப்பில் உருவாக்குநர் கொடிகள் இல்லை.",
     "settings.backup.flags_session_changed": "செயலிலுள்ள Instagram அமர்வு மாறியது அல்லது அதைத் தக்கவைக்க முடியவில்லை. DevFlags-ஐச் சேர்க்கக் கோப்பை மீண்டும் தேர்ந்தெடுக்கவும். அவை இல்லாமலும் MyInsta அமைப்புகளை மீட்கலாம்.",
     "settings.backup.flags_unavailable": "இந்த APK-இல் உருவாக்குநர் கொடிகள் கிடைக்கவில்லை.",
+    "settings.backup.area_locked": "இதைச் சேர்க்க, முதலில் இந்தப் பகுதியைத் திறந்து பூட்டை நீக்கவும்.",
+    "settings.backup.part.history": "வரலாறு",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "வரலாற்று முன்னோட்டங்கள்",
+    "settings.backup.part.previews_detail": "சேமித்த முன்னோட்டங்கள்: {files} · {size}",
+    "settings.backup.part.analyzer": "பகுப்பாய்வி",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "அளவைக் கணக்கிடுகிறது…",
+    "settings.backup.full": "முழுக் காப்புப்பிரதி",
+    "settings.backup.full_help": "கீழே உள்ளவற்றில் இந்த ஃபோனில் இருப்பவை அனைத்தும்.",
+    "settings.backup.part.settings": "அமைப்புகளும் தீம்களும்",
+    "settings.backup.part.settings_detail": "MyInsta அமைப்புகளும் சேமித்த தீம்களும் · {size}",
+    "settings.backup.part.pins": "பின் செய்த அரட்டைகள்",
+    "settings.backup.part.unsent": "திரும்பப் பெறப்பட்ட செய்திகள்",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. மறைக்கப்பட்ட உரையாடல்கள் சேர்க்கப்படாது.",
+    "settings.backup.part.media": "திரும்பப் பெறப்பட்ட செய்திகளின் மீடியா",
+    "settings.backup.part.media_detail": "சேமித்த படங்கள், வீடியோக்கள், குரல் செய்திகள்: {files} · {size}",
+    "settings.backup.part_unavailable": "இந்த APK-இல் கிடைக்காது.",
+    "settings.backup.size_unknown": "அளவு கிடைக்கவில்லை.",
+    "settings.backup.export_private": "கோப்பு குறியாக்கம் செய்யப்படவில்லை. அதை வைத்திருக்கும் எவரும் அதிலுள்ள செய்திகளைப் படிக்கலாம்.",
+    "settings.backup.nothing_selected": "குறைந்தது ஒரு பகுதியைத் தேர்ந்தெடுக்கவும்.",
+    "settings.backup.import_parts": "எதை மீட்டெடுக்க வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும்.",
+    "settings.backup.import_parts_dated": "{date} அன்றைய காப்புப்பிரதி. எதை மீட்டெடுக்க வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும்.",
+    "settings.backup.import_merge": "பின் செய்த அரட்டைகள், திரும்பப் பெறப்பட்ட செய்திகள், வரலாறு ஆகியவை இந்த ஃபோனில் உள்ளவற்றுடன் சேர்க்கப்படும்; எதுவும் அகற்றப்படாது. இங்கு பகுப்பாய்வித் தரவு இல்லாத கணக்குகளுக்கு மட்டுமே பகுப்பாய்வி திரும்ப வரும். அமைப்புகள் உங்கள் தற்போதைய MyInsta அமைப்புகளை மாற்றும்.",
+    "settings.backup.restoring": "காப்புப்பிரதியை மீட்டெடுக்கிறது…",
+    "settings.backup.restored_title": "காப்புப்பிரதி மீட்டெடுக்கப்பட்டது",
+    "settings.backup.restored_partly": "காப்புப்பிரதி பகுதியளவில் மீட்டெடுக்கப்பட்டது",
+    "settings.backup.nothing_new": "நீங்கள் தேர்ந்தெடுத்தவை அனைத்தும் ஏற்கெனவே இந்த ஃபோனில் இருந்தன.",
+    "settings.backup.part_failed": "{part} மீட்டெடுக்க முடியவில்லை: {reason}",
     "settings.backup.import_failed": "இறக்குமதி தோல்வியடைந்தது: {reason}",
     "settings.backup.import_flags": "இந்தக் கோப்பிலுள்ள உருவாக்குநர் கொடிகளையும் தற்போதைய கணக்கிற்குப் பயன்படுத்து.",
     "settings.backup.import_help": "MyInsta அமைப்புகள் எப்போதும் இறக்குமதி செய்யப்படும். உருவாக்குநர் கொடிகள் தேர்ந்தெடுத்தால் மட்டுமே இறக்குமதி செய்யப்படும்.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "மாற்றிய பரிசோதனை அமைப்புகளை இறக்குமதி செய்யக்கூடிய JSON காப்புப்பிரதியாகச் சேமிக்கவும்.",
     "settings.backup_experiments.title": "தனிப்பயன் அமைப்புகளை ஏற்றுமதி செய்",
     "settings.backup_settings.aliases": "காப்புப்பிரதி மீட்பு அமைப்புகள் நகல்",
-    "settings.backup_settings.summary": "MyInsta அமைப்புகளை ஏற்றுமதி செய்யவும் அல்லது மீட்கவும். Instagram DevFlags-க்குத் தனி இறக்குமதி வசதி உள்ளது.",
+    "settings.backup_settings.summary": "MyInsta அமைப்புகள், பின் செய்த அரட்டைகள், திரும்பப் பெறப்பட்ட செய்திகள், வரலாறு, பகுப்பாய்வி ஆகியவற்றை ஏற்றுமதி செய்யவும் அல்லது மீட்டெடுக்கவும். Instagram DevFlags-க்குத் தனி இறக்குமதி வசதி உள்ளது.",
     "settings.backup_settings.title": "காப்புப்பிரதி",
     "settings.biometric_device_credential.summary": "உயிரளவியல் அடையாளத்திற்கு மாற்றாக சாதன PIN, வடிவம் அல்லது கடவுச்சொல்லை வெளிப்படையாக அனுமதிக்கவும். முதலில் சாதனப் பூட்டை அமைக்கவும்.",
     "settings.biometric_device_credential.title": "சாதனத் திரைப் பூட்டை அனுமதி",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "மறைநிலை Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "ஏதேனும் மறைநிலைத் தனியுரிமை விருப்பம் செயல்படும்போது பேய் ஐகானைக் காட்டும்.",
     "settings.ghostmod_status_navbar.title": "மறைநிலை ஐகான்",
+    "settings.ghostmod_status_quick_only.summary": "மின்னல் குறியுள்ள விருப்பம் இயக்கத்தில் இருக்கும்போது மட்டும் பேய் ஐகானைக் காட்டும். மின்னல் இல்லாத விருப்பங்கள் ஐகான் இல்லாமல் இயக்கத்தில் இருக்கும்.",
+    "settings.ghostmod_status_quick_only.title": "மின்னல் விருப்பங்கள் மட்டும்",
     "settings.help_settings.summary": "வழிகாட்டிகள், பிழை அறிக்கைகள் மற்றும் MyInsta சமூகம்.",
     "settings.help_settings.title": "உதவி",
     "settings.help_settings.aliases": "உதவியும் ஆதரவும் Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta-வும் அதன் பின்னால் உள்ளவர்களும்",
     "settings.home.advanced": "Instagram DevFlags மற்றும் கட்டுப்படுத்தப்பட்ட கருவிகள்",
     "settings.home.appearance": "தீம்கள், எழுத்துருக்கள், எமோஜி, ஐகான், வழிசெலுத்தல்",
-    "settings.home.backup": "MyInsta அமைப்புகளை ஏற்றுமதி செய் அல்லது மீட்டெடு",
+    "settings.home.backup": "உங்கள் MyInsta காப்புப்பிரதியை ஏற்றுமதி செய் அல்லது மீட்டெடு",
     "settings.home.distraction": "உள்ளடக்கம், பரிந்துரைகள், Meta AI-ஐத் தடு",
     "settings.home.downloads": "சேமிப்பு, வீடியோ தரம், தற்காலிகச் சேமிப்பு",
     "settings.home.feed": "முகப்பு, இடுகைகள், விருப்பங்கள், சைகைகள்",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "பதிலுக்குப் பின் பார்த்ததாகக் குறி",
     "settings.selected_description": "தேர்ந்தெடுக்கப்பட்டது · {description}",
     "settings.settings_export.aliases": "காப்புப்பிரதி ஏற்றுமதி அமைப்புகள்",
-    "settings.settings_export.summary": "Instagram DevFlags-க்கான வெளிப்படையான விருப்பத் தேர்வுடன் MyInsta அமைப்புகளைச் சேமிக்கும்.",
-    "settings.settings_export.title": "MyInsta அமைப்புகளை ஏற்றுமதி செய்",
+    "settings.settings_export.summary": "எதைச் சேமிக்க வேண்டும் எனத் தேர்ந்தெடுக்கவும்: அமைப்புகள், பின் செய்த அரட்டைகள், திரும்பப் பெறப்பட்ட செய்திகள், வரலாறு, பகுப்பாய்வி, அவற்றின் மீடியா.",
+    "settings.settings_export.title": "காப்புப்பிரதியை ஏற்றுமதி செய்",
     "settings.settings_import.aliases": "காப்புப்பிரதி இறக்குமதி மீட்பு அமைப்புகள்",
-    "settings.settings_import.summary": "MyInsta காப்புப்பிரதியை முன்னோட்டமிட்டு மீட்கலாம். தனியான Instagram DevFlags-க்கு மேம்பட்ட விருப்பங்களைப் பயன்படுத்தவும்.",
-    "settings.settings_import.title": "MyInsta அமைப்புகளை இறக்குமதி செய்",
+    "settings.settings_import.summary": "MyInsta காப்புப்பிரதியையோ பழைய பதிப்பின் அமைப்புக் கோப்பையோ மீட்டெடுக்கவும். தனி Instagram DevFlags-க்கு மேம்பட்ட விருப்பங்களைப் பயன்படுத்தவும்.",
+    "settings.settings_import.title": "காப்புப்பிரதியை இறக்குமதி செய்",
     "settings.settings_page.summary": "தனியுரிமை, மீடியா மற்றும் உங்களுக்கேற்ற Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "இடுகைகள், ரீல்ஸ், ஸ்டோரிகள், செய்திகள், Instants ஆகியவற்றை அவற்றுக்கான தனிக் கோப்புறைகளில் (posts, reels, stories, dm, instants) சேமிக்கும்; அது இயக்கத்தில் இருந்தால் பயனர்பெயர்க் கோப்புறைக்குள்.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "அறியப்பட்ட சிக்கல்கள்",
     "settings.update.not_checked": "இன்னும் சரிபார்க்கப்படவில்லை",
     "settings.update.notes_label": "{version} · வெளியீட்டுக் குறிப்புகள்",
-    "settings.update.notes_missing": "வெளியீட்டுக் குறிப்புகள் வழங்கப்படவில்லை.",
     "settings.update.page": "வெளியீட்டுப் பக்கம்",
     "settings.update.rollback": "முந்தைய பதிப்புக்குத் திரும்புதல்",
     "settings.update.security": "பாதுகாப்பு",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "அனைத்தையும் மீட்டமை",
     "navigation.reset_all_confirm": "ஒவ்வொரு திரை வகையின் வழிசெலுத்தல் பட்டியும் கருவிப்பட்டியும் Instagram-இன் வரிசைக்குத் திரும்பும்; திரை வகை Instagram இயல்புக்குத் திரும்பும். உங்கள் சொந்த devflag-கள் அப்படியே இருக்கும். பின்னர் Instagram மறுதொடக்கம் ஆகும்.",
     "navigation.quick.analyzer": "பகுப்பாய்வி",
+    "navigation.quick.analyzer_summary": "பின்தொடர்பவர்களும் கணக்கு மாற்றங்களும்",
+    "navigation.quick.analyzer_week": "இந்த வாரம்: {new} புதிய பின்தொடர்பவர்கள், {lost} விலகினர்",
     "navigation.quick.double_tap": "முகப்பில் இருமுறை தட்டு",
     "navigation.quick.double_tap_summary": "இரண்டாவது தட்டல் Instagram-இன் சொந்த இரண்டாவது தட்டலுக்குப் பதிலாக மெனுவைத் திறக்கும்.",
     "navigation.quick.ghost": "மறைநிலை",
     "navigation.quick.ghost_off": "முடக்கம்",
     "navigation.quick.ghost_on": "இயக்கம்",
     "navigation.quick.history": "வரலாறு",
+    "navigation.quick.history_summary": "நீங்கள் பார்த்த இடுகைகள், ரீல்ஸ், ஸ்டோரிகள்",
     "navigation.quick.media_center": "மீடியா மையம்",
+    "navigation.quick.media_center_summary": "பதிவிறக்கங்களும் பிடித்தவையும்",
     "navigation.quick.opens_with": "திறக்கும் விதம்",
     "navigation.quick.settings": "MyInsta அமைப்புகள்",
+    "navigation.quick.settings_summary": "தீம்கள், Glass, சைகைகள், காப்புப்பிரதி",
     "navigation.quick.shortcuts": "குறுக்குவழிகள்",
     "navigation.quick.summary": "முகப்பிலிருந்து திரையை நோக்கி ஸ்வைப் செய்தால் MyInsta குறுக்குவழிகள் கிடைக்கும். முகப்பைத் தட்டுவதும் அழுத்திப் பிடிப்பதும் முன்பு போலவே செயல்படும்.",
     "navigation.quick.swipe": "முகப்பிலிருந்து ஸ்வைப்",
     "navigation.quick.swipe_summary": "ஒரு குறுக்குவழியின் மீது விரலை நகர்த்தி, விரலை எடுத்தால் அது திறக்கும்.",
     "navigation.quick.title": "விரைவு வழிசெலுத்தல்",
     "navigation.quick.unsent": "திரும்பப் பெறப்பட்ட செய்திகள்",
+    "navigation.quick.unsent_summary": "இந்த ஃபோனில் வைத்திருக்கும் நீக்கப்பட்ட செய்திகள்",
     "navigation.screen.title": "திரை வகை",
     "navigation.screen.help": "மறுதொடக்கத்துக்குப் பிறகு Instagram தேர்ந்தெடுத்த திரையின் தாவல்களையும் கருவிப்பட்டியையும் உருவாக்கும். Instagram இயல்பு திரை வகை devflag-களை நீக்கும், அதனால் உங்கள் கணக்கின் சொந்தத் திரை திரும்பும்.",
     "navigation.screen.default": "Instagram இயல்பு",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "இன்றைய பட்டியல் பக்க வரம்பு எட்டப்பட்டது. நாளை முயலவும்.",
     "analyzer.run.refuse.quick_budget": "இன்றைய விரைவுச் சோதனைகளைப் பயன்படுத்திவிட்டீர்கள். நாளை முயலவும்.",
     "analyzer.run.refuse.running": "ஒரு புதுப்பிப்பு ஏற்கெனவே நடந்துகொண்டிருக்கிறது.",
-    "analyzer.run.refuse.too_large": "உங்கள் பட்டியல்கள் முழு அப்டேட்க்குப் பெரிதாக உள்ளன. ஒரு பட்டியலுக்கு 3,000 கணக்குகள் வரை இது செயல்படும்.",
     "analyzer.run.stop.account": "கணக்கு மாறியதால் புதுப்பிப்பு நிறுத்தப்பட்டது.",
     "analyzer.run.stop.arm_timeout": "பட்டியல் நேரத்துக்குள் திறக்கப்படாததால் புதுப்பிப்பு ரத்துசெய்யப்பட்டது.",
     "analyzer.run.stop.cancelled": "புதுப்பிப்பு ரத்துசெய்யப்பட்டது.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "பின்தொடர்வது நேரத்துக்குள் திறக்கப்படவில்லை. பின்தொடர்பவர்கள் சேமிக்கப்பட்டது.",
     "analyzer.run.stop.incomplete": "பட்டியல் Instagram-இன் எண்ணிக்கையுடன் பொருந்தவில்லை, அதனால் யாரும் இழந்தவராகக் குறிக்கப்படவில்லை.",
     "analyzer.run.stop.interrupted": "நீங்கள் பட்டியலிலிருந்து வெளியேறியதால் புதுப்பிப்பு நிறுத்தப்பட்டது. படிக்கப்பட்டவை சேமிக்கப்பட்டன.",
-    "analyzer.run.stop.limit": "தினசரி வரம்பில் புதுப்பிப்பு நிறுத்தப்பட்டது. படிக்கப்பட்டவை சேமிக்கப்பட்டன.",
+    "analyzer.run.stop.limit": "ஒரு வரம்பில் புதுப்பிப்பு நிறுத்தப்பட்டது. படிக்கப்பட்டவை சேமிக்கப்பட்டன.",
     "analyzer.run.stop.page_timeout": "ஒரு பக்கம் 20 வினாடிகளுக்குள் ஏற்றப்படாததால் புதுப்பிப்பு நிறுத்தப்பட்டது. புதுப்பிப்புகள் சிறிது காலம் இடைநிறுத்தப்பட்டுள்ளன.",
     "analyzer.run.stop.safety": "உங்கள் கணக்கைப் பாதுகாக்கப் புதுப்பிப்பு நிறுத்தப்பட்டது. புதுப்பிப்புகள் சிறிது காலம் இடைநிறுத்தப்பட்டுள்ளன.",
     "analyzer.run.stop.stalled": "பட்டியல் ஏற்றப்படுவது நின்றதால் புதுப்பிப்பு நிறுத்தப்பட்டது. புதுப்பிப்புகள் சிறிது காலம் இடைநிறுத்தப்பட்டுள்ளன.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "உங்கள் {list} இறுதி வரை படிக்கப்பட்டது.",
     "analyzer.outcome.incomplete": "உங்கள் {list} இறுதி வரை படிக்கப்பட்டது, ஆனால் அது Instagram-இன் எண்ணிக்கையுடன் பொருந்தவில்லை, அதனால் யாரும் இழந்தவராகக் குறிக்கப்படவில்லை.",
     "analyzer.outcome.interrupted": "நீங்கள் பட்டியலிலிருந்து வெளியேறியதால் புதுப்பிப்பு நிறுத்தப்பட்டது. படிக்கப்பட்டவை சேமிக்கப்பட்டன.",
-    "analyzer.outcome.limit": "பட்டியல் பக்கங்களின் தினசரி வரம்பு எட்டப்பட்டது. நாளை தொடரும்.",
+    "analyzer.outcome.limit": "ஒரு வரம்பை எட்டியது: இன்றைய பட்டியல் பக்கங்கள் அல்லது ஒரு பட்டியலில் 3,000 கணக்குகள். படிக்கப்பட்டவை சேமிக்கப்பட்டன; யாரும் விலகியவராகக் குறிக்கப்படவில்லை.",
     "analyzer.outcome.other": "புதுப்பிப்பு முடிந்தது.",
     "analyzer.outcome.page_timeout": "உங்கள் {list}-இன் ஒரு பக்கம் 20 வினாடிகளுக்குள் ஏற்றப்படவில்லை. Instagram பட்டியல் கோரிக்கைகளை மெதுவாக்குகிறது என்று இதற்குப் பொருளாகலாம், அதனால் MyInsta உடனே நிறுத்தியது.",
     "analyzer.outcome.quick_done": "அறிந்த கணக்குகள் தோன்றும் வரை புதிய பின்தொடர்பவர்கள் படிக்கப்பட்டனர்.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "இப்போது கிடைக்காது",
     "analyzer.update.none_left": "இன்று மீதம் இல்லை",
     "analyzer.update.not_now": "கிடைக்காது",
+    "analyzer.update.partial": "ஒரு பட்டியலில் 3,000-க்கும் மேற்பட்ட கணக்குகள் உள்ளன: இந்தப் புதுப்பிப்பு அதை மேலிருந்து ஒரு வரம்பு வரை படிக்கும். படித்த கணக்குகளின் புதிய பெயர்களையும் பயனர்பெயர் மாற்றங்களையும் சேமிக்கும், ஆனால் யார் விலகினார்கள் அல்லது யார் உங்களைப் பின்தொடரவில்லை என்பதை அறிய முடியாது.",
     "analyzer.update.notify": "கிடைக்கும்போது எனக்குத் தெரிவி",
     "analyzer.update.quick_help": "பின்தொடர்பவர்களின் மேல்பகுதியை, புதியவர்கள் இருக்கும் இடத்தை, ஏற்கெனவே அறிந்த கணக்குகள் வரும் வரை படிக்கும். புதிய பின்தொடர்பவர்களைக் கண்டறியும்.",
     "analyzer.update.quick_pages": "1 முதல் 3 பக்கங்கள்",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "இயக்கு",
     "media.center.users_sort.size": "அதிக இடம்",
     "media.viewer.capture": "ஃபிரேமைச் சேமி",
+    "media.viewer.details": "விவரங்கள்",
+    "media.viewer.chat_missing": "இந்த உரையாடல் இனி இந்த ஃபோனில் இல்லை",
+    "media.center.select_none": "அனைத்தையும் தேர்வுநீக்கு",
     "media.viewer.captured": "ஃபிரேம் புகைப்படமாகச் சேமிக்கப்பட்டது",
     "media.viewer.capture_failed": "இந்த ஃபிரேமைச் சேமிக்க முடியவில்லை",
     "media.center.empty_filter": "இந்த வடிப்பானுடன் இங்கே எதுவும் இல்லை.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "ஒலிக் கோப்பை நகலெடுக்க முடியவில்லை",
     "settings.conversation_sounds.title": "உரையாடல் ஒலிகள்",
     "settings.conversation_sounds.summary": "ஒவ்வொரு அரட்டைக்கும் குழுவுக்கும் வெவ்வேறு அறிவிப்பு ஒலி, Instagram-ஐத் திறக்காமலே யார் எழுதினார் என்பதை அறியலாம். அரட்டையில் MyInsta விருப்பங்கள் பொத்தானிலிருந்து (⋮) அமைக்கவும்; ஒலி அமைக்கப்பட்ட அரட்டைகளை இந்தப் பட்டியல் காட்டும்.",
-    "settings.section.notifications": "அறிவிப்புகள்"
+    "settings.section.notifications": "அறிவிப்புகள்",
+    "settings.update.notes_missing": "வெளியீட்டுக் குறிப்புகள் வழங்கப்படவில்லை.",
+    "analyzer.run.refuse.too_large": "உங்கள் பட்டியல்கள் முழு அப்டேட்க்குப் பெரிதாக உள்ளன. ஒரு பட்டியலுக்கு 3,000 கணக்குகள் வரை இது செயல்படும்."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} உருவாக்குநர் கொடி இறக்குமதி செய்யப்பட்டது.",
       "other": "{count} உருவாக்குநர் கொடிகள் இறக்குமதி செய்யப்பட்டன."
     },
+    "settings.backup.items": {
+      "one": "{count} உருப்படி",
+      "other": "{count} உருப்படிகள்"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} கணக்கு",
+      "other": "{count} கணக்குகள்"
+    },
+    "settings.backup.people": {
+      "one": "பட்டியல்களில் {count} பேர்",
+      "other": "பட்டியல்களில் {count} பேர்"
+    },
+    "settings.backup.import_history": {
+      "one": "உங்கள் வரலாற்றில் சேர்க்கப்படும் உருப்படிகள்: {count}. ஏற்கெனவே உள்ளவை அப்படியே இருக்கும்.",
+      "other": "உங்கள் வரலாற்றில் சேர்க்கப்படும் உருப்படிகள்: {count}. ஏற்கெனவே உள்ளவை அப்படியே இருக்கும்."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "பகுப்பாய்வி மீட்டெடுக்கப்படும் கணக்குகள்: {count}. இந்த ஃபோனில் பகுப்பாய்வித் தரவு உள்ள கணக்கு தன் தரவையே வைத்திருக்கும்.",
+      "other": "பகுப்பாய்வி மீட்டெடுக்கப்படும் கணக்குகள்: {count}. இந்த ஃபோனில் பகுப்பாய்வித் தரவு உள்ள கணக்கு தன் தரவையே வைத்திருக்கும்."
+    },
+    "settings.backup.imported_history": {
+      "one": "வரலாற்றில் சேர்க்கப்பட்ட உருப்படிகள்: {count}.",
+      "other": "வரலாற்றில் சேர்க்கப்பட்ட உருப்படிகள்: {count}."
+    },
+    "settings.backup.imported_previews": {
+      "one": "வரலாற்றில் சேர்க்கப்பட்ட முன்னோட்டங்கள்: {count}.",
+      "other": "வரலாற்றில் சேர்க்கப்பட்ட முன்னோட்டங்கள்: {count}."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "பகுப்பாய்வி மீட்டெடுக்கப்பட்ட கணக்குகள்: {count}.",
+      "other": "பகுப்பாய்வி மீட்டெடுக்கப்பட்ட கணக்குகள்: {count}."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "இந்த ஃபோனில் ஏற்கெனவே பகுப்பாய்வித் தரவு இருந்து அதை வைத்துக்கொண்ட கணக்குகள்: {count}.",
+      "other": "இந்த ஃபோனில் ஏற்கெனவே பகுப்பாய்வித் தரவு இருந்து அதை வைத்துக்கொண்ட கணக்குகள்: {count}."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "இந்த ஃபோனில் பின் செய்த அரட்டைகள்: {count}",
+      "other": "இந்த ஃபோனில் பின் செய்த அரட்டைகள்: {count}"
+    },
+    "settings.backup.messages": {
+      "one": "{count} செய்தி",
+      "other": "{count} செய்திகள்"
+    },
+    "settings.backup.files": {
+      "one": "{count} கோப்பு",
+      "other": "{count} கோப்புகள்"
+    },
+    "settings.backup.import_pins": {
+      "one": "இந்த ஃபோனில் உள்ளவற்றுடன் சேர்க்கப்படும் பின் செய்த அரட்டைகள்: {count}.",
+      "other": "இந்த ஃபோனில் உள்ளவற்றுடன் சேர்க்கப்படும் பின் செய்த அரட்டைகள்: {count}."
+    },
+    "settings.backup.import_unsent": {
+      "one": "உங்கள் காப்பகத்தில் சேர்க்கப்படும் செய்திகள்: {count}. ஏற்கெனவே உள்ளவை அப்படியே இருக்கும்.",
+      "other": "உங்கள் காப்பகத்தில் சேர்க்கப்படும் செய்திகள்: {count}. ஏற்கெனவே உள்ளவை அப்படியே இருக்கும்."
+    },
+    "settings.backup.imported_pins": {
+      "one": "சேர்க்கப்பட்ட பின் செய்த அரட்டைகள்: {count}.",
+      "other": "சேர்க்கப்பட்ட பின் செய்த அரட்டைகள்: {count}."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "சேர்க்கப்பட்ட திரும்பப் பெறப்பட்ட செய்திகள்: {count}.",
+      "other": "சேர்க்கப்பட்ட திரும்பப் பெறப்பட்ட செய்திகள்: {count}."
+    },
+    "settings.backup.imported_files": {
+      "one": "சேர்க்கப்பட்ட சேமித்த படங்கள், வீடியோக்கள், குரல் செய்திகள்: {count}.",
+      "other": "சேர்க்கப்பட்ட சேமித்த படங்கள், வீடியோக்கள், குரல் செய்திகள்: {count}."
+    },
     "settings.content_filters.entries": {
       "one": "{count} பதிவு",
       "other": "{count} பதிவுகள்"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} பின்தொடர்வது",
       "other": "{count} பின்தொடர்வது"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "{date} முதல் குறைந்தது {count} பேர் உங்களைப் பின்தொடர்வதை நிறுத்தினர். முழுப் பட்டியலையும் படிக்க முடியாத அளவுக்கு உங்களுக்குப் பின்தொடர்பவர்கள் அதிகம், எனவே யார் என்று MyInsta சொல்ல முடியாது.",
+      "other": "{date} முதல் குறைந்தது {count} பேர் உங்களைப் பின்தொடர்வதை நிறுத்தினர். முழுப் பட்டியலையும் படிக்க முடியாத அளவுக்கு உங்களுக்குப் பின்தொடர்பவர்கள் அதிகம், எனவே யார் என்று MyInsta சொல்ல முடியாது."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram {count} பின்தொடர்பவரைக் காட்டுகிறது; உங்கள் சேமித்த பட்டியலில் {known} பேர் உள்ளனர். விரைவுச் சோதனை புதியவர்களைக் கண்டறியும்; யார் விலகினார் என்பதை முழு அப்டேட் மட்டுமே சொல்லும்.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} பயனர்",
       "other": "{count} பயனர்கள்"
+    },
+    "navigation.quick.new": {
+      "one": "{count} புதியவை",
+      "other": "{count} புதியவை"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "திரும்பப் பெறப்பட்ட புதிய செய்திகள்: {count}",
+      "other": "திரும்பப் பெறப்பட்ட புதிய செய்திகள்: {count}"
     }
   }
 }

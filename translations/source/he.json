@@ -356,6 +356,20 @@
     "media.highlight.download": "הורדת ההדגשה",
     "media.highlight.loading": "טוען את ההדגשה…",
     "media.highlight.select": "בחירת הדגשים",
+    "media.release.collapsed": "מכווץ",
+    "media.release.expanded": "מורחב",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "בנייה",
+    "media.release.footer.channel": "ערוץ",
+    "media.release.footer.version": "גרסה",
+    "media.release.heading": "גרסה {version} — {channel}, בנייה {build}",
+    "media.release.section.added": "נוסף ({count})",
+    "media.release.section.fixed": "תוקן ({count})",
+    "media.release.section.gestures": "מחוות נסתרות ({count})",
+    "media.release.section.improved": "שופר ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "הוסר ({count})",
+    "media.release.section.security": "אבטחה ({count})",
     "media.select.button": "בחירת פוסטים והדגשים",
     "media.select.limit": "עד {count} פריטים בכל פעם",
     "media.select.not_selected": "לא נבחר",
@@ -692,6 +706,7 @@
     "media.unsent.on": "הלכידה פעילה",
     "media.unsent.once": "צפייה חד־פעמית",
     "media.unsent.open_conversation": "פתיחת השיחה",
+    "media.unsent.other_account": "התקבל בחשבון אחר · לא הגיע אף פעם לטלפון הזה",
     "media.unsent.pause": "השהיית ההפעלה",
     "media.unsent.photo": "תמונה",
     "media.unsent.photos": "תמונות",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "קלאסי",
     "navigation.appearance.compact": "קומפקטי בזמן גלילה",
     "navigation.appearance.compact_help": "גלילה מצמצמת את הסרגל ללשונית שנבחרה, בכל לשונית. בפריסה המופרדת, החיפוש שומר על בועה משלו.",
+    "navigation.appearance.compact_reels": "הסתרת הסרגל ב־Reels",
+    "navigation.appearance.compact_reels_help": "ב־Reels, גלילה מסתירה את כל הסרגל כדי שהסרטון ימלא את המסך. כבוי: הסרגל נשאר ב־Reels בזמן הגלילה.",
     "navigation.appearance.continue": "המשך עריכה",
     "navigation.appearance.contrast": "ייתכן שהניגודיות של חלק מצבעי הסמלים נמוכה מעל תוכן בהיר או כהה. הגדילו את האטימות או התאימו את צבעי הניווט בערכות הנושא.",
     "navigation.appearance.dimensions": "גודל ומרווחים",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "מחוון קשרי מעקב בפרופיל",
     "settings.advanced_settings.summary": "הגדרות המפתח של Instagram וכלים מוגבלים לחברי MyInsta.",
     "settings.advanced_settings.title": "אפשרויות מתקדמות",
-    "settings.allow_screenshots_dms.aliases": "צילום מסך לכידה תמונה",
-    "settings.allow_screenshots_dms.summary": "מתן אפשרות לצילומי מסך בהודעות פרטיות שבהן Instagram בדרך כלל חוסם אותם.",
-    "settings.allow_screenshots_dms.title": "מתן אפשרות לצילומי מסך בהודעות פרטיות",
+    "settings.allow_screenshots_dms.aliases": "צילום מסך לכידה תמונה הקלטת מסך הקלטה וידאו screenshot recording",
+    "settings.allow_screenshots_dms.summary": "צילומי מסך והקלטת מסך בכל מקום ב־Instagram, כולל הודעות פרטיות, מדיה לצפייה חד־פעמית וסטוריז. Instagram לא מקבל על כך הודעה.",
+    "settings.allow_screenshots_dms.title": "מתן אפשרות לצילומי מסך ולהקלטת מסך",
     "settings.auto_ota_update.summary": "בדיקה כשפותחים את Instagram או חוזרים אליו. שליחת התראה והצגת הערות גרסה חדשות בדף הבית. ההורדות נשארות ידניות.",
     "settings.auto_ota_update.title": "בדיקות אוטומטיות",
     "settings.back.instagram": "חזרה ל־Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "בחרו היכן לשמור את הגיבוי.",
     "settings.backup.export_failed": "הייצוא נכשל: {reason}",
     "settings.backup.export_flags": "שמירת דגלי המפתח ששונו בחשבון הנוכחי גם כן.",
-    "settings.backup.export_help": "שמירת הגדרות MyInsta בגיבוי JSON. דגלי מפתח הם אופציונליים.",
+    "settings.backup.export_help": "שמירת גיבוי MyInsta כקובץ ZIP אחד. בחרו מה ייכלל בו.",
     "settings.backup.file_failed": "לא ניתן לעבד את הקובץ שנבחר",
     "settings.backup.flags": "הכללת דגלי מפתח",
     "settings.backup.flags_import_unavailable": "לא ניתן לייבא דגלי מפתח ב־APK הזה.",
     "settings.backup.flags_missing": "הקובץ אינו מכיל דגלי מפתח.",
     "settings.backup.flags_session_changed": "ההפעלה הפעילה של Instagram השתנתה או שלא ניתן היה לשמור עליה. בחרו שוב את הקובץ להכללת DevFlags. עדיין אפשר לשחזר את הגדרות MyInsta בלעדיהם.",
     "settings.backup.flags_unavailable": "דגלי מפתח אינם זמינים ב־APK הזה.",
+    "settings.backup.area_locked": "כדי לכלול את האזור הזה, צריך קודם לפתוח אותו ולבטל את הנעילה.",
+    "settings.backup.part.history": "היסטוריה",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "תצוגות מקדימות של ההיסטוריה",
+    "settings.backup.part.previews_detail": "תצוגות מקדימות שמורות: {files} · {size}",
+    "settings.backup.part.analyzer": "מנתח",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "מחשב גודל…",
+    "settings.backup.full": "גיבוי מלא",
+    "settings.backup.full_help": "כל מה שמופיע למטה וקיים בטלפון הזה.",
+    "settings.backup.part.settings": "הגדרות וערכות נושא",
+    "settings.backup.part.settings_detail": "הגדרות MyInsta וערכות נושא שמורות · {size}",
+    "settings.backup.part.pins": "שיחות מוצמדות",
+    "settings.backup.part.unsent": "הודעות ששליחתן בוטלה",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. שיחות מוסתרות לא נכללות.",
+    "settings.backup.part.media": "מדיה של הודעות ששליחתן בוטלה",
+    "settings.backup.part.media_detail": "תמונות, סרטונים והודעות קוליות שמורים: {files} · {size}",
+    "settings.backup.part_unavailable": "לא זמין ב־APK הזה.",
+    "settings.backup.size_unknown": "הגודל לא זמין.",
+    "settings.backup.export_private": "הקובץ לא מוצפן. כל מי שיש לו את הקובץ יכול לקרוא את ההודעות שבו.",
+    "settings.backup.nothing_selected": "יש לבחור חלק אחד לפחות.",
+    "settings.backup.import_parts": "בחרו מה לשחזר.",
+    "settings.backup.import_parts_dated": "גיבוי מ־{date}. בחרו מה לשחזר.",
+    "settings.backup.import_merge": "שיחות מוצמדות, הודעות ששליחתן בוטלה וההיסטוריה מתווספות לאלה שבטלפון הזה, ושום דבר לא נמחק. המנתח חוזר רק לחשבונות שאין להם כאן נתוני מנתח. ההגדרות מחליפות את הגדרות MyInsta הנוכחיות שלכם.",
+    "settings.backup.restoring": "משחזר את הגיבוי…",
+    "settings.backup.restored_title": "הגיבוי שוחזר",
+    "settings.backup.restored_partly": "הגיבוי שוחזר חלקית",
+    "settings.backup.nothing_new": "כל מה שנבחר כבר היה בטלפון הזה.",
+    "settings.backup.part_failed": "לא ניתן היה לשחזר את {part}: {reason}",
     "settings.backup.import_failed": "הייבוא נכשל: {reason}",
     "settings.backup.import_flags": "החלת דגלי המפתח של הקובץ הזה גם על החשבון הנוכחי.",
     "settings.backup.import_help": "הגדרות MyInsta מיובאות תמיד. דגלי מפתח מיובאים רק אם נבחרו.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "שמירת הגדרות הניסויים ששונו כגיבוי JSON שניתן לייבא.",
     "settings.backup_experiments.title": "ייצוא הגדרות מותאמות",
     "settings.backup_settings.aliases": "גיבוי שחזור הגדרות עותק",
-    "settings.backup_settings.summary": "ייצוא או שחזור הגדרות MyInsta. ל־DevFlags של Instagram יש כלי ייבוא נפרד.",
+    "settings.backup_settings.summary": "ייצוא או שחזור של הגדרות MyInsta, שיחות מוצמדות, הודעות ששליחתן בוטלה, ההיסטוריה והמנתח. ל־DevFlags של Instagram יש כלי ייבוא נפרד.",
     "settings.backup_settings.title": "גיבוי",
     "settings.biometric_device_credential.summary": "אפשרו במפורש שימוש בקוד PIN, בתבנית או בסיסמת המכשיר כחלופה לזיהוי ביומטרי. הגדירו תחילה נעילה למכשיר.",
     "settings.biometric_device_credential.title": "אפשר נעילת מסך של המכשיר",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "מצב רפאים, רפאים",
     "settings.ghostmod_status_navbar.summary": "הצגת סמל הרפאים כשאפשרות פרטיות כלשהי של מצב רפאים פעילה.",
     "settings.ghostmod_status_navbar.title": "סמל מצב רפאים",
+    "settings.ghostmod_status_quick_only.summary": "הצגת סמל הרפאים רק כשאפשרות עם הברק פעילה. אפשרויות בלי הברק נשארות פעילות בלי הסמל.",
+    "settings.ghostmod_status_quick_only.title": "רק אפשרויות עם ברק",
     "settings.help_settings.summary": "מדריכים, דיווחי באגים וקהילת MyInsta.",
     "settings.help_settings.title": "עזרה",
     "settings.help_settings.aliases": "עזרה ותמיכה, עזרה, תמיכה",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta והאנשים שמאחוריו",
     "settings.home.advanced": "DevFlags של Instagram וכלים מוגבלים",
     "settings.home.appearance": "ערכות נושא, גופנים, אימוג'י, סמל וניווט",
-    "settings.home.backup": "ייצוא או שחזור הגדרות MyInsta",
+    "settings.home.backup": "ייצוא או שחזור של גיבוי MyInsta",
     "settings.home.distraction": "חסימת תוכן, הצעות ו־Meta AI",
     "settings.home.downloads": "שמירה, איכות וידאו ומטמון",
     "settings.home.feed": "דף הבית, פוסטים, לייקים ומחוות",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "נצפה אחרי תשובה",
     "settings.selected_description": "נבחר · {description}",
     "settings.settings_export.aliases": "גיבוי ייצוא הגדרות",
-    "settings.settings_export.summary": "שמירת הגדרות MyInsta, עם בחירה מפורשת ואופציונלית להכללת DevFlags של Instagram.",
-    "settings.settings_export.title": "ייצוא הגדרות MyInsta",
+    "settings.settings_export.summary": "בחרו מה לשמור: הגדרות, שיחות מוצמדות, הודעות ששליחתן בוטלה, היסטוריה, מנתח והמדיה שלהם.",
+    "settings.settings_export.title": "ייצוא גיבוי",
     "settings.settings_import.aliases": "גיבוי ייבוא שחזור הגדרות",
-    "settings.settings_import.summary": "תצוגה מקדימה ושחזור גיבוי MyInsta. ל־DevFlags עצמאיים של Instagram השתמשו באפשרויות מתקדמות.",
-    "settings.settings_import.title": "ייבוא הגדרות MyInsta",
+    "settings.settings_import.summary": "שחזור גיבוי MyInsta או קובץ הגדרות מגרסה ישנה יותר. ל־DevFlags עצמאיים של Instagram השתמשו באפשרויות מתקדמות.",
+    "settings.settings_import.title": "ייבוא גיבוי",
     "settings.settings_page.summary": "פרטיות, מדיה ו־Instagram אישי יותר.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "שמרו פוסטים, Reels, סטוריז, הודעות ו־Instants בתיקיות משלהם (posts, reels, stories, dm, instants), בתוך תיקיית שם המשתמש כשהיא פעילה.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "בעיות ידועות",
     "settings.update.not_checked": "טרם נבדק",
     "settings.update.notes_label": "{version} · הערות גרסה",
-    "settings.update.notes_missing": "לא סופקו הערות גרסה.",
     "settings.update.page": "דף הגרסה",
     "settings.update.rollback": "חזרה לגרסה קודמת",
     "settings.update.security": "אבטחה",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "איפוס הכול",
     "navigation.reset_all_confirm": "סרגל הניווט וסרגל הכלים של כל סוג מסך חוזרים לסדר של Instagram, וסוג המסך חוזר לברירת המחדל של Instagram. ה־devflags שלכם נשארים כפי שהם. לאחר מכן Instagram מופעל מחדש.",
     "navigation.quick.analyzer": "מנתח",
+    "navigation.quick.analyzer_summary": "עוקבים ושינויים בחשבון",
+    "navigation.quick.analyzer_week": "השבוע: {new} עוקבים חדשים, {lost} עזבו",
     "navigation.quick.double_tap": "הקשה כפולה על הבית",
     "navigation.quick.double_tap_summary": "ההקשה השנייה פותחת את התפריט במקום ההקשה השנייה של Instagram.",
     "navigation.quick.ghost": "מצב רפאים",
     "navigation.quick.ghost_off": "כבוי",
     "navigation.quick.ghost_on": "פעיל",
     "navigation.quick.history": "היסטוריה",
+    "navigation.quick.history_summary": "פוסטים, Reels וסטוריז שראיתם",
     "navigation.quick.media_center": "מרכז המדיה",
+    "navigation.quick.media_center_summary": "הורדות ומועדפים",
     "navigation.quick.opens_with": "נפתח עם",
     "navigation.quick.settings": "הגדרות MyInsta",
+    "navigation.quick.settings_summary": "ערכות נושא, Glass, מחוות וגיבוי",
     "navigation.quick.shortcuts": "קיצורים",
     "navigation.quick.summary": "החליקו מכפתור הבית לכיוון המסך לקיצורי דרך של MyInsta. הקשה ולחיצה ארוכה על הבית פועלות כמו קודם.",
     "navigation.quick.swipe": "החלקה מהבית",
     "navigation.quick.swipe_summary": "החליקו אל קיצור והרימו את האצבע כדי לפתוח אותו.",
     "navigation.quick.title": "ניווט מהיר",
     "navigation.quick.unsent": "הודעות ששליחתן בוטלה",
+    "navigation.quick.unsent_summary": "הודעות שנמחקו ונשמרו בטלפון הזה",
     "navigation.screen.title": "סוג מסך",
     "navigation.screen.help": "Instagram בונה את הלשוניות והסרגל של המסך שנבחר אחרי הפעלה מחדש. «ברירת המחדל של Instagram» מסירה את ה־devflags של סוג המסך, והמסך של החשבון שלכם חוזר.",
     "navigation.screen.default": "ברירת המחדל של Instagram",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "מגבלת דפי הרשימה להיום הושגה. נסו שוב מחר.",
     "analyzer.run.refuse.quick_budget": "ניצלתם את הבדיקות המהירות של היום. נסו שוב מחר.",
     "analyzer.run.refuse.running": "עדכון כבר פועל.",
-    "analyzer.run.refuse.too_large": "הרשימות שלכם גדולות מדי לעדכון מלא. זה עובד עד 3,000 חשבונות לרשימה.",
     "analyzer.run.stop.account": "העדכון נעצר כי החשבון השתנה.",
     "analyzer.run.stop.arm_timeout": "העדכון בוטל כי הרשימה לא נפתחה בזמן.",
     "analyzer.run.stop.cancelled": "העדכון בוטל.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "הלשונית «במעקב» לא נפתחה בזמן. רשימת העוקבים נשמרה.",
     "analyzer.run.stop.incomplete": "הרשימה לא תאמה את הספירה של Instagram, ולכן אף אחד לא סומן כאבוד.",
     "analyzer.run.stop.interrupted": "העדכון נעצר כי יצאתם מהרשימה. מה שנקרא נשמר.",
-    "analyzer.run.stop.limit": "העדכון נעצר במגבלה היומית. מה שנקרא נשמר.",
+    "analyzer.run.stop.limit": "העדכון נעצר במגבלה. מה שנקרא נשמר.",
     "analyzer.run.stop.page_timeout": "דף לא נטען תוך 20 שניות ולכן העדכון נעצר. העדכונים מושהים לזמן מה.",
     "analyzer.run.stop.safety": "העדכון נעצר כדי לשמור על החשבון שלכם. העדכונים מושהים לזמן מה.",
     "analyzer.run.stop.stalled": "הרשימה הפסיקה להיטען ולכן העדכון נעצר. העדכונים מושהים לזמן מה.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "רשימת {list} שלכם נקראה עד הסוף.",
     "analyzer.outcome.incomplete": "רשימת {list} שלכם נקראה עד הסוף, אבל לא תאמה את הספירה של Instagram, ולכן אף אחד לא סומן כאבוד.",
     "analyzer.outcome.interrupted": "יצאתם מהרשימה ולכן העדכון נעצר. מה שנקרא נשמר.",
-    "analyzer.outcome.limit": "מגבלת הדפים היומית הושגה. ההמשך מחר.",
+    "analyzer.outcome.limit": "הושגה מגבלה: דפי הרשימות של היום, או 3,000 חשבונות ברשימה אחת. מה שנקרא נשמר, ואף אחד לא מסומן כמי שעזב.",
     "analyzer.outcome.other": "העדכון הסתיים.",
     "analyzer.outcome.page_timeout": "דף ברשימת {list} שלכם לא נטען תוך 20 שניות. ייתכן ש־Instagram מאט בקשות רשימה, ולכן MyInsta נעצר מיד.",
     "analyzer.outcome.quick_done": "העוקבים החדשים ביותר נקראו עד שהופיעו חשבונות מוכרים.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "לא זמין כרגע",
     "analyzer.update.none_left": "לא נותר היום",
     "analyzer.update.not_now": "לא זמין",
+    "analyzer.update.partial": "ברשימה יש יותר מ־3,000 חשבונות: העדכון הזה קורא אותה מלמעלה עד מגבלה מסוימת. הוא שומר שמות חדשים ושינויי שם משתמש של החשבונות שהוא קורא, אבל לא יכול לדעת מי עזב או מי לא עוקב אחריכם.",
     "analyzer.update.notify": "הודיעו לי כשיהיה זמין",
     "analyzer.update.quick_help": "קורא את ראש רשימת העוקבים, שבו החדשים ביותר, עד שהוא פוגש חשבונות שהוא כבר מכיר. מוצא עוקבים חדשים.",
     "analyzer.update.quick_pages": "1 עד 3 דפים",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "הפעלה",
     "media.center.users_sort.size": "הכי הרבה נפח",
     "media.viewer.capture": "שמירת פריים",
+    "media.viewer.details": "פרטים",
+    "media.viewer.chat_missing": "השיחה הזו כבר לא נמצאת בטלפון הזה",
+    "media.center.select_none": "ביטול הבחירה",
     "media.viewer.captured": "הפריים נשמר כתמונה",
     "media.viewer.capture_failed": "לא ניתן לשמור את הפריים",
     "media.center.empty_filter": "אין כאן כלום עם המסנן הזה.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "לא ניתן להעתיק את קובץ הצליל",
     "settings.conversation_sounds.title": "צלילי שיחות",
     "settings.conversation_sounds.summary": "צליל התראה שונה לכל שיחה או קבוצה, כדי לדעת מי כתב בלי לפתוח את Instagram. מגדירים אותו בשיחה דרך כפתור האפשרויות של MyInsta (⋮); הרשימה הזו מציגה את השיחות שיש להן צליל.",
-    "settings.section.notifications": "התראות"
+    "settings.section.notifications": "התראות",
+    "settings.update.notes_missing": "לא סופקו הערות גרסה.",
+    "analyzer.run.refuse.too_large": "הרשימות שלכם גדולות מדי לעדכון מלא. זה עובד עד 3,000 חשבונות לרשימה."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3418,6 +3476,91 @@
       "two": "יובאו שני דגלי מפתח ({count}).",
       "other": "יובאו {count} דגלי מפתח."
     },
+    "settings.backup.items": {
+      "one": "{count} פריט",
+      "two": "{count} פריטים",
+      "other": "{count} פריטים"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} חשבון",
+      "two": "{count} חשבונות",
+      "other": "{count} חשבונות"
+    },
+    "settings.backup.people": {
+      "one": "{count} אדם ברשימות",
+      "two": "{count} אנשים ברשימות",
+      "other": "{count} אנשים ברשימות"
+    },
+    "settings.backup.import_history": {
+      "one": "פריטים שיתווספו להיסטוריה: {count}. פריטים שכבר נמצאים כאן נשמרים.",
+      "two": "פריטים שיתווספו להיסטוריה: {count}. פריטים שכבר נמצאים כאן נשמרים.",
+      "other": "פריטים שיתווספו להיסטוריה: {count}. פריטים שכבר נמצאים כאן נשמרים."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "חשבונות שהמנתח שלהם ישוחזר: {count}. חשבון שכבר יש לו נתוני מנתח בטלפון הזה שומר על שלו.",
+      "two": "חשבונות שהמנתח שלהם ישוחזר: {count}. חשבון שכבר יש לו נתוני מנתח בטלפון הזה שומר על שלו.",
+      "other": "חשבונות שהמנתח שלהם ישוחזר: {count}. חשבון שכבר יש לו נתוני מנתח בטלפון הזה שומר על שלו."
+    },
+    "settings.backup.imported_history": {
+      "one": "פריטים שנוספו להיסטוריה: {count}.",
+      "two": "פריטים שנוספו להיסטוריה: {count}.",
+      "other": "פריטים שנוספו להיסטוריה: {count}."
+    },
+    "settings.backup.imported_previews": {
+      "one": "תצוגות מקדימות שנוספו להיסטוריה: {count}.",
+      "two": "תצוגות מקדימות שנוספו להיסטוריה: {count}.",
+      "other": "תצוגות מקדימות שנוספו להיסטוריה: {count}."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "חשבונות שהמנתח שלהם שוחזר: {count}.",
+      "two": "חשבונות שהמנתח שלהם שוחזר: {count}.",
+      "other": "חשבונות שהמנתח שלהם שוחזר: {count}."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "חשבונות שכבר היו להם נתוני מנתח בטלפון הזה ושמרו עליהם: {count}.",
+      "two": "חשבונות שכבר היו להם נתוני מנתח בטלפון הזה ושמרו עליהם: {count}.",
+      "other": "חשבונות שכבר היו להם נתוני מנתח בטלפון הזה ושמרו עליהם: {count}."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "שיחות מוצמדות בטלפון הזה: {count}",
+      "two": "שיחות מוצמדות בטלפון הזה: {count}",
+      "other": "שיחות מוצמדות בטלפון הזה: {count}"
+    },
+    "settings.backup.messages": {
+      "one": "{count} הודעה",
+      "two": "{count} הודעות",
+      "other": "{count} הודעות"
+    },
+    "settings.backup.files": {
+      "one": "{count} קובץ",
+      "two": "{count} קבצים",
+      "other": "{count} קבצים"
+    },
+    "settings.backup.import_pins": {
+      "one": "שיחות מוצמדות שיתווספו לאלה שבטלפון הזה: {count}.",
+      "two": "שיחות מוצמדות שיתווספו לאלה שבטלפון הזה: {count}.",
+      "other": "שיחות מוצמדות שיתווספו לאלה שבטלפון הזה: {count}."
+    },
+    "settings.backup.import_unsent": {
+      "one": "הודעות שיתווספו לארכיון: {count}. הודעות שכבר נמצאות כאן נשמרות.",
+      "two": "הודעות שיתווספו לארכיון: {count}. הודעות שכבר נמצאות כאן נשמרות.",
+      "other": "הודעות שיתווספו לארכיון: {count}. הודעות שכבר נמצאות כאן נשמרות."
+    },
+    "settings.backup.imported_pins": {
+      "one": "שיחות מוצמדות שנוספו: {count}.",
+      "two": "שיחות מוצמדות שנוספו: {count}.",
+      "other": "שיחות מוצמדות שנוספו: {count}."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "הודעות ששליחתן בוטלה שנוספו: {count}.",
+      "two": "הודעות ששליחתן בוטלה שנוספו: {count}.",
+      "other": "הודעות ששליחתן בוטלה שנוספו: {count}."
+    },
+    "settings.backup.imported_files": {
+      "one": "תמונות, סרטונים והודעות קוליות שמורים שנוספו: {count}.",
+      "two": "תמונות, סרטונים והודעות קוליות שמורים שנוספו: {count}.",
+      "other": "תמונות, סרטונים והודעות קוליות שמורים שנוספו: {count}."
+    },
     "settings.content_filters.entries": {
       "one": "{count} פריט",
       "two": "{count} פריטים",
@@ -3472,6 +3615,11 @@
       "one": "{count} במעקב",
       "two": "{count} במעקב",
       "other": "{count} במעקב"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "מספר האנשים שהפסיקו לעקוב אחריכם מאז {date}, לפחות: {count}. יש לכם יותר מדי עוקבים כדי לקרוא את כל הרשימה, ולכן MyInsta לא יכול לדעת מי.",
+      "two": "מספר האנשים שהפסיקו לעקוב אחריכם מאז {date}, לפחות: {count}. יש לכם יותר מדי עוקבים כדי לקרוא את כל הרשימה, ולכן MyInsta לא יכול לדעת מי.",
+      "other": "מספר האנשים שהפסיקו לעקוב אחריכם מאז {date}, לפחות: {count}. יש לכם יותר מדי עוקבים כדי לקרוא את כל הרשימה, ולכן MyInsta לא יכול לדעת מי."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram מציג {count} עוקב והרשימה השמורה שלכם כוללת {known}. בדיקה מהירה מוצאת מי חדש; רק עדכון מלא יכול לומר מי עזב.",
@@ -3737,6 +3885,16 @@
       "one": "{count} משתמש",
       "other": "{count} משתמשים",
       "two": "{count} משתמשים"
+    },
+    "navigation.quick.new": {
+      "one": "חדשים: {count}",
+      "two": "חדשים: {count}",
+      "other": "חדשים: {count}"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "הודעות חדשות ששליחתן בוטלה: {count}",
+      "two": "הודעות חדשות ששליחתן בוטלה: {count}",
+      "other": "הודעות חדשות ששליחתן בוטלה: {count}"
     }
   }
 }

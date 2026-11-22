@@ -356,6 +356,20 @@
     "media.highlight.download": "ハイライトをダウンロード",
     "media.highlight.loading": "ハイライトを読み込み中…",
     "media.highlight.select": "ハイライトを選択",
+    "media.release.collapsed": "折りたたみ",
+    "media.release.expanded": "展開",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "ビルド",
+    "media.release.footer.channel": "チャンネル",
+    "media.release.footer.version": "バージョン",
+    "media.release.heading": "バージョン {version} — {channel} ビルド {build}",
+    "media.release.section.added": "追加 ({count})",
+    "media.release.section.fixed": "修正 ({count})",
+    "media.release.section.gestures": "隠しジェスチャー ({count})",
+    "media.release.section.improved": "改善 ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "削除 ({count})",
+    "media.release.section.security": "セキュリティ ({count})",
     "media.select.button": "投稿とハイライトを選択",
     "media.select.limit": "一度に選択できるのは最大{count}件です",
     "media.select.not_selected": "未選択",
@@ -692,6 +706,7 @@
     "media.unsent.on": "取得：オン",
     "media.unsent.once": "1回表示",
     "media.unsent.open_conversation": "会話を開く",
+    "media.unsent.other_account": "別のアカウントで受信 · この端末には届いていません",
     "media.unsent.pause": "再生を一時停止",
     "media.unsent.photo": "写真",
     "media.unsent.photos": "写真",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "クラシック",
     "navigation.appearance.compact": "スクロール中はコンパクト",
     "navigation.appearance.compact_help": "スクロールすると、どのタブでもバーが選択中のタブだけに縮小されます。分離レイアウトでは、検索は独自の円に表示されたままです。",
+    "navigation.appearance.compact_reels": "リールでバーを隠す",
+    "navigation.appearance.compact_reels_help": "リールでスクロールするとバー全体が隠れ、動画が画面いっぱいに表示されます。オフ: スクロール中もリールでバーが表示されたままになります。",
     "navigation.appearance.continue": "編集を続ける",
     "navigation.appearance.contrast": "明るい、または暗いコンテンツの上では、アイコンの色のコントラストが低くなることがあります。不透明度を上げるか、テーマでナビゲーションの色を調整してください。",
     "navigation.appearance.dimensions": "サイズと間隔",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "プロフィールのフォロー関係表示",
     "settings.advanced_settings.summary": "Instagramの開発者設定と、利用権限のあるMyInstaメンバー向けツール。",
     "settings.advanced_settings.title": "詳細オプション",
-    "settings.allow_screenshots_dms.aliases": "スクショ スクリーンショット 画面キャプチャ",
-    "settings.allow_screenshots_dms.summary": "Instagramが通常ブロックするDMのスクリーンショットを許可します。",
-    "settings.allow_screenshots_dms.title": "DMのスクリーンショットを許可",
+    "settings.allow_screenshots_dms.aliases": "スクショ スクリーンショット 画面キャプチャ 画面録画 録画 動画 screenshot recording",
+    "settings.allow_screenshots_dms.summary": "DM、1回表示のメディア、ストーリーズを含め、Instagramのどこでもスクリーンショットと画面録画ができます。Instagramには通知されません。",
+    "settings.allow_screenshots_dms.title": "スクリーンショットと画面録画を許可",
     "settings.auto_ota_update.summary": "Instagramを開いたときや戻ったときに更新を確認します。新しいリリースノートをホームで通知・表示します。ダウンロードは引き続き手動です。",
     "settings.auto_ota_update.title": "自動で更新を確認",
     "settings.back.instagram": "Instagramに戻る",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "バックアップの保存先を選んでください。",
     "settings.backup.export_failed": "エクスポートに失敗しました：{reason}",
     "settings.backup.export_flags": "現在のアカウントで変更した開発者フラグも保存します。",
-    "settings.backup.export_help": "MyInstaの設定をJSONバックアップに保存します。開発者フラグを含めるかどうかは任意です。",
+    "settings.backup.export_help": "MyInstaのバックアップを1つのZIPファイルに保存します。含める内容を選んでください。",
     "settings.backup.file_failed": "選択したファイルを処理できませんでした",
     "settings.backup.flags": "開発者フラグを含める",
     "settings.backup.flags_import_unavailable": "このAPKでは開発者フラグをインポートできません。",
     "settings.backup.flags_missing": "このファイルには開発者フラグが含まれていません。",
     "settings.backup.flags_session_changed": "有効なInstagramセッションが変わったか、維持できませんでした。DevFlagsを含めるにはファイルを選び直してください。MyInstaの設定はDevFlagsなしでも復元できます。",
     "settings.backup.flags_unavailable": "このAPKでは開発者フラグを利用できません。",
+    "settings.backup.area_locked": "含めるには、先にこの項目を開いてロックを解除してください。",
+    "settings.backup.part.history": "履歴",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "履歴のプレビュー",
+    "settings.backup.part.previews_detail": "保存済みプレビュー: {files} · {size}",
+    "settings.backup.part.analyzer": "分析",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "サイズを計算中…",
+    "settings.backup.full": "フルバックアップ",
+    "settings.backup.full_help": "以下のうち、この端末にあるものすべて。",
+    "settings.backup.part.settings": "設定とテーマ",
+    "settings.backup.part.settings_detail": "MyInstaの設定と保存済みテーマ · {size}",
+    "settings.backup.part.pins": "ピン留めしたチャット",
+    "settings.backup.part.unsent": "送信取り消しメッセージ",
+    "settings.backup.part.unsent_detail": "{messages} · {size}。非表示チャットは含まれません。",
+    "settings.backup.part.media": "送信取り消しメッセージのメディア",
+    "settings.backup.part.media_detail": "保存済みの写真、動画、ボイスメッセージ: {files} · {size}",
+    "settings.backup.part_unavailable": "このAPKでは利用できません。",
+    "settings.backup.size_unknown": "サイズを取得できません。",
+    "settings.backup.export_private": "このファイルは暗号化されていません。ファイルを持っている人は誰でも中のメッセージを読めます。",
+    "settings.backup.nothing_selected": "少なくとも1つ選択してください。",
+    "settings.backup.import_parts": "復元する項目を選んでください。",
+    "settings.backup.import_parts_dated": "{date}のバックアップです。復元する項目を選んでください。",
+    "settings.backup.import_merge": "ピン留めしたチャット、送信取り消しメッセージ、履歴はこの端末のデータに追加され、何も削除されません。分析は、この端末に分析データがないアカウントの分だけ復元されます。設定は現在のMyInstaの設定を置き換えます。",
+    "settings.backup.restoring": "バックアップを復元中…",
+    "settings.backup.restored_title": "バックアップを復元しました",
+    "settings.backup.restored_partly": "バックアップを一部復元しました",
+    "settings.backup.nothing_new": "選んだ項目はすべてこの端末にありました。",
+    "settings.backup.part_failed": "{part}を復元できませんでした: {reason}",
     "settings.backup.import_failed": "インポートに失敗しました：{reason}",
     "settings.backup.import_flags": "このファイルの開発者フラグも現在のアカウントに適用します。",
     "settings.backup.import_help": "MyInstaの設定は常にインポートされます。開発者フラグは選択した場合だけインポートされます。",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "変更した実験的な設定を、インポート可能なJSONバックアップとして保存します。",
     "settings.backup_experiments.title": "カスタム設定をエクスポート",
     "settings.backup_settings.aliases": "バックアップ 復元 設定 コピー",
-    "settings.backup_settings.summary": "MyInstaの設定をエクスポートまたは復元します。InstagramのDevFlagsには専用のインポーターがあります。",
+    "settings.backup_settings.summary": "MyInstaの設定、ピン留めしたチャット、送信取り消しメッセージ、履歴、分析をエクスポートまたは復元します。Instagram DevFlagsには専用のインポート機能があります。",
     "settings.backup_settings.title": "バックアップ",
     "settings.biometric_device_credential.summary": "生体認証の代わりに端末のPIN、パターン、パスワードの使用を明示的に許可します。先に端末のロックを設定してください。",
     "settings.biometric_device_credential.title": "端末の画面ロックを許可",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "ゴーストモード, ゴースト",
     "settings.ghostmod_status_navbar.summary": "ゴーストモードのプライバシー設定が1つでも有効な間、ゴーストアイコンを表示します。",
     "settings.ghostmod_status_navbar.title": "ゴースト状態アイコン",
+    "settings.ghostmod_status_quick_only.summary": "稲妻マークの項目が有効な間だけゴーストアイコンを表示します。稲妻マークのない項目はアイコンなしで有効のままです。",
+    "settings.ghostmod_status_quick_only.title": "稲妻マークの項目のみ",
     "settings.help_settings.summary": "ガイド、不具合報告、MyInstaコミュニティ。",
     "settings.help_settings.title": "ヘルプ",
     "settings.help_settings.aliases": "ヘルプとサポート, ヘルプ, サポート",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInstaと開発に関わる人々",
     "settings.home.advanced": "InstagramのDevFlagsと制限付きツール",
     "settings.home.appearance": "テーマ、フォント、絵文字、アイコン、ナビゲーション",
-    "settings.home.backup": "MyInstaの設定のエクスポートと復元",
+    "settings.home.backup": "MyInstaのバックアップをエクスポートまたは復元",
     "settings.home.distraction": "コンテンツ、おすすめ、Meta AIをブロック",
     "settings.home.downloads": "保存、動画の品質、キャッシュ",
     "settings.home.feed": "ホーム、投稿、いいね、ジェスチャー",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "返信後に既読にする",
     "settings.selected_description": "選択中 · {description}",
     "settings.settings_export.aliases": "バックアップ エクスポート 設定",
-    "settings.settings_export.summary": "MyInstaの設定を保存します。Instagram DevFlagsを含めるかどうかは明示的に選べます。",
-    "settings.settings_export.title": "MyInstaの設定をエクスポート",
+    "settings.settings_export.summary": "保存する内容を選べます: 設定、ピン留めしたチャット、送信取り消しメッセージ、履歴、分析とそのメディア。",
+    "settings.settings_export.title": "バックアップをエクスポート",
     "settings.settings_import.aliases": "バックアップ インポート 復元 設定",
-    "settings.settings_import.summary": "MyInstaのバックアップをプレビューして復元します。単独のInstagram DevFlagsファイルには「詳細オプション」を使用してください。",
-    "settings.settings_import.title": "MyInstaの設定をインポート",
+    "settings.settings_import.summary": "MyInstaのバックアップ、または古いバージョンの設定ファイルを復元します。単独のInstagram DevFlagsファイルには「詳細オプション」を使用してください。",
+    "settings.settings_import.title": "バックアップをインポート",
     "settings.settings_page.summary": "プライバシー、メディア、自分に合ったInstagram。",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "投稿、リール、ストーリーズ、メッセージ、Instantsを、それぞれのフォルダー（posts、reels、stories、dm、instants）に保存します。ユーザーネームフォルダーがオンの場合は、その中に作ります。",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "既知の問題",
     "settings.update.not_checked": "まだ確認していません",
     "settings.update.notes_label": "{version} · リリースノート",
-    "settings.update.notes_missing": "リリースノートは提供されていません。",
     "settings.update.page": "リリースページ",
     "settings.update.rollback": "以前のバージョンに戻す",
     "settings.update.security": "セキュリティ",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "すべてリセット",
     "navigation.reset_all_confirm": "すべての画面タイプのナビバーとツールバーがInstagramの順序に戻り、画面タイプはInstagram標準に戻ります。ご自身のdevflagはそのままです。その後、Instagramが再起動します。",
     "navigation.quick.analyzer": "分析",
+    "navigation.quick.analyzer_summary": "フォロワーとアカウントの変化",
+    "navigation.quick.analyzer_week": "今週: 新しいフォロワー{new}人、減少{lost}人",
     "navigation.quick.double_tap": "ホームをダブルタップ",
     "navigation.quick.double_tap_summary": "2回目のタップで、Instagram本来の2回目のタップの代わりにメニューが開きます。",
     "navigation.quick.ghost": "ゴーストモード",
     "navigation.quick.ghost_off": "オフ",
     "navigation.quick.ghost_on": "オン",
     "navigation.quick.history": "履歴",
+    "navigation.quick.history_summary": "見た投稿、リール、ストーリーズ",
     "navigation.quick.media_center": "メディアセンター",
+    "navigation.quick.media_center_summary": "ダウンロードとお気に入り",
     "navigation.quick.opens_with": "開く方法",
     "navigation.quick.settings": "MyInstaの設定",
+    "navigation.quick.settings_summary": "テーマ、Glass、ジェスチャー、バックアップ",
     "navigation.quick.shortcuts": "ショートカット",
     "navigation.quick.summary": "ホームから画面の内側へスワイプすると、MyInstaへのショートカットが表示されます。ホームのタップと長押しはこれまでどおり機能します。",
     "navigation.quick.swipe": "ホームからスワイプ",
     "navigation.quick.swipe_summary": "ショートカットまで指をスライドさせ、離すと開きます。",
     "navigation.quick.title": "クイックナビゲーション",
     "navigation.quick.unsent": "送信が取り消されたメッセージ",
+    "navigation.quick.unsent_summary": "この端末に残した削除済みメッセージ",
     "navigation.screen.title": "画面タイプ",
     "navigation.screen.help": "選択した画面のタブとツールバーは、再起動後にInstagramが構築します。Instagram標準では、画面タイプのdevflagが削除され、アカウント本来の画面に戻ります。",
     "navigation.screen.default": "Instagram標準",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "今日のリストのページ上限に達しました。明日もう一度お試しください。",
     "analyzer.run.refuse.quick_budget": "今日のクイック確認を使い切りました。明日もう一度お試しください。",
     "analyzer.run.refuse.running": "更新はすでに実行中です。",
-    "analyzer.run.refuse.too_large": "リストが大きすぎて完全更新できません。1リストあたり3,000アカウントまで対応します。",
     "analyzer.run.stop.account": "アカウントが変わったため、更新を停止しました。",
     "analyzer.run.stop.arm_timeout": "リストが時間内に開かれなかったため、更新をキャンセルしました。",
     "analyzer.run.stop.cancelled": "更新をキャンセルしました。",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "フォロー中が時間内に開かれませんでした。フォロワーは保存されています。",
     "analyzer.run.stop.incomplete": "リストがInstagramの件数と一致しなかったため、減少としてマークされたアカウントはありません。",
     "analyzer.run.stop.interrupted": "リストを離れたため、更新を停止しました。読み取った内容は保存されています。",
-    "analyzer.run.stop.limit": "1日の上限に達したため、更新を停止しました。読み取った内容は保存されています。",
+    "analyzer.run.stop.limit": "上限に達したため更新を停止しました。読み込んだ分は保存されています。",
     "analyzer.run.stop.page_timeout": "ページが20秒以内に読み込まれなかったため、更新を停止しました。しばらく更新を一時停止します。",
     "analyzer.run.stop.safety": "アカウント保護のため更新を停止しました。しばらく更新を一時停止します。",
     "analyzer.run.stop.stalled": "リストの読み込みが止まったため、更新を停止しました。しばらく更新を一時停止します。",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "{list}を最後まで読み取りました。",
     "analyzer.outcome.incomplete": "{list}を最後まで読み取りましたが、Instagramの件数と一致しなかったため、減少としてマークされたアカウントはありません。",
     "analyzer.outcome.interrupted": "リストを離れたため、更新を停止しました。読み取った内容は保存されています。",
-    "analyzer.outcome.limit": "リストのページの1日の上限に達しました。明日続きを行います。",
+    "analyzer.outcome.limit": "上限に達しました: 今日のリストページ数、または1つのリストで3,000件。読み込んだ分は保存され、誰も離脱扱いにはなりません。",
     "analyzer.outcome.other": "更新が終了しました。",
     "analyzer.outcome.page_timeout": "{list}のページが20秒以内に読み込まれませんでした。Instagramがリストのリクエストを遅くしている可能性があるため、MyInstaはすぐに停止しました。",
     "analyzer.outcome.quick_done": "既知のアカウントが現れるまで、最新のフォロワーを読み取りました。",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "現在は利用できません",
     "analyzer.update.none_left": "今日は残りなし",
     "analyzer.update.not_now": "利用不可",
+    "analyzer.update.partial": "リストに3,000件を超えるアカウントがあります。この更新はリストを上から上限まで読み込みます。読み込んだアカウントの新しい名前とユーザーネームの変更は保存しますが、誰が離れたか、誰があなたをフォローしていないかは判断できません。",
     "analyzer.update.notify": "利用可能になったら通知する",
     "analyzer.update.quick_help": "最新のアカウントが並ぶフォロワーの先頭から、既知のアカウントに当たるまで読み取ります。新しいフォロワーを見つけます。",
     "analyzer.update.quick_pages": "1〜3ページ",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "再生",
     "media.center.users_sort.size": "容量順",
     "media.viewer.capture": "フレームを保存",
+    "media.viewer.details": "詳細",
+    "media.viewer.chat_missing": "このスレッドはもうこの端末にありません",
+    "media.center.select_none": "すべて選択解除",
     "media.viewer.captured": "フレームを写真として保存しました",
     "media.viewer.capture_failed": "このフレームを保存できませんでした",
     "media.center.empty_filter": "このフィルターに該当するものはありません。",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "音声ファイルをコピーできませんでした",
     "settings.conversation_sounds.title": "会話ごとの通知音",
     "settings.conversation_sounds.summary": "チャットやグループごとに異なる通知音を設定して、Instagramを開かなくても誰からのメッセージかわかるようにします。チャットのMyInstaオプションボタン（⋮）から設定でき、このリストには設定済みのチャットが表示されます。",
-    "settings.section.notifications": "通知"
+    "settings.section.notifications": "通知",
+    "settings.update.notes_missing": "リリースノートは提供されていません。",
+    "analyzer.run.refuse.too_large": "リストが大きすぎて完全更新できません。1リストあたり3,000アカウントまで対応します。"
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3372,6 +3430,57 @@
     "settings.backup.imported_flags": {
       "other": "開発者フラグを{count}件インポートしました。"
     },
+    "settings.backup.items": {
+      "other": "{count}件"
+    },
+    "settings.backup.accounts": {
+      "other": "{count}件のアカウント"
+    },
+    "settings.backup.people": {
+      "other": "リスト内の{count}人"
+    },
+    "settings.backup.import_history": {
+      "other": "履歴に{count}件を追加します。すでにある項目はそのまま残ります。"
+    },
+    "settings.backup.import_analyzer": {
+      "other": "{count}件のアカウントの分析を復元します。この端末に分析データがあるアカウントは自分のデータを保持します。"
+    },
+    "settings.backup.imported_history": {
+      "other": "履歴に{count}件を追加しました。"
+    },
+    "settings.backup.imported_previews": {
+      "other": "履歴のプレビューを{count}件追加しました。"
+    },
+    "settings.backup.imported_analyzer": {
+      "other": "{count}件のアカウントの分析を復元しました。"
+    },
+    "settings.backup.analyzer_kept": {
+      "other": "{count}件のアカウントはこの端末に分析データがすでにあったため、そのまま保持しました。"
+    },
+    "settings.backup.part.pins_detail": {
+      "other": "この端末でピン留めしたチャット{count}件"
+    },
+    "settings.backup.messages": {
+      "other": "{count}件のメッセージ"
+    },
+    "settings.backup.files": {
+      "other": "{count}個のファイル"
+    },
+    "settings.backup.import_pins": {
+      "other": "ピン留めしたチャット{count}件をこの端末のチャットに追加します。"
+    },
+    "settings.backup.import_unsent": {
+      "other": "アーカイブに{count}件のメッセージを追加します。すでにあるメッセージはそのまま残ります。"
+    },
+    "settings.backup.imported_pins": {
+      "other": "ピン留めしたチャットを{count}件追加しました。"
+    },
+    "settings.backup.imported_unsent": {
+      "other": "送信取り消しメッセージを{count}件追加しました。"
+    },
+    "settings.backup.imported_files": {
+      "other": "保存済みの写真、動画、ボイスメッセージを{count}件追加しました。"
+    },
     "settings.content_filters.entries": {
       "other": "{count}件"
     },
@@ -3404,6 +3513,9 @@
     },
     "analyzer.dashboard.following": {
       "other": "フォロー中{count}人"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "other": "{date}以降、少なくとも{count}人があなたのフォローをやめました。フォロワーが多すぎてリスト全体を読み込めないため、MyInstaには誰かを特定できません。"
     },
     "analyzer.dashboard.mismatch": {
       "other": "Instagramではフォロワーが{count}人ですが、保存済みのリストは{known}人です。クイック確認では新しいフォロワーを見つけられます。誰がいなくなったかは完全更新でのみわかります。"
@@ -3563,6 +3675,12 @@
     },
     "media.center.users_count": {
       "other": "{count}人のユーザー"
+    },
+    "navigation.quick.new": {
+      "other": "新着{count}件"
+    },
+    "navigation.quick.unsent_new": {
+      "other": "新しい送信取り消しメッセージ{count}件"
     }
   }
 }

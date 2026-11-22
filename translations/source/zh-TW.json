@@ -356,6 +356,20 @@
     "media.highlight.download": "下載精選動態",
     "media.highlight.loading": "正在載入精選動態…",
     "media.highlight.select": "選擇精選動態",
+    "media.release.collapsed": "已收合",
+    "media.release.expanded": "已展開",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "組建",
+    "media.release.footer.channel": "頻道",
+    "media.release.footer.version": "版本",
+    "media.release.heading": "版本 {version} — {channel} 組建 {build}",
+    "media.release.section.added": "新增 ({count})",
+    "media.release.section.fixed": "修正 ({count})",
+    "media.release.section.gestures": "隱藏手勢 ({count})",
+    "media.release.section.improved": "改善 ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "移除 ({count})",
+    "media.release.section.security": "安全性 ({count})",
     "media.select.button": "選擇貼文和精選動態",
     "media.select.limit": "一次最多 {count} 個項目",
     "media.select.not_selected": "未選擇",
@@ -692,6 +706,7 @@
     "media.unsent.on": "擷取已開啟",
     "media.unsent.once": "僅查看一次",
     "media.unsent.open_conversation": "開啟對話",
+    "media.unsent.other_account": "在另一個帳號收到 · 從未送達這支手機",
     "media.unsent.pause": "暫停播放",
     "media.unsent.photo": "照片",
     "media.unsent.photos": "照片",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "經典",
     "navigation.appearance.compact": "捲動時收合",
     "navigation.appearance.compact_help": "捲動時，導覽列會在每個分頁中收合為目前所選分頁。在分離版面配置中，搜尋會保留自己的氣泡。",
+    "navigation.appearance.compact_reels": "在 Reels 中隱藏導覽列",
+    "navigation.appearance.compact_reels_help": "在 Reels 中捲動時會隱藏整個導覽列，讓影片填滿螢幕。關閉：捲動時導覽列仍會留在 Reels 中。",
     "navigation.appearance.continue": "繼續編輯",
     "navigation.appearance.contrast": "在明亮或深色內容上，部分圖示顏色的對比度可能較低。請提高不透明度，或在主題中調整導覽顏色。",
     "navigation.appearance.dimensions": "尺寸和間距",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "個人檔案追蹤關係指示",
     "settings.advanced_settings.summary": "Instagram 開發人員設定及僅限獲授權成員使用的 MyInsta 工具。",
     "settings.advanced_settings.title": "進階選項",
-    "settings.allow_screenshots_dms.aliases": "截圖 擷取畫面 螢幕擷取",
-    "settings.allow_screenshots_dms.summary": "在 Instagram 通常禁止截圖的私訊中允許截圖。",
-    "settings.allow_screenshots_dms.title": "允許在私訊中截圖",
+    "settings.allow_screenshots_dms.aliases": "截圖 擷取畫面 螢幕擷取 螢幕錄影 錄影 影片 screenshot recording",
+    "settings.allow_screenshots_dms.summary": "在 Instagram 任何地方截圖和錄製螢幕，包括私訊、限看一次的媒體和限時動態。Instagram 不會收到通知。",
+    "settings.allow_screenshots_dms.title": "允許截圖和螢幕錄影",
     "settings.auto_ota_update.summary": "開啟或返回 Instagram 時檢查更新。在首頁通知並顯示新版本說明。下載仍需手動操作。",
     "settings.auto_ota_update.title": "自動檢查",
     "settings.back.instagram": "返回 Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "選擇備份的儲存位置。",
     "settings.backup.export_failed": "匯出失敗：{reason}",
     "settings.backup.export_flags": "同時儲存目前帳號修改過的開發人員旗標。",
-    "settings.backup.export_help": "將 MyInsta 設定儲存為 JSON 備份。可選擇是否包含開發人員旗標。",
+    "settings.backup.export_help": "將 MyInsta 備份儲存為一個 ZIP 檔案。選擇要包含的內容。",
     "settings.backup.file_failed": "無法處理所選檔案",
     "settings.backup.flags": "包含開發人員旗標",
     "settings.backup.flags_import_unavailable": "此 APK 無法匯入開發人員旗標。",
     "settings.backup.flags_missing": "此檔案不包含開發人員旗標。",
     "settings.backup.flags_session_changed": "目前 Instagram 工作階段已更改或無法保留。請重新選擇檔案以包含 DevFlags。不包含這些旗標時，仍可恢復 MyInsta 設定。",
     "settings.backup.flags_unavailable": "此 APK 不提供開發人員旗標。",
+    "settings.backup.area_locked": "若要納入此區塊，請先開啟並解鎖。",
+    "settings.backup.part.history": "歷史紀錄",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "歷史紀錄預覽",
+    "settings.backup.part.previews_detail": "已儲存的預覽：{files} · {size}",
+    "settings.backup.part.analyzer": "分析器",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "正在計算大小…",
+    "settings.backup.full": "完整備份",
+    "settings.backup.full_help": "下方所有在這支手機上的內容。",
+    "settings.backup.part.settings": "設定和主題",
+    "settings.backup.part.settings_detail": "MyInsta 設定和已儲存的主題 · {size}",
+    "settings.backup.part.pins": "釘選的聊天",
+    "settings.backup.part.unsent": "已收回訊息",
+    "settings.backup.part.unsent_detail": "{messages} · {size}。不包含隱藏聊天室。",
+    "settings.backup.part.media": "已收回訊息的媒體",
+    "settings.backup.part.media_detail": "已儲存的照片、影片和語音訊息：{files} · {size}",
+    "settings.backup.part_unavailable": "此 APK 無法使用。",
+    "settings.backup.size_unknown": "無法取得大小。",
+    "settings.backup.export_private": "檔案未加密。任何取得此檔案的人都能讀取其中的訊息。",
+    "settings.backup.nothing_selected": "請至少選擇一項。",
+    "settings.backup.import_parts": "選擇要恢復的內容。",
+    "settings.backup.import_parts_dated": "{date} 的備份。選擇要恢復的內容。",
+    "settings.backup.import_merge": "釘選的聊天、已收回訊息和歷史紀錄會加入這支手機上既有的內容，不會刪除任何內容。分析器只會為這裡沒有分析器資料的帳號恢復。設定會取代你目前的 MyInsta 設定。",
+    "settings.backup.restoring": "正在恢復備份…",
+    "settings.backup.restored_title": "備份已恢復",
+    "settings.backup.restored_partly": "備份已部分恢復",
+    "settings.backup.nothing_new": "所選內容都已在這支手機上。",
+    "settings.backup.part_failed": "無法恢復{part}：{reason}",
     "settings.backup.import_failed": "匯入失敗：{reason}",
     "settings.backup.import_flags": "同時將此檔案的開發人員旗標套用到目前帳號。",
     "settings.backup.import_help": "MyInsta 設定始終會被匯入。只有勾選後才會匯入開發人員旗標。",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "將修改過的實驗設定儲存為可匯入的 JSON 備份。",
     "settings.backup_experiments.title": "匯出自訂設定",
     "settings.backup_settings.aliases": "備份 恢復 設定 副本",
-    "settings.backup_settings.summary": "匯出或恢復 MyInsta 設定。Instagram DevFlags 使用單獨的匯入工具。",
+    "settings.backup_settings.summary": "匯出或恢復 MyInsta 設定、釘選的聊天、已收回訊息、歷史紀錄和分析器。Instagram DevFlags 有獨立的匯入工具。",
     "settings.backup_settings.title": "備份",
     "settings.biometric_device_credential.summary": "明確允許使用裝置 PIN、圖案或密碼代替生物辨識。請先設定裝置鎖定。",
     "settings.biometric_device_credential.title": "允許裝置螢幕鎖定",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "幽靈模式 Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "任何幽靈模式隱私選項開啟時，顯示幽靈圖示。",
     "settings.ghostmod_status_navbar.title": "幽靈狀態圖示",
+    "settings.ghostmod_status_quick_only.summary": "僅在帶閃電的選項開啟時顯示幽靈圖示。不帶閃電的選項保持開啟，但不顯示圖示。",
+    "settings.ghostmod_status_quick_only.title": "僅限閃電選項",
     "settings.help_settings.summary": "指南、錯誤報告和 MyInsta 社群。",
     "settings.help_settings.title": "幫助",
     "settings.help_settings.aliases": "幫助與支援 Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta 及其貢獻者",
     "settings.home.advanced": "Instagram DevFlags 和受限工具",
     "settings.home.appearance": "主題、字型、表情符號、圖示和導覽",
-    "settings.home.backup": "匯出或恢復 MyInsta 設定",
+    "settings.home.backup": "匯出或恢復你的 MyInsta 備份",
     "settings.home.distraction": "封鎖內容、推薦和 Meta AI",
     "settings.home.downloads": "儲存、影片畫質和快取",
     "settings.home.feed": "首頁、貼文、按讚和手勢",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "回覆後標為已看",
     "settings.selected_description": "已選擇 · {description}",
     "settings.settings_export.aliases": "備份 匯出 設定",
-    "settings.settings_export.summary": "儲存 MyInsta 設定，並明確選擇是否包含 Instagram DevFlags。",
-    "settings.settings_export.title": "匯出 MyInsta 設定",
+    "settings.settings_export.summary": "選擇要儲存的內容：設定、釘選的聊天、已收回訊息、歷史紀錄、分析器及其媒體。",
+    "settings.settings_export.title": "匯出備份",
     "settings.settings_import.aliases": "備份 匯入 恢復 設定",
-    "settings.settings_import.summary": "預覽並恢復 MyInsta 備份。獨立的 Instagram DevFlags 檔案請使用「進階選項」。",
-    "settings.settings_import.title": "匯入 MyInsta 設定",
+    "settings.settings_import.summary": "恢復 MyInsta 備份或舊版的設定檔。獨立的 Instagram DevFlags 檔案請使用「進階選項」。",
+    "settings.settings_import.title": "匯入備份",
     "settings.settings_page.summary": "隱私、媒體，以及更符合你喜好的 Instagram。",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "將貼文、Reels、限時動態、訊息和 Instants 儲存到各自的資料夾（posts、reels、stories、dm、instants），開啟使用者名稱資料夾時位於其中。",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "已知問題",
     "settings.update.not_checked": "尚未檢查",
     "settings.update.notes_label": "{version} · 版本說明",
-    "settings.update.notes_missing": "未提供版本說明。",
     "settings.update.page": "版本頁面",
     "settings.update.rollback": "回退版本",
     "settings.update.security": "安全",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "全部重設",
     "navigation.reset_all_confirm": "所有畫面類型的導覽列和工具列都將恢復為 Instagram 的順序，畫面類型恢復為 Instagram 預設。你自己的 devflag 維持不變。之後 Instagram 將重新啟動。",
     "navigation.quick.analyzer": "分析器",
+    "navigation.quick.analyzer_summary": "粉絲和帳號變化",
+    "navigation.quick.analyzer_week": "本週：新增 {new} 位粉絲，流失 {lost} 位",
     "navigation.quick.double_tap": "輕觸兩下首頁",
     "navigation.quick.double_tap_summary": "第二次輕觸會開啟選單，而不是執行 Instagram 原本的第二次輕觸操作。",
     "navigation.quick.ghost": "幽靈模式",
     "navigation.quick.ghost_off": "關閉",
     "navigation.quick.ghost_on": "開啟",
     "navigation.quick.history": "歷史紀錄",
+    "navigation.quick.history_summary": "你看過的貼文、Reels 和限時動態",
     "navigation.quick.media_center": "媒體中心",
+    "navigation.quick.media_center_summary": "下載和最愛",
     "navigation.quick.opens_with": "開啟方式",
     "navigation.quick.settings": "MyInsta 設定",
+    "navigation.quick.settings_summary": "主題、Glass、手勢和備份",
     "navigation.quick.shortcuts": "捷徑",
     "navigation.quick.summary": "從首頁按鈕往螢幕內滑動，即可使用 MyInsta 捷徑。輕觸和長按首頁的功能維持不變。",
     "navigation.quick.swipe": "從首頁滑動",
     "navigation.quick.swipe_summary": "滑到捷徑上並放開手指即可開啟。",
     "navigation.quick.title": "快速導覽",
     "navigation.quick.unsent": "已收回訊息",
+    "navigation.quick.unsent_summary": "保留在這支手機上的已刪除訊息",
     "navigation.screen.title": "畫面類型",
     "navigation.screen.help": "重新啟動後，Instagram 會建立所選畫面的分頁和工具列。選擇 Instagram 預設會移除畫面類型 devflag，你帳號自己的畫面會恢復。",
     "navigation.screen.default": "Instagram 預設",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "已達到今天的清單頁面上限。請明天再試。",
     "analyzer.run.refuse.quick_budget": "你已用完今天的快速檢查次數。請明天再試。",
     "analyzer.run.refuse.running": "已有更新正在進行。",
-    "analyzer.run.refuse.too_large": "你的清單太大，無法完整更新。每個清單最多支援 3,000 個帳號。",
     "analyzer.run.stop.account": "帳號已變更，更新已停止。",
     "analyzer.run.stop.arm_timeout": "沒有及時開啟清單，更新已取消。",
     "analyzer.run.stop.cancelled": "更新已取消。",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "沒有及時開啟追蹤中清單。粉絲已儲存。",
     "analyzer.run.stop.incomplete": "清單與 Instagram 的數量不符，所以沒有標記任何人流失。",
     "analyzer.run.stop.interrupted": "你離開了清單，更新已停止。已讀取的內容已儲存。",
-    "analyzer.run.stop.limit": "更新已在每日上限處停止。已讀取的內容已儲存。",
+    "analyzer.run.stop.limit": "更新在達到上限時停止。已讀取的內容已儲存。",
     "analyzer.run.stop.page_timeout": "有一頁在 20 秒內沒有載入，所以更新已停止。更新將暫停一段時間。",
     "analyzer.run.stop.safety": "更新已停止，以保護你的帳號安全。更新將暫停一段時間。",
     "analyzer.run.stop.stalled": "清單停止載入，所以更新已停止。更新將暫停一段時間。",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "你的{list}已讀取到結尾。",
     "analyzer.outcome.incomplete": "你的{list}已讀取到結尾，但與 Instagram 的數量不符，所以沒有標記任何人流失。",
     "analyzer.outcome.interrupted": "你離開了清單，所以更新已停止。已讀取的內容已儲存。",
-    "analyzer.outcome.limit": "已達到清單頁面的每日上限。明天會繼續。",
+    "analyzer.outcome.limit": "已達上限：今天的名單頁數，或單一名單 3,000 個帳號。已讀取的內容已儲存，也不會把任何人標示為已離開。",
     "analyzer.outcome.other": "更新已結束。",
     "analyzer.outcome.page_timeout": "你的{list}有一頁在 20 秒內沒有載入。這可能表示 Instagram 正在放慢清單請求，所以 MyInsta 立即停止了。",
     "analyzer.outcome.quick_done": "已讀取最新粉絲，直到出現已知帳號。",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "暫時無法使用",
     "analyzer.update.none_left": "今天已用完",
     "analyzer.update.not_now": "無法使用",
+    "analyzer.update.partial": "某個名單的帳號超過 3,000 個：這次更新會從頂端讀取到上限為止。它會保存所讀帳號的新名稱和用戶名稱變更，但無法判斷誰離開了或誰沒有追蹤你。",
     "analyzer.update.notify": "可用時通知我",
     "analyzer.update.quick_help": "讀取粉絲清單頂部（最新的粉絲所在處），直到遇到已知的帳號。可找出新粉絲。",
     "analyzer.update.quick_pages": "1 至 3 頁",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "播放",
     "media.center.users_sort.size": "佔用最多",
     "media.viewer.capture": "擷取畫面",
+    "media.viewer.details": "詳細資料",
+    "media.viewer.chat_missing": "這支手機上已沒有此對話",
+    "media.center.select_none": "取消全選",
     "media.viewer.captured": "已將畫面儲存為照片",
     "media.viewer.capture_failed": "無法儲存此畫面",
     "media.center.empty_filter": "此篩選條件下沒有內容。",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "無法複製音效檔案",
     "settings.conversation_sounds.title": "對話音效",
     "settings.conversation_sounds.summary": "為每個聊天或群組設定不同的通知音效，不用開啟 Instagram 就知道是誰傳來的。在聊天中透過 MyInsta 選項按鈕（⋮）設定；此清單會顯示已設定的聊天。",
-    "settings.section.notifications": "通知"
+    "settings.section.notifications": "通知",
+    "settings.update.notes_missing": "未提供版本說明。",
+    "analyzer.run.refuse.too_large": "你的清單太大，無法完整更新。每個清單最多支援 3,000 個帳號。"
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3372,6 +3430,57 @@
     "settings.backup.imported_flags": {
       "other": "已匯入 {count} 個開發人員旗標。"
     },
+    "settings.backup.items": {
+      "other": "{count} 個項目"
+    },
+    "settings.backup.accounts": {
+      "other": "{count} 個帳號"
+    },
+    "settings.backup.people": {
+      "other": "名單中 {count} 人"
+    },
+    "settings.backup.import_history": {
+      "other": "將 {count} 個項目加入歷史紀錄。既有的項目會保留。"
+    },
+    "settings.backup.import_analyzer": {
+      "other": "恢復 {count} 個帳號的分析器。在這支手機上已有分析器資料的帳號會保留自己的資料。"
+    },
+    "settings.backup.imported_history": {
+      "other": "已將 {count} 個項目加入歷史紀錄。"
+    },
+    "settings.backup.imported_previews": {
+      "other": "已加入 {count} 個歷史紀錄預覽。"
+    },
+    "settings.backup.imported_analyzer": {
+      "other": "已恢復 {count} 個帳號的分析器。"
+    },
+    "settings.backup.analyzer_kept": {
+      "other": "{count} 個帳號在這支手機上已有分析器資料，已保留。"
+    },
+    "settings.backup.part.pins_detail": {
+      "other": "這支手機上釘選的 {count} 個聊天"
+    },
+    "settings.backup.messages": {
+      "other": "{count} 則訊息"
+    },
+    "settings.backup.files": {
+      "other": "{count} 個檔案"
+    },
+    "settings.backup.import_pins": {
+      "other": "將 {count} 個釘選的聊天加入這支手機上的釘選聊天。"
+    },
+    "settings.backup.import_unsent": {
+      "other": "將 {count} 則訊息加入你的封存。既有的訊息會保留。"
+    },
+    "settings.backup.imported_pins": {
+      "other": "已加入 {count} 個釘選的聊天。"
+    },
+    "settings.backup.imported_unsent": {
+      "other": "已加入 {count} 則已收回訊息。"
+    },
+    "settings.backup.imported_files": {
+      "other": "已加入 {count} 個已儲存的照片、影片和語音訊息。"
+    },
     "settings.content_filters.entries": {
       "other": "{count} 項"
     },
@@ -3404,6 +3513,9 @@
     },
     "analyzer.dashboard.following": {
       "other": "追蹤中 {count}"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "other": "自 {date} 以來，至少有 {count} 人取消追蹤你。你的粉絲太多，無法讀取完整名單，因此 MyInsta 無法得知是誰。"
     },
     "analyzer.dashboard.mismatch": {
       "other": "Instagram 顯示有 {count} 位粉絲，而你儲存的清單有 {known} 位。快速檢查可找出新粉絲；只有完整更新才能知道誰離開了。"
@@ -3563,6 +3675,12 @@
     },
     "media.center.users_count": {
       "other": "{count} 個帳號"
+    },
+    "navigation.quick.new": {
+      "other": "{count} 個新項目"
+    },
+    "navigation.quick.unsent_new": {
+      "other": "{count} 則新的已收回訊息"
     }
   }
 }

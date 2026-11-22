@@ -356,6 +356,20 @@
     "media.highlight.download": "I-download ang highlight",
     "media.highlight.loading": "Nilo-load ang highlight…",
     "media.highlight.select": "Pumili ng highlight",
+    "media.release.collapsed": "Nakatiklop",
+    "media.release.expanded": "Nakabukas",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Build",
+    "media.release.footer.channel": "Channel",
+    "media.release.footer.version": "Bersyon",
+    "media.release.heading": "Bersyon {version} — {channel} build {build}",
+    "media.release.section.added": "Idinagdag ({count})",
+    "media.release.section.fixed": "Inayos ({count})",
+    "media.release.section.gestures": "Mga nakatagong galaw ({count})",
+    "media.release.section.improved": "Pinahusay ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Inalis ({count})",
+    "media.release.section.security": "Seguridad ({count})",
     "media.select.button": "Pumili ng mga post at highlight",
     "media.select.limit": "Hanggang {count} item kada pagkakataon",
     "media.select.not_selected": "Hindi napili",
@@ -692,6 +706,7 @@
     "media.unsent.on": "NAKA-ON ANG PAGKUHA NG KOPYA",
     "media.unsent.once": "Tingnan nang minsan",
     "media.unsent.open_conversation": "Buksan ang pag-uusap",
+    "media.unsent.other_account": "Natanggap sa ibang account · Hindi kailanman nakarating sa teleponong ito",
     "media.unsent.pause": "I-pause ang pag-play",
     "media.unsent.photo": "Litrato",
     "media.unsent.photos": "Mga litrato",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Classic",
     "navigation.appearance.compact": "Compact habang nag-i-scroll",
     "navigation.appearance.compact_help": "Pinapaliit ng pag-scroll ang bar sa napiling tab, sa bawat tab. Sa hiwalay na layout, may sariling bubble ang Search.",
+    "navigation.appearance.compact_reels": "Itago ang bar sa Reels",
+    "navigation.appearance.compact_reels_help": "Sa Reels, itinatago ng pag-scroll ang buong bar para mapuno ng video ang screen. Naka-off: nananatili ang bar sa Reels habang nag-i-scroll ka.",
     "navigation.appearance.continue": "Ituloy ang pag-edit",
     "navigation.appearance.contrast": "Maaaring mababa ang contrast ng ilang kulay ng icon sa maliwanag o madilim na nilalaman. Taasan ang opacity o ayusin ang mga kulay ng nabigasyon sa Mga Tema.",
     "navigation.appearance.dimensions": "Laki at agwat",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Palatandaan ng ugnayan sa profile",
     "settings.advanced_settings.summary": "Mga setting ng developer ng Instagram at pinaghihigpitang mga tool ng miyembro ng MyInsta.",
     "settings.advanced_settings.title": "Mga advanced na opsyon",
-    "settings.allow_screenshots_dms.aliases": "print screenshot pagkuha ng screen",
-    "settings.allow_screenshots_dms.summary": "Payagan ang mga screenshot sa DM kung saan karaniwang bina-block ng Instagram ang mga ito.",
-    "settings.allow_screenshots_dms.title": "Payagan ang mga screenshot sa DM",
+    "settings.allow_screenshots_dms.aliases": "print screenshot pagkuha ng screen pag-record ng screen record video recording",
+    "settings.allow_screenshots_dms.summary": "Kumuha ng screenshot at i-record ang screen saanman sa Instagram, kasama ang mga DM, media na isang beses lang matitingnan at mga Story. Hindi ito sinasabi sa Instagram.",
+    "settings.allow_screenshots_dms.title": "Payagan ang mga screenshot at pag-record ng screen",
     "settings.auto_ota_update.summary": "Tingnan kapag binubuksan o binabalikan ang Instagram. Mag-abiso at ipakita ang bagong mga tala ng release sa Home. Manwal pa rin ang mga download.",
     "settings.auto_ota_update.title": "Mga awtomatikong pagsusuri",
     "settings.back.instagram": "Bumalik sa Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Piliin kung saan ise-save ang backup.",
     "settings.backup.export_failed": "Hindi na-export: {reason}",
     "settings.backup.export_flags": "I-save rin ang binagong mga flag ng developer ng kasalukuyang account.",
-    "settings.backup.export_help": "I-save ang mga setting ng MyInsta sa JSON backup. Opsyonal ang mga flag ng developer.",
+    "settings.backup.export_help": "I-save ang backup ng MyInsta bilang isang ZIP file. Piliin kung ano ang laman nito.",
     "settings.backup.file_failed": "Hindi maproseso ang napiling file",
     "settings.backup.flags": "Isama ang mga flag ng developer",
     "settings.backup.flags_import_unavailable": "Hindi ma-import ang mga flag ng developer sa APK na ito.",
     "settings.backup.flags_missing": "Walang mga flag ng developer sa file na ito.",
     "settings.backup.flags_session_changed": "Nagbago o hindi mapanatili ang aktibong session ng Instagram. Piliin ulit ang file para isama ang DevFlags. Maibabalik pa rin ang mga setting ng MyInsta nang wala ang mga ito.",
     "settings.backup.flags_unavailable": "Hindi magagamit ang mga flag ng developer sa APK na ito.",
+    "settings.backup.area_locked": "Buksan at i-unlock muna ang bahaging ito para maisama.",
+    "settings.backup.part.history": "Kasaysayan",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Mga preview ng Kasaysayan",
+    "settings.backup.part.previews_detail": "Mga naka-save na preview: {files} · {size}",
+    "settings.backup.part.analyzer": "Analyzer",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Kinakalkula ang laki…",
+    "settings.backup.full": "Buong backup",
+    "settings.backup.full_help": "Lahat ng nasa ibaba na mayroon sa teleponong ito.",
+    "settings.backup.part.settings": "Mga setting at tema",
+    "settings.backup.part.settings_detail": "Mga setting ng MyInsta at naka-save na tema · {size}",
+    "settings.backup.part.pins": "Mga naka-pin na chat",
+    "settings.backup.part.unsent": "Mga binawing mensahe",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Hindi kasama ang mga nakatagong chat.",
+    "settings.backup.part.media": "Media ng mga binawing mensahe",
+    "settings.backup.part.media_detail": "Mga naka-save na larawan, video at voice message: {files} · {size}",
+    "settings.backup.part_unavailable": "Hindi available sa APK na ito.",
+    "settings.backup.size_unknown": "Hindi available ang laki.",
+    "settings.backup.export_private": "Hindi naka-encrypt ang file. Mababasa ng sinumang may hawak nito ang mga mensaheng laman nito.",
+    "settings.backup.nothing_selected": "Pumili ng kahit isang bahagi.",
+    "settings.backup.import_parts": "Piliin kung ano ang ibabalik.",
+    "settings.backup.import_parts_dated": "Backup mula {date}. Piliin kung ano ang ibabalik.",
+    "settings.backup.import_merge": "Idinadagdag ang mga naka-pin na chat, binawing mensahe at Kasaysayan sa mga nasa teleponong ito, at walang inaalis. Bumabalik lang ang Analyzer para sa mga account na walang data ng Analyzer dito. Papalitan ng mga setting ang kasalukuyan mong mga setting ng MyInsta.",
+    "settings.backup.restoring": "Ibinabalik ang backup…",
+    "settings.backup.restored_title": "Naibalik ang backup",
+    "settings.backup.restored_partly": "Bahagyang naibalik ang backup",
+    "settings.backup.nothing_new": "Nasa teleponong ito na ang lahat ng pinili mo.",
+    "settings.backup.part_failed": "Hindi maibalik ang {part}: {reason}",
     "settings.backup.import_failed": "Hindi na-import: {reason}",
     "settings.backup.import_flags": "Ilapat din ang mga flag ng developer ng file na ito sa kasalukuyang account.",
     "settings.backup.import_help": "Laging ini-import ang mga setting ng MyInsta. Ini-import lang ang mga flag ng developer kapag pinili.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "I-save ang binago mong mga setting ng eksperimento bilang JSON backup na maaaring i-import.",
     "settings.backup_experiments.title": "I-export ang mga sariling setting",
     "settings.backup_settings.aliases": "backup ibalik mga setting kopya",
-    "settings.backup_settings.summary": "I-export o ibalik ang mga setting ng MyInsta. May sariling pang-import ang Instagram DevFlags.",
+    "settings.backup_settings.summary": "I-export o ibalik ang mga setting ng MyInsta, mga naka-pin na chat, binawing mensahe, Kasaysayan at Analyzer. May sariling importer ang Instagram DevFlags.",
     "settings.backup_settings.title": "Backup",
     "settings.biometric_device_credential.summary": "Tahasang payagan ang PIN, pattern o password ng device bilang alternatibo sa biometrics. Mag-set up muna ng lock ng device.",
     "settings.biometric_device_credential.title": "Payagan ang screen lock ng device",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Mode na multo Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Ipakita ang icon ng multo habang aktibo ang kahit isang opsyon ng pribasiya ng Mode na multo.",
     "settings.ghostmod_status_navbar.title": "Icon ng estado ng multo",
+    "settings.ghostmod_status_quick_only.summary": "Ipakita lang ang icon ng multo habang naka-on ang isang opsyong may kidlat. Mananatiling naka-on nang walang icon ang mga opsyong walang kidlat.",
+    "settings.ghostmod_status_quick_only.title": "Mga opsyong may kidlat lang",
     "settings.help_settings.summary": "Mga gabay, ulat ng bug at komunidad ng MyInsta.",
     "settings.help_settings.title": "Tulong",
     "settings.help_settings.aliases": "Tulong at suporta Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta at ang mga taong nasa likod nito",
     "settings.home.advanced": "Instagram DevFlags at pinaghihigpitang mga tool",
     "settings.home.appearance": "Mga tema, font, emoji, icon at nabigasyon",
-    "settings.home.backup": "I-export o ibalik ang mga setting ng MyInsta",
+    "settings.home.backup": "I-export o ibalik ang iyong backup ng MyInsta",
     "settings.home.distraction": "I-block ang nilalaman, mga mungkahi at Meta AI",
     "settings.home.downloads": "Pag-save, kalidad ng video at cache",
     "settings.home.feed": "Home, mga post, like at galaw",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Nakita pagkatapos tumugon",
     "settings.selected_description": "Napili · {description}",
     "settings.settings_export.aliases": "backup export mga setting",
-    "settings.settings_export.summary": "I-save ang mga setting ng MyInsta, na may tahasang opsyonal na pagpili para sa Instagram DevFlags.",
-    "settings.settings_export.title": "I-export ang mga setting ng MyInsta",
+    "settings.settings_export.summary": "Piliin kung ano ang ise-save: mga setting, naka-pin na chat, binawing mensahe, Kasaysayan, Analyzer at ang kanilang media.",
+    "settings.settings_export.title": "I-export ang backup",
     "settings.settings_import.aliases": "backup import ibalik mga setting",
-    "settings.settings_import.summary": "Silipin at ibalik ang backup ng MyInsta. Gamitin ang Mga advanced na opsyon para sa hiwalay na Instagram DevFlags.",
-    "settings.settings_import.title": "I-import ang mga setting ng MyInsta",
+    "settings.settings_import.summary": "Ibalik ang backup ng MyInsta o isang settings file mula sa mas lumang bersyon. Gamitin ang Mga advanced na opsyon para sa hiwalay na Instagram DevFlags.",
+    "settings.settings_import.title": "I-import ang backup",
     "settings.settings_page.summary": "Pribasiya, media at mas personal na Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "I-save ang mga post, reel, story, mensahe at Instants sa kani-kanilang folder (posts, reels, stories, dm, instants), sa loob ng folder ng username kapag naka-on iyon.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Mga kilalang isyu",
     "settings.update.not_checked": "Hindi pa nasusuri",
     "settings.update.notes_label": "{version} · Mga tala ng release",
-    "settings.update.notes_missing": "Walang ibinigay na mga tala ng release.",
     "settings.update.page": "Pahina ng release",
     "settings.update.rollback": "Pagbalik sa dating bersyon",
     "settings.update.security": "Seguridad",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "I-reset lahat",
     "navigation.reset_all_confirm": "Babalik sa ayos ng Instagram ang navbar at toolbar ng bawat uri ng screen, at babalik sa default ng Instagram ang uri ng screen. Mananatili ang sarili mong mga devflag. Pagkatapos ay magre-restart ang Instagram.",
     "navigation.quick.analyzer": "Analyzer",
+    "navigation.quick.analyzer_summary": "Mga tagasunod at pagbabago sa account",
+    "navigation.quick.analyzer_week": "Ngayong linggo: {new} bagong tagasunod, {lost} nawala",
     "navigation.quick.double_tap": "I-double tap ang Home",
     "navigation.quick.double_tap_summary": "Binubuksan ng ikalawang tap ang menu sa halip na ang sariling ikalawang tap ng Instagram.",
     "navigation.quick.ghost": "Mode na multo",
     "navigation.quick.ghost_off": "Naka-off",
     "navigation.quick.ghost_on": "Naka-on",
     "navigation.quick.history": "Kasaysayan",
+    "navigation.quick.history_summary": "Mga post, Reels at Story na nakita mo",
     "navigation.quick.media_center": "Sentro ng media",
+    "navigation.quick.media_center_summary": "Mga download at paborito",
     "navigation.quick.opens_with": "Binubuksan sa",
     "navigation.quick.settings": "Mga setting ng MyInsta",
+    "navigation.quick.settings_summary": "Mga tema, Glass, galaw at backup",
     "navigation.quick.shortcuts": "Mga shortcut",
     "navigation.quick.summary": "Mag-swipe mula sa Home papunta sa screen para sa mga shortcut sa MyInsta. Gumagana pa rin gaya ng dati ang pag-tap at matagal na pagpindot sa Home.",
     "navigation.quick.swipe": "Mag-swipe mula sa Home",
     "navigation.quick.swipe_summary": "I-slide sa isang shortcut at iangat ang daliri mo para buksan ito.",
     "navigation.quick.title": "Mabilis na nabigasyon",
     "navigation.quick.unsent": "Mga binawing mensahe",
+    "navigation.quick.unsent_summary": "Mga binurang mensahe na itinago sa teleponong ito",
     "navigation.screen.title": "Uri ng screen",
     "navigation.screen.help": "Binubuo ng Instagram ang mga tab at toolbar ng napiling screen pagkatapos mag-restart. Inaalis ng default ng Instagram ang mga devflag ng uri ng screen, kaya babalik ang sariling screen ng account mo.",
     "navigation.screen.default": "Default ng Instagram",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Naabot na ang limitasyon ng mga pahina ng listahan ngayong araw. Subukan ulit bukas.",
     "analyzer.run.refuse.quick_budget": "Nagamit mo na ang mga quick check ngayong araw. Subukan ulit bukas.",
     "analyzer.run.refuse.running": "May update na tumatakbo na.",
-    "analyzer.run.refuse.too_large": "Masyadong malaki ang mga listahan mo para sa full update. Hanggang 3,000 account bawat listahan ang kaya nito.",
     "analyzer.run.stop.account": "Huminto ang update dahil nagbago ang account.",
     "analyzer.run.stop.arm_timeout": "Nakansela ang update dahil hindi nabuksan sa oras ang listahan.",
     "analyzer.run.stop.cancelled": "Nakansela ang update.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Hindi nabuksan sa oras ang Sinusundan. Naka-save ang Tagasunod.",
     "analyzer.run.stop.incomplete": "Hindi tumugma ang listahan sa bilang ng Instagram, kaya walang minarkahang nawala.",
     "analyzer.run.stop.interrupted": "Huminto ang update dahil umalis ka sa listahan. Naka-save ang nabasa na.",
-    "analyzer.run.stop.limit": "Huminto ang update sa pang-araw-araw na limitasyon. Naka-save ang nabasa na.",
+    "analyzer.run.stop.limit": "Huminto ang update sa isang limitasyon. Naka-save ang nabasa na.",
     "analyzer.run.stop.page_timeout": "Hindi nag-load ang isang pahina sa loob ng 20 segundo, kaya huminto ang update. Naka-pause ang mga update nang ilang sandali.",
     "analyzer.run.stop.safety": "Huminto ang update para protektahan ang account mo. Naka-pause ang mga update nang ilang sandali.",
     "analyzer.run.stop.stalled": "Tumigil sa pag-load ang listahan, kaya huminto ang update. Naka-pause ang mga update nang ilang sandali.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Nabasa hanggang dulo ang {list} mo.",
     "analyzer.outcome.incomplete": "Nabasa hanggang dulo ang {list} mo, pero hindi ito tumugma sa bilang ng Instagram, kaya walang minarkahang nawala.",
     "analyzer.outcome.interrupted": "Umalis ka sa listahan, kaya huminto ang update. Naka-save ang nabasa na.",
-    "analyzer.outcome.limit": "Naabot ang pang-araw-araw na limitasyon ng mga pahina ng listahan. Magpapatuloy ito bukas.",
+    "analyzer.outcome.limit": "Naabot ang isang limitasyon: ang mga pahina ng listahan ngayong araw, o 3,000 account sa isang listahan. Naka-save ang nabasa na, at walang minarkahang umalis.",
     "analyzer.outcome.other": "Natapos ang update.",
     "analyzer.outcome.page_timeout": "Hindi na-load sa loob ng 20 segundo ang isang pahina ng {list} mo. Maaaring nagpapabagal ang Instagram ng mga request sa listahan, kaya agad na huminto ang MyInsta.",
     "analyzer.outcome.quick_done": "Binasa ang mga pinakabagong tagasunod hanggang lumabas ang mga kilalang account.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Di available ngayon",
     "analyzer.update.none_left": "Wala nang natira",
     "analyzer.update.not_now": "Hindi available",
+    "analyzer.update.partial": "May listahang lampas 3,000 account: binabasa ito ng update na ito mula sa itaas hanggang sa isang limitasyon. Itinatago nito ang mga bagong pangalan at pagbabago ng username ng mga account na nababasa nito, pero hindi nito malalaman kung sino ang umalis o kung sino ang hindi sumusunod sa iyo.",
     "analyzer.update.notify": "Abisuhan ako kapag available na",
     "analyzer.update.quick_help": "Binabasa ang itaas ng Tagasunod, kung nasaan ang pinakabago, hanggang makatagpo ng mga account na kilala na. Nakakahanap ng mga bagong tagasunod.",
     "analyzer.update.quick_pages": "1-3 pahina",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "I-play",
     "media.center.users_sort.size": "Pinakamalaki",
     "media.viewer.capture": "Kunan ang frame",
+    "media.viewer.details": "Mga detalye",
+    "media.viewer.chat_missing": "Wala na sa teleponong ito ang usapang ito",
+    "media.center.select_none": "Alisin ang pili",
     "media.viewer.captured": "Na-save ang frame bilang litrato",
     "media.viewer.capture_failed": "Hindi ma-save ang frame",
     "media.center.empty_filter": "Walang laman sa filter na ito.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Hindi makopya ang sound file",
     "settings.conversation_sounds.title": "Tunog ng pag-uusap",
     "settings.conversation_sounds.summary": "Ibang tunog ng abiso para sa bawat chat o grupo, para malaman mo kung sino ang sumulat nang hindi binubuksan ang Instagram. Itakda ito sa isang chat mula sa button ng mga opsyon ng MyInsta (⋮); ipinapakita ng listahang ito ang mga chat na mayroon nito.",
-    "settings.section.notifications": "MGA ABISO"
+    "settings.section.notifications": "MGA ABISO",
+    "settings.update.notes_missing": "Walang ibinigay na mga tala ng release.",
+    "analyzer.run.refuse.too_large": "Masyadong malaki ang mga listahan mo para sa full update. Hanggang 3,000 account bawat listahan ang kaya nito."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "May {count} na-import na flag ng developer.",
       "other": "May {count} na-import na flag ng developer."
     },
+    "settings.backup.items": {
+      "one": "{count} item",
+      "other": "{count} item"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} account",
+      "other": "{count} account"
+    },
+    "settings.backup.people": {
+      "one": "{count} tao sa mga listahan",
+      "other": "{count} tao sa mga listahan"
+    },
+    "settings.backup.import_history": {
+      "one": "Nagdadagdag ng {count} item sa iyong Kasaysayan. Nananatili ang mga item na narito na.",
+      "other": "Nagdadagdag ng {count} item sa iyong Kasaysayan. Nananatili ang mga item na narito na."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Ibinabalik ang Analyzer ng {count} account. Pinananatili ng account na may data ng Analyzer sa teleponong ito ang sarili nito.",
+      "other": "Ibinabalik ang Analyzer ng {count} account. Pinananatili ng account na may data ng Analyzer sa teleponong ito ang sarili nito."
+    },
+    "settings.backup.imported_history": {
+      "one": "Naidagdag ang {count} item sa Kasaysayan.",
+      "other": "Naidagdag ang {count} item sa Kasaysayan."
+    },
+    "settings.backup.imported_previews": {
+      "one": "Naidagdag ang {count} preview sa Kasaysayan.",
+      "other": "Naidagdag ang {count} preview sa Kasaysayan."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Naibalik ang Analyzer ng {count} account.",
+      "other": "Naibalik ang Analyzer ng {count} account."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "May data na ng Analyzer sa teleponong ito ang {count} account at pinanatili ito.",
+      "other": "May data na ng Analyzer sa teleponong ito ang {count} account at pinanatili ito."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} chat na naka-pin sa teleponong ito",
+      "other": "{count} chat na naka-pin sa teleponong ito"
+    },
+    "settings.backup.messages": {
+      "one": "{count} mensahe",
+      "other": "{count} mensahe"
+    },
+    "settings.backup.files": {
+      "one": "{count} file",
+      "other": "{count} file"
+    },
+    "settings.backup.import_pins": {
+      "one": "Nagdadagdag ng {count} naka-pin na chat sa mga nasa teleponong ito.",
+      "other": "Nagdadagdag ng {count} naka-pin na chat sa mga nasa teleponong ito."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Nagdadagdag ng {count} mensahe sa iyong archive. Nananatili ang mga mensaheng narito na.",
+      "other": "Nagdadagdag ng {count} mensahe sa iyong archive. Nananatili ang mga mensaheng narito na."
+    },
+    "settings.backup.imported_pins": {
+      "one": "Naidagdag ang {count} naka-pin na chat.",
+      "other": "Naidagdag ang {count} naka-pin na chat."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "Naidagdag ang {count} binawing mensahe.",
+      "other": "Naidagdag ang {count} binawing mensahe."
+    },
+    "settings.backup.imported_files": {
+      "one": "Naidagdag ang {count} naka-save na larawan, video at voice message.",
+      "other": "Naidagdag ang {count} naka-save na larawan, video at voice message."
+    },
     "settings.content_filters.entries": {
       "one": "{count} entry",
       "other": "{count} entry"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} sinusundan",
       "other": "{count} sinusundan"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Hindi bababa sa {count} tao ang tumigil sa pagsunod sa iyo mula {date}. Masyadong marami ang iyong tagasunod para mabasa ang buong listahan, kaya hindi masabi ng MyInsta kung sino.",
+      "other": "Hindi bababa sa {count} tao ang tumigil sa pagsunod sa iyo mula {date}. Masyadong marami ang iyong tagasunod para mabasa ang buong listahan, kaya hindi masabi ng MyInsta kung sino."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Nagpapakita ang Instagram ng {count} tagasunod at {known} ang nasa naka-save mong listahan. Nakikita ng quick check kung sino ang bago; full update lang ang makakapagsabi kung sino ang umalis.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} user",
       "other": "{count} user"
+    },
+    "navigation.quick.new": {
+      "one": "{count} bago",
+      "other": "{count} bago"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} bagong binawing mensahe",
+      "other": "{count} bagong binawing mensahe"
     }
   }
 }

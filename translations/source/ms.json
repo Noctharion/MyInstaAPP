@@ -356,6 +356,20 @@
     "media.highlight.download": "Muat turun sorotan",
     "media.highlight.loading": "Memuatkan sorotan…",
     "media.highlight.select": "Pilih sorotan",
+    "media.release.collapsed": "Dikuncupkan",
+    "media.release.expanded": "Dikembangkan",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Binaan",
+    "media.release.footer.channel": "Saluran",
+    "media.release.footer.version": "Versi",
+    "media.release.heading": "Versi {version} — {channel}, binaan {build}",
+    "media.release.section.added": "Ditambah ({count})",
+    "media.release.section.fixed": "Dibaiki ({count})",
+    "media.release.section.gestures": "Gerak isyarat tersembunyi ({count})",
+    "media.release.section.improved": "Dipertingkat ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Dialih keluar ({count})",
+    "media.release.section.security": "Keselamatan ({count})",
     "media.select.button": "Pilih siaran dan sorotan",
     "media.select.limit": "Sehingga {count} item pada satu masa",
     "media.select.not_selected": "Tidak dipilih",
@@ -692,6 +706,7 @@
     "media.unsent.on": "PENGAMBILAN DIHIDUPKAN",
     "media.unsent.once": "Lihat sekali",
     "media.unsent.open_conversation": "Buka perbualan",
+    "media.unsent.other_account": "Diterima pada akaun lain · Tidak pernah sampai ke telefon ini",
     "media.unsent.pause": "Jeda main balik",
     "media.unsent.photo": "Foto",
     "media.unsent.photos": "Foto",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Klasik",
     "navigation.appearance.compact": "Padat semasa menatal",
     "navigation.appearance.compact_help": "Menatal mengecilkan bar kepada tab yang dipilih, pada setiap tab. Dalam reka letak terpisah, Carian mengekalkan gelembungnya sendiri.",
+    "navigation.appearance.compact_reels": "Sembunyikan bar pada Reels",
+    "navigation.appearance.compact_reels_help": "Pada Reels, menatal menyembunyikan seluruh bar supaya video memenuhi skrin. Mati: bar kekal pada Reels semasa anda menatal.",
     "navigation.appearance.continue": "Teruskan menyunting",
     "navigation.appearance.contrast": "Sesetengah warna ikon mungkin berkontras rendah di atas kandungan yang cerah atau gelap. Tingkatkan kelegapan atau laraskan warna navigasi dalam Tema.",
     "navigation.appearance.dimensions": "Saiz dan jarak",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Penunjuk hubungan profil",
     "settings.advanced_settings.summary": "Tetapan pembangun Instagram dan alat ahli MyInsta dengan akses terhad.",
     "settings.advanced_settings.title": "Pilihan lanjutan",
-    "settings.allow_screenshots_dms.aliases": "tangkapan skrin screenshot capture",
-    "settings.allow_screenshots_dms.summary": "Benarkan tangkapan skrin dalam DM yang biasanya disekat oleh Instagram.",
-    "settings.allow_screenshots_dms.title": "Benarkan tangkapan skrin dalam DM",
+    "settings.allow_screenshots_dms.aliases": "tangkapan skrin screenshot capture rakam skrin rakaman video recording",
+    "settings.allow_screenshots_dms.summary": "Ambil tangkapan skrin dan rakam skrin di mana-mana dalam Instagram, termasuk DM, media lihat sekali dan Cerita. Instagram tidak dimaklumkan.",
+    "settings.allow_screenshots_dms.title": "Benarkan tangkapan skrin dan rakaman skrin",
     "settings.auto_ota_update.summary": "Semak apabila membuka atau kembali ke Instagram. Beri pemberitahuan dan paparkan nota keluaran baharu pada Utama. Muat turun kekal manual.",
     "settings.auto_ota_update.title": "Semakan automatik",
     "settings.back.instagram": "Kembali ke Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Pilih tempat menyimpan sandaran.",
     "settings.backup.export_failed": "Eksport gagal: {reason}",
     "settings.backup.export_flags": "Simpan juga flag pembangun yang diubah bagi akaun semasa.",
-    "settings.backup.export_help": "Simpan tetapan MyInsta dalam sandaran JSON. Flag pembangun ialah pilihan.",
+    "settings.backup.export_help": "Simpan sandaran MyInsta sebagai satu fail ZIP. Pilih kandungannya.",
     "settings.backup.file_failed": "Fail yang dipilih tidak dapat diproses",
     "settings.backup.flags": "Sertakan flag pembangun",
     "settings.backup.flags_import_unavailable": "Flag pembangun tidak boleh diimport dalam APK ini.",
     "settings.backup.flags_missing": "Fail ini tidak mengandungi flag pembangun.",
     "settings.backup.flags_session_changed": "Sesi Instagram aktif telah berubah atau tidak dapat dikekalkan. Pilih fail sekali lagi untuk menyertakan DevFlags. Tetapan MyInsta masih boleh dipulihkan tanpanya.",
     "settings.backup.flags_unavailable": "Flag pembangun tidak tersedia dalam APK ini.",
+    "settings.backup.area_locked": "Buka dan buka kunci bahagian ini dahulu untuk memasukkannya.",
+    "settings.backup.part.history": "Sejarah",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Pratonton Sejarah",
+    "settings.backup.part.previews_detail": "Pratonton yang disimpan: {files} · {size}",
+    "settings.backup.part.analyzer": "Analisis",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Mengira saiz…",
+    "settings.backup.full": "Sandaran penuh",
+    "settings.backup.full_help": "Semua yang di bawah yang ada pada telefon ini.",
+    "settings.backup.part.settings": "Tetapan dan tema",
+    "settings.backup.part.settings_detail": "Tetapan MyInsta dan tema yang disimpan · {size}",
+    "settings.backup.part.pins": "Sembang yang disemat",
+    "settings.backup.part.unsent": "Mesej yang ditarik balik",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Sembang tersembunyi tidak dimasukkan.",
+    "settings.backup.part.media": "Media mesej yang ditarik balik",
+    "settings.backup.part.media_detail": "Foto, video dan mesej suara yang disimpan: {files} · {size}",
+    "settings.backup.part_unavailable": "Tidak tersedia dalam APK ini.",
+    "settings.backup.size_unknown": "Saiz tidak tersedia.",
+    "settings.backup.export_private": "Fail ini tidak disulitkan. Sesiapa yang memilikinya boleh membaca mesej di dalamnya.",
+    "settings.backup.nothing_selected": "Pilih sekurang-kurangnya satu bahagian.",
+    "settings.backup.import_parts": "Pilih perkara yang hendak dipulihkan.",
+    "settings.backup.import_parts_dated": "Sandaran dari {date}. Pilih perkara yang hendak dipulihkan.",
+    "settings.backup.import_merge": "Sembang yang disemat, mesej yang ditarik balik dan Sejarah ditambah kepada yang ada pada telefon ini, dan tiada apa-apa yang dibuang. Analisis hanya dipulihkan untuk akaun yang tiada data Analisis di sini. Tetapan menggantikan tetapan MyInsta semasa anda.",
+    "settings.backup.restoring": "Memulihkan sandaran…",
+    "settings.backup.restored_title": "Sandaran dipulihkan",
+    "settings.backup.restored_partly": "Sandaran dipulihkan sebahagiannya",
+    "settings.backup.nothing_new": "Semua yang dipilih sudah ada pada telefon ini.",
+    "settings.backup.part_failed": "{part} tidak dapat dipulihkan: {reason}",
     "settings.backup.import_failed": "Import gagal: {reason}",
     "settings.backup.import_flags": "Gunakan juga flag pembangun fail ini pada akaun semasa.",
     "settings.backup.import_help": "Tetapan MyInsta sentiasa diimport. Flag pembangun hanya diimport apabila dipilih.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Simpan tetapan eksperimen yang diubah sebagai sandaran JSON yang boleh diimport.",
     "settings.backup_experiments.title": "Eksport tetapan tersuai",
     "settings.backup_settings.aliases": "sandaran pulihkan tetapan salin",
-    "settings.backup_settings.summary": "Eksport atau pulihkan tetapan MyInsta. DevFlags Instagram mempunyai pengimport tersendiri.",
+    "settings.backup_settings.summary": "Eksport atau pulihkan tetapan MyInsta, sembang yang disemat, mesej yang ditarik balik, Sejarah dan Analisis. DevFlags Instagram mempunyai pengimport sendiri.",
     "settings.backup_settings.title": "Sandaran",
     "settings.biometric_device_credential.summary": "Benarkan PIN, corak atau kata laluan peranti secara jelas sebagai alternatif biometrik. Sediakan kunci peranti dahulu.",
     "settings.biometric_device_credential.title": "Benarkan kunci skrin peranti",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Mod Hantu",
     "settings.ghostmod_status_navbar.summary": "Tunjukkan ikon hantu selagi mana-mana pilihan privasi Mod Hantu aktif.",
     "settings.ghostmod_status_navbar.title": "Ikon status Hantu",
+    "settings.ghostmod_status_quick_only.summary": "Tunjukkan ikon hantu hanya selagi pilihan berkilat hidup. Pilihan tanpa kilat kekal hidup tanpa ikon.",
+    "settings.ghostmod_status_quick_only.title": "Pilihan kilat sahaja",
     "settings.help_settings.summary": "Panduan, laporan pepijat dan komuniti MyInsta.",
     "settings.help_settings.title": "Bantuan",
     "settings.help_settings.aliases": "Bantuan dan sokongan",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta dan orang di sebaliknya",
     "settings.home.advanced": "DevFlags Instagram dan alat dengan akses terhad",
     "settings.home.appearance": "Tema, fon, emoji, ikon dan navigasi",
-    "settings.home.backup": "Eksport atau pulihkan tetapan MyInsta",
+    "settings.home.backup": "Eksport atau pulihkan sandaran MyInsta anda",
     "settings.home.distraction": "Sekat kandungan, cadangan dan Meta AI",
     "settings.home.downloads": "Penyimpanan, kualiti video dan cache",
     "settings.home.feed": "Laman utama, siaran, suka dan gerak isyarat",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Dilihat selepas balasan",
     "settings.selected_description": "Dipilih · {description}",
     "settings.settings_export.aliases": "sandaran eksport tetapan",
-    "settings.settings_export.summary": "Simpan tetapan MyInsta, dengan pilihan jelas dan tidak wajib untuk DevFlags Instagram.",
-    "settings.settings_export.title": "Eksport tetapan MyInsta",
+    "settings.settings_export.summary": "Pilih perkara yang hendak disimpan: tetapan, sembang yang disemat, mesej yang ditarik balik, Sejarah, Analisis dan medianya.",
+    "settings.settings_export.title": "Eksport sandaran",
     "settings.settings_import.aliases": "sandaran import pulihkan tetapan",
-    "settings.settings_import.summary": "Pratonton dan pulihkan sandaran MyInsta. Gunakan Pilihan lanjutan untuk DevFlags Instagram kendiri.",
-    "settings.settings_import.title": "Import tetapan MyInsta",
+    "settings.settings_import.summary": "Pulihkan sandaran MyInsta atau fail tetapan daripada versi lama. Gunakan Pilihan lanjutan untuk DevFlags Instagram kendiri.",
+    "settings.settings_import.title": "Import sandaran",
     "settings.settings_page.summary": "Privasi, media dan Instagram yang lebih peribadi.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Simpan siaran, reel, cerita, mesej dan Instants dalam folder masing-masing (posts, reels, stories, dm, instants), di dalam folder nama pengguna jika dihidupkan.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Masalah diketahui",
     "settings.update.not_checked": "Belum disemak",
     "settings.update.notes_label": "{version} · Nota keluaran",
-    "settings.update.notes_missing": "Tiada nota keluaran diberikan.",
     "settings.update.page": "Halaman keluaran",
     "settings.update.rollback": "Kembali ke versi sebelumnya",
     "settings.update.security": "Keselamatan",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Tetapkan semula semua",
     "navigation.reset_all_confirm": "Navbar dan bar alat setiap jenis skrin kembali kepada susunan Instagram dan jenis skrin kembali kepada lalai Instagram. Devflag anda sendiri kekal seperti sedia ada. Instagram kemudian dimulakan semula.",
     "navigation.quick.analyzer": "Analisis",
+    "navigation.quick.analyzer_summary": "Pengikut dan perubahan akaun",
+    "navigation.quick.analyzer_week": "Minggu ini: {new} pengikut baharu, {lost} hilang",
     "navigation.quick.double_tap": "Ketik dua kali Utama",
     "navigation.quick.double_tap_summary": "Ketikan kedua membuka menu dan bukannya ketikan kedua Instagram sendiri.",
     "navigation.quick.ghost": "Mod Hantu",
     "navigation.quick.ghost_off": "Mati",
     "navigation.quick.ghost_on": "Hidup",
     "navigation.quick.history": "Sejarah",
+    "navigation.quick.history_summary": "Siaran, Reels dan Cerita yang anda lihat",
     "navigation.quick.media_center": "Pusat Media",
+    "navigation.quick.media_center_summary": "Muat turun dan kegemaran",
     "navigation.quick.opens_with": "Dibuka dengan",
     "navigation.quick.settings": "Tetapan MyInsta",
+    "navigation.quick.settings_summary": "Tema, Glass, gerak isyarat dan sandaran",
     "navigation.quick.shortcuts": "Pintasan",
     "navigation.quick.summary": "Leret dari Utama ke arah skrin untuk pintasan ke MyInsta. Mengetik dan menahan Utama berfungsi seperti biasa.",
     "navigation.quick.swipe": "Leret dari Utama",
     "navigation.quick.swipe_summary": "Gelongsor ke pintasan dan angkat jari anda untuk membukanya.",
     "navigation.quick.title": "Navigasi pantas",
     "navigation.quick.unsent": "Mesej Ditarik Balik",
+    "navigation.quick.unsent_summary": "Mesej dipadam yang disimpan pada telefon ini",
     "navigation.screen.title": "Jenis skrin",
     "navigation.screen.help": "Instagram membina tab dan bar alat skrin yang dipilih selepas dimulakan semula. Lalai Instagram membuang devflag jenis skrin, jadi skrin akaun anda sendiri kembali.",
     "navigation.screen.default": "Lalai Instagram",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Had halaman senarai hari ini dicapai. Cuba lagi esok.",
     "analyzer.run.refuse.quick_budget": "Anda telah menggunakan semakan pantas hari ini. Cuba lagi esok.",
     "analyzer.run.refuse.running": "Kemas kini sudah berjalan.",
-    "analyzer.run.refuse.too_large": "Senarai anda terlalu besar untuk imbasan penuh. Ia berfungsi sehingga 3,000 akaun setiap senarai.",
     "analyzer.run.stop.account": "Kemas kini dihentikan kerana akaun bertukar.",
     "analyzer.run.stop.arm_timeout": "Kemas kini dibatalkan kerana senarai tidak dibuka tepat pada masanya.",
     "analyzer.run.stop.cancelled": "Kemas kini dibatalkan.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Mengikuti tidak dibuka tepat pada masanya. Pengikut disimpan.",
     "analyzer.run.stop.incomplete": "Senarai tidak sepadan dengan kiraan Instagram, jadi tiada sesiapa ditandakan hilang.",
     "analyzer.run.stop.interrupted": "Kemas kini dihentikan kerana anda meninggalkan senarai. Apa yang dibaca disimpan.",
-    "analyzer.run.stop.limit": "Kemas kini dihentikan pada had harian. Apa yang dibaca disimpan.",
+    "analyzer.run.stop.limit": "Kemas kini berhenti pada satu had. Apa yang dibaca disimpan.",
     "analyzer.run.stop.page_timeout": "Satu halaman tidak dimuatkan dalam 20 saat, jadi kemas kini dihentikan. Kemas kini dijeda buat sementara waktu.",
     "analyzer.run.stop.safety": "Kemas kini dihentikan untuk memastikan akaun anda selamat. Kemas kini dijeda buat sementara waktu.",
     "analyzer.run.stop.stalled": "Senarai berhenti dimuatkan, jadi kemas kini dihentikan. Kemas kini dijeda buat sementara waktu.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Senarai {list} anda dibaca hingga habis.",
     "analyzer.outcome.incomplete": "Senarai {list} anda dibaca hingga habis, tetapi tidak sepadan dengan kiraan Instagram, jadi tiada sesiapa ditandakan hilang.",
     "analyzer.outcome.interrupted": "Anda meninggalkan senarai, jadi kemas kini dihentikan. Apa yang dibaca disimpan.",
-    "analyzer.outcome.limit": "Had harian halaman senarai dicapai. Ia disambung esok.",
+    "analyzer.outcome.limit": "Satu had dicapai: halaman senarai hari ini, atau 3,000 akaun dalam satu senarai. Apa yang dibaca disimpan, dan tiada sesiapa ditanda sebagai telah pergi.",
     "analyzer.outcome.other": "Kemas kini tamat.",
     "analyzer.outcome.page_timeout": "Satu halaman senarai {list} anda tidak dimuatkan dalam 20 saat. Itu mungkin bermakna Instagram memperlahankan permintaan senarai, jadi MyInsta berhenti serta-merta.",
     "analyzer.outcome.quick_done": "Pengikut terbaharu dibaca sehingga akaun yang dikenali muncul.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Tidak tersedia kini",
     "analyzer.update.none_left": "Habis hari ini",
     "analyzer.update.not_now": "Tidak tersedia",
+    "analyzer.update.partial": "Satu senarai mempunyai lebih daripada 3,000 akaun: kemas kini ini membacanya dari atas hingga satu had. Ia menyimpan nama baharu dan perubahan nama pengguna akaun yang dibacanya, tetapi tidak dapat mengetahui siapa yang pergi atau siapa yang tidak mengikuti anda.",
     "analyzer.update.notify": "Maklumkan saya apabila tersedia",
     "analyzer.update.quick_help": "Membaca bahagian atas Pengikut, tempat yang terbaharu berada, sehingga bertemu akaun yang sudah dikenali. Menemui pengikut baharu.",
     "analyzer.update.quick_pages": "1-3 halaman",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Main",
     "media.center.users_sort.size": "Terbesar",
     "media.viewer.capture": "Ambil bingkai",
+    "media.viewer.details": "Butiran",
+    "media.viewer.chat_missing": "Perbualan ini tiada lagi pada telefon ini",
+    "media.center.select_none": "Nyahpilih semua",
     "media.viewer.captured": "Bingkai disimpan sebagai foto",
     "media.viewer.capture_failed": "Tidak dapat menyimpan bingkai ini",
     "media.center.empty_filter": "Tiada apa-apa di sini dengan penapis ini.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Tidak dapat menyalin fail bunyi",
     "settings.conversation_sounds.title": "Bunyi perbualan",
     "settings.conversation_sounds.summary": "Bunyi pemberitahuan yang berbeza untuk setiap sembang atau kumpulan, supaya anda tahu siapa yang menulis tanpa membuka Instagram. Tetapkannya dalam sembang melalui butang pilihan MyInsta (⋮); senarai ini menunjukkan sembang yang mempunyainya.",
-    "settings.section.notifications": "PEMBERITAHUAN"
+    "settings.section.notifications": "PEMBERITAHUAN",
+    "settings.update.notes_missing": "Tiada nota keluaran diberikan.",
+    "analyzer.run.refuse.too_large": "Senarai anda terlalu besar untuk imbasan penuh. Ia berfungsi sehingga 3,000 akaun setiap senarai."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3372,6 +3430,57 @@
     "settings.backup.imported_flags": {
       "other": "{count} flag pembangun diimport."
     },
+    "settings.backup.items": {
+      "other": "{count} item"
+    },
+    "settings.backup.accounts": {
+      "other": "{count} akaun"
+    },
+    "settings.backup.people": {
+      "other": "{count} orang dalam senarai"
+    },
+    "settings.backup.import_history": {
+      "other": "Menambah {count} item pada Sejarah anda. Item yang sudah ada dikekalkan."
+    },
+    "settings.backup.import_analyzer": {
+      "other": "Memulihkan Analisis bagi {count} akaun. Akaun yang sudah mempunyai data Analisis pada telefon ini mengekalkan datanya sendiri."
+    },
+    "settings.backup.imported_history": {
+      "other": "{count} item Sejarah ditambah."
+    },
+    "settings.backup.imported_previews": {
+      "other": "{count} pratonton Sejarah ditambah."
+    },
+    "settings.backup.imported_analyzer": {
+      "other": "Analisis dipulihkan bagi {count} akaun."
+    },
+    "settings.backup.analyzer_kept": {
+      "other": "{count} akaun sudah mempunyai data Analisis pada telefon ini dan mengekalkannya."
+    },
+    "settings.backup.part.pins_detail": {
+      "other": "{count} sembang disemat pada telefon ini"
+    },
+    "settings.backup.messages": {
+      "other": "{count} mesej"
+    },
+    "settings.backup.files": {
+      "other": "{count} fail"
+    },
+    "settings.backup.import_pins": {
+      "other": "Menambah {count} sembang yang disemat kepada yang ada pada telefon ini."
+    },
+    "settings.backup.import_unsent": {
+      "other": "Menambah {count} mesej pada arkib anda. Mesej yang sudah ada dikekalkan."
+    },
+    "settings.backup.imported_pins": {
+      "other": "{count} sembang yang disemat ditambah."
+    },
+    "settings.backup.imported_unsent": {
+      "other": "{count} mesej yang ditarik balik ditambah."
+    },
+    "settings.backup.imported_files": {
+      "other": "{count} foto, video dan mesej suara yang disimpan ditambah."
+    },
     "settings.content_filters.entries": {
       "other": "{count} entri"
     },
@@ -3404,6 +3513,9 @@
     },
     "analyzer.dashboard.following": {
       "other": "{count} mengikuti"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "other": "Sekurang-kurangnya {count} orang berhenti mengikuti anda sejak {date}. Pengikut anda terlalu ramai untuk dibaca semuanya, jadi MyInsta tidak dapat memberitahu siapa."
     },
     "analyzer.dashboard.mismatch": {
       "other": "Instagram menunjukkan {count} pengikut dan senarai tersimpan anda mempunyai {known}. Semakan pantas mencari siapa yang baharu; hanya imbasan penuh boleh memberitahu siapa yang pergi."
@@ -3563,6 +3675,12 @@
     },
     "media.center.users_count": {
       "other": "{count} pengguna"
+    },
+    "navigation.quick.new": {
+      "other": "{count} baharu"
+    },
+    "navigation.quick.unsent_new": {
+      "other": "{count} mesej ditarik balik yang baharu"
     }
   }
 }

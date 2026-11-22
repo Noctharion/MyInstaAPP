@@ -356,6 +356,20 @@
     "media.highlight.download": "Hämta höjdpunkt",
     "media.highlight.loading": "Läser in höjdpunkt…",
     "media.highlight.select": "Välj höjdpunkter",
+    "media.release.collapsed": "Hopfälld",
+    "media.release.expanded": "Expanderad",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Byggnummer",
+    "media.release.footer.channel": "Kanal",
+    "media.release.footer.version": "Version",
+    "media.release.heading": "Version {version} — {channel}, byggnummer {build}",
+    "media.release.section.added": "Nytt ({count})",
+    "media.release.section.fixed": "Åtgärdat ({count})",
+    "media.release.section.gestures": "Dolda gester ({count})",
+    "media.release.section.improved": "Förbättrat ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Borttaget ({count})",
+    "media.release.section.security": "Säkerhet ({count})",
     "media.select.button": "Välj inlägg och höjdpunkter",
     "media.select.limit": "Upp till {count} objekt åt gången",
     "media.select.not_selected": "Inte valt",
@@ -692,6 +706,7 @@
     "media.unsent.on": "INSAMLING PÅ",
     "media.unsent.once": "Visa en gång",
     "media.unsent.open_conversation": "Öppna konversation",
+    "media.unsent.other_account": "Mottaget på ett annat konto · Kom aldrig fram till den här telefonen",
     "media.unsent.pause": "Pausa uppspelning",
     "media.unsent.photo": "Foto",
     "media.unsent.photos": "Foton",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Klassisk",
     "navigation.appearance.compact": "Kompakt vid scrollning",
     "navigation.appearance.compact_help": "Scrollning minskar fältet till den valda fliken, på alla flikar. I den separerade layouten behåller Sök sin egen bubbla.",
+    "navigation.appearance.compact_reels": "Dölj fältet på Reels",
+    "navigation.appearance.compact_reels_help": "På Reels döljer scrollning hela fältet så att videon fyller skärmen. Av: fältet stannar kvar på Reels medan du scrollar.",
     "navigation.appearance.continue": "Fortsätt redigera",
     "navigation.appearance.contrast": "Vissa ikonfärger kan få låg kontrast mot ljust eller mörkt innehåll. Öka opaciteten eller justera navigeringsfärgerna i Teman.",
     "navigation.appearance.dimensions": "Storlek och avstånd",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Följarrelation på profiler",
     "settings.advanced_settings.summary": "Instagrams utvecklarinställningar och begränsade MyInsta-medlemsverktyg.",
     "settings.advanced_settings.title": "Avancerade alternativ",
-    "settings.allow_screenshots_dms.aliases": "skärmbild skärmdump skärmfångst",
-    "settings.allow_screenshots_dms.summary": "Tillåt skärmbilder i direktmeddelanden där Instagram normalt blockerar dem.",
-    "settings.allow_screenshots_dms.title": "Tillåt skärmbilder i direktmeddelanden",
+    "settings.allow_screenshots_dms.aliases": "skärmbild skärmdump skärmfångst skärminspelning spela in video recording",
+    "settings.allow_screenshots_dms.summary": "Ta skärmbilder och spela in skärmen överallt i Instagram, även i direktmeddelanden, media som visas en gång och händelser. Instagram får inte veta det.",
+    "settings.allow_screenshots_dms.title": "Tillåt skärmbilder och skärminspelning",
     "settings.auto_ota_update.summary": "Kontrollera när Instagram öppnas eller åter blir aktivt. Avisera och visa nya versionsanteckningar på Hem. Nedladdningar är fortfarande manuella.",
     "settings.auto_ota_update.title": "Automatiska kontroller",
     "settings.back.instagram": "Tillbaka till Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Välj var säkerhetskopian ska sparas.",
     "settings.backup.export_failed": "Exporten misslyckades: {reason}",
     "settings.backup.export_flags": "Spara även det nuvarande kontots ändrade utvecklarflaggor.",
-    "settings.backup.export_help": "Spara dina MyInsta-inställningar i en JSON-säkerhetskopia. Utvecklarflaggor är valfria.",
+    "settings.backup.export_help": "Spara en MyInsta-säkerhetskopia som en enda ZIP-fil. Välj vad den ska innehålla.",
     "settings.backup.file_failed": "Kunde inte bearbeta den valda filen",
     "settings.backup.flags": "Ta med utvecklarflaggor",
     "settings.backup.flags_import_unavailable": "Utvecklarflaggor kan inte importeras i denna APK.",
     "settings.backup.flags_missing": "Filen innehåller inga utvecklarflaggor.",
     "settings.backup.flags_session_changed": "Den aktiva Instagram-sessionen har ändrats eller kunde inte behållas. Välj filen igen för att ta med DevFlags. MyInsta-inställningar kan fortfarande återställas utan dem.",
     "settings.backup.flags_unavailable": "Utvecklarflaggor är inte tillgängliga i denna APK.",
+    "settings.backup.area_locked": "Öppna och lås upp den här delen först för att ta med den.",
+    "settings.backup.part.history": "Historik",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Förhandsvisningar i Historik",
+    "settings.backup.part.previews_detail": "Sparade förhandsvisningar: {files} · {size}",
+    "settings.backup.part.analyzer": "Analyzer",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Beräknar storlek…",
+    "settings.backup.full": "Fullständig säkerhetskopia",
+    "settings.backup.full_help": "Allt nedan som finns på den här telefonen.",
+    "settings.backup.part.settings": "Inställningar och teman",
+    "settings.backup.part.settings_detail": "MyInsta-inställningar och sparade teman · {size}",
+    "settings.backup.part.pins": "Fästa chattar",
+    "settings.backup.part.unsent": "Återkallade meddelanden",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Dolda chattar tas inte med.",
+    "settings.backup.part.media": "Media från återkallade meddelanden",
+    "settings.backup.part.media_detail": "Sparade foton, videor och röstmeddelanden: {files} · {size}",
+    "settings.backup.part_unavailable": "Inte tillgängligt i den här APK:n.",
+    "settings.backup.size_unknown": "Storleken är inte tillgänglig.",
+    "settings.backup.export_private": "Filen är inte krypterad. Den som har den kan läsa meddelandena i den.",
+    "settings.backup.nothing_selected": "Välj minst en del.",
+    "settings.backup.import_parts": "Välj vad som ska återställas.",
+    "settings.backup.import_parts_dated": "Säkerhetskopia från {date}. Välj vad som ska återställas.",
+    "settings.backup.import_merge": "Fästa chattar, återkallade meddelanden och Historik läggs till dem som finns på den här telefonen, och inget tas bort. Analyzer återställs bara för konton utan Analyzer-data här. Inställningarna ersätter dina nuvarande MyInsta-inställningar.",
+    "settings.backup.restoring": "Återställer säkerhetskopian…",
+    "settings.backup.restored_title": "Säkerhetskopian är återställd",
+    "settings.backup.restored_partly": "Säkerhetskopian är delvis återställd",
+    "settings.backup.nothing_new": "Allt du valde fanns redan på den här telefonen.",
+    "settings.backup.part_failed": "{part} kunde inte återställas: {reason}",
     "settings.backup.import_failed": "Importen misslyckades: {reason}",
     "settings.backup.import_flags": "Använd även filens utvecklarflaggor för det nuvarande kontot.",
     "settings.backup.import_help": "MyInsta-inställningar importeras alltid. Utvecklarflaggor importeras bara om de väljs.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Spara dina ändrade experimentinställningar som en importerbar JSON-säkerhetskopia.",
     "settings.backup_experiments.title": "Exportera anpassade inställningar",
     "settings.backup_settings.aliases": "säkerhetskopia återställ inställningar kopia",
-    "settings.backup_settings.summary": "Exportera eller återställ MyInsta-inställningar. Instagram DevFlags har en egen importfunktion.",
+    "settings.backup_settings.summary": "Exportera eller återställ MyInsta-inställningar, fästa chattar, återkallade meddelanden, Historik och Analyzer. Instagram DevFlags har en egen importfunktion.",
     "settings.backup_settings.title": "Säkerhetskopia",
     "settings.biometric_device_credential.summary": "Tillåt uttryckligen enhetens PIN-kod, mönster eller lösenord som alternativ till biometri. Konfigurera ett enhetslås först.",
     "settings.biometric_device_credential.title": "Tillåt enhetens skärmlås",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Spökläge",
     "settings.ghostmod_status_navbar.summary": "Visa spökikonen när något integritetsalternativ i Spökläge är aktivt.",
     "settings.ghostmod_status_navbar.title": "Spökstatusikon",
+    "settings.ghostmod_status_quick_only.summary": "Visa spökikonen bara när ett alternativ med blixten är på. Alternativ utan blixten förblir på utan ikonen.",
+    "settings.ghostmod_status_quick_only.title": "Bara alternativ med blixt",
     "settings.help_settings.summary": "Guider, felrapporter och MyInsta-gemenskapen.",
     "settings.help_settings.title": "Hjälp",
     "settings.help_settings.aliases": "Hjälp och support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta och människorna bakom det",
     "settings.home.advanced": "Instagram DevFlags och begränsade verktyg",
     "settings.home.appearance": "Teman, teckensnitt, emoji, ikon och navigering",
-    "settings.home.backup": "Exportera eller återställ MyInsta-inställningar",
+    "settings.home.backup": "Exportera eller återställ din MyInsta-säkerhetskopia",
     "settings.home.distraction": "Blockera innehåll, förslag och Meta AI",
     "settings.home.downloads": "Sparande, videokvalitet och cache",
     "settings.home.feed": "Hem, inlägg, gilla-markeringar och gester",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Sett efter svar",
     "settings.selected_description": "Valt · {description}",
     "settings.settings_export.aliases": "säkerhetskopia export inställningar",
-    "settings.settings_export.summary": "Spara MyInsta-inställningar med ett uttryckligt, valfritt val för Instagram DevFlags.",
-    "settings.settings_export.title": "Exportera MyInsta-inställningar",
+    "settings.settings_export.summary": "Välj vad som ska sparas: inställningar, fästa chattar, återkallade meddelanden, Historik, Analyzer och deras media.",
+    "settings.settings_export.title": "Exportera säkerhetskopia",
     "settings.settings_import.aliases": "säkerhetskopia import återställ inställningar",
-    "settings.settings_import.summary": "Förhandsgranska och återställ en MyInsta-säkerhetskopia. Fristående Instagram DevFlags använder Avancerade alternativ.",
-    "settings.settings_import.title": "Importera MyInsta-inställningar",
+    "settings.settings_import.summary": "Återställ en MyInsta-säkerhetskopia eller en inställningsfil från en äldre version. Fristående Instagram DevFlags använder Avancerade alternativ.",
+    "settings.settings_import.title": "Importera säkerhetskopia",
     "settings.settings_page.summary": "Integritet, medier och ett mer personligt Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Spara inlägg, reels, händelser, meddelanden och Instants i egna mappar (posts, reels, stories, dm, instants), inuti användarnamnsmappen när den är på.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Kända problem",
     "settings.update.not_checked": "Inte kontrollerat ännu",
     "settings.update.notes_label": "{version} · Versionsanteckningar",
-    "settings.update.notes_missing": "Inga versionsanteckningar angavs.",
     "settings.update.page": "Versionssida",
     "settings.update.rollback": "Återgå till tidigare version",
     "settings.update.security": "Säkerhet",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Återställ allt",
     "navigation.reset_all_confirm": "Alla skärmtypers navigeringsfält och verktygsfält återgår till Instagrams ordning och skärmtypen återgår till Instagrams standard. Dina egna devflags förblir som de är. Därefter startas Instagram om.",
     "navigation.quick.analyzer": "Analyzer",
+    "navigation.quick.analyzer_summary": "Följare och kontoändringar",
+    "navigation.quick.analyzer_week": "Den här veckan: {new} nya följare, {lost} förlorade",
     "navigation.quick.double_tap": "Dubbeltryck på Hem",
     "navigation.quick.double_tap_summary": "Det andra trycket öppnar menyn i stället för Instagrams eget andra tryck.",
     "navigation.quick.ghost": "Spökläge",
     "navigation.quick.ghost_off": "Av",
     "navigation.quick.ghost_on": "På",
     "navigation.quick.history": "Historik",
+    "navigation.quick.history_summary": "Inlägg, Reels och händelser du har sett",
     "navigation.quick.media_center": "Mediecenter",
+    "navigation.quick.media_center_summary": "Nedladdningar och favoriter",
     "navigation.quick.opens_with": "Öppnas med",
     "navigation.quick.settings": "MyInsta-inställningar",
+    "navigation.quick.settings_summary": "Teman, Glass, gester och säkerhetskopia",
     "navigation.quick.shortcuts": "Genvägar",
     "navigation.quick.summary": "Svep från Hem in mot skärmen för genvägar till MyInsta. Tryck och långt tryck på Hem fungerar som förut.",
     "navigation.quick.swipe": "Svep från Hem",
     "navigation.quick.swipe_summary": "Dra till en genväg och lyft fingret för att öppna den.",
     "navigation.quick.title": "Snabbnavigering",
     "navigation.quick.unsent": "Återkallade meddelanden",
+    "navigation.quick.unsent_summary": "Raderade meddelanden som sparats på den här telefonen",
     "navigation.screen.title": "Skärmtyp",
     "navigation.screen.help": "Instagram bygger den valda skärmens flikar och verktygsfält efter en omstart. Instagram-standard tar bort skärmtypens devflags, så kontots egen skärm kommer tillbaka.",
     "navigation.screen.default": "Instagrams standard",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Dagens gräns för listsidor är nådd. Försök igen i morgon.",
     "analyzer.run.refuse.quick_budget": "Du har använt dagens snabbkontroller. Försök igen i morgon.",
     "analyzer.run.refuse.running": "En uppdatering pågår redan.",
-    "analyzer.run.refuse.too_large": "Dina listor är för stora för en helkontroll. Det fungerar upp till 3 000 konton per lista.",
     "analyzer.run.stop.account": "Uppdateringen stoppades eftersom kontot byttes.",
     "analyzer.run.stop.arm_timeout": "Uppdateringen avbröts eftersom listan inte öppnades i tid.",
     "analyzer.run.stop.cancelled": "Uppdateringen avbröts.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Följer öppnades inte i tid. Följare är sparade.",
     "analyzer.run.stop.incomplete": "Listan stämde inte med Instagrams antal, så ingen markerades som förlorad.",
     "analyzer.run.stop.interrupted": "Uppdateringen stoppades eftersom du lämnade listan. Det som lästes är sparat.",
-    "analyzer.run.stop.limit": "Uppdateringen stoppades vid den dagliga gränsen. Det som lästes är sparat.",
+    "analyzer.run.stop.limit": "Uppdateringen stoppades vid en gräns. Det som lästes är sparat.",
     "analyzer.run.stop.page_timeout": "En sida laddades inte inom 20 sekunder, så uppdateringen stoppades. Uppdateringar är pausade en stund.",
     "analyzer.run.stop.safety": "Uppdateringen stoppades för att skydda ditt konto. Uppdateringar är pausade en stund.",
     "analyzer.run.stop.stalled": "Listan slutade ladda, så uppdateringen stoppades. Uppdateringar är pausade en stund.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "{list} lästes till slutet.",
     "analyzer.outcome.incomplete": "{list} lästes till slutet, men stämde inte med Instagrams antal, så ingen markerades som förlorad.",
     "analyzer.outcome.interrupted": "Du lämnade listan, så uppdateringen stoppades. Det som lästes är sparat.",
-    "analyzer.outcome.limit": "Den dagliga gränsen för listsidor nåddes. Det fortsätter i morgon.",
+    "analyzer.outcome.limit": "En gräns nåddes: dagens listsidor eller 3 000 konton i en lista. Det som lästes är sparat, och ingen markeras som borta.",
     "analyzer.outcome.other": "Uppdateringen avslutades.",
     "analyzer.outcome.page_timeout": "En sida av {list} laddades inte inom 20 sekunder. Det kan betyda att Instagram saktar ner listförfrågningar, så MyInsta stoppade direkt.",
     "analyzer.outcome.quick_done": "De nyaste följarna lästes tills kända konton dök upp.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Inte tillgänglig nu",
     "analyzer.update.none_left": "Inga kvar idag",
     "analyzer.update.not_now": "Inte tillgänglig",
+    "analyzer.update.partial": "En lista har fler än 3 000 konton: den här uppdateringen läser den uppifrån fram till en gräns. Den sparar nya namn och ändrade användarnamn för kontona den läser, men kan inte avgöra vem som har slutat följa eller vem som inte följer dig.",
     "analyzer.update.notify": "Meddela mig när den är tillgänglig",
     "analyzer.update.quick_help": "Läser överst i Följare, där de nyaste finns, tills den möter konton den redan känner till. Hittar nya följare.",
     "analyzer.update.quick_pages": "1 till 3 sidor",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Spela upp",
     "media.center.users_sort.size": "Mest plats",
     "media.viewer.capture": "Spara ruta",
+    "media.viewer.details": "Detaljer",
+    "media.viewer.chat_missing": "Den här konversationen finns inte längre på den här telefonen",
+    "media.center.select_none": "Avmarkera alla",
     "media.viewer.captured": "Rutan sparad som foto",
     "media.viewer.capture_failed": "Kunde inte spara rutan",
     "media.center.empty_filter": "Inget här med det här filtret.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Kunde inte kopiera ljudfilen",
     "settings.conversation_sounds.title": "Konversationsljud",
     "settings.conversation_sounds.summary": "Ett eget aviseringsljud för varje chatt eller grupp, så att du vet vem som skrev utan att öppna Instagram. Ställ in det i en chatt via MyInsta-alternativknappen (⋮); listan visar chattarna som har ett.",
-    "settings.section.notifications": "AVISERINGAR"
+    "settings.section.notifications": "AVISERINGAR",
+    "settings.update.notes_missing": "Inga versionsanteckningar angavs.",
+    "analyzer.run.refuse.too_large": "Dina listor är för stora för en helkontroll. Det fungerar upp till 3 000 konton per lista."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "Importerade {count} utvecklarflagga.",
       "other": "Importerade {count} utvecklarflaggor."
     },
+    "settings.backup.items": {
+      "one": "{count} objekt",
+      "other": "{count} objekt"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} konto",
+      "other": "{count} konton"
+    },
+    "settings.backup.people": {
+      "one": "{count} person i listorna",
+      "other": "{count} personer i listorna"
+    },
+    "settings.backup.import_history": {
+      "one": "Lägger till {count} objekt i din Historik. Objekt som redan finns behålls.",
+      "other": "Lägger till {count} objekt i din Historik. Objekt som redan finns behålls."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Återställer Analyzer för {count} konto. Ett konto med Analyzer-data på den här telefonen behåller sina egna.",
+      "other": "Återställer Analyzer för {count} konton. Ett konto med Analyzer-data på den här telefonen behåller sina egna."
+    },
+    "settings.backup.imported_history": {
+      "one": "{count} Historik-objekt har lagts till.",
+      "other": "{count} Historik-objekt har lagts till."
+    },
+    "settings.backup.imported_previews": {
+      "one": "{count} förhandsvisning i Historik har lagts till.",
+      "other": "{count} förhandsvisningar i Historik har lagts till."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Analyzer har återställts för {count} konto.",
+      "other": "Analyzer har återställts för {count} konton."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} konto hade redan Analyzer-data på den här telefonen och behöll dem.",
+      "other": "{count} konton hade redan Analyzer-data på den här telefonen och behöll dem."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} chatt fäst på den här telefonen",
+      "other": "{count} chattar fästa på den här telefonen"
+    },
+    "settings.backup.messages": {
+      "one": "{count} meddelande",
+      "other": "{count} meddelanden"
+    },
+    "settings.backup.files": {
+      "one": "{count} fil",
+      "other": "{count} filer"
+    },
+    "settings.backup.import_pins": {
+      "one": "Lägger till {count} fäst chatt till dem på den här telefonen.",
+      "other": "Lägger till {count} fästa chattar till dem på den här telefonen."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Lägger till {count} meddelande i ditt arkiv. Meddelanden som redan finns behålls.",
+      "other": "Lägger till {count} meddelanden i ditt arkiv. Meddelanden som redan finns behålls."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} fäst chatt har lagts till.",
+      "other": "{count} fästa chattar har lagts till."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "{count} återkallat meddelande har lagts till.",
+      "other": "{count} återkallade meddelanden har lagts till."
+    },
+    "settings.backup.imported_files": {
+      "one": "{count} sparat foto, video eller röstmeddelande har lagts till.",
+      "other": "{count} sparade foton, videor och röstmeddelanden har lagts till."
+    },
     "settings.content_filters.entries": {
       "one": "{count} post",
       "other": "{count} poster"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} följer",
       "other": "{count} följer"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Minst {count} person har slutat följa dig sedan {date}. Du har för många följare för att hela listan ska kunna läsas, så MyInsta kan inte säga vem.",
+      "other": "Minst {count} personer har slutat följa dig sedan {date}. Du har för många följare för att hela listan ska kunna läsas, så MyInsta kan inte säga vilka."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram visar {count} följare och din sparade lista har {known}. En snabbkontroll hittar vem som är ny; bara en helkontroll kan visa vem som har lämnat.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} användare",
       "other": "{count} användare"
+    },
+    "navigation.quick.new": {
+      "one": "{count} ny",
+      "other": "{count} nya"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} nytt återkallat meddelande",
+      "other": "{count} nya återkallade meddelanden"
     }
   }
 }

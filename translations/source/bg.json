@@ -356,6 +356,20 @@
     "media.highlight.download": "Изтегляне на акцента",
     "media.highlight.loading": "Акцентът се зарежда…",
     "media.highlight.select": "Избор на акценти",
+    "media.release.collapsed": "Свито",
+    "media.release.expanded": "Разгънато",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Компилация",
+    "media.release.footer.channel": "Канал",
+    "media.release.footer.version": "Версия",
+    "media.release.heading": "Версия {version} — {channel}, компилация {build}",
+    "media.release.section.added": "Добавено ({count})",
+    "media.release.section.fixed": "Поправено ({count})",
+    "media.release.section.gestures": "Скрити жестове ({count})",
+    "media.release.section.improved": "Подобрено ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Премахнато ({count})",
+    "media.release.section.security": "Сигурност ({count})",
     "media.select.button": "Избор на публикации и акценти",
     "media.select.limit": "До {count} елемента наведнъж",
     "media.select.not_selected": "Неизбрано",
@@ -692,6 +706,7 @@
     "media.unsent.on": "ПРИХВАЩАНЕТО Е ВКЛЮЧЕНО",
     "media.unsent.once": "Еднократно преглеждане",
     "media.unsent.open_conversation": "Отваряне на разговора",
+    "media.unsent.other_account": "Получено в друг профил · Никога не е стигнало до този телефон",
     "media.unsent.pause": "Пауза на възпроизвеждането",
     "media.unsent.photo": "Снимка",
     "media.unsent.photos": "Снимки",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Класически",
     "navigation.appearance.compact": "Компактно при превъртане",
     "navigation.appearance.compact_help": "Превъртането свива лентата до избрания раздел във всеки раздел. При отделното оформление Търсене запазва собствения си балон.",
+    "navigation.appearance.compact_reels": "Скриване на лентата в Reels",
+    "navigation.appearance.compact_reels_help": "В Reels превъртането скрива цялата лента, за да може видеото да запълни екрана. Изключено: лентата остава в Reels, докато превъртате.",
     "navigation.appearance.continue": "Продължаване на редактирането",
     "navigation.appearance.contrast": "Някои цветове на иконите може да имат нисък контраст върху светло или тъмно съдържание. Увеличете непрозрачността или коригирайте цветовете на навигацията в Теми.",
     "navigation.appearance.dimensions": "Размер и разстояния",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Индикатор за връзката между профилите",
     "settings.advanced_settings.summary": "Настройки за разработчици на Instagram и инструменти на MyInsta с ограничен достъп за членове.",
     "settings.advanced_settings.title": "Разширени опции",
-    "settings.allow_screenshots_dms.aliases": "екранна снимка заснемане",
-    "settings.allow_screenshots_dms.summary": "Разрешаване на екранни снимки в лични съобщения, където Instagram обикновено ги блокира.",
-    "settings.allow_screenshots_dms.title": "Разрешаване на екранни снимки в лични съобщения",
+    "settings.allow_screenshots_dms.aliases": "екранна снимка заснемане запис на екрана записване видео recording",
+    "settings.allow_screenshots_dms.summary": "Правете екранни снимки и записвайте екрана навсякъде в Instagram, включително в личните съобщения, мултимедията за еднократно гледане и историите. Instagram не научава за това.",
+    "settings.allow_screenshots_dms.title": "Разрешаване на екранни снимки и запис на екрана",
     "settings.auto_ota_update.summary": "Проверка при отваряне или връщане в Instagram. Известяване и показване на нови бележки по версията на Начало. Изтеглянията остават ръчни.",
     "settings.auto_ota_update.title": "Автоматични проверки",
     "settings.back.instagram": "Назад към Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Изберете къде да запазите резервното копие.",
     "settings.backup.export_failed": "Експортирането е неуспешно: {reason}",
     "settings.backup.export_flags": "Запазване и на променените флагове за разработчици на текущия акаунт.",
-    "settings.backup.export_help": "Запазете настройките на MyInsta в резервно копие JSON. Флаговете за разработчици са по избор.",
+    "settings.backup.export_help": "Запазете резервно копие на MyInsta като един ZIP файл. Изберете какво да съдържа.",
     "settings.backup.file_failed": "Избраният файл не можа да бъде обработен",
     "settings.backup.flags": "Включване на флагове за разработчици",
     "settings.backup.flags_import_unavailable": "Флагове за разработчици не могат да бъдат импортирани в този APK.",
     "settings.backup.flags_missing": "Този файл не съдържа флагове за разработчици.",
     "settings.backup.flags_session_changed": "Активната сесия на Instagram е променена или не можа да бъде запазена. Изберете файла отново, за да включите DevFlags. Настройките на MyInsta все пак могат да бъдат възстановени без тях.",
     "settings.backup.flags_unavailable": "Флаговете за разработчици не са налични в този APK.",
+    "settings.backup.area_locked": "За да включите тази област, първо я отворете и отключете.",
+    "settings.backup.part.history": "Хронология",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Визуализации от Хронологията",
+    "settings.backup.part.previews_detail": "Запазени визуализации: {files} · {size}",
+    "settings.backup.part.analyzer": "Анализатор",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Изчисляване на размера…",
+    "settings.backup.full": "Пълно резервно копие",
+    "settings.backup.full_help": "Всичко по-долу, което има на този телефон.",
+    "settings.backup.part.settings": "Настройки и теми",
+    "settings.backup.part.settings_detail": "Настройки на MyInsta и запазени теми · {size}",
+    "settings.backup.part.pins": "Закачени чатове",
+    "settings.backup.part.unsent": "Оттеглени съобщения",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Скритите чатове не се включват.",
+    "settings.backup.part.media": "Мултимедия от оттеглени съобщения",
+    "settings.backup.part.media_detail": "Запазени снимки, видеоклипове и гласови съобщения: {files} · {size}",
+    "settings.backup.part_unavailable": "Не е налично в този APK.",
+    "settings.backup.size_unknown": "Размерът не е наличен.",
+    "settings.backup.export_private": "Файлът не е шифрован. Всеки, който го има, може да прочете съобщенията в него.",
+    "settings.backup.nothing_selected": "Изберете поне една част.",
+    "settings.backup.import_parts": "Изберете какво да се възстанови.",
+    "settings.backup.import_parts_dated": "Резервно копие от {date}. Изберете какво да се възстанови.",
+    "settings.backup.import_merge": "Закачените чатове, оттеглените съобщения и Хронологията се добавят към тези на този телефон и нищо не се премахва. Анализаторът се възстановява само за профили без данни на Анализатора тук. Настройките заменят текущите ви настройки на MyInsta.",
+    "settings.backup.restoring": "Възстановяване на резервното копие…",
+    "settings.backup.restored_title": "Резервното копие е възстановено",
+    "settings.backup.restored_partly": "Резервното копие е възстановено частично",
+    "settings.backup.nothing_new": "Всичко избрано вече беше на този телефон.",
+    "settings.backup.part_failed": "„{part}“ не можа да се възстанови: {reason}",
     "settings.backup.import_failed": "Импортирането е неуспешно: {reason}",
     "settings.backup.import_flags": "Прилагане и на флаговете за разработчици от този файл към текущия акаунт.",
     "settings.backup.import_help": "Настройките на MyInsta винаги се импортират. Флаговете за разработчици се импортират само когато са избрани.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Запазете променените си настройки на експерименти като резервно копие JSON, което може да се импортира.",
     "settings.backup_experiments.title": "Експортиране на персонализирани настройки",
     "settings.backup_settings.aliases": "резервно копие възстановяване настройки копиране",
-    "settings.backup_settings.summary": "Експортиране или възстановяване на настройки на MyInsta. Instagram DevFlags има собствен инструмент за импортиране.",
+    "settings.backup_settings.summary": "Експортиране или възстановяване на настройки на MyInsta, закачени чатове, оттеглени съобщения, Хронологията и Анализатора. Instagram DevFlags има собствен инструмент за импортиране.",
     "settings.backup_settings.title": "Резервно копие",
     "settings.biometric_device_credential.summary": "Разрешете изрично ПИН кода, фигурата или паролата на устройството като алтернатива на биометрията. Първо настройте заключване на устройството.",
     "settings.biometric_device_credential.title": "Разрешаване на заключване на екрана",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Режим призрак, призрак, Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Показване на иконата на призрак, когато е активна която и да е опция за поверителност на Режим призрак.",
     "settings.ghostmod_status_navbar.title": "Икона за статуса на Режим призрак",
+    "settings.ghostmod_status_quick_only.summary": "Показване на иконата на призрак само докато е включена опция с мълния. Опциите без мълния остават включени без иконата.",
+    "settings.ghostmod_status_quick_only.title": "Само опции с мълния",
     "settings.help_settings.summary": "Ръководства, сигнали за грешки и общността на MyInsta.",
     "settings.help_settings.title": "Помощ",
     "settings.help_settings.aliases": "Помощ и поддръжка, помощ, Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta и хората зад него",
     "settings.home.advanced": "Instagram DevFlags и инструменти с ограничен достъп",
     "settings.home.appearance": "Теми, шрифтове, емоджи, икона и навигация",
-    "settings.home.backup": "Експортиране или възстановяване на настройки на MyInsta",
+    "settings.home.backup": "Експортиране или възстановяване на резервното копие на MyInsta",
     "settings.home.distraction": "Блокиране на съдържание, предложения и Meta AI",
     "settings.home.downloads": "Запазване, качество на видеото и кеш",
     "settings.home.feed": "Начало, публикации, харесвания и жестове",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Потвърждение „Видяно“ след отговор",
     "settings.selected_description": "Избрано · {description}",
     "settings.settings_export.aliases": "резервно копие експортиране настройки",
-    "settings.settings_export.summary": "Запазване на настройките на MyInsta с изричен незадължителен избор за Instagram DevFlags.",
-    "settings.settings_export.title": "Експортиране на настройки на MyInsta",
+    "settings.settings_export.summary": "Изберете какво да се запази: настройки, закачени чатове, оттеглени съобщения, Хронология, Анализатор и тяхната мултимедия.",
+    "settings.settings_export.title": "Експортиране на резервно копие",
     "settings.settings_import.aliases": "резервно копие импортиране възстановяване настройки",
-    "settings.settings_import.summary": "Преглед и възстановяване на резервно копие на MyInsta. Самостоятелните Instagram DevFlags използват Разширени опции.",
-    "settings.settings_import.title": "Импортиране на настройки на MyInsta",
+    "settings.settings_import.summary": "Възстановяване на резервно копие на MyInsta или файл с настройки от по-стара версия. Самостоятелните Instagram DevFlags използват Разширени опции.",
+    "settings.settings_import.title": "Импортиране на резервно копие",
     "settings.settings_page.summary": "Поверителност, мултимедия и по-личен Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Запазване на публикации, reels, истории, съобщения и Instants в собствени папки (posts, reels, stories, dm, instants), в папката с потребителското име, когато е включена.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Известни проблеми",
     "settings.update.not_checked": "Все още не е проверено",
     "settings.update.notes_label": "{version} · Бележки по версията",
-    "settings.update.notes_missing": "Не са предоставени бележки по версията.",
     "settings.update.page": "Страница на версията",
     "settings.update.rollback": "Връщане към предишна версия",
     "settings.update.security": "Сигурност",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Нулиране на всичко",
     "navigation.reset_all_confirm": "Навигационната лента и лентата с инструменти на всеки тип екран се връщат към реда на Instagram, а типът екран – към настройката по подразбиране на Instagram. Вашите собствени devflag-ове остават непроменени. След това Instagram се рестартира.",
     "navigation.quick.analyzer": "Анализатор",
+    "navigation.quick.analyzer_summary": "Последователи и промени в профила",
+    "navigation.quick.analyzer_week": "Тази седмица: {new} нови последователи, {lost} загубени",
     "navigation.quick.double_tap": "Двойно докосване на Начало",
     "navigation.quick.double_tap_summary": "Второто докосване отваря менюто вместо второто докосване на Instagram.",
     "navigation.quick.ghost": "Режим призрак",
     "navigation.quick.ghost_off": "Изключено",
     "navigation.quick.ghost_on": "Включено",
     "navigation.quick.history": "Хронология",
+    "navigation.quick.history_summary": "Публикации, Reels и истории, които сте видели",
     "navigation.quick.media_center": "Медиен център",
+    "navigation.quick.media_center_summary": "Изтегляния и любими",
     "navigation.quick.opens_with": "Начин на отваряне",
     "navigation.quick.settings": "Настройки на MyInsta",
+    "navigation.quick.settings_summary": "Теми, Glass, жестове и резервно копие",
     "navigation.quick.shortcuts": "Преки пътища",
     "navigation.quick.summary": "Плъзнете от Начало към екрана за преки пътища към MyInsta. Докосването и задържането на Начало работят както преди.",
     "navigation.quick.swipe": "Плъзгане от Начало",
     "navigation.quick.swipe_summary": "Плъзнете до пряк път и вдигнете пръста си, за да го отворите.",
     "navigation.quick.title": "Бърза навигация",
     "navigation.quick.unsent": "Оттеглени съобщения",
+    "navigation.quick.unsent_summary": "Изтрити съобщения, запазени на този телефон",
     "navigation.screen.title": "Тип екран",
     "navigation.screen.help": "Instagram изгражда разделите и лентата с инструменти на избрания екран след рестартиране. Настройката по подразбиране на Instagram премахва devflag-овете за тип екран, така че екранът на профила ви се връща.",
     "navigation.screen.default": "По подразбиране на Instagram",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Днешният лимит от страници от списъци е достигнат. Опитайте отново утре.",
     "analyzer.run.refuse.quick_budget": "Използвахте днешните бързи проверки. Опитайте отново утре.",
     "analyzer.run.refuse.running": "Обновяване вече е в ход.",
-    "analyzer.run.refuse.too_large": "Списъците ви са твърде големи за пълна проверка. Работи до 3 000 профила на списък.",
     "analyzer.run.stop.account": "Обновяването спря, защото профилът се смени.",
     "analyzer.run.stop.arm_timeout": "Обновяването е отказано, защото списъкът не беше отворен навреме.",
     "analyzer.run.stop.cancelled": "Обновяването е отказано.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Следвани не беше отворен навреме. Последователите са запазени.",
     "analyzer.run.stop.incomplete": "Списъкът не съвпадна с броя на Instagram, затова никой не е отбелязан като загубен.",
     "analyzer.run.stop.interrupted": "Обновяването спря, защото напуснахте списъка. Прочетеното е запазено.",
-    "analyzer.run.stop.limit": "Обновяването спря на дневния лимит. Прочетеното е запазено.",
+    "analyzer.run.stop.limit": "Обновяването спря на лимит. Прочетеното е запазено.",
     "analyzer.run.stop.page_timeout": "Страница не се зареди за 20 секунди, затова обновяването спря. Обновяванията са за известно време на пауза.",
     "analyzer.run.stop.safety": "Обновяването спря, за да е профилът ви в безопасност. Обновяванията са за известно време на пауза.",
     "analyzer.run.stop.stalled": "Списъкът спря да се зарежда, затова обновяването спря. Обновяванията са за известно време на пауза.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Списъкът ви {list} беше прочетен докрай.",
     "analyzer.outcome.incomplete": "Списъкът ви {list} беше прочетен докрай, но не съвпадна с броя на Instagram, затова никой не е отбелязан като загубен.",
     "analyzer.outcome.interrupted": "Напуснахте списъка, затова обновяването спря. Прочетеното е запазено.",
-    "analyzer.outcome.limit": "Дневният лимит от страници от списъци е достигнат. Продължава утре.",
+    "analyzer.outcome.limit": "Достигнат е лимит: страниците от списъци за днес или 3000 профила в един списък. Прочетеното е запазено и никой не е отбелязан като напуснал.",
     "analyzer.outcome.other": "Обновяването приключи.",
     "analyzer.outcome.page_timeout": "Страница от списъка ви {list} не се зареди за 20 секунди. Това може да означава, че Instagram забавя заявките към списъци, затова MyInsta спря веднага.",
     "analyzer.outcome.quick_done": "Най-новите последователи бяха четени, докато не се появиха познати профили.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Засега недостъпно",
     "analyzer.update.none_left": "Днес няма повече",
     "analyzer.update.not_now": "Недостъпно",
+    "analyzer.update.partial": "Един списък има над 3000 профила: това обновяване го чете отгоре до определен лимит. То запазва новите имена и промените в потребителските имена на прочетените профили, но не може да разбере кой е напуснал или кой не ви следва.",
     "analyzer.update.notify": "Известие, когато е налична",
     "analyzer.update.quick_help": "Чете върха на Последователи, където са най-новите, докато срещне профили, които вече познава. Намира нови последователи.",
     "analyzer.update.quick_pages": "1 до 3 страници",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Пусни",
     "media.center.users_sort.size": "Най-много място",
     "media.viewer.capture": "Заснемане на кадъра",
+    "media.viewer.details": "Подробности",
+    "media.viewer.chat_missing": "Този разговор вече не е на този телефон",
+    "media.center.select_none": "Отмяна на избора",
     "media.viewer.captured": "Кадърът е запазен като снимка",
     "media.viewer.capture_failed": "Кадърът не е запазен",
     "media.center.empty_filter": "Няма нищо с този филтър.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Звуковият файл не можа да се копира",
     "settings.conversation_sounds.title": "Звуци на разговорите",
     "settings.conversation_sounds.summary": "Различен звук на известията за всеки чат или група, за да знаете кой пише, без да отваряте Instagram. Задайте го в чата от бутона за опции на MyInsta (⋮); в този списък са чатовете, които имат такъв.",
-    "settings.section.notifications": "ИЗВЕСТИЯ"
+    "settings.section.notifications": "ИЗВЕСТИЯ",
+    "settings.update.notes_missing": "Не са предоставени бележки по версията.",
+    "analyzer.run.refuse.too_large": "Списъците ви са твърде големи за пълна проверка. Работи до 3 000 профила на списък."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "Импортиран е {count} флаг за разработчици.",
       "other": "Импортирани са {count} флага за разработчици."
     },
+    "settings.backup.items": {
+      "one": "{count} елемент",
+      "other": "{count} елемента"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} профил",
+      "other": "{count} профила"
+    },
+    "settings.backup.people": {
+      "one": "{count} човек в списъците",
+      "other": "{count} души в списъците"
+    },
+    "settings.backup.import_history": {
+      "one": "Добавя {count} елемент към Хронологията ви. Наличните елементи се запазват.",
+      "other": "Добавя {count} елемента към Хронологията ви. Наличните елементи се запазват."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Възстановява Анализатора на {count} профил. Профил, който вече има данни на Анализатора на този телефон, запазва своите.",
+      "other": "Възстановява Анализатора на {count} профила. Профил, който вече има данни на Анализатора на този телефон, запазва своите."
+    },
+    "settings.backup.imported_history": {
+      "one": "Добавен е {count} елемент в Хронологията.",
+      "other": "Добавени са {count} елемента в Хронологията."
+    },
+    "settings.backup.imported_previews": {
+      "one": "Добавена е {count} визуализация от Хронологията.",
+      "other": "Добавени са {count} визуализации от Хронологията."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Анализаторът е възстановен за {count} профил.",
+      "other": "Анализаторът е възстановен за {count} профила."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} профил вече имаше данни на Анализатора на този телефон и ги запази.",
+      "other": "{count} профила вече имаха данни на Анализатора на този телефон и ги запазиха."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} закачен чат на този телефон",
+      "other": "{count} закачени чата на този телефон"
+    },
+    "settings.backup.messages": {
+      "one": "{count} съобщение",
+      "other": "{count} съобщения"
+    },
+    "settings.backup.files": {
+      "one": "{count} файл",
+      "other": "{count} файла"
+    },
+    "settings.backup.import_pins": {
+      "one": "Добавя {count} закачен чат към тези на този телефон.",
+      "other": "Добавя {count} закачени чата към тези на този телефон."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Добавя {count} съобщение към архива ви. Наличните съобщения се запазват.",
+      "other": "Добавя {count} съобщения към архива ви. Наличните съобщения се запазват."
+    },
+    "settings.backup.imported_pins": {
+      "one": "Добавен е {count} закачен чат.",
+      "other": "Добавени са {count} закачени чата."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "Добавено е {count} оттеглено съобщение.",
+      "other": "Добавени са {count} оттеглени съобщения."
+    },
+    "settings.backup.imported_files": {
+      "one": "Добавени запазени снимки, видеоклипове и гласови съобщения: {count}.",
+      "other": "Добавени запазени снимки, видеоклипове и гласови съобщения: {count}."
+    },
     "settings.content_filters.entries": {
       "one": "{count} запис",
       "other": "{count} записа"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} следван",
       "other": "{count} следвани"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Поне {count} спряха да ви следват от {date}. Имате твърде много последователи, за да се прочете целият списък, затова MyInsta не може да каже кои.",
+      "other": "Поне {count} спряха да ви следват от {date}. Имате твърде много последователи, за да се прочете целият списък, затова MyInsta не може да каже кои."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram показва {count} последовател, а запазеният ви списък има {known}. Бързата проверка намира кой е нов; само пълната проверка може да каже кой си е тръгнал.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} потребител",
       "other": "{count} потребители"
+    },
+    "navigation.quick.new": {
+      "one": "{count} нов",
+      "other": "{count} нови"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} ново оттеглено съобщение",
+      "other": "{count} нови оттеглени съобщения"
     }
   }
 }

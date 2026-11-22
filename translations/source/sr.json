@@ -356,6 +356,20 @@
     "media.highlight.download": "Преузми истакнуто",
     "media.highlight.loading": "Учитавање истакнутог…",
     "media.highlight.select": "Изабери истакнуто",
+    "media.release.collapsed": "Скупљено",
+    "media.release.expanded": "Проширено",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Верзија израде",
+    "media.release.footer.channel": "Канал",
+    "media.release.footer.version": "Верзија",
+    "media.release.heading": "Верзија {version} — {channel}, израда {build}",
+    "media.release.section.added": "Додато ({count})",
+    "media.release.section.fixed": "Исправљено ({count})",
+    "media.release.section.gestures": "Скривени гестови ({count})",
+    "media.release.section.improved": "Побољшано ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Уклоњено ({count})",
+    "media.release.section.security": "Безбедност ({count})",
     "media.select.button": "Изабери објаве и истакнуто",
     "media.select.limit": "Највише {count} ставки одједном",
     "media.select.not_selected": "Неизабрано",
@@ -692,6 +706,7 @@
     "media.unsent.on": "СНИМАЊЕ ЈЕ УКЉУЧЕНО",
     "media.unsent.once": "Једнократно гледање",
     "media.unsent.open_conversation": "Отвори разговор",
+    "media.unsent.other_account": "Примљено на другом налогу · Никада није стигло на овај телефон",
     "media.unsent.pause": "Паузирај репродукцију",
     "media.unsent.photo": "Фотографија",
     "media.unsent.photos": "Фотографије",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Класично",
     "navigation.appearance.compact": "Компактно при померању",
     "navigation.appearance.compact_help": "Померање смањује траку на изабрану картицу, на свакој картици. У одвојеном распореду Претрага задржава сопствени балончић.",
+    "navigation.appearance.compact_reels": "Сакриј траку на Reels",
+    "navigation.appearance.compact_reels_help": "На Reels померање скрива целу траку да би видео испунио екран. Искључено: трака остаје на Reels док померате.",
     "navigation.appearance.continue": "Настави са уређивањем",
     "navigation.appearance.contrast": "Неке боје икона могу имати низак контраст на светлом или тамном садржају. Повећајте непрозирност или прилагодите боје навигације у Темама.",
     "navigation.appearance.dimensions": "Величина и размаци",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Показатељ односа на профилу",
     "settings.advanced_settings.summary": "Instagram развојна подешавања и ограничени MyInsta алати за чланове.",
     "settings.advanced_settings.title": "Напредне опције",
-    "settings.allow_screenshots_dms.aliases": "снимање екрана",
-    "settings.allow_screenshots_dms.summary": "Дозволи снимке екрана у Direct порукама где их Instagram иначе блокира.",
-    "settings.allow_screenshots_dms.title": "Дозволи снимке екрана у Direct порукама",
+    "settings.allow_screenshots_dms.aliases": "снимање екрана снимак екрана screenshot снимање видео recording",
+    "settings.allow_screenshots_dms.summary": "Правите снимке екрана и снимајте екран свуда у Instagram-у, укључујући Direct поруке, медије за једнократно гледање и приче. Instagram о томе не сазнаје.",
+    "settings.allow_screenshots_dms.title": "Дозволи снимке и снимање екрана",
     "settings.auto_ota_update.summary": "Проверавај при отварању или повратку у Instagram. Обавести и прикажи нове белешке о издању на почетној страници. Преузимања остају ручна.",
     "settings.auto_ota_update.title": "Аутоматске провере",
     "settings.back.instagram": "Назад у Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Изаберите где желите да сачувате резервну копију.",
     "settings.backup.export_failed": "Извоз није успео: {reason}",
     "settings.backup.export_flags": "Сачувај и измењене развојне заставице тренутног налога.",
-    "settings.backup.export_help": "Сачувајте MyInsta подешавања у JSON резервну копију. Развојне заставице су опционе.",
+    "settings.backup.export_help": "Сачувајте MyInsta резервну копију као једну ZIP датотеку. Изаберите шта садржи.",
     "settings.backup.file_failed": "Није могуће обрадити изабрану датотеку",
     "settings.backup.flags": "Укључи развојне заставице",
     "settings.backup.flags_import_unavailable": "Развојне заставице није могуће увести у овом APK-у.",
     "settings.backup.flags_missing": "Ова датотека не садржи развојне заставице.",
     "settings.backup.flags_session_changed": "Активна Instagram сесија је промењена или није могла да се задржи. Поново изаберите датотеку да укључите DevFlags. MyInsta подешавања и даље можете вратити без њих.",
     "settings.backup.flags_unavailable": "Развојне заставице нису доступне у овом APK-у.",
+    "settings.backup.area_locked": "Да бисте укључили ову област, прво је отворите и откључајте.",
+    "settings.backup.part.history": "Историја",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Прегледи Историје",
+    "settings.backup.part.previews_detail": "Сачувани прегледи: {files} · {size}",
+    "settings.backup.part.analyzer": "Анализатор",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Израчунавање величине…",
+    "settings.backup.full": "Пуна резервна копија",
+    "settings.backup.full_help": "Све наведено испод што постоји на овом телефону.",
+    "settings.backup.part.settings": "Подешавања и теме",
+    "settings.backup.part.settings_detail": "MyInsta подешавања и сачуване теме · {size}",
+    "settings.backup.part.pins": "Закачени разговори",
+    "settings.backup.part.unsent": "Повучене поруке",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Скривени разговори се не укључују.",
+    "settings.backup.part.media": "Медији повучених порука",
+    "settings.backup.part.media_detail": "Сачуване фотографије, видео снимци и гласовне поруке: {files} · {size}",
+    "settings.backup.part_unavailable": "Није доступно у овом APK-у.",
+    "settings.backup.size_unknown": "Величина није доступна.",
+    "settings.backup.export_private": "Датотека није шифрована. Свако ко је има може да прочита поруке у њој.",
+    "settings.backup.nothing_selected": "Изаберите бар један део.",
+    "settings.backup.import_parts": "Изаберите шта да се врати.",
+    "settings.backup.import_parts_dated": "Резервна копија од {date}. Изаберите шта да се врати.",
+    "settings.backup.import_merge": "Закачени разговори, повучене поруке и Историја додају се онима на овом телефону и ништа се не уклања. Анализатор се враћа само за налоге који овде немају податке Анализатора. Подешавања замењују ваша тренутна MyInsta подешавања.",
+    "settings.backup.restoring": "Враћање резервне копије…",
+    "settings.backup.restored_title": "Резервна копија је враћена",
+    "settings.backup.restored_partly": "Резервна копија је делимично враћена",
+    "settings.backup.nothing_new": "Све изабрано већ је било на овом телефону.",
+    "settings.backup.part_failed": "Није могуће вратити „{part}“: {reason}",
     "settings.backup.import_failed": "Увоз није успео: {reason}",
     "settings.backup.import_flags": "Примени и развојне заставице из ове датотеке на тренутни налог.",
     "settings.backup.import_help": "MyInsta подешавања се увек увозе. Развојне заставице се увозе само када су изабране.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Сачувајте измењена подешавања експеримената у JSON резервну копију која може да се увезе.",
     "settings.backup_experiments.title": "Извези прилагођена подешавања",
     "settings.backup_settings.aliases": "резервна копија враћање подешавања копирање",
-    "settings.backup_settings.summary": "Извезите или вратите MyInsta подешавања. Instagram DevFlags имају сопствени увозник.",
+    "settings.backup_settings.summary": "Извезите или вратите MyInsta подешавања, закачене разговоре, повучене поруке, Историју и Анализатор. Instagram DevFlags имају сопствени увозник.",
     "settings.backup_settings.title": "Резервна копија",
     "settings.biometric_device_credential.summary": "Изричито дозволите PIN, шаблон или лозинку уређаја као алтернативу биометрији. Прво подесите закључавање уређаја.",
     "settings.biometric_device_credential.title": "Дозволи закључавање екрана уређаја",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Невидљиви режим",
     "settings.ghostmod_status_navbar.summary": "Прикажи икону духа док је активна било која опција приватности невидљивог режима.",
     "settings.ghostmod_status_navbar.title": "Икона невидљивог режима",
+    "settings.ghostmod_status_quick_only.summary": "Прикажи икону духа само док је укључена опција са муњом. Опције без муње остају укључене без иконе.",
+    "settings.ghostmod_status_quick_only.title": "Само опције са муњом",
     "settings.help_settings.summary": "Водичи, пријаве грешака и MyInsta заједница.",
     "settings.help_settings.title": "Помоћ",
     "settings.help_settings.aliases": "Помоћ и подршка",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta и људи који стоје иза ње",
     "settings.home.advanced": "Instagram DevFlags и ограничени алати",
     "settings.home.appearance": "Теме, фонтови, емоџији, икона и навигација",
-    "settings.home.backup": "Извези или врати MyInsta подешавања",
+    "settings.home.backup": "Извези или врати MyInsta резервну копију",
     "settings.home.distraction": "Блокирајте садржај, предлоге и Meta AI",
     "settings.home.downloads": "Чување, квалитет видеа и кеш",
     "settings.home.feed": "Почетна, објаве, свиђања и покрети",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Виђено после одговора",
     "settings.selected_description": "Изабрано · {description}",
     "settings.settings_export.aliases": "резервна копија извоз подешавања",
-    "settings.settings_export.summary": "Сачувај MyInsta подешавања уз изричит опциони избор за Instagram DevFlags.",
-    "settings.settings_export.title": "Извези MyInsta подешавања",
+    "settings.settings_export.summary": "Изаберите шта да сачувате: подешавања, закачене разговоре, повучене поруке, Историју, Анализатор и њихове медије.",
+    "settings.settings_export.title": "Извези резервну копију",
     "settings.settings_import.aliases": "резервна копија увоз враћање подешавања",
-    "settings.settings_import.summary": "Прегледајте и вратите MyInsta резервну копију. За засебне Instagram DevFlags користите Напредне опције.",
-    "settings.settings_import.title": "Увези MyInsta подешавања",
+    "settings.settings_import.summary": "Вратите MyInsta резервну копију или датотеку подешавања из старије верзије. За засебне Instagram DevFlags користите Напредне опције.",
+    "settings.settings_import.title": "Увези резервну копију",
     "settings.settings_page.summary": "Приватност, медији и личнији Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Чува објаве, reels, приче, поруке и Instants у засебне фасцикле (posts, reels, stories, dm, instants), унутар фасцикле корисничког имена када је укључена.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Познати проблеми",
     "settings.update.not_checked": "Још није проверено",
     "settings.update.notes_label": "{version} · Белешке о издању",
-    "settings.update.notes_missing": "Нису наведене белешке о издању.",
     "settings.update.page": "Страница издања",
     "settings.update.rollback": "Повратак на претходну верзију",
     "settings.update.security": "Безбедност",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Врати све на подразумевано",
     "navigation.reset_all_confirm": "Навигациона трака и трака са алаткама сваке врсте екрана враћају се на Instagram редослед, а врста екрана на Instagram подразумевано. Ваше сопствене devflag ознаке остају какве јесу. Затим се Instagram поново покреће.",
     "navigation.quick.analyzer": "Анализатор",
+    "navigation.quick.analyzer_summary": "Пратиоци и промене налога",
+    "navigation.quick.analyzer_week": "Ове недеље: нових пратилаца {new}, изгубљених {lost}",
     "navigation.quick.double_tap": "Двоструки додир Почетне",
     "navigation.quick.double_tap_summary": "Други додир отвара мени уместо Instagram-овог другог додира.",
     "navigation.quick.ghost": "Невидљиви режим",
     "navigation.quick.ghost_off": "Искључено",
     "navigation.quick.ghost_on": "Укључено",
     "navigation.quick.history": "Историја",
+    "navigation.quick.history_summary": "Објаве, Reels и приче које сте видели",
     "navigation.quick.media_center": "Медијски центар",
+    "navigation.quick.media_center_summary": "Преузимања и омиљено",
     "navigation.quick.opens_with": "Начин отварања",
     "navigation.quick.settings": "MyInsta подешавања",
+    "navigation.quick.settings_summary": "Теме, Glass, гестови и резервна копија",
     "navigation.quick.shortcuts": "Пречице",
     "navigation.quick.summary": "Превуците од Почетне ка екрану за пречице до MyInsta. Додир и задржавање Почетне раде као и пре.",
     "navigation.quick.swipe": "Превлачење од Почетне",
     "navigation.quick.swipe_summary": "Клизните на пречицу и подигните прст да је отворите.",
     "navigation.quick.title": "Брза навигација",
     "navigation.quick.unsent": "Повучене поруке",
+    "navigation.quick.unsent_summary": "Избрисане поруке сачуване на овом телефону",
     "navigation.screen.title": "Врста екрана",
     "navigation.screen.help": "Instagram гради картице и траку са алаткама изабраног екрана након поновног покретања. Instagram подразумевано уклања devflag ознаке типа екрана, па се враћа екран вашег налога.",
     "navigation.screen.default": "Instagram подразумевано",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Данашње ограничење страница списка је достигнуто. Покушајте поново сутра.",
     "analyzer.run.refuse.quick_budget": "Искористили сте данашње брзе провере. Покушајте поново сутра.",
     "analyzer.run.refuse.running": "Ажурирање је већ у току.",
-    "analyzer.run.refuse.too_large": "Ваши спискови су превелики за пуни пролаз. Ради до 3.000 налога по списку.",
     "analyzer.run.stop.account": "Ажурирање је заустављено јер се налог променио.",
     "analyzer.run.stop.arm_timeout": "Ажурирање отказано јер списак није отворен на време.",
     "analyzer.run.stop.cancelled": "Ажурирање отказано.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Пратите није отворено на време. Пратиоци су сачувани.",
     "analyzer.run.stop.incomplete": "Списак се није поклапао са Instagram бројем па нико није означен као изгубљен.",
     "analyzer.run.stop.interrupted": "Ажурирање је заустављено јер сте напустили списак. Оно што је прочитано је сачувано.",
-    "analyzer.run.stop.limit": "Ажурирање заустављено на дневном ограничењу. Оно што је прочитано је сачувано.",
+    "analyzer.run.stop.limit": "Ажурирање заустављено на ограничењу. Оно што је прочитано је сачувано.",
     "analyzer.run.stop.page_timeout": "Страница се није учитала у 20 секунди па је ажурирање заустављено. Ажурирања су неко време паузирана.",
     "analyzer.run.stop.safety": "Ажурирање заустављено ради безбедности вашег налога. Ажурирања су неко време паузирана.",
     "analyzer.run.stop.stalled": "Списак је престао да се учитава па је ажурирање заустављено. Ажурирања су неко време паузирана.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Ваш списак {list} прочитан је до краја.",
     "analyzer.outcome.incomplete": "Ваш списак {list} прочитан је до краја, али се није поклапао са бројем који приказује Instagram, па нико није означен као изгубљен.",
     "analyzer.outcome.interrupted": "Напустили сте списак па је ажурирање заустављено. Оно што је прочитано је сачувано.",
-    "analyzer.outcome.limit": "Достигнуто је дневно ограничење страница списка. Наставља се сутра.",
+    "analyzer.outcome.limit": "Достигнуто је ограничење: данашње странице спискова или 3.000 налога на једном списку. Оно што је прочитано је сачувано и нико није означен као да је отишао.",
     "analyzer.outcome.other": "Ажурирање је завршено.",
     "analyzer.outcome.page_timeout": "Страница вашег списка {list} није се учитала у 20 секунди. То може значити да Instagram успорава захтеве за спискове, па је MyInsta одмах стао.",
     "analyzer.outcome.quick_done": "Најновији пратиоци читани су док се нису појавили већ познати налози.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Тренутно недоступно",
     "analyzer.update.none_left": "Данас нема више",
     "analyzer.update.not_now": "Недоступно",
+    "analyzer.update.partial": "Списак има више од 3.000 налога: ово ажурирање га чита од врха до ограничења. Чува нова имена и промене корисничких имена налога које прочита, али не може да утврди ко је отишао ни ко вас не прати.",
     "analyzer.update.notify": "Обавести ме када буде доступно",
     "analyzer.update.quick_help": "Чита врх Пратилаца, где су најновији, док не наиђе на налоге које већ познаје. Налази нове пратиоце.",
     "analyzer.update.quick_pages": "1 до 3 странице",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Пусти",
     "media.center.users_sort.size": "Највише простора",
     "media.viewer.capture": "Сними кадар",
+    "media.viewer.details": "Детаљи",
+    "media.viewer.chat_missing": "Овај разговор више није на овом телефону",
+    "media.center.select_none": "Поништи избор",
     "media.viewer.captured": "Кадар сачуван као фотографија",
     "media.viewer.capture_failed": "Кадар није могуће сачувати",
     "media.center.empty_filter": "Овде нема ничега са овим филтером.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Није могуће копирати звучну датотеку",
     "settings.conversation_sounds.title": "Звуци разговора",
     "settings.conversation_sounds.summary": "Другачији звук обавештења за сваки разговор или групу, па знате ко је писао без отварања Instagram-а. Подесите га у разговору преко дугмета MyInsta опција (⋮); ова листа приказује разговоре који га имају.",
-    "settings.section.notifications": "ОБАВЕШТЕЊА"
+    "settings.section.notifications": "ОБАВЕШТЕЊА",
+    "settings.update.notes_missing": "Нису наведене белешке о издању.",
+    "analyzer.run.refuse.too_large": "Ваши спискови су превелики за пуни пролаз. Ради до 3.000 налога по списку."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3418,6 +3476,91 @@
       "few": "Увезене су {count} развојне заставице.",
       "other": "Увезено је {count} развојних заставица."
     },
+    "settings.backup.items": {
+      "one": "{count} ставка",
+      "few": "{count} ставке",
+      "other": "{count} ставки"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} налог",
+      "few": "{count} налога",
+      "other": "{count} налога"
+    },
+    "settings.backup.people": {
+      "one": "{count} особа на списковима",
+      "few": "{count} особе на списковима",
+      "other": "{count} особа на списковима"
+    },
+    "settings.backup.import_history": {
+      "one": "Ставке које се додају у Историју: {count}. Ставке које су већ овде остају.",
+      "few": "Ставке које се додају у Историју: {count}. Ставке које су већ овде остају.",
+      "other": "Ставке које се додају у Историју: {count}. Ставке које су већ овде остају."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Налози за које се враћа Анализатор: {count}. Налог који већ има податке Анализатора на овом телефону задржава своје.",
+      "few": "Налози за које се враћа Анализатор: {count}. Налог који већ има податке Анализатора на овом телефону задржава своје.",
+      "other": "Налози за које се враћа Анализатор: {count}. Налог који већ има податке Анализатора на овом телефону задржава своје."
+    },
+    "settings.backup.imported_history": {
+      "one": "Додате ставке Историје: {count}.",
+      "few": "Додате ставке Историје: {count}.",
+      "other": "Додате ставке Историје: {count}."
+    },
+    "settings.backup.imported_previews": {
+      "one": "Додати прегледи Историје: {count}.",
+      "few": "Додати прегледи Историје: {count}.",
+      "other": "Додати прегледи Историје: {count}."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Анализатор враћен за налоге: {count}.",
+      "few": "Анализатор враћен за налоге: {count}.",
+      "other": "Анализатор враћен за налоге: {count}."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "Налози који су већ имали податке Анализатора на овом телефону и задржали их: {count}.",
+      "few": "Налози који су већ имали податке Анализатора на овом телефону и задржали их: {count}.",
+      "other": "Налози који су већ имали податке Анализатора на овом телефону и задржали их: {count}."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "Разговори закачени на овом телефону: {count}",
+      "few": "Разговори закачени на овом телефону: {count}",
+      "other": "Разговори закачени на овом телефону: {count}"
+    },
+    "settings.backup.messages": {
+      "one": "{count} порука",
+      "few": "{count} поруке",
+      "other": "{count} порука"
+    },
+    "settings.backup.files": {
+      "one": "{count} датотека",
+      "few": "{count} датотеке",
+      "other": "{count} датотека"
+    },
+    "settings.backup.import_pins": {
+      "one": "Закачени разговори који се додају онима на овом телефону: {count}.",
+      "few": "Закачени разговори који се додају онима на овом телефону: {count}.",
+      "other": "Закачени разговори који се додају онима на овом телефону: {count}."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Поруке које се додају у архиву: {count}. Поруке које су већ овде остају.",
+      "few": "Поруке које се додају у архиву: {count}. Поруке које су већ овде остају.",
+      "other": "Поруке које се додају у архиву: {count}. Поруке које су већ овде остају."
+    },
+    "settings.backup.imported_pins": {
+      "one": "Додати закачени разговори: {count}.",
+      "few": "Додати закачени разговори: {count}.",
+      "other": "Додати закачени разговори: {count}."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "Додате повучене поруке: {count}.",
+      "few": "Додате повучене поруке: {count}.",
+      "other": "Додате повучене поруке: {count}."
+    },
+    "settings.backup.imported_files": {
+      "one": "Додате сачуване фотографије, видео снимци и гласовне поруке: {count}.",
+      "few": "Додате сачуване фотографије, видео снимци и гласовне поруке: {count}.",
+      "other": "Додате сачуване фотографије, видео снимци и гласовне поруке: {count}."
+    },
     "settings.content_filters.entries": {
       "one": "{count} унос",
       "few": "{count} уноса",
@@ -3472,6 +3615,11 @@
       "one": "{count} праћење",
       "few": "{count} праћења",
       "other": "{count} праћења"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Од {date} престало је да вас прати најмање: {count}. Имате превише пратилаца да би се прочитао цео списак, па MyInsta не може да каже ко.",
+      "few": "Од {date} престало је да вас прати најмање: {count}. Имате превише пратилаца да би се прочитао цео списак, па MyInsta не може да каже ко.",
+      "other": "Од {date} престало је да вас прати најмање: {count}. Имате превише пратилаца да би се прочитао цео списак, па MyInsta не може да каже ко."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram приказује {count} пратиоца, а ваш сачувани списак има {known}. Брза провера налази ко је нов; само пуни пролаз може рећи ко је отишао.",
@@ -3737,6 +3885,16 @@
       "few": "{count} корисника",
       "one": "{count} корисник",
       "other": "{count} корисника"
+    },
+    "navigation.quick.new": {
+      "one": "Ново: {count}",
+      "few": "Ново: {count}",
+      "other": "Ново: {count}"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "Нове повучене поруке: {count}",
+      "few": "Нове повучене поруке: {count}",
+      "other": "Нове повучене поруке: {count}"
     }
   }
 }

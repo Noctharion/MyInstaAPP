@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "en",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Cancel",
     "appearance.common.done": "Done",
@@ -356,6 +356,20 @@
     "media.highlight.download": "Download highlight",
     "media.highlight.loading": "Loading highlight…",
     "media.highlight.select": "Select highlights",
+    "media.release.collapsed": "Collapsed",
+    "media.release.expanded": "Expanded",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Build",
+    "media.release.footer.channel": "Channel",
+    "media.release.footer.version": "Version",
+    "media.release.heading": "Version {version} — {channel} build {build}",
+    "media.release.section.added": "Added ({count})",
+    "media.release.section.fixed": "Fixed ({count})",
+    "media.release.section.gestures": "Hidden gestures ({count})",
+    "media.release.section.improved": "Improved ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Removed ({count})",
+    "media.release.section.security": "Security ({count})",
     "media.select.button": "Select posts and highlights",
     "media.select.limit": "Up to {count} items at a time",
     "media.select.not_selected": "Not selected",
@@ -692,6 +706,7 @@
     "media.unsent.on": "CAPTURE ON",
     "media.unsent.once": "View once",
     "media.unsent.open_conversation": "Open conversation",
+    "media.unsent.other_account": "Received on another account · Never reached this phone",
     "media.unsent.pause": "Pause playback",
     "media.unsent.photo": "Photo",
     "media.unsent.photos": "Photos",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Classic",
     "navigation.appearance.compact": "Compact while scrolling",
     "navigation.appearance.compact_help": "Scrolling reduces the bar to the selected tab, on every tab. In the separated layout, Search keeps its own bubble.",
+    "navigation.appearance.compact_reels": "Hide the bar on Reels",
+    "navigation.appearance.compact_reels_help": "On Reels, scrolling hides the whole bar so the video fills the screen. Off: the bar stays on Reels while you scroll.",
     "navigation.appearance.continue": "Keep editing",
     "navigation.appearance.contrast": "Some icon colors may have low contrast over bright or dark content. Increase opacity or adjust navigation colors in Themes.",
     "navigation.appearance.dimensions": "Size and spacing",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Profile relationship indicator",
     "settings.advanced_settings.summary": "Instagram developer settings and restricted MyInsta member tools.",
     "settings.advanced_settings.title": "Advanced options",
-    "settings.allow_screenshots_dms.aliases": "print screenshot capture",
-    "settings.allow_screenshots_dms.summary": "Allow screenshots in DMs where Instagram normally blocks them.",
-    "settings.allow_screenshots_dms.title": "Allow Screenshots in DMs",
+    "settings.allow_screenshots_dms.aliases": "print screenshot capture recording record video",
+    "settings.allow_screenshots_dms.summary": "Take screenshots and record the screen anywhere in Instagram, including DMs, view-once media and Stories. Instagram isn't told.",
+    "settings.allow_screenshots_dms.title": "Allow Screenshots and Screen Recording",
     "settings.auto_ota_update.summary": "Check when opening or returning to Instagram. Notify and show new release notes on Home. Downloads stay manual.",
     "settings.auto_ota_update.title": "Automatic checks",
     "settings.back.instagram": "Back to Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Choose where to save the backup.",
     "settings.backup.export_failed": "Export failed: {reason}",
     "settings.backup.export_flags": "Also save the current account's modified developer flags.",
-    "settings.backup.export_help": "Save your MyInsta settings to a JSON backup. Developer flags are optional.",
+    "settings.backup.export_help": "Save a MyInsta backup as one ZIP file. Choose what it includes.",
     "settings.backup.file_failed": "The selected file could not be processed",
     "settings.backup.flags": "Include developer flags",
     "settings.backup.flags_import_unavailable": "Developer flags cannot be imported in this APK.",
     "settings.backup.flags_missing": "This file does not contain developer flags.",
     "settings.backup.flags_session_changed": "The active Instagram session changed or could not be retained. Select the file again to include DevFlags. MyInsta settings can still be restored without them.",
     "settings.backup.flags_unavailable": "Developer flags are unavailable in this APK.",
+    "settings.backup.area_locked": "Open this area and unlock it first to include it.",
+    "settings.backup.part.history": "History",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "History previews",
+    "settings.backup.part.previews_detail": "Saved previews: {files} · {size}",
+    "settings.backup.part.analyzer": "Analyzer",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Calculating size…",
+    "settings.backup.full": "Full backup",
+    "settings.backup.full_help": "Everything below that this phone has.",
+    "settings.backup.part.settings": "Settings and themes",
+    "settings.backup.part.settings_detail": "MyInsta settings and saved themes · {size}",
+    "settings.backup.part.pins": "Pinned chats",
+    "settings.backup.part.unsent": "Unsent messages",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Hidden chats are left out.",
+    "settings.backup.part.media": "Unsent media",
+    "settings.backup.part.media_detail": "Saved photos, videos and voice messages: {files} · {size}",
+    "settings.backup.part_unavailable": "Unavailable in this APK.",
+    "settings.backup.size_unknown": "Size unavailable.",
+    "settings.backup.export_private": "The file is not encrypted. Anyone who has it can read the messages it holds.",
+    "settings.backup.nothing_selected": "Choose at least one part.",
+    "settings.backup.import_parts": "Choose what to restore.",
+    "settings.backup.import_parts_dated": "Backup from {date}. Choose what to restore.",
+    "settings.backup.import_merge": "Pinned chats, unsent messages and History are added to the ones on this phone, and nothing is removed. The Analyzer comes back only for accounts without Analyzer data here. Settings replace your current MyInsta settings.",
+    "settings.backup.restoring": "Restoring backup…",
+    "settings.backup.restored_title": "Backup restored",
+    "settings.backup.restored_partly": "Backup partly restored",
+    "settings.backup.nothing_new": "Everything chosen was already on this phone.",
+    "settings.backup.part_failed": "{part} could not be restored: {reason}",
     "settings.backup.import_failed": "Import failed: {reason}",
     "settings.backup.import_flags": "Also apply this file's developer flags to the current account.",
     "settings.backup.import_help": "MyInsta settings are always imported. Developer flags are only imported when selected.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Save your modified experiment settings as an importable JSON backup.",
     "settings.backup_experiments.title": "Export Custom Settings",
     "settings.backup_settings.aliases": "backup restore settings copy",
-    "settings.backup_settings.summary": "Export or restore MyInsta settings. Instagram DevFlags have their own importer.",
+    "settings.backup_settings.summary": "Export or restore MyInsta settings, pinned chats, unsent messages, History and the Analyzer. Instagram DevFlags have their own importer.",
     "settings.backup_settings.title": "Backup",
     "settings.biometric_device_credential.summary": "Explicitly allow your device PIN, pattern or password as an alternative to biometrics. Configure a device lock first.",
     "settings.biometric_device_credential.title": "Allow device screen lock",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Show the ghost icon while any Ghost Mode privacy option is active.",
     "settings.ghostmod_status_navbar.title": "Ghost status icon",
+    "settings.ghostmod_status_quick_only.summary": "Show the ghost icon only while an option with the lightning is on. Options without it stay on without the icon.",
+    "settings.ghostmod_status_quick_only.title": "Only lightning options",
     "settings.help_settings.summary": "Guides, bug reports and the MyInsta community.",
     "settings.help_settings.title": "Help",
     "settings.help_settings.aliases": "Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta & the people behind it",
     "settings.home.advanced": "Instagram DevFlags & restricted tools",
     "settings.home.appearance": "Themes, fonts, emoji, icon and navigation",
-    "settings.home.backup": "Export or restore MyInsta settings",
+    "settings.home.backup": "Export or restore your MyInsta backup",
     "settings.home.distraction": "Block content, suggestions and Meta AI",
     "settings.home.downloads": "Saving, video quality and cache",
     "settings.home.feed": "Home, posts, likes and gestures",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Seen after reply",
     "settings.selected_description": "Selected · {description}",
     "settings.settings_export.aliases": "backup export settings",
-    "settings.settings_export.summary": "Save MyInsta settings, with an explicit optional choice for Instagram DevFlags.",
-    "settings.settings_export.title": "Export MyInsta settings",
+    "settings.settings_export.summary": "Choose what to save: settings, pinned chats, unsent messages, History, the Analyzer and their media.",
+    "settings.settings_export.title": "Export backup",
     "settings.settings_import.aliases": "backup import restore settings",
-    "settings.settings_import.summary": "Preview and restore a MyInsta backup. Standalone Instagram DevFlags use Advanced options.",
-    "settings.settings_import.title": "Import MyInsta settings",
+    "settings.settings_import.summary": "Restore a MyInsta backup, or a settings file from an older version. Standalone Instagram DevFlags use Advanced options.",
+    "settings.settings_import.title": "Import backup",
     "settings.settings_page.summary": "Privacy, media and a more personal Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Save posts, reels, stories, messages and Instants in their own folders (posts, reels, stories, dm, instants), inside the username folder when that is on.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Known issues",
     "settings.update.not_checked": "Not checked yet",
     "settings.update.notes_label": "{version} · Release notes",
-    "settings.update.notes_missing": "No release notes were provided.",
     "settings.update.page": "Release page",
     "settings.update.rollback": "Rollback",
     "settings.update.security": "Security",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Reset all",
     "navigation.reset_all_confirm": "Every screen type's navbar and toolbar return to Instagram's order and the screen type returns to Instagram default. Your own devflags stay as they are. Instagram then restarts.",
     "navigation.quick.analyzer": "Analyzer",
+    "navigation.quick.analyzer_summary": "Followers and account changes",
+    "navigation.quick.analyzer_week": "This week: {new} new followers, {lost} lost",
     "navigation.quick.double_tap": "Double tap Home",
     "navigation.quick.double_tap_summary": "The second tap opens the menu instead of Instagram's own second tap.",
     "navigation.quick.ghost": "Ghost Mode",
     "navigation.quick.ghost_off": "Off",
     "navigation.quick.ghost_on": "On",
     "navigation.quick.history": "History",
+    "navigation.quick.history_summary": "Posts, Reels and Stories you saw",
     "navigation.quick.media_center": "Media Center",
+    "navigation.quick.media_center_summary": "Downloads and favourites",
     "navigation.quick.opens_with": "Opens with",
     "navigation.quick.settings": "MyInsta settings",
+    "navigation.quick.settings_summary": "Themes, Glass, gestures and backup",
     "navigation.quick.shortcuts": "Shortcuts",
     "navigation.quick.summary": "Swipe from Home toward the screen for shortcuts to MyInsta. Tapping and holding Home work as before.",
     "navigation.quick.swipe": "Swipe from Home",
     "navigation.quick.swipe_summary": "Slide onto a shortcut and lift your finger to open it.",
     "navigation.quick.title": "Quick navigation",
     "navigation.quick.unsent": "Unsent Messages",
+    "navigation.quick.unsent_summary": "Deleted messages kept on this phone",
     "navigation.screen.title": "Screen type",
     "navigation.screen.help": "Instagram builds the chosen screen's tabs and toolbar after a restart. Instagram default removes the screen-type devflags, so your account's own screen returns.",
     "navigation.screen.default": "Instagram default",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Today's limit of list pages is reached. Try again tomorrow.",
     "analyzer.run.refuse.quick_budget": "You used today's quick checks. Try again tomorrow.",
     "analyzer.run.refuse.running": "An update is already running.",
-    "analyzer.run.refuse.too_large": "Your lists are too large for a full update. It works up to 3,000 accounts per list.",
     "analyzer.run.stop.account": "Update stopped because the account changed.",
     "analyzer.run.stop.arm_timeout": "Update cancelled because the list was not opened in time.",
     "analyzer.run.stop.cancelled": "Update cancelled.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Following was not opened in time. Followers is saved.",
     "analyzer.run.stop.incomplete": "The list did not match Instagram's count, so no one was marked as lost.",
     "analyzer.run.stop.interrupted": "Update stopped because you left the list. What was read is saved.",
-    "analyzer.run.stop.limit": "Update stopped at the daily limit. What was read is saved.",
+    "analyzer.run.stop.limit": "Update stopped at a limit. What was read is saved.",
     "analyzer.run.stop.page_timeout": "A page did not load within 20 seconds, so the update stopped. Updates are paused for a while.",
     "analyzer.run.stop.safety": "Update stopped to keep your account safe. Updates are paused for a while.",
     "analyzer.run.stop.stalled": "The list stopped loading, so the update stopped. Updates are paused for a while.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Your {list} was read to the end.",
     "analyzer.outcome.incomplete": "Your {list} was read to the end, but it did not match Instagram's count, so no one was marked as lost.",
     "analyzer.outcome.interrupted": "You left the list, so the update stopped. What was read is saved.",
-    "analyzer.outcome.limit": "The daily limit of list pages was reached. It continues tomorrow.",
+    "analyzer.outcome.limit": "A limit was reached: list pages for today, or 3,000 accounts in one list. What was read is saved, and nobody is marked as gone.",
     "analyzer.outcome.other": "The update ended.",
     "analyzer.outcome.page_timeout": "A page of your {list} did not load within 20 seconds. That can mean Instagram is slowing down list requests, so MyInsta stopped right away.",
     "analyzer.outcome.quick_done": "The newest followers were read until known accounts appeared.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Not available now",
     "analyzer.update.none_left": "None left today",
     "analyzer.update.not_now": "Not available",
+    "analyzer.update.partial": "A list has more than 3,000 accounts: this update reads it from the top until a limit. It keeps new names and username changes of the accounts it reads, but cannot tell who left or who does not follow you.",
     "analyzer.update.notify": "Notify me when it's available",
     "analyzer.update.quick_help": "Reads the top of Followers, where the newest are, until it meets accounts it already knows. Finds new followers.",
     "analyzer.update.quick_pages": "1 to 3 pages",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Play",
     "media.center.users_sort.size": "Most space",
     "media.viewer.capture": "Capture frame",
+    "media.viewer.details": "Details",
+    "media.viewer.chat_missing": "This conversation is no longer on this phone",
+    "media.center.select_none": "Deselect all",
     "media.viewer.captured": "Frame saved as a photo",
     "media.viewer.capture_failed": "Could not save this frame",
     "media.center.empty_filter": "Nothing here with this filter.",
@@ -3395,6 +3451,74 @@
       "one": "Imported {count} developer flag.",
       "other": "Imported {count} developer flags."
     },
+    "settings.backup.items": {
+      "one": "{count} item",
+      "other": "{count} items"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} account",
+      "other": "{count} accounts"
+    },
+    "settings.backup.people": {
+      "one": "{count} person in the lists",
+      "other": "{count} people in the lists"
+    },
+    "settings.backup.import_history": {
+      "one": "Adds {count} item to your History. Items already here are kept.",
+      "other": "Adds {count} items to your History. Items already here are kept."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Restores the Analyzer of {count} account. An account with Analyzer data on this phone keeps its own.",
+      "other": "Restores the Analyzer of {count} accounts. An account with Analyzer data on this phone keeps its own."
+    },
+    "settings.backup.imported_history": {
+      "one": "Added {count} History item.",
+      "other": "Added {count} History items."
+    },
+    "settings.backup.imported_previews": {
+      "one": "Added {count} History preview.",
+      "other": "Added {count} History previews."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Restored the Analyzer of {count} account.",
+      "other": "Restored the Analyzer of {count} accounts."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} account already had Analyzer data on this phone and kept it.",
+      "other": "{count} accounts already had Analyzer data on this phone and kept it."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} chat pinned on this phone",
+      "other": "{count} chats pinned on this phone"
+    },
+    "settings.backup.messages": {
+      "one": "{count} message",
+      "other": "{count} messages"
+    },
+    "settings.backup.files": {
+      "one": "{count} file",
+      "other": "{count} files"
+    },
+    "settings.backup.import_pins": {
+      "one": "Adds {count} pinned chat to the ones on this phone.",
+      "other": "Adds {count} pinned chats to the ones on this phone."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Adds {count} message to your archive. Messages already here are kept.",
+      "other": "Adds {count} messages to your archive. Messages already here are kept."
+    },
+    "settings.backup.imported_pins": {
+      "one": "Added {count} pinned chat.",
+      "other": "Added {count} pinned chats."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "Added {count} unsent message.",
+      "other": "Added {count} unsent messages."
+    },
+    "settings.backup.imported_files": {
+      "one": "Added {count} saved photo, video or voice message.",
+      "other": "Added {count} saved photos, videos and voice messages."
+    },
     "settings.content_filters.entries": {
       "one": "{count} entry",
       "other": "{count} entries"
@@ -3438,6 +3562,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} following",
       "other": "{count} following"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "At least {count} person stopped following you since {date}. Your followers are too many to read whole, so MyInsta cannot say who.",
+      "other": "At least {count} people stopped following you since {date}. Your followers are too many to read whole, so MyInsta cannot say who."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram shows {count} follower and your saved list has {known}. A quick check finds who is new; only a full update can tell who left.",
@@ -3650,6 +3778,14 @@
     "media.center.users_count": {
       "one": "{count} user",
       "other": "{count} users"
+    },
+    "navigation.quick.new": {
+      "one": "{count} new",
+      "other": "{count} new"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} new unsent message",
+      "other": "{count} new unsent messages"
     }
   }
 }

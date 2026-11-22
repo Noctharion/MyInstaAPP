@@ -356,6 +356,20 @@
     "media.highlight.download": "Λήψη ανάδειξης",
     "media.highlight.loading": "Φόρτωση ανάδειξης…",
     "media.highlight.select": "Επιλογή αναδείξεων",
+    "media.release.collapsed": "Σύμπτυξη",
+    "media.release.expanded": "Ανάπτυξη",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Build",
+    "media.release.footer.channel": "Κανάλι",
+    "media.release.footer.version": "Έκδοση",
+    "media.release.heading": "Έκδοση {version} — {channel}, build {build}",
+    "media.release.section.added": "Νέα ({count})",
+    "media.release.section.fixed": "Διορθώσεις ({count})",
+    "media.release.section.gestures": "Κρυφές κινήσεις ({count})",
+    "media.release.section.improved": "Βελτιώσεις ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Καταργήθηκαν ({count})",
+    "media.release.section.security": "Ασφάλεια ({count})",
     "media.select.button": "Επιλογή δημοσιεύσεων και αναδείξεων",
     "media.select.limit": "Έως {count} στοιχεία κάθε φορά",
     "media.select.not_selected": "Μη επιλεγμένο",
@@ -692,6 +706,7 @@
     "media.unsent.on": "ΚΑΤΑΓΡΑΦΗ ΕΝΕΡΓΗ",
     "media.unsent.once": "Μία προβολή",
     "media.unsent.open_conversation": "Άνοιγμα συνομιλίας",
+    "media.unsent.other_account": "Ελήφθη σε άλλο λογαριασμό · Δεν έφτασε ποτέ σε αυτό το τηλέφωνο",
     "media.unsent.pause": "Παύση αναπαραγωγής",
     "media.unsent.photo": "Φωτογραφία",
     "media.unsent.photos": "Φωτογραφίες",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Κλασική",
     "navigation.appearance.compact": "Συμπαγής κατά την κύλιση",
     "navigation.appearance.compact_help": "Η κύλιση περιορίζει τη γραμμή στην επιλεγμένη καρτέλα, σε κάθε καρτέλα. Στη διάταξη με ξεχωριστή Αναζήτηση, η Αναζήτηση κρατά τη δική της φούσκα.",
+    "navigation.appearance.compact_reels": "Απόκρυψη της γραμμής στα Reels",
+    "navigation.appearance.compact_reels_help": "Στα Reels, η κύλιση κρύβει ολόκληρη τη γραμμή ώστε το βίντεο να γεμίζει την οθόνη. Απενεργοποίηση: η γραμμή μένει στα Reels ενώ κάνετε κύλιση.",
     "navigation.appearance.continue": "Συνέχιση επεξεργασίας",
     "navigation.appearance.contrast": "Ορισμένα χρώματα εικονιδίων μπορεί να έχουν χαμηλή αντίθεση πάνω από φωτεινό ή σκούρο περιεχόμενο. Αυξήστε την αδιαφάνεια ή προσαρμόστε τα χρώματα πλοήγησης στα Θέματα.",
     "navigation.appearance.dimensions": "Μέγεθος και αποστάσεις",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Ένδειξη σχέσης προφίλ",
     "settings.advanced_settings.summary": "Ρυθμίσεις προγραμματιστή Instagram και εργαλεία MyInsta με περιορισμένη πρόσβαση μελών.",
     "settings.advanced_settings.title": "Επιλογές για προχωρημένους",
-    "settings.allow_screenshots_dms.aliases": "λήψη στιγμιότυπου οθόνης",
-    "settings.allow_screenshots_dms.summary": "Επιτρέψτε στιγμιότυπα οθόνης στα προσωπικά μηνύματα όπου το Instagram συνήθως τα αποκλείει.",
-    "settings.allow_screenshots_dms.title": "Να επιτρέπονται στιγμιότυπα οθόνης στα προσωπικά μηνύματα",
+    "settings.allow_screenshots_dms.aliases": "λήψη στιγμιότυπου οθόνης εγγραφή οθόνης βίντεο screenshot recording",
+    "settings.allow_screenshots_dms.summary": "Τραβήξτε στιγμιότυπα και εγγραφή οθόνης παντού στο Instagram, και στα προσωπικά μηνύματα, στα πολυμέσα μίας προβολής και στις ιστορίες. Το Instagram δεν ειδοποιείται.",
+    "settings.allow_screenshots_dms.title": "Να επιτρέπονται στιγμιότυπα και εγγραφή οθόνης",
     "settings.auto_ota_update.summary": "Έλεγχος κατά το άνοιγμα ή την επιστροφή στο Instagram. Ειδοποίηση και εμφάνιση νέων σημειώσεων έκδοσης στην Αρχική. Οι λήψεις παραμένουν χειροκίνητες.",
     "settings.auto_ota_update.title": "Αυτόματοι έλεγχοι",
     "settings.back.instagram": "Επιστροφή στο Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Επιλέξτε πού θα αποθηκευτεί το αντίγραφο ασφαλείας.",
     "settings.backup.export_failed": "Η εξαγωγή απέτυχε: {reason}",
     "settings.backup.export_flags": "Αποθηκεύστε επίσης τις τροποποιημένες σημαίες προγραμματιστή του τρέχοντος λογαριασμού.",
-    "settings.backup.export_help": "Αποθηκεύστε τις ρυθμίσεις MyInsta σε αντίγραφο ασφαλείας JSON. Οι σημαίες προγραμματιστή είναι προαιρετικές.",
+    "settings.backup.export_help": "Αποθηκεύστε ένα αντίγραφο ασφαλείας MyInsta σε ένα αρχείο ZIP. Επιλέξτε τι θα περιέχει.",
     "settings.backup.file_failed": "Δεν ήταν δυνατή η επεξεργασία του επιλεγμένου αρχείου",
     "settings.backup.flags": "Συμπερίληψη σημαιών προγραμματιστή",
     "settings.backup.flags_import_unavailable": "Δεν είναι δυνατή η εισαγωγή σημαιών προγραμματιστή σε αυτό το APK.",
     "settings.backup.flags_missing": "Αυτό το αρχείο δεν περιέχει σημαίες προγραμματιστή.",
     "settings.backup.flags_session_changed": "Η ενεργή συνεδρία Instagram άλλαξε ή δεν ήταν δυνατό να διατηρηθεί. Επιλέξτε ξανά το αρχείο για να συμπεριλάβετε τα DevFlags. Οι ρυθμίσεις MyInsta μπορούν και πάλι να επαναφερθούν χωρίς αυτά.",
     "settings.backup.flags_unavailable": "Οι σημαίες προγραμματιστή δεν είναι διαθέσιμες σε αυτό το APK.",
+    "settings.backup.area_locked": "Για να συμπεριληφθεί αυτή η ενότητα, ανοίξτε την και ξεκλειδώστε την πρώτα.",
+    "settings.backup.part.history": "Ιστορικό",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Προεπισκοπήσεις Ιστορικού",
+    "settings.backup.part.previews_detail": "Αποθηκευμένες προεπισκοπήσεις: {files} · {size}",
+    "settings.backup.part.analyzer": "Αναλυτής",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Υπολογισμός μεγέθους…",
+    "settings.backup.full": "Πλήρες αντίγραφο ασφαλείας",
+    "settings.backup.full_help": "Όλα τα παρακάτω που υπάρχουν σε αυτό το τηλέφωνο.",
+    "settings.backup.part.settings": "Ρυθμίσεις και θέματα",
+    "settings.backup.part.settings_detail": "Ρυθμίσεις MyInsta και αποθηκευμένα θέματα · {size}",
+    "settings.backup.part.pins": "Καρφιτσωμένες συνομιλίες",
+    "settings.backup.part.unsent": "Μηνύματα με ανάκληση αποστολής",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Οι κρυφές συνομιλίες δεν περιλαμβάνονται.",
+    "settings.backup.part.media": "Πολυμέσα μηνυμάτων με ανάκληση",
+    "settings.backup.part.media_detail": "Αποθηκευμένες φωτογραφίες, βίντεο και φωνητικά μηνύματα: {files} · {size}",
+    "settings.backup.part_unavailable": "Μη διαθέσιμο σε αυτό το APK.",
+    "settings.backup.size_unknown": "Το μέγεθος δεν είναι διαθέσιμο.",
+    "settings.backup.export_private": "Το αρχείο δεν είναι κρυπτογραφημένο. Όποιος το έχει μπορεί να διαβάσει τα μηνύματα που περιέχει.",
+    "settings.backup.nothing_selected": "Επιλέξτε τουλάχιστον ένα μέρος.",
+    "settings.backup.import_parts": "Επιλέξτε τι θα επαναφερθεί.",
+    "settings.backup.import_parts_dated": "Αντίγραφο ασφαλείας από {date}. Επιλέξτε τι θα επαναφερθεί.",
+    "settings.backup.import_merge": "Οι καρφιτσωμένες συνομιλίες, τα μηνύματα με ανάκληση αποστολής και το Ιστορικό προστίθενται σε όσα υπάρχουν σε αυτό το τηλέφωνο και τίποτα δεν αφαιρείται. Ο Αναλυτής επανέρχεται μόνο για λογαριασμούς χωρίς δεδομένα Αναλυτή εδώ. Οι ρυθμίσεις αντικαθιστούν τις τρέχουσες ρυθμίσεις MyInsta.",
+    "settings.backup.restoring": "Επαναφορά αντιγράφου ασφαλείας…",
+    "settings.backup.restored_title": "Το αντίγραφο ασφαλείας επαναφέρθηκε",
+    "settings.backup.restored_partly": "Το αντίγραφο ασφαλείας επαναφέρθηκε εν μέρει",
+    "settings.backup.nothing_new": "Όλα όσα επιλέξατε υπήρχαν ήδη σε αυτό το τηλέφωνο.",
+    "settings.backup.part_failed": "Δεν ήταν δυνατή η επαναφορά «{part}»: {reason}",
     "settings.backup.import_failed": "Η εισαγωγή απέτυχε: {reason}",
     "settings.backup.import_flags": "Εφαρμόστε επίσης τις σημαίες προγραμματιστή αυτού του αρχείου στον τρέχοντα λογαριασμό.",
     "settings.backup.import_help": "Οι ρυθμίσεις MyInsta εισάγονται πάντα. Οι σημαίες προγραμματιστή εισάγονται μόνο όταν επιλεγούν.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Αποθηκεύστε τις τροποποιημένες ρυθμίσεις πειραμάτων ως αντίγραφο ασφαλείας JSON που μπορεί να εισαχθεί.",
     "settings.backup_experiments.title": "Εξαγωγή προσαρμοσμένων ρυθμίσεων",
     "settings.backup_settings.aliases": "αντίγραφο ασφαλείας επαναφορά ρυθμίσεις αντιγραφή",
-    "settings.backup_settings.summary": "Εξαγωγή ή επαναφορά ρυθμίσεων MyInsta. Τα DevFlags του Instagram διαθέτουν δική τους λειτουργία εισαγωγής.",
+    "settings.backup_settings.summary": "Εξαγωγή ή επαναφορά ρυθμίσεων MyInsta, καρφιτσωμένων συνομιλιών, μηνυμάτων με ανάκληση αποστολής, του Ιστορικού και του Αναλυτή. Τα DevFlags του Instagram διαθέτουν δική τους λειτουργία εισαγωγής.",
     "settings.backup_settings.title": "Αντίγραφο ασφαλείας",
     "settings.biometric_device_credential.summary": "Επιτρέψτε ρητά το PIN, το μοτίβο ή τον κωδικό συσκευής ως εναλλακτική των βιομετρικών. Ρυθμίστε πρώτα κλείδωμα συσκευής.",
     "settings.biometric_device_credential.title": "Να επιτρέπεται το κλείδωμα οθόνης συσκευής",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Λειτουργία φάντασμα, φάντασμα, Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Εμφάνιση του εικονιδίου φαντάσματος όταν είναι ενεργή οποιαδήποτε επιλογή απορρήτου της Λειτουργίας φάντασμα.",
     "settings.ghostmod_status_navbar.title": "Εικονίδιο κατάστασης φαντάσματος",
+    "settings.ghostmod_status_quick_only.summary": "Εμφάνιση του εικονιδίου φαντάσματος μόνο όταν είναι ενεργή μια επιλογή με κεραυνό. Οι επιλογές χωρίς κεραυνό μένουν ενεργές χωρίς το εικονίδιο.",
+    "settings.ghostmod_status_quick_only.title": "Μόνο επιλογές με κεραυνό",
     "settings.help_settings.summary": "Οδηγοί, αναφορές σφαλμάτων και η κοινότητα MyInsta.",
     "settings.help_settings.title": "Βοήθεια",
     "settings.help_settings.aliases": "Βοήθεια και υποστήριξη, βοήθεια, Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "Το MyInsta και οι άνθρωποι πίσω από αυτό",
     "settings.home.advanced": "DevFlags Instagram και εργαλεία περιορισμένης πρόσβασης",
     "settings.home.appearance": "Θέματα, γραμματοσειρές, emoji, εικονίδιο και πλοήγηση",
-    "settings.home.backup": "Εξαγωγή ή επαναφορά ρυθμίσεων MyInsta",
+    "settings.home.backup": "Εξαγωγή ή επαναφορά του αντιγράφου ασφαλείας MyInsta",
     "settings.home.distraction": "Αποκλεισμός περιεχομένου, προτάσεων και Meta AI",
     "settings.home.downloads": "Αποθήκευση, ποιότητα βίντεο και κρυφή μνήμη",
     "settings.home.feed": "Αρχική, δημοσιεύσεις, «Μου αρέσει» και κινήσεις",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Επιβεβαίωση προβολής μετά από απάντηση",
     "settings.selected_description": "Επιλεγμένο · {description}",
     "settings.settings_export.aliases": "αντίγραφο ασφαλείας εξαγωγή ρυθμίσεις",
-    "settings.settings_export.summary": "Αποθήκευση ρυθμίσεων MyInsta με ρητή προαιρετική επιλογή συμπερίληψης DevFlags Instagram.",
-    "settings.settings_export.title": "Εξαγωγή ρυθμίσεων MyInsta",
+    "settings.settings_export.summary": "Επιλέξτε τι θα αποθηκευτεί: ρυθμίσεις, καρφιτσωμένες συνομιλίες, μηνύματα με ανάκληση αποστολής, Ιστορικό, Αναλυτής και τα πολυμέσα τους.",
+    "settings.settings_export.title": "Εξαγωγή αντιγράφου ασφαλείας",
     "settings.settings_import.aliases": "αντίγραφο ασφαλείας εισαγωγή επαναφορά ρυθμίσεις",
-    "settings.settings_import.summary": "Προεπισκόπηση και επαναφορά αντιγράφου ασφαλείας MyInsta. Τα ανεξάρτητα DevFlags Instagram χρησιμοποιούν τις Επιλογές για προχωρημένους.",
-    "settings.settings_import.title": "Εισαγωγή ρυθμίσεων MyInsta",
+    "settings.settings_import.summary": "Επαναφορά αντιγράφου ασφαλείας MyInsta ή αρχείου ρυθμίσεων από παλαιότερη έκδοση. Τα ανεξάρτητα DevFlags Instagram χρησιμοποιούν τις Επιλογές για προχωρημένους.",
+    "settings.settings_import.title": "Εισαγωγή αντιγράφου ασφαλείας",
     "settings.settings_page.summary": "Απόρρητο, πολυμέσα και ένα πιο προσωπικό Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Αποθήκευση πόστ, Reels, ιστοριών, μηνυμάτων και Instants σε ξεχωριστούς φακέλους (posts, reels, stories, dm, instants), μέσα στον φάκελο του ονόματος χρήστη όταν αυτός είναι ενεργός.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Γνωστά προβλήματα",
     "settings.update.not_checked": "Δεν έχει γίνει ακόμη έλεγχος",
     "settings.update.notes_label": "{version} · Σημειώσεις έκδοσης",
-    "settings.update.notes_missing": "Δεν παρέχονται σημειώσεις έκδοσης.",
     "settings.update.page": "Σελίδα έκδοσης",
     "settings.update.rollback": "Επιστροφή σε προηγούμενη έκδοση",
     "settings.update.security": "Ασφάλεια",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Επαναφορά όλων",
     "navigation.reset_all_confirm": "Η γραμμή πλοήγησης και η γραμμή εργαλείων κάθε τύπου οθόνης επιστρέφουν στη σειρά του Instagram και ο τύπος οθόνης στην προεπιλογή Instagram. Τα δικά σας devflags παραμένουν ως έχουν. Έπειτα γίνεται επανεκκίνηση του Instagram.",
     "navigation.quick.analyzer": "Αναλυτής",
+    "navigation.quick.analyzer_summary": "Ακόλουθοι και αλλαγές λογαριασμού",
+    "navigation.quick.analyzer_week": "Αυτή την εβδομάδα: {new} νέοι ακόλουθοι, {lost} χάθηκαν",
     "navigation.quick.double_tap": "Διπλό πάτημα στην Αρχική",
     "navigation.quick.double_tap_summary": "Το δεύτερο πάτημα ανοίγει το μενού αντί για τη δική του λειτουργία στο Instagram.",
     "navigation.quick.ghost": "Λειτουργία φάντασμα",
     "navigation.quick.ghost_off": "Ανενεργό",
     "navigation.quick.ghost_on": "Ενεργό",
     "navigation.quick.history": "Ιστορικό",
+    "navigation.quick.history_summary": "Δημοσιεύσεις, Reels και ιστορίες που είδατε",
     "navigation.quick.media_center": "Κέντρο πολυμέσων",
+    "navigation.quick.media_center_summary": "Λήψεις και αγαπημένα",
     "navigation.quick.opens_with": "Ανοίγει με",
     "navigation.quick.settings": "Ρυθμίσεις MyInsta",
+    "navigation.quick.settings_summary": "Θέματα, Glass, κινήσεις και αντίγραφο ασφαλείας",
     "navigation.quick.shortcuts": "Συντομεύσεις",
     "navigation.quick.summary": "Σύρετε από την Αρχική προς την οθόνη για συντομεύσεις του MyInsta. Το πάτημα και το παρατεταμένο πάτημα της Αρχικής λειτουργούν όπως πριν.",
     "navigation.quick.swipe": "Σύρσιμο από την Αρχική",
     "navigation.quick.swipe_summary": "Σύρετε σε μια συντόμευση και σηκώστε το δάχτυλο για να ανοίξει.",
     "navigation.quick.title": "Γρήγορη πλοήγηση",
     "navigation.quick.unsent": "Μηνύματα με ανάκληση αποστολής",
+    "navigation.quick.unsent_summary": "Διαγραμμένα μηνύματα που φυλάσσονται σε αυτό το τηλέφωνο",
     "navigation.screen.title": "Τύπος οθόνης",
     "navigation.screen.help": "Το Instagram δημιουργεί τις καρτέλες και τη γραμμή εργαλείων της επιλεγμένης οθόνης μετά από επανεκκίνηση. Η Προεπιλογή Instagram αφαιρεί τα devflags τύπου οθόνης, οπότε επιστρέφει η δική σας οθόνη.",
     "navigation.screen.default": "Προεπιλογή Instagram",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Συμπληρώθηκε το σημερινό όριο σελίδων λίστας. Δοκιμάστε ξανά αύριο.",
     "analyzer.run.refuse.quick_budget": "Χρησιμοποιήσατε τις σημερινές γρήγορες σαρώσεις. Δοκιμάστε ξανά αύριο.",
     "analyzer.run.refuse.running": "Μια ενημέρωση εκτελείται ήδη.",
-    "analyzer.run.refuse.too_large": "Οι λίστες σας είναι πολύ μεγάλες για πλήρη σάρωση. Λειτουργεί έως 3.000 λογαριασμούς ανά λίστα.",
     "analyzer.run.stop.account": "Η ενημέρωση διακόπηκε επειδή άλλαξε ο λογαριασμός.",
     "analyzer.run.stop.arm_timeout": "Η ενημέρωση ακυρώθηκε επειδή η λίστα δεν ανοίχτηκε εγκαίρως.",
     "analyzer.run.stop.cancelled": "Η ενημέρωση ακυρώθηκε.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Οι Ακολουθείτε δεν ανοίχτηκαν εγκαίρως. Οι Ακόλουθοι αποθηκεύτηκαν.",
     "analyzer.run.stop.incomplete": "Η λίστα δεν ταίριαζε με τον αριθμό του Instagram, οπότε κανείς δεν σημειώθηκε ως χαμένος.",
     "analyzer.run.stop.interrupted": "Η ενημέρωση διακόπηκε επειδή φύγατε από τη λίστα. Όσα διαβάστηκαν αποθηκεύτηκαν.",
-    "analyzer.run.stop.limit": "Η ενημέρωση διακόπηκε στο ημερήσιο όριο. Όσα διαβάστηκαν αποθηκεύτηκαν.",
+    "analyzer.run.stop.limit": "Η ενημέρωση διακόπηκε σε ένα όριο. Όσα διαβάστηκαν αποθηκεύτηκαν.",
     "analyzer.run.stop.page_timeout": "Μια σελίδα δεν φορτώθηκε σε 20 δευτερόλεπτα, οπότε η ενημέρωση διακόπηκε. Οι ενημερώσεις τίθενται σε παύση για λίγο.",
     "analyzer.run.stop.safety": "Η ενημέρωση διακόπηκε για την ασφάλεια του λογαριασμού σας. Οι ενημερώσεις τίθενται σε παύση για λίγο.",
     "analyzer.run.stop.stalled": "Η λίστα σταμάτησε να φορτώνει, οπότε η ενημέρωση διακόπηκε. Οι ενημερώσεις τίθενται σε παύση για λίγο.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Η λίστα ({list}) διαβάστηκε μέχρι το τέλος.",
     "analyzer.outcome.incomplete": "Η λίστα ({list}) διαβάστηκε μέχρι το τέλος, αλλά δεν ταίριαζε με τον αριθμό του Instagram, οπότε κανείς δεν σημειώθηκε ως χαμένος.",
     "analyzer.outcome.interrupted": "Φύγατε από τη λίστα, οπότε η ενημέρωση διακόπηκε. Όσα διαβάστηκαν αποθηκεύτηκαν.",
-    "analyzer.outcome.limit": "Συμπληρώθηκε το ημερήσιο όριο σελίδων λίστας. Συνεχίζεται αύριο.",
+    "analyzer.outcome.limit": "Συμπληρώθηκε ένα όριο: οι σελίδες λίστας της ημέρας ή 3.000 λογαριασμοί σε μία λίστα. Όσα διαβάστηκαν αποθηκεύτηκαν και κανείς δεν σημειώνεται ότι έφυγε.",
     "analyzer.outcome.other": "Η ενημέρωση τελείωσε.",
     "analyzer.outcome.page_timeout": "Μια σελίδα της λίστας ({list}) δεν φορτώθηκε σε 20 δευτερόλεπτα. Αυτό μπορεί να σημαίνει ότι το Instagram επιβραδύνει τα αιτήματα λιστών, οπότε το MyInsta σταμάτησε αμέσως.",
     "analyzer.outcome.quick_done": "Διαβάστηκαν οι νεότεροι ακόλουθοι μέχρι να εμφανιστούν γνωστοί λογαριασμοί.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Μη διαθέσιμο τώρα",
     "analyzer.update.none_left": "Καμία σήμερα",
     "analyzer.update.not_now": "Μη διαθέσιμο",
+    "analyzer.update.partial": "Μια λίστα έχει πάνω από 3.000 λογαριασμούς: αυτή η ενημέρωση τη διαβάζει από την κορυφή έως ένα όριο. Κρατά νέα ονόματα και αλλαγές ονόματος χρήστη των λογαριασμών που διαβάζει, αλλά δεν μπορεί να ξέρει ποιος έφυγε ή ποιος δεν σας ακολουθεί.",
     "analyzer.update.notify": "Ειδοποίηση όταν είναι διαθέσιμη",
     "analyzer.update.quick_help": "Διαβάζει την κορυφή των Ακολούθων, όπου είναι οι νεότεροι, μέχρι να συναντήσει λογαριασμούς που ήδη γνωρίζει. Βρίσκει νέους ακόλουθους.",
     "analyzer.update.quick_pages": "1 έως 3 σελίδες",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Αναπαραγωγή",
     "media.center.users_sort.size": "Περισσότερος χώρος",
     "media.viewer.capture": "Αποθήκευση καρέ",
+    "media.viewer.details": "Λεπτομέρειες",
+    "media.viewer.chat_missing": "Αυτή η συνομιλία δεν βρίσκεται πλέον σε αυτό το τηλέφωνο",
+    "media.center.select_none": "Αποεπιλογή όλων",
     "media.viewer.captured": "Το καρέ αποθηκεύτηκε ως φωτογραφία",
     "media.viewer.capture_failed": "Δεν ήταν δυνατή η αποθήκευση αυτού του καρέ",
     "media.center.empty_filter": "Τίποτα εδώ με αυτό το φίλτρο.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Αποτυχία αντιγραφής αρχείου ήχου",
     "settings.conversation_sounds.title": "Ήχοι συνομιλιών",
     "settings.conversation_sounds.summary": "Διαφορετικός ήχος ειδοποίησης για κάθε συνομιλία ή ομάδα, ώστε να ξέρετε ποιος έγραψε χωρίς να ανοίξετε το Instagram. Ορίστε τον σε μια συνομιλία από το κουμπί επιλογών MyInsta (⋮)· αυτή η λίστα δείχνει τις συνομιλίες που έχουν δικό τους ήχο.",
-    "settings.section.notifications": "ΕΙΔΟΠΟΙΗΣΕΙΣ"
+    "settings.section.notifications": "ΕΙΔΟΠΟΙΗΣΕΙΣ",
+    "settings.update.notes_missing": "Δεν παρέχονται σημειώσεις έκδοσης.",
+    "analyzer.run.refuse.too_large": "Οι λίστες σας είναι πολύ μεγάλες για πλήρη σάρωση. Λειτουργεί έως 3.000 λογαριασμούς ανά λίστα."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "Εισήχθη {count} σημαία προγραμματιστή.",
       "other": "Εισήχθησαν {count} σημαίες προγραμματιστή."
     },
+    "settings.backup.items": {
+      "one": "{count} στοιχείο",
+      "other": "{count} στοιχεία"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} λογαριασμός",
+      "other": "{count} λογαριασμοί"
+    },
+    "settings.backup.people": {
+      "one": "{count} άτομο στις λίστες",
+      "other": "{count} άτομα στις λίστες"
+    },
+    "settings.backup.import_history": {
+      "one": "Προσθέτει {count} στοιχείο στο Ιστορικό σας. Τα στοιχεία που υπάρχουν ήδη διατηρούνται.",
+      "other": "Προσθέτει {count} στοιχεία στο Ιστορικό σας. Τα στοιχεία που υπάρχουν ήδη διατηρούνται."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Επαναφέρει τον Αναλυτή {count} λογαριασμού. Ένας λογαριασμός με δεδομένα Αναλυτή σε αυτό το τηλέφωνο κρατά τα δικά του.",
+      "other": "Επαναφέρει τον Αναλυτή {count} λογαριασμών. Ένας λογαριασμός με δεδομένα Αναλυτή σε αυτό το τηλέφωνο κρατά τα δικά του."
+    },
+    "settings.backup.imported_history": {
+      "one": "Προστέθηκε {count} στοιχείο στο Ιστορικό.",
+      "other": "Προστέθηκαν {count} στοιχεία στο Ιστορικό."
+    },
+    "settings.backup.imported_previews": {
+      "one": "Προστέθηκε {count} προεπισκόπηση Ιστορικού.",
+      "other": "Προστέθηκαν {count} προεπισκοπήσεις Ιστορικού."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Έγινε επαναφορά του Αναλυτή {count} λογαριασμού.",
+      "other": "Έγινε επαναφορά του Αναλυτή {count} λογαριασμών."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} λογαριασμός είχε ήδη δεδομένα Αναλυτή σε αυτό το τηλέφωνο και τα κράτησε.",
+      "other": "{count} λογαριασμοί είχαν ήδη δεδομένα Αναλυτή σε αυτό το τηλέφωνο και τα κράτησαν."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} καρφιτσωμένη συνομιλία σε αυτό το τηλέφωνο",
+      "other": "{count} καρφιτσωμένες συνομιλίες σε αυτό το τηλέφωνο"
+    },
+    "settings.backup.messages": {
+      "one": "{count} μήνυμα",
+      "other": "{count} μηνύματα"
+    },
+    "settings.backup.files": {
+      "one": "{count} αρχείο",
+      "other": "{count} αρχεία"
+    },
+    "settings.backup.import_pins": {
+      "one": "Προσθέτει {count} καρφιτσωμένη συνομιλία σε όσες υπάρχουν σε αυτό το τηλέφωνο.",
+      "other": "Προσθέτει {count} καρφιτσωμένες συνομιλίες σε όσες υπάρχουν σε αυτό το τηλέφωνο."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Προσθέτει {count} μήνυμα στο αρχείο σας. Τα μηνύματα που υπάρχουν ήδη διατηρούνται.",
+      "other": "Προσθέτει {count} μηνύματα στο αρχείο σας. Τα μηνύματα που υπάρχουν ήδη διατηρούνται."
+    },
+    "settings.backup.imported_pins": {
+      "one": "Προστέθηκε {count} καρφιτσωμένη συνομιλία.",
+      "other": "Προστέθηκαν {count} καρφιτσωμένες συνομιλίες."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "Προστέθηκε {count} μήνυμα με ανάκληση αποστολής.",
+      "other": "Προστέθηκαν {count} μηνύματα με ανάκληση αποστολής."
+    },
+    "settings.backup.imported_files": {
+      "one": "Προστέθηκε {count} αποθηκευμένη φωτογραφία, βίντεο ή φωνητικό μήνυμα.",
+      "other": "Προστέθηκαν {count} αποθηκευμένες φωτογραφίες, βίντεο και φωνητικά μηνύματα."
+    },
     "settings.content_filters.entries": {
       "one": "{count} καταχώριση",
       "other": "{count} καταχωρίσεις"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} ακολουθείτε",
       "other": "{count} ακολουθείτε"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Τουλάχιστον {count} άτομο σταμάτησε να σας ακολουθεί από {date}. Έχετε πάρα πολλούς ακολούθους για να διαβαστεί όλη η λίστα, οπότε το MyInsta δεν μπορεί να πει ποιος.",
+      "other": "Τουλάχιστον {count} άτομα σταμάτησαν να σας ακολουθούν από {date}. Έχετε πάρα πολλούς ακολούθους για να διαβαστεί όλη η λίστα, οπότε το MyInsta δεν μπορεί να πει ποιοι."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Το Instagram δείχνει {count} ακόλουθο και η αποθηκευμένη λίστα σας έχει {known}. Η γρήγορη σάρωση βρίσκει ποιοι είναι νέοι· μόνο η πλήρης σάρωση δείχνει ποιοι έφυγαν.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} άτομο",
       "other": "{count} άτομα"
+    },
+    "navigation.quick.new": {
+      "one": "{count} νέο",
+      "other": "{count} νέα"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} νέο μήνυμα με ανάκληση αποστολής",
+      "other": "{count} νέα μηνύματα με ανάκληση αποστολής"
     }
   }
 }

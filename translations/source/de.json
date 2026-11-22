@@ -356,6 +356,20 @@
     "media.highlight.download": "Highlight herunterladen",
     "media.highlight.loading": "Highlight wird geladen…",
     "media.highlight.select": "Highlights auswählen",
+    "media.release.collapsed": "Eingeklappt",
+    "media.release.expanded": "Ausgeklappt",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Build",
+    "media.release.footer.channel": "Kanal",
+    "media.release.footer.version": "Version",
+    "media.release.heading": "Version {version} — {channel}-Build {build}",
+    "media.release.section.added": "Neu ({count})",
+    "media.release.section.fixed": "Behoben ({count})",
+    "media.release.section.gestures": "Versteckte Gesten ({count})",
+    "media.release.section.improved": "Verbessert ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Entfernt ({count})",
+    "media.release.section.security": "Sicherheit ({count})",
     "media.select.button": "Beiträge und Highlights auswählen",
     "media.select.limit": "Bis zu {count} Elemente auf einmal",
     "media.select.not_selected": "Nicht ausgewählt",
@@ -692,6 +706,7 @@
     "media.unsent.on": "ERFASSUNG AN",
     "media.unsent.once": "Einmal ansehen",
     "media.unsent.open_conversation": "Unterhaltung öffnen",
+    "media.unsent.other_account": "Auf einem anderen Konto empfangen · Nie auf diesem Telefon angekommen",
     "media.unsent.pause": "Wiedergabe pausieren",
     "media.unsent.photo": "Foto",
     "media.unsent.photos": "Fotos",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Klassisch",
     "navigation.appearance.compact": "Beim Scrollen kompakt",
     "navigation.appearance.compact_help": "Beim Scrollen schrumpft die Leiste auf den ausgewählten Tab, auf jedem Tab. Im getrennten Layout behält die Suche ihre eigene Blase.",
+    "navigation.appearance.compact_reels": "Leiste bei Reels ausblenden",
+    "navigation.appearance.compact_reels_help": "Bei Reels blendet Scrollen die ganze Leiste aus, damit das Video den Bildschirm füllt. Aus: Die Leiste bleibt bei Reels beim Scrollen sichtbar.",
     "navigation.appearance.continue": "Weiter bearbeiten",
     "navigation.appearance.contrast": "Einige Symbolfarben haben über hellen oder dunklen Inhalten möglicherweise einen geringen Kontrast. Erhöhe die Deckkraft oder passe die Navigationsfarben in den Designs an.",
     "navigation.appearance.dimensions": "Größe und Abstand",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Beziehungsanzeige im Profil",
     "settings.advanced_settings.summary": "Instagram-Entwicklereinstellungen und eingeschränkte MyInsta-Mitgliederwerkzeuge.",
     "settings.advanced_settings.title": "Erweiterte Optionen",
-    "settings.allow_screenshots_dms.aliases": "Screenshot Bildschirmfoto Aufnahme",
-    "settings.allow_screenshots_dms.summary": "Erlaube Screenshots in Direktnachrichten, in denen Instagram sie normalerweise sperrt.",
-    "settings.allow_screenshots_dms.title": "Screenshots in Direktnachrichten erlauben",
+    "settings.allow_screenshots_dms.aliases": "Screenshot Bildschirmfoto Aufnahme Bildschirmaufnahme aufnehmen Video recording",
+    "settings.allow_screenshots_dms.summary": "Mache Screenshots und Bildschirmaufnahmen überall in Instagram, auch in Direktnachrichten, einmal ansehbaren Medien und Stories. Instagram erfährt nichts davon.",
+    "settings.allow_screenshots_dms.title": "Screenshots und Bildschirmaufnahmen erlauben",
     "settings.auto_ota_update.summary": "Beim Öffnen oder Zurückkehren zu Instagram prüfen. Benachrichtigt dich und zeigt neue Versionshinweise auf der Startseite. Downloads bleiben manuell.",
     "settings.auto_ota_update.title": "Automatische Prüfungen",
     "settings.back.instagram": "Zurück zu Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Wähle aus, wo die Sicherung gespeichert werden soll.",
     "settings.backup.export_failed": "Export fehlgeschlagen: {reason}",
     "settings.backup.export_flags": "Sichere auch die geänderten Entwickler-Flags des aktuellen Kontos.",
-    "settings.backup.export_help": "Speichere deine MyInsta-Einstellungen als JSON-Sicherung. Entwickler-Flags sind optional.",
+    "settings.backup.export_help": "Speichere eine MyInsta-Sicherung als eine ZIP-Datei. Wähle, was sie enthält.",
     "settings.backup.file_failed": "Die ausgewählte Datei konnte nicht verarbeitet werden",
     "settings.backup.flags": "Entwickler-Flags einschließen",
     "settings.backup.flags_import_unavailable": "Entwickler-Flags können in dieser APK nicht importiert werden.",
     "settings.backup.flags_missing": "Diese Datei enthält keine Entwickler-Flags.",
     "settings.backup.flags_session_changed": "Die aktive Instagram-Sitzung hat sich geändert oder konnte nicht beibehalten werden. Wähle die Datei erneut aus, um DevFlags einzubeziehen. MyInsta-Einstellungen können weiterhin ohne sie wiederhergestellt werden.",
     "settings.backup.flags_unavailable": "Entwickler-Flags sind in dieser APK nicht verfügbar.",
+    "settings.backup.area_locked": "Öffne und entsperre diesen Bereich zuerst, um ihn einzuschließen.",
+    "settings.backup.part.history": "Verlauf",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Verlaufsvorschauen",
+    "settings.backup.part.previews_detail": "Gespeicherte Vorschauen: {files} · {size}",
+    "settings.backup.part.analyzer": "Analyzer",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Größe wird berechnet…",
+    "settings.backup.full": "Vollständige Sicherung",
+    "settings.backup.full_help": "Alles unten, was auf diesem Telefon vorhanden ist.",
+    "settings.backup.part.settings": "Einstellungen und Designs",
+    "settings.backup.part.settings_detail": "MyInsta-Einstellungen und gespeicherte Designs · {size}",
+    "settings.backup.part.pins": "Angeheftete Chats",
+    "settings.backup.part.unsent": "Zurückgerufene Nachrichten",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Verborgene Chats bleiben außen vor.",
+    "settings.backup.part.media": "Medien zurückgerufener Nachrichten",
+    "settings.backup.part.media_detail": "Gespeicherte Fotos, Videos und Sprachnachrichten: {files} · {size}",
+    "settings.backup.part_unavailable": "In dieser APK nicht verfügbar.",
+    "settings.backup.size_unknown": "Größe nicht verfügbar.",
+    "settings.backup.export_private": "Die Datei ist nicht verschlüsselt. Wer sie hat, kann die enthaltenen Nachrichten lesen.",
+    "settings.backup.nothing_selected": "Wähle mindestens einen Teil.",
+    "settings.backup.import_parts": "Wähle, was wiederhergestellt werden soll.",
+    "settings.backup.import_parts_dated": "Sicherung vom {date}. Wähle, was wiederhergestellt werden soll.",
+    "settings.backup.import_merge": "Angeheftete Chats, zurückgerufene Nachrichten und der Verlauf werden zu denen auf diesem Telefon hinzugefügt, und nichts wird entfernt. Der Analyzer kommt nur für Konten zurück, die hier keine Analyzer-Daten haben. Die Einstellungen ersetzen deine aktuellen MyInsta-Einstellungen.",
+    "settings.backup.restoring": "Sicherung wird wiederhergestellt…",
+    "settings.backup.restored_title": "Sicherung wiederhergestellt",
+    "settings.backup.restored_partly": "Sicherung teilweise wiederhergestellt",
+    "settings.backup.nothing_new": "Alles Ausgewählte war bereits auf diesem Telefon.",
+    "settings.backup.part_failed": "{part} konnte nicht wiederhergestellt werden: {reason}",
     "settings.backup.import_failed": "Import fehlgeschlagen: {reason}",
     "settings.backup.import_flags": "Wende auch die Entwickler-Flags dieser Datei auf das aktuelle Konto an.",
     "settings.backup.import_help": "MyInsta-Einstellungen werden immer importiert. Entwickler-Flags werden nur importiert, wenn sie ausgewählt sind.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Speichere deine geänderten Experimenteinstellungen als importierbare JSON-Sicherung.",
     "settings.backup_experiments.title": "Benutzerdefinierte Einstellungen exportieren",
     "settings.backup_settings.aliases": "Sicherung Wiederherstellen Einstellungen Kopie Backup",
-    "settings.backup_settings.summary": "MyInsta-Einstellungen exportieren oder wiederherstellen. Instagram-DevFlags haben einen eigenen Import.",
+    "settings.backup_settings.summary": "MyInsta-Einstellungen, angeheftete Chats, zurückgerufene Nachrichten, den Verlauf und den Analyzer exportieren oder wiederherstellen. Instagram-DevFlags haben einen eigenen Import.",
     "settings.backup_settings.title": "Sicherung",
     "settings.biometric_device_credential.summary": "Erlaube ausdrücklich die Geräte-PIN, das Muster oder das Passwort als Alternative zur Biometrie. Richte zuerst eine Gerätesperre ein.",
     "settings.biometric_device_credential.title": "Bildschirmsperre des Geräts erlauben",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Geistermodus, Geist, Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Zeige das Geistersymbol, solange eine Datenschutzoption des Geistermodus aktiv ist.",
     "settings.ghostmod_status_navbar.title": "Geisterstatus-Symbol",
+    "settings.ghostmod_status_quick_only.summary": "Zeige das Geistersymbol nur, solange eine Option mit Blitz aktiv ist. Optionen ohne Blitz bleiben ohne Symbol aktiv.",
+    "settings.ghostmod_status_quick_only.title": "Nur Blitz-Optionen",
     "settings.help_settings.summary": "Anleitungen, Fehlerberichte und die MyInsta-Community.",
     "settings.help_settings.title": "Hilfe",
     "settings.help_settings.aliases": "Hilfe und Support, Hilfe, Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta und die Menschen dahinter",
     "settings.home.advanced": "Instagram-DevFlags und eingeschränkte Werkzeuge",
     "settings.home.appearance": "Designs, Schriften, Emojis, Symbol und Navigation",
-    "settings.home.backup": "MyInsta-Einstellungen exportieren oder wiederherstellen",
+    "settings.home.backup": "Deine MyInsta-Sicherung exportieren oder wiederherstellen",
     "settings.home.distraction": "Inhalte, Vorschläge und Meta AI blockieren",
     "settings.home.downloads": "Speichern, Videoqualität und Cache",
     "settings.home.feed": "Startseite, Beiträge, Likes und Gesten",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Nach Antwort als gesehen markieren",
     "settings.selected_description": "Ausgewählt · {description}",
     "settings.settings_export.aliases": "Sicherung exportieren Einstellungen Backup",
-    "settings.settings_export.summary": "MyInsta-Einstellungen speichern; Instagram-DevFlags können ausdrücklich optional einbezogen werden.",
-    "settings.settings_export.title": "MyInsta-Einstellungen exportieren",
+    "settings.settings_export.summary": "Wähle, was gespeichert wird: Einstellungen, angeheftete Chats, zurückgerufene Nachrichten, Verlauf, Analyzer und ihre Medien.",
+    "settings.settings_export.title": "Sicherung exportieren",
     "settings.settings_import.aliases": "Sicherung importieren wiederherstellen Einstellungen Backup",
-    "settings.settings_import.summary": "Vorschau einer MyInsta-Sicherung anzeigen und sie wiederherstellen. Eigenständige Instagram-DevFlags werden über Erweiterte Optionen importiert.",
-    "settings.settings_import.title": "MyInsta-Einstellungen importieren",
+    "settings.settings_import.summary": "Eine MyInsta-Sicherung oder eine Einstellungsdatei einer älteren Version wiederherstellen. Eigenständige Instagram-DevFlags werden über Erweiterte Optionen importiert.",
+    "settings.settings_import.title": "Sicherung importieren",
     "settings.settings_page.summary": "Datenschutz, Medien und ein persönlicheres Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Speichere Beiträge, Reels, Stories, Nachrichten und Instants in eigenen Ordnern (posts, reels, stories, dm, instants), innerhalb des Benutzernamen-Ordners, falls aktiviert.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Bekannte Probleme",
     "settings.update.not_checked": "Noch nicht geprüft",
     "settings.update.notes_label": "{version} · Versionshinweise",
-    "settings.update.notes_missing": "Es wurden keine Versionshinweise bereitgestellt.",
     "settings.update.page": "Versionsseite",
     "settings.update.rollback": "Zur vorherigen Version zurückkehren",
     "settings.update.security": "Sicherheit",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Alles zurücksetzen",
     "navigation.reset_all_confirm": "Navigationsleiste und Symbolleiste jedes Bildschirmtyps kehren zur Reihenfolge von Instagram zurück, und der Bildschirmtyp kehrt zum Instagram-Standard zurück. Deine eigenen Devflags bleiben unverändert. Danach wird Instagram neu gestartet.",
     "navigation.quick.analyzer": "Analyzer",
+    "navigation.quick.analyzer_summary": "Follower und Kontoänderungen",
+    "navigation.quick.analyzer_week": "Diese Woche: {new} neue Follower, {lost} verloren",
     "navigation.quick.double_tap": "Doppeltipp auf Start",
     "navigation.quick.double_tap_summary": "Der zweite Tipp öffnet das Menü statt des zweiten Tipps von Instagram selbst.",
     "navigation.quick.ghost": "Geistermodus",
     "navigation.quick.ghost_off": "Aus",
     "navigation.quick.ghost_on": "An",
     "navigation.quick.history": "Verlauf",
+    "navigation.quick.history_summary": "Beiträge, Reels und Stories, die du gesehen hast",
     "navigation.quick.media_center": "Mediencenter",
+    "navigation.quick.media_center_summary": "Downloads und Favoriten",
     "navigation.quick.opens_with": "Öffnet mit",
     "navigation.quick.settings": "MyInsta-Einstellungen",
+    "navigation.quick.settings_summary": "Designs, Glass, Gesten und Sicherung",
     "navigation.quick.shortcuts": "Verknüpfungen",
     "navigation.quick.summary": "Wische von Start aus in den Bildschirm für Verknüpfungen zu MyInsta. Tippen und Gedrückthalten auf Start funktionieren wie bisher.",
     "navigation.quick.swipe": "Von Start wischen",
     "navigation.quick.swipe_summary": "Gleite auf eine Verknüpfung und hebe den Finger, um sie zu öffnen.",
     "navigation.quick.title": "Schnellnavigation",
     "navigation.quick.unsent": "Zurückgerufene Nachrichten",
+    "navigation.quick.unsent_summary": "Gelöschte Nachrichten, auf diesem Telefon behalten",
     "navigation.screen.title": "Bildschirmtyp",
     "navigation.screen.help": "Instagram baut die Tabs und die Symbolleiste des gewählten Bildschirms nach einem Neustart auf. „Instagram-Standard“ entfernt die Devflags für den Bildschirmtyp, sodass der eigene Bildschirm deines Kontos zurückkommt.",
     "navigation.screen.default": "Instagram-Standard",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Das heutige Limit für Listenseiten ist erreicht. Versuche es morgen erneut.",
     "analyzer.run.refuse.quick_budget": "Du hast die heutigen Schnellchecks aufgebraucht. Versuche es morgen erneut.",
     "analyzer.run.refuse.running": "Ein Update läuft bereits.",
-    "analyzer.run.refuse.too_large": "Deine Listen sind für ein Vollupdate zu groß. Es funktioniert bis zu 3.000 Konten pro Liste.",
     "analyzer.run.stop.account": "Update gestoppt, weil sich das Konto geändert hat.",
     "analyzer.run.stop.arm_timeout": "Update abgebrochen, weil die Liste nicht rechtzeitig geöffnet wurde.",
     "analyzer.run.stop.cancelled": "Update abgebrochen.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Gefolgt wurde nicht rechtzeitig geöffnet. Follower ist gespeichert.",
     "analyzer.run.stop.incomplete": "Die Liste stimmte nicht mit der Zahl von Instagram überein, daher wurde niemand als verloren markiert.",
     "analyzer.run.stop.interrupted": "Update gestoppt, weil du die Liste verlassen hast. Was gelesen wurde, ist gespeichert.",
-    "analyzer.run.stop.limit": "Update am Tageslimit gestoppt. Was gelesen wurde, ist gespeichert.",
+    "analyzer.run.stop.limit": "Update an einem Limit gestoppt. Was gelesen wurde, ist gespeichert.",
     "analyzer.run.stop.page_timeout": "Eine Seite wurde nicht innerhalb von 20 Sekunden geladen, daher wurde das Update gestoppt. Updates sind eine Weile pausiert.",
     "analyzer.run.stop.safety": "Update gestoppt, um dein Konto zu schützen. Updates sind eine Weile pausiert.",
     "analyzer.run.stop.stalled": "Die Liste hat aufgehört zu laden, daher wurde das Update gestoppt. Updates sind eine Weile pausiert.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Deine Liste „{list}“ wurde bis zum Ende gelesen.",
     "analyzer.outcome.incomplete": "Deine Liste „{list}“ wurde bis zum Ende gelesen, stimmte aber nicht mit der Zahl von Instagram überein, daher wurde niemand als verloren markiert.",
     "analyzer.outcome.interrupted": "Du hast die Liste verlassen, daher wurde das Update gestoppt. Was gelesen wurde, ist gespeichert.",
-    "analyzer.outcome.limit": "Das Tageslimit für Listenseiten wurde erreicht. Es geht morgen weiter.",
+    "analyzer.outcome.limit": "Ein Limit wurde erreicht: die Listenseiten für heute oder 3.000 Konten in einer Liste. Was gelesen wurde, ist gespeichert, und niemand wird als gegangen markiert.",
     "analyzer.outcome.other": "Das Update wurde beendet.",
     "analyzer.outcome.page_timeout": "Eine Seite deiner Liste „{list}“ wurde nicht innerhalb von 20 Sekunden geladen. Das kann bedeuten, dass Instagram Listenanfragen bremst, daher hat MyInsta sofort gestoppt.",
     "analyzer.outcome.quick_done": "Die neuesten Follower wurden gelesen, bis bekannte Konten auftauchten.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Jetzt nicht verfügbar",
     "analyzer.update.none_left": "Heute keine mehr",
     "analyzer.update.not_now": "Nicht verfügbar",
+    "analyzer.update.partial": "Eine Liste hat mehr als 3.000 Konten: Dieses Update liest sie von oben bis zu einem Limit. Es speichert neue Namen und Änderungen des Benutzernamens der gelesenen Konten, kann aber nicht erkennen, wer gegangen ist oder wer dir nicht folgt.",
     "analyzer.update.notify": "Benachrichtige mich, wenn es verfügbar ist",
     "analyzer.update.quick_help": "Liest den Anfang der Follower, wo die neuesten stehen, bis es auf Konten trifft, die es schon kennt. Findet neue Follower.",
     "analyzer.update.quick_pages": "1 bis 3 Seiten",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Abspielen",
     "media.center.users_sort.size": "Größe",
     "media.viewer.capture": "Standbild speichern",
+    "media.viewer.details": "Details",
+    "media.viewer.chat_missing": "Diese Unterhaltung ist nicht mehr auf diesem Telefon",
+    "media.center.select_none": "Alle abwählen",
     "media.viewer.captured": "Standbild als Foto gespeichert",
     "media.viewer.capture_failed": "Standbild konnte nicht gespeichert werden",
     "media.center.empty_filter": "Mit diesem Filter gibt es hier nichts.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Die Tondatei konnte nicht kopiert werden",
     "settings.conversation_sounds.title": "Unterhaltungstöne",
     "settings.conversation_sounds.summary": "Ein eigener Benachrichtigungston für jeden Chat oder jede Gruppe, damit du weißt, wer geschrieben hat, ohne Instagram zu öffnen. Lege ihn in einem Chat über die MyInsta-Optionen-Schaltfläche (⋮) fest; diese Liste zeigt die Chats, die einen haben.",
-    "settings.section.notifications": "BENACHRICHTIGUNGEN"
+    "settings.section.notifications": "BENACHRICHTIGUNGEN",
+    "settings.update.notes_missing": "Es wurden keine Versionshinweise bereitgestellt.",
+    "analyzer.run.refuse.too_large": "Deine Listen sind für ein Vollupdate zu groß. Es funktioniert bis zu 3.000 Konten pro Liste."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} Entwickler-Flag importiert.",
       "other": "{count} Entwickler-Flags importiert."
     },
+    "settings.backup.items": {
+      "one": "{count} Element",
+      "other": "{count} Elemente"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} Konto",
+      "other": "{count} Konten"
+    },
+    "settings.backup.people": {
+      "one": "{count} Person in den Listen",
+      "other": "{count} Personen in den Listen"
+    },
+    "settings.backup.import_history": {
+      "one": "Fügt deinem Verlauf {count} Element hinzu. Vorhandene Elemente bleiben erhalten.",
+      "other": "Fügt deinem Verlauf {count} Elemente hinzu. Vorhandene Elemente bleiben erhalten."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Stellt den Analyzer von {count} Konto wieder her. Ein Konto mit Analyzer-Daten auf diesem Telefon behält seine eigenen.",
+      "other": "Stellt den Analyzer von {count} Konten wieder her. Ein Konto mit Analyzer-Daten auf diesem Telefon behält seine eigenen."
+    },
+    "settings.backup.imported_history": {
+      "one": "{count} Verlaufselement hinzugefügt.",
+      "other": "{count} Verlaufselemente hinzugefügt."
+    },
+    "settings.backup.imported_previews": {
+      "one": "{count} Verlaufsvorschau hinzugefügt.",
+      "other": "{count} Verlaufsvorschauen hinzugefügt."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Analyzer von {count} Konto wiederhergestellt.",
+      "other": "Analyzer von {count} Konten wiederhergestellt."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} Konto hatte bereits Analyzer-Daten auf diesem Telefon und hat sie behalten.",
+      "other": "{count} Konten hatten bereits Analyzer-Daten auf diesem Telefon und haben sie behalten."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} Chat auf diesem Telefon angeheftet",
+      "other": "{count} Chats auf diesem Telefon angeheftet"
+    },
+    "settings.backup.messages": {
+      "one": "{count} Nachricht",
+      "other": "{count} Nachrichten"
+    },
+    "settings.backup.files": {
+      "one": "{count} Datei",
+      "other": "{count} Dateien"
+    },
+    "settings.backup.import_pins": {
+      "one": "Fügt {count} angehefteten Chat zu denen auf diesem Telefon hinzu.",
+      "other": "Fügt {count} angeheftete Chats zu denen auf diesem Telefon hinzu."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Fügt deinem Archiv {count} Nachricht hinzu. Vorhandene Nachrichten bleiben erhalten.",
+      "other": "Fügt deinem Archiv {count} Nachrichten hinzu. Vorhandene Nachrichten bleiben erhalten."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} angehefteter Chat hinzugefügt.",
+      "other": "{count} angeheftete Chats hinzugefügt."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "{count} zurückgerufene Nachricht hinzugefügt.",
+      "other": "{count} zurückgerufene Nachrichten hinzugefügt."
+    },
+    "settings.backup.imported_files": {
+      "one": "{count} gespeichertes Foto, Video oder Sprachnachricht hinzugefügt.",
+      "other": "{count} gespeicherte Fotos, Videos und Sprachnachrichten hinzugefügt."
+    },
     "settings.content_filters.entries": {
       "one": "{count} Eintrag",
       "other": "{count} Einträge"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} gefolgt",
       "other": "{count} gefolgt"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Mindestens {count} Person folgt dir seit {date} nicht mehr. Du hast zu viele Follower, um die Liste ganz zu lesen, daher kann MyInsta nicht sagen, wer.",
+      "other": "Mindestens {count} Personen folgen dir seit {date} nicht mehr. Du hast zu viele Follower, um die Liste ganz zu lesen, daher kann MyInsta nicht sagen, wer."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram zeigt {count} Follower und deine gespeicherte Liste hat {known}. Ein Schnellcheck findet, wer neu ist; nur ein Vollupdate zeigt, wer gegangen ist.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} Nutzer",
       "other": "{count} Nutzer"
+    },
+    "navigation.quick.new": {
+      "one": "{count} neu",
+      "other": "{count} neu"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} neue zurückgerufene Nachricht",
+      "other": "{count} neue zurückgerufene Nachrichten"
     }
   }
 }

@@ -356,6 +356,20 @@
     "media.highlight.download": "下载精选快拍",
     "media.highlight.loading": "正在加载精选快拍…",
     "media.highlight.select": "选择精选快拍",
+    "media.release.collapsed": "已收起",
+    "media.release.expanded": "已展开",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "构建",
+    "media.release.footer.channel": "渠道",
+    "media.release.footer.version": "版本",
+    "media.release.heading": "版本 {version} — {channel} 构建 {build}",
+    "media.release.section.added": "新增 ({count})",
+    "media.release.section.fixed": "修复 ({count})",
+    "media.release.section.gestures": "隐藏手势 ({count})",
+    "media.release.section.improved": "改进 ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "移除 ({count})",
+    "media.release.section.security": "安全 ({count})",
     "media.select.button": "选择帖子和精选快拍",
     "media.select.limit": "一次最多 {count} 项",
     "media.select.not_selected": "未选择",
@@ -692,6 +706,7 @@
     "media.unsent.on": "捕获已开启",
     "media.unsent.once": "仅查看一次",
     "media.unsent.open_conversation": "打开对话",
+    "media.unsent.other_account": "在另一个账号收到 · 从未到达这部手机",
     "media.unsent.pause": "暂停播放",
     "media.unsent.photo": "照片",
     "media.unsent.photos": "照片",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "经典",
     "navigation.appearance.compact": "滚动时收起",
     "navigation.appearance.compact_help": "滚动时，导航栏会在每个标签中收起为当前所选标签。在分离布局中，搜索会保留自己的气泡。",
+    "navigation.appearance.compact_reels": "在 Reels 中隐藏导航栏",
+    "navigation.appearance.compact_reels_help": "在 Reels 中滚动时会隐藏整个导航栏，让视频铺满屏幕。关闭：滚动时导航栏仍留在 Reels 中。",
     "navigation.appearance.continue": "继续编辑",
     "navigation.appearance.contrast": "在明亮或深色内容上，部分图标颜色的对比度可能较低。请提高不透明度，或在主题中调整导航颜色。",
     "navigation.appearance.dimensions": "尺寸和间距",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "主页关注关系指示",
     "settings.advanced_settings.summary": "Instagram 开发者设置及仅限获授权成员使用的 MyInsta 工具。",
     "settings.advanced_settings.title": "高级选项",
-    "settings.allow_screenshots_dms.aliases": "截图 截屏 屏幕捕获",
-    "settings.allow_screenshots_dms.summary": "在 Instagram 通常禁止截图的私信中允许截图。",
-    "settings.allow_screenshots_dms.title": "允许在私信中截图",
+    "settings.allow_screenshots_dms.aliases": "截图 截屏 屏幕捕获 录屏 屏幕录制 视频 screenshot recording",
+    "settings.allow_screenshots_dms.summary": "在 Instagram 的任何地方截图和录屏，包括私信、仅限查看一次的媒体和快拍。Instagram 不会收到通知。",
+    "settings.allow_screenshots_dms.title": "允许截图和录屏",
     "settings.auto_ota_update.summary": "打开或返回 Instagram 时检查更新。在首页通知并显示新版本说明。下载仍需手动操作。",
     "settings.auto_ota_update.title": "自动检查",
     "settings.back.instagram": "返回 Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "选择备份的保存位置。",
     "settings.backup.export_failed": "导出失败：{reason}",
     "settings.backup.export_flags": "同时保存当前账号修改过的开发者标志。",
-    "settings.backup.export_help": "将 MyInsta 设置保存为 JSON 备份。可选择是否包含开发者标志。",
+    "settings.backup.export_help": "将 MyInsta 备份保存为一个 ZIP 文件。选择要包含的内容。",
     "settings.backup.file_failed": "无法处理所选文件",
     "settings.backup.flags": "包含开发者标志",
     "settings.backup.flags_import_unavailable": "此 APK 无法导入开发者标志。",
     "settings.backup.flags_missing": "此文件不包含开发者标志。",
     "settings.backup.flags_session_changed": "当前 Instagram 会话已更改或无法保留。请重新选择文件以包含 DevFlags。不包含这些标志时，仍可恢复 MyInsta 设置。",
     "settings.backup.flags_unavailable": "此 APK 不提供开发者标志。",
+    "settings.backup.area_locked": "要包含此部分，请先打开并解锁它。",
+    "settings.backup.part.history": "历史记录",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "历史记录预览",
+    "settings.backup.part.previews_detail": "已保存的预览：{files} · {size}",
+    "settings.backup.part.analyzer": "分析器",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "正在计算大小…",
+    "settings.backup.full": "完整备份",
+    "settings.backup.full_help": "下方所有在这部手机上存在的内容。",
+    "settings.backup.part.settings": "设置和主题",
+    "settings.backup.part.settings_detail": "MyInsta 设置和已保存的主题 · {size}",
+    "settings.backup.part.pins": "置顶聊天",
+    "settings.backup.part.unsent": "已撤回消息",
+    "settings.backup.part.unsent_detail": "{messages} · {size}。不包含隐藏聊天。",
+    "settings.backup.part.media": "已撤回消息的媒体",
+    "settings.backup.part.media_detail": "已保存的照片、视频和语音消息：{files} · {size}",
+    "settings.backup.part_unavailable": "此 APK 中不可用。",
+    "settings.backup.size_unknown": "无法获取大小。",
+    "settings.backup.export_private": "文件未加密。任何拿到此文件的人都能阅读其中的消息。",
+    "settings.backup.nothing_selected": "请至少选择一项。",
+    "settings.backup.import_parts": "选择要恢复的内容。",
+    "settings.backup.import_parts_dated": "{date} 的备份。选择要恢复的内容。",
+    "settings.backup.import_merge": "置顶聊天、已撤回消息和历史记录会合并到这部手机上的现有内容中，不会删除任何内容。分析器只会为这里没有分析器数据的账号恢复。设置会替换你当前的 MyInsta 设置。",
+    "settings.backup.restoring": "正在恢复备份…",
+    "settings.backup.restored_title": "备份已恢复",
+    "settings.backup.restored_partly": "备份已部分恢复",
+    "settings.backup.nothing_new": "所选内容都已在这部手机上。",
+    "settings.backup.part_failed": "无法恢复{part}：{reason}",
     "settings.backup.import_failed": "导入失败：{reason}",
     "settings.backup.import_flags": "同时将此文件的开发者标志应用到当前账号。",
     "settings.backup.import_help": "MyInsta 设置始终会被导入。只有勾选后才会导入开发者标志。",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "将修改过的实验设置保存为可导入的 JSON 备份。",
     "settings.backup_experiments.title": "导出自定义设置",
     "settings.backup_settings.aliases": "备份 恢复 设置 副本",
-    "settings.backup_settings.summary": "导出或恢复 MyInsta 设置。Instagram DevFlags 使用单独的导入工具。",
+    "settings.backup_settings.summary": "导出或恢复 MyInsta 设置、置顶聊天、已撤回消息、历史记录和分析器。Instagram DevFlags 有单独的导入工具。",
     "settings.backup_settings.title": "备份",
     "settings.biometric_device_credential.summary": "明确允许使用设备 PIN、图案或密码代替生物识别。请先设置设备锁。",
     "settings.biometric_device_credential.title": "允许设备锁屏验证",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "幽灵模式 Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "任何幽灵模式隐私选项开启时，显示幽灵图标。",
     "settings.ghostmod_status_navbar.title": "幽灵状态图标",
+    "settings.ghostmod_status_quick_only.summary": "仅在带闪电的选项开启时显示幽灵图标。不带闪电的选项保持开启，但不显示图标。",
+    "settings.ghostmod_status_quick_only.title": "仅限闪电选项",
     "settings.help_settings.summary": "指南、错误报告和 MyInsta 社区。",
     "settings.help_settings.title": "帮助",
     "settings.help_settings.aliases": "帮助与支持 Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta 及其贡献者",
     "settings.home.advanced": "Instagram DevFlags 和受限工具",
     "settings.home.appearance": "主题、字体、表情符号、图标和导航",
-    "settings.home.backup": "导出或恢复 MyInsta 设置",
+    "settings.home.backup": "导出或恢复你的 MyInsta 备份",
     "settings.home.distraction": "屏蔽内容、推荐和 Meta AI",
     "settings.home.downloads": "保存、视频画质和缓存",
     "settings.home.feed": "首页、帖子、点赞和手势",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "回复后标为已看",
     "settings.selected_description": "已选择 · {description}",
     "settings.settings_export.aliases": "备份 导出 设置",
-    "settings.settings_export.summary": "保存 MyInsta 设置，并明确选择是否包含 Instagram DevFlags。",
-    "settings.settings_export.title": "导出 MyInsta 设置",
+    "settings.settings_export.summary": "选择要保存的内容：设置、置顶聊天、已撤回消息、历史记录、分析器及其媒体。",
+    "settings.settings_export.title": "导出备份",
     "settings.settings_import.aliases": "备份 导入 恢复 设置",
-    "settings.settings_import.summary": "预览并恢复 MyInsta 备份。独立的 Instagram DevFlags 文件请使用“高级选项”。",
-    "settings.settings_import.title": "导入 MyInsta 设置",
+    "settings.settings_import.summary": "恢复 MyInsta 备份或旧版本的设置文件。独立的 Instagram DevFlags 文件请使用“高级选项”。",
+    "settings.settings_import.title": "导入备份",
     "settings.settings_page.summary": "隐私、媒体，以及更符合你喜好的 Instagram。",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "将帖子、Reels、快拍、消息和 Instants 保存到各自的文件夹（posts、reels、stories、dm、instants），开启用户名文件夹时位于其中。",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "已知问题",
     "settings.update.not_checked": "尚未检查",
     "settings.update.notes_label": "{version} · 版本说明",
-    "settings.update.notes_missing": "未提供版本说明。",
     "settings.update.page": "版本页面",
     "settings.update.rollback": "回退版本",
     "settings.update.security": "安全",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "全部重置",
     "navigation.reset_all_confirm": "所有屏幕类型的导航栏和工具栏都将恢复为 Instagram 的顺序，屏幕类型恢复为 Instagram 默认。你自己的 devflag 保持不变。之后 Instagram 将重启。",
     "navigation.quick.analyzer": "分析器",
+    "navigation.quick.analyzer_summary": "粉丝和账号变化",
+    "navigation.quick.analyzer_week": "本周：新增 {new} 位粉丝，流失 {lost} 位",
     "navigation.quick.double_tap": "双击首页",
     "navigation.quick.double_tap_summary": "第二次点按会打开菜单，而不是执行 Instagram 自带的第二次点按操作。",
     "navigation.quick.ghost": "幽灵模式",
     "navigation.quick.ghost_off": "关闭",
     "navigation.quick.ghost_on": "开启",
     "navigation.quick.history": "历史记录",
+    "navigation.quick.history_summary": "你看过的帖子、Reels 和快拍",
     "navigation.quick.media_center": "媒体中心",
+    "navigation.quick.media_center_summary": "下载和最爱",
     "navigation.quick.opens_with": "打开方式",
     "navigation.quick.settings": "MyInsta 设置",
+    "navigation.quick.settings_summary": "主题、Glass、手势和备份",
     "navigation.quick.shortcuts": "快捷方式",
     "navigation.quick.summary": "从首页按钮向屏幕内滑动，即可使用 MyInsta 快捷方式。点按和长按首页的功能保持不变。",
     "navigation.quick.swipe": "从首页滑动",
     "navigation.quick.swipe_summary": "滑到某个快捷方式上并松开手指即可打开。",
     "navigation.quick.title": "快速导航",
     "navigation.quick.unsent": "已撤回消息",
+    "navigation.quick.unsent_summary": "保留在这部手机上的已删除消息",
     "navigation.screen.title": "屏幕类型",
     "navigation.screen.help": "重启后，Instagram 会构建所选屏幕的标签和工具栏。选择 Instagram 默认会移除屏幕类型 devflag，你账号自己的屏幕会恢复。",
     "navigation.screen.default": "Instagram 默认",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "已达到今天的列表页上限。请明天再试。",
     "analyzer.run.refuse.quick_budget": "你已用完今天的快速检查次数。请明天再试。",
     "analyzer.run.refuse.running": "已有更新正在进行。",
-    "analyzer.run.refuse.too_large": "你的列表太大，无法完整更新。每个列表最多支持 3,000 个账号。",
     "analyzer.run.stop.account": "账号已更改，更新已停止。",
     "analyzer.run.stop.arm_timeout": "没有及时打开列表，更新已取消。",
     "analyzer.run.stop.cancelled": "更新已取消。",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "没有及时打开关注列表。粉丝已保存。",
     "analyzer.run.stop.incomplete": "列表与 Instagram 的数量不符，所以没有标记任何人流失。",
     "analyzer.run.stop.interrupted": "你离开了列表，更新已停止。已读取的内容已保存。",
-    "analyzer.run.stop.limit": "更新已在每日上限处停止。已读取的内容已保存。",
+    "analyzer.run.stop.limit": "更新在达到上限时停止。已读取的内容已保存。",
     "analyzer.run.stop.page_timeout": "有一页在 20 秒内没有加载，所以更新已停止。更新将暂停一段时间。",
     "analyzer.run.stop.safety": "更新已停止，以保护你的账号安全。更新将暂停一段时间。",
     "analyzer.run.stop.stalled": "列表停止加载，所以更新已停止。更新将暂停一段时间。",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "你的{list}已读取到末尾。",
     "analyzer.outcome.incomplete": "你的{list}已读取到末尾，但与 Instagram 的数量不符，所以没有标记任何人流失。",
     "analyzer.outcome.interrupted": "你离开了列表，所以更新已停止。已读取的内容已保存。",
-    "analyzer.outcome.limit": "已达到列表页的每日上限。明天会继续。",
+    "analyzer.outcome.limit": "已达到上限：今天的列表页数，或单个列表 3,000 个账号。已读取的内容已保存，且不会把任何人标记为已离开。",
     "analyzer.outcome.other": "更新已结束。",
     "analyzer.outcome.page_timeout": "你的{list}有一页在 20 秒内没有加载。这可能表示 Instagram 正在放慢列表请求，所以 MyInsta 立即停止了。",
     "analyzer.outcome.quick_done": "已读取最新粉丝，直到出现已知账号。",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "暂时不可用",
     "analyzer.update.none_left": "今天已用完",
     "analyzer.update.not_now": "不可用",
+    "analyzer.update.partial": "某个列表的账号超过 3,000 个：此次更新会从顶部读取到上限为止。它会保存所读账号的新名称和用户名变更，但无法判断谁离开了或谁没有关注你。",
     "analyzer.update.notify": "可用时通知我",
     "analyzer.update.quick_help": "读取粉丝列表顶部（最新的粉丝所在处），直到遇到已知的账号。可找出新粉丝。",
     "analyzer.update.quick_pages": "1 至 3 页",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "播放",
     "media.center.users_sort.size": "占用最多",
     "media.viewer.capture": "截取画面",
+    "media.viewer.details": "详情",
+    "media.viewer.chat_missing": "这部手机上已没有此对话",
+    "media.center.select_none": "取消全选",
     "media.viewer.captured": "已将画面保存为照片",
     "media.viewer.capture_failed": "无法保存此画面",
     "media.center.empty_filter": "此筛选条件下没有内容。",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "无法复制声音文件",
     "settings.conversation_sounds.title": "对话提示音",
     "settings.conversation_sounds.summary": "为每个聊天或群组设置不同的通知提示音，无需打开 Instagram 就知道是谁发来的。在聊天中通过 MyInsta 选项按钮（⋮）设置；此列表会显示已设置的聊天。",
-    "settings.section.notifications": "通知"
+    "settings.section.notifications": "通知",
+    "settings.update.notes_missing": "未提供版本说明。",
+    "analyzer.run.refuse.too_large": "你的列表太大，无法完整更新。每个列表最多支持 3,000 个账号。"
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3372,6 +3430,57 @@
     "settings.backup.imported_flags": {
       "other": "已导入 {count} 个开发者标志。"
     },
+    "settings.backup.items": {
+      "other": "{count} 项"
+    },
+    "settings.backup.accounts": {
+      "other": "{count} 个账号"
+    },
+    "settings.backup.people": {
+      "other": "列表中 {count} 人"
+    },
+    "settings.backup.import_history": {
+      "other": "向历史记录添加 {count} 项。已有的项目会保留。"
+    },
+    "settings.backup.import_analyzer": {
+      "other": "恢复 {count} 个账号的分析器。在这部手机上已有分析器数据的账号会保留自己的数据。"
+    },
+    "settings.backup.imported_history": {
+      "other": "已向历史记录添加 {count} 项。"
+    },
+    "settings.backup.imported_previews": {
+      "other": "已添加 {count} 个历史记录预览。"
+    },
+    "settings.backup.imported_analyzer": {
+      "other": "已恢复 {count} 个账号的分析器。"
+    },
+    "settings.backup.analyzer_kept": {
+      "other": "{count} 个账号在这部手机上已有分析器数据，已保留。"
+    },
+    "settings.backup.part.pins_detail": {
+      "other": "这部手机上置顶的 {count} 个聊天"
+    },
+    "settings.backup.messages": {
+      "other": "{count} 条消息"
+    },
+    "settings.backup.files": {
+      "other": "{count} 个文件"
+    },
+    "settings.backup.import_pins": {
+      "other": "将 {count} 个置顶聊天添加到这部手机上的置顶聊天中。"
+    },
+    "settings.backup.import_unsent": {
+      "other": "向你的存档添加 {count} 条消息。已有的消息会保留。"
+    },
+    "settings.backup.imported_pins": {
+      "other": "已添加 {count} 个置顶聊天。"
+    },
+    "settings.backup.imported_unsent": {
+      "other": "已添加 {count} 条已撤回消息。"
+    },
+    "settings.backup.imported_files": {
+      "other": "已添加 {count} 个已保存的照片、视频和语音消息。"
+    },
     "settings.content_filters.entries": {
       "other": "{count} 项"
     },
@@ -3404,6 +3513,9 @@
     },
     "analyzer.dashboard.following": {
       "other": "{count} 关注"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "other": "自 {date} 以来，至少有 {count} 人取消关注了你。你的粉丝太多，无法读取完整列表，所以 MyInsta 无法得知是谁。"
     },
     "analyzer.dashboard.mismatch": {
       "other": "Instagram 显示有 {count} 位粉丝，而你保存的列表有 {known} 位。快速检查可找出新粉丝；只有完整更新才能知道谁离开了。"
@@ -3563,6 +3675,12 @@
     },
     "media.center.users_count": {
       "other": "{count} 个用户"
+    },
+    "navigation.quick.new": {
+      "other": "{count} 个新项目"
+    },
+    "navigation.quick.unsent_new": {
+      "other": "{count} 条新的已撤回消息"
     }
   }
 }

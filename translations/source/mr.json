@@ -356,6 +356,20 @@
     "media.highlight.download": "हायलाइट डाउनलोड करा",
     "media.highlight.loading": "हायलाइट लोड होत आहे…",
     "media.highlight.select": "हायलाइट निवडा",
+    "media.release.collapsed": "मिटवलेले",
+    "media.release.expanded": "विस्तारित",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "बिल्ड",
+    "media.release.footer.channel": "चॅनेल",
+    "media.release.footer.version": "आवृत्ती",
+    "media.release.heading": "आवृत्ती {version} — {channel} बिल्ड {build}",
+    "media.release.section.added": "जोडले ({count})",
+    "media.release.section.fixed": "दुरुस्त केले ({count})",
+    "media.release.section.gestures": "लपलेले जेश्चर ({count})",
+    "media.release.section.improved": "सुधारले ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "काढले ({count})",
+    "media.release.section.security": "सुरक्षा ({count})",
     "media.select.button": "पोस्ट आणि हायलाइट निवडा",
     "media.select.limit": "एका वेळी जास्तीत जास्त {count} आयटम",
     "media.select.not_selected": "निवडले नाही",
@@ -692,6 +706,7 @@
     "media.unsent.on": "संग्रहण सुरू",
     "media.unsent.once": "एकदा पाहा",
     "media.unsent.open_conversation": "संभाषण उघडा",
+    "media.unsent.other_account": "दुसऱ्या खात्यावर मिळाले · या फोनवर कधीच पोहोचले नाही",
     "media.unsent.pause": "प्लेबॅकला विराम द्या",
     "media.unsent.photo": "फोटो",
     "media.unsent.photos": "फोटो",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "क्लासिक",
     "navigation.appearance.compact": "स्क्रोल करताना लहान",
     "navigation.appearance.compact_help": "स्क्रोल केल्यावर पट्टा लहान होऊन फक्त निवडलेला टॅब राहतो, प्रत्येक टॅबवर. वेगळ्या लेआउटमध्ये शोधाचा स्वतःचा बबल राहतो.",
+    "navigation.appearance.compact_reels": "रील्सवर बार लपवा",
+    "navigation.appearance.compact_reels_help": "रील्सवर स्क्रोल केल्यास संपूर्ण बार लपतो, म्हणजे व्हिडिओ स्क्रीन भरतो. बंद: स्क्रोल करताना बार रील्सवर राहतो.",
     "navigation.appearance.continue": "संपादन सुरू ठेवा",
     "navigation.appearance.contrast": "तेजस्वी किंवा गडद मजकुरावर काही चिन्हांच्या रंगांचा कॉन्ट्रास्ट कमी असू शकतो. अपारदर्शकता वाढवा किंवा थीममध्ये नेव्हिगेशनचे रंग बदला.",
     "navigation.appearance.dimensions": "आकार आणि अंतर",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "प्रोफाइल नातेसंबंध निर्देशक",
     "settings.advanced_settings.summary": "Instagramची विकसक सेटिंग्ज आणि मर्यादित MyInsta सदस्य साधने.",
     "settings.advanced_settings.title": "प्रगत पर्याय",
-    "settings.allow_screenshots_dms.aliases": "स्क्रीनशॉट स्क्रीन कॅप्चर",
-    "settings.allow_screenshots_dms.summary": "Instagram सहसा रोखते तेथे खाजगी संदेशात स्क्रीनशॉट घेऊ द्या.",
-    "settings.allow_screenshots_dms.title": "खाजगी संदेशात स्क्रीनशॉटची परवानगी",
+    "settings.allow_screenshots_dms.aliases": "स्क्रीनशॉट स्क्रीन कॅप्चर स्क्रीन रेकॉर्डिंग रेकॉर्ड व्हिडिओ screenshot recording",
+    "settings.allow_screenshots_dms.summary": "खाजगी संदेश, एकदा पाहण्याचे मीडिया आणि स्टोरीसह संपूर्ण Instagram मध्ये स्क्रीनशॉट घ्या आणि स्क्रीन रेकॉर्ड करा. Instagram ला कळवले जात नाही.",
+    "settings.allow_screenshots_dms.title": "स्क्रीनशॉट आणि स्क्रीन रेकॉर्डिंगची परवानगी",
     "settings.auto_ota_update.summary": "Instagram उघडताना किंवा त्यात परत येताना तपासा. मुख्यपृष्ठावर नवीन आवृत्तीच्या सूचना आणि नोंदी दाखवा. डाउनलोड स्वतःच करावे लागतात.",
     "settings.auto_ota_update.title": "स्वयंचलित तपासणी",
     "settings.back.instagram": "Instagramमध्ये परत",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "बॅकअप कुठे जतन करायचा ते निवडा.",
     "settings.backup.export_failed": "निर्यात अयशस्वी: {reason}",
     "settings.backup.export_flags": "सध्याच्या खात्याचे बदललेले विकसक फ्लॅगही जतन करा.",
-    "settings.backup.export_help": "MyInsta सेटिंग्ज JSON बॅकअपमध्ये जतन करा. विकसक फ्लॅग ऐच्छिक आहेत.",
+    "settings.backup.export_help": "MyInsta बॅकअप एका ZIP फाइलमध्ये जतन करा. त्यात काय असेल ते निवडा.",
     "settings.backup.file_failed": "निवडलेल्या फाइलवर प्रक्रिया करता आली नाही",
     "settings.backup.flags": "विकसक फ्लॅग समाविष्ट करा",
     "settings.backup.flags_import_unavailable": "या APKमध्ये विकसक फ्लॅग आयात करता येत नाहीत.",
     "settings.backup.flags_missing": "या फाइलमध्ये विकसक फ्लॅग नाहीत.",
     "settings.backup.flags_session_changed": "सक्रिय Instagram सत्र बदलले किंवा टिकवता आले नाही. DevFlags समाविष्ट करण्यासाठी फाइल पुन्हा निवडा. त्यांच्याशिवायही MyInsta सेटिंग्ज पुनर्स्थापित करता येतात.",
     "settings.backup.flags_unavailable": "या APKमध्ये विकसक फ्लॅग उपलब्ध नाहीत.",
+    "settings.backup.area_locked": "हा भाग समाविष्ट करण्यासाठी आधी तो उघडा आणि अनलॉक करा.",
+    "settings.backup.part.history": "इतिहास",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "इतिहासाची पूर्वावलोकने",
+    "settings.backup.part.previews_detail": "जतन केलेली पूर्वावलोकने: {files} · {size}",
+    "settings.backup.part.analyzer": "अॅनालायझर",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "आकार मोजत आहे…",
+    "settings.backup.full": "संपूर्ण बॅकअप",
+    "settings.backup.full_help": "खालील सर्व काही जे या फोनवर आहे.",
+    "settings.backup.part.settings": "सेटिंग्ज आणि थीम",
+    "settings.backup.part.settings_detail": "MyInsta सेटिंग्ज आणि जतन केलेल्या थीम · {size}",
+    "settings.backup.part.pins": "पिन केलेल्या चॅट",
+    "settings.backup.part.unsent": "मागे घेतलेले संदेश",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. लपवलेली संभाषणे वगळली जातात.",
+    "settings.backup.part.media": "मागे घेतलेल्या संदेशांचे मीडिया",
+    "settings.backup.part.media_detail": "जतन केलेले फोटो, व्हिडिओ आणि व्हॉइस संदेश: {files} · {size}",
+    "settings.backup.part_unavailable": "या APK मध्ये उपलब्ध नाही.",
+    "settings.backup.size_unknown": "आकार उपलब्ध नाही.",
+    "settings.backup.export_private": "फाइल एन्क्रिप्ट केलेली नाही. ज्याच्याकडे ती आहे तो त्यातील संदेश वाचू शकतो.",
+    "settings.backup.nothing_selected": "किमान एक भाग निवडा.",
+    "settings.backup.import_parts": "काय पुनर्स्थापित करायचे ते निवडा.",
+    "settings.backup.import_parts_dated": "{date} चा बॅकअप. काय पुनर्स्थापित करायचे ते निवडा.",
+    "settings.backup.import_merge": "पिन केलेल्या चॅट, मागे घेतलेले संदेश आणि इतिहास या फोनवरील डेटामध्ये जोडले जातात आणि काहीही काढले जात नाही. अॅनालायझर फक्त अशा खात्यांसाठी परत येतो ज्यांचा अॅनालायझर डेटा येथे नाही. सेटिंग्ज तुमच्या सध्याच्या MyInsta सेटिंग्जची जागा घेतात.",
+    "settings.backup.restoring": "बॅकअप पुनर्स्थापित करत आहे…",
+    "settings.backup.restored_title": "बॅकअप पुनर्स्थापित झाला",
+    "settings.backup.restored_partly": "बॅकअप अंशतः पुनर्स्थापित झाला",
+    "settings.backup.nothing_new": "तुम्ही निवडलेले सर्व आधीच या फोनवर होते.",
+    "settings.backup.part_failed": "{part} पुनर्स्थापित करता आले नाही: {reason}",
     "settings.backup.import_failed": "आयात अयशस्वी: {reason}",
     "settings.backup.import_flags": "या फाइलचे विकसक फ्लॅग सध्याच्या खात्यालाही लागू करा.",
     "settings.backup.import_help": "MyInsta सेटिंग्ज नेहमी आयात होतात. विकसक फ्लॅग निवडल्यावरच आयात होतात.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "बदललेली प्रयोग सेटिंग्ज आयात करता येणाऱ्या JSON बॅकअपमध्ये जतन करा.",
     "settings.backup_experiments.title": "सानुकूल सेटिंग्ज निर्यात करा",
     "settings.backup_settings.aliases": "बॅकअप पुनर्स्थापना सेटिंग्ज प्रत",
-    "settings.backup_settings.summary": "MyInsta सेटिंग्ज निर्यात किंवा पुनर्स्थापित करा. Instagram DevFlagsसाठी स्वतंत्र आयात सुविधा आहे.",
+    "settings.backup_settings.summary": "MyInsta सेटिंग्ज, पिन केलेल्या चॅट, मागे घेतलेले संदेश, इतिहास आणि अॅनालायझर निर्यात किंवा पुनर्स्थापित करा. Instagram DevFlags साठी वेगळा आयातकर्ता आहे.",
     "settings.backup_settings.title": "बॅकअप",
     "settings.biometric_device_credential.summary": "बायोमेट्रिकला पर्याय म्हणून उपकरणाचा PIN, पॅटर्न किंवा पासवर्ड स्पष्टपणे वापरू द्या. आधी उपकरणाचे लॉक सेट करा.",
     "settings.biometric_device_credential.title": "उपकरणाच्या स्क्रीन लॉकला परवानगी द्या",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "घोस्ट मोड",
     "settings.ghostmod_status_navbar.summary": "घोस्ट मोडचा कोणताही गोपनीयता पर्याय सक्रिय असताना घोस्ट चिन्ह दाखवा.",
     "settings.ghostmod_status_navbar.title": "घोस्ट स्थितीचे चिन्ह",
+    "settings.ghostmod_status_quick_only.summary": "विजेचे चिन्ह असलेला पर्याय चालू असतानाच घोस्ट चिन्ह दाखवा. विजेचे चिन्ह नसलेले पर्याय चिन्हाशिवाय चालू राहतात.",
+    "settings.ghostmod_status_quick_only.title": "फक्त विजेचे पर्याय",
     "settings.help_settings.summary": "मार्गदर्शिका, त्रुटी अहवाल आणि MyInsta समुदाय.",
     "settings.help_settings.title": "मदत",
     "settings.help_settings.aliases": "मदत आणि समर्थन",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta आणि त्यामागील लोक",
     "settings.home.advanced": "Instagram DevFlags आणि मर्यादित साधने",
     "settings.home.appearance": "थीम, फॉन्ट, इमोजी, आयकन आणि नेव्हिगेशन",
-    "settings.home.backup": "MyInsta सेटिंग्ज निर्यात किंवा पुनर्स्थापित करा",
+    "settings.home.backup": "तुमचा MyInsta बॅकअप निर्यात किंवा पुनर्स्थापित करा",
     "settings.home.distraction": "आशय, सूचना आणि Meta AI ब्लॉक करा",
     "settings.home.downloads": "जतन करणे, व्हिडिओ गुणवत्ता आणि कॅश",
     "settings.home.feed": "मुख्यपृष्ठ, पोस्ट, लाइक आणि हावभाव",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "उत्तरानंतर पाहिल्याची पुष्टी",
     "settings.selected_description": "निवडलेले · {description}",
     "settings.settings_export.aliases": "बॅकअप निर्यात सेटिंग्ज",
-    "settings.settings_export.summary": "Instagram DevFlagsसाठी स्पष्ट ऐच्छिक निवडीसह MyInsta सेटिंग्ज जतन करा.",
-    "settings.settings_export.title": "MyInsta सेटिंग्ज निर्यात करा",
+    "settings.settings_export.summary": "काय जतन करायचे ते निवडा: सेटिंग्ज, पिन केलेल्या चॅट, मागे घेतलेले संदेश, इतिहास, अॅनालायझर आणि त्यांचे मीडिया.",
+    "settings.settings_export.title": "बॅकअप निर्यात करा",
     "settings.settings_import.aliases": "बॅकअप आयात पुनर्स्थापना सेटिंग्ज",
-    "settings.settings_import.summary": "MyInsta बॅकअपचे पूर्वावलोकन पाहून पुनर्स्थापित करा. स्वतंत्र Instagram DevFlagsसाठी प्रगत पर्याय वापरा.",
-    "settings.settings_import.title": "MyInsta सेटिंग्ज आयात करा",
+    "settings.settings_import.summary": "MyInsta बॅकअप किंवा जुन्या आवृत्तीची सेटिंग्ज फाइल पुनर्स्थापित करा. स्वतंत्र Instagram DevFlags साठी प्रगत पर्याय वापरा.",
+    "settings.settings_import.title": "बॅकअप आयात करा",
     "settings.settings_page.summary": "गोपनीयता, मीडिया आणि अधिक वैयक्तिक Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "पोस्ट, रील्स, स्टोरी, संदेश आणि Instants स्वतंत्र फोल्डरमध्ये (posts, reels, stories, dm, instants) जतन करा; वापरकर्तानाव फोल्डर सुरू असल्यास त्याच्या आत.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "ज्ञात समस्या",
     "settings.update.not_checked": "अद्याप तपासलेले नाही",
     "settings.update.notes_label": "{version} · आवृत्तीच्या नोंदी",
-    "settings.update.notes_missing": "आवृत्तीच्या नोंदी दिलेल्या नाहीत.",
     "settings.update.page": "आवृत्तीचे पान",
     "settings.update.rollback": "मागील आवृत्तीवर परत जा",
     "settings.update.security": "सुरक्षा",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "सर्व रीसेट करा",
     "navigation.reset_all_confirm": "प्रत्येक स्क्रीन प्रकाराचा नेवबार आणि टूलबार Instagram च्या क्रमावर परत जाईल आणि स्क्रीन प्रकार Instagram डीफॉल्टवर परत जाईल. तुमचे स्वतःचे devflags जसे आहेत तसेच राहतील. त्यानंतर Instagram पुन्हा सुरू होईल.",
     "navigation.quick.analyzer": "अॅनालायझर",
+    "navigation.quick.analyzer_summary": "फॉलोअर्स आणि खात्यातील बदल",
+    "navigation.quick.analyzer_week": "या आठवड्यात: {new} नवीन फॉलोअर्स, {lost} गेले",
     "navigation.quick.double_tap": "मुख्यपृष्ठावर डबल टॅप",
     "navigation.quick.double_tap_summary": "दुसरा टॅप Instagram च्या स्वतःच्या दुसऱ्या टॅपऐवजी मेनू उघडतो.",
     "navigation.quick.ghost": "घोस्ट मोड",
     "navigation.quick.ghost_off": "बंद",
     "navigation.quick.ghost_on": "सुरू",
     "navigation.quick.history": "इतिहास",
+    "navigation.quick.history_summary": "तुम्ही पाहिलेल्या पोस्ट, रील्स आणि स्टोरी",
     "navigation.quick.media_center": "मीडिया केंद्र",
+    "navigation.quick.media_center_summary": "डाउनलोड आणि आवडते",
     "navigation.quick.opens_with": "याने उघडते",
     "navigation.quick.settings": "MyInsta सेटिंग्ज",
+    "navigation.quick.settings_summary": "थीम, Glass, जेश्चर आणि बॅकअप",
     "navigation.quick.shortcuts": "शॉर्टकट",
     "navigation.quick.summary": "MyInsta च्या शॉर्टकटसाठी मुख्यपृष्ठ बटणापासून स्क्रीनकडे स्वाइप करा. मुख्यपृष्ठावर टॅप करणे आणि दाबून धरणे पूर्वीसारखेच काम करते.",
     "navigation.quick.swipe": "मुख्यपृष्ठावरून स्वाइप",
     "navigation.quick.swipe_summary": "बोट शॉर्टकटवर सरकवा आणि तो उघडण्यासाठी बोट उचला.",
     "navigation.quick.title": "जलद नेव्हिगेशन",
     "navigation.quick.unsent": "मागे घेतलेले संदेश",
+    "navigation.quick.unsent_summary": "या फोनवर ठेवलेले हटवलेले संदेश",
     "navigation.screen.title": "स्क्रीन प्रकार",
     "navigation.screen.help": "रीस्टार्टनंतर Instagram निवडलेल्या स्क्रीनचे टॅब आणि टूलबार तयार करते. Instagram डीफॉल्ट स्क्रीन-प्रकाराचे devflags काढते, त्यामुळे तुमच्या खात्याची स्वतःची स्क्रीन परत येते.",
     "navigation.screen.default": "Instagram डीफॉल्ट",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "आजची यादी पानांची मर्यादा गाठली. उद्या पुन्हा प्रयत्न करा.",
     "analyzer.run.refuse.quick_budget": "तुम्ही आजच्या जलद तपासण्या वापरल्या. उद्या पुन्हा प्रयत्न करा.",
     "analyzer.run.refuse.running": "एक अद्यतन आधीच सुरू आहे.",
-    "analyzer.run.refuse.too_large": "तुमच्या याद्या पूर्ण अद्यतनासाठी खूप मोठ्या आहेत. ते प्रत्येक यादीत 3,000 खात्यांपर्यंत चालते.",
     "analyzer.run.stop.account": "खाते बदलल्यामुळे अद्यतन थांबले.",
     "analyzer.run.stop.arm_timeout": "यादी वेळेत उघडली नाही, म्हणून अद्यतन रद्द झाले.",
     "analyzer.run.stop.cancelled": "अद्यतन रद्द झाले.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "फॉलोइंग वेळेत उघडले नाही. फॉलोअर्स जतन केले आहेत.",
     "analyzer.run.stop.incomplete": "यादी Instagram च्या संख्येशी जुळली नाही, म्हणून कोणालाही गमावलेले मानले नाही.",
     "analyzer.run.stop.interrupted": "तुम्ही यादी सोडली, म्हणून अद्यतन थांबले. जे वाचले ते जतन केले आहे.",
-    "analyzer.run.stop.limit": "दैनिक मर्यादेवर अद्यतन थांबले. जे वाचले ते जतन केले आहे.",
+    "analyzer.run.stop.limit": "एका मर्यादेवर अद्यतन थांबले. जे वाचले ते जतन केले आहे.",
     "analyzer.run.stop.page_timeout": "एक पान 20 सेकंदांत लोड झाले नाही, म्हणून अद्यतन थांबले. अद्यतने काही काळ थांबवली आहेत.",
     "analyzer.run.stop.safety": "तुमचे खाते सुरक्षित ठेवण्यासाठी अद्यतन थांबले. अद्यतने काही काळ थांबवली आहेत.",
     "analyzer.run.stop.stalled": "यादी लोड होणे थांबले, म्हणून अद्यतन थांबले. अद्यतने काही काळ थांबवली आहेत.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "तुमची {list} यादी शेवटपर्यंत वाचली गेली.",
     "analyzer.outcome.incomplete": "तुमची {list} यादी शेवटपर्यंत वाचली गेली, पण ती Instagram च्या संख्येशी जुळली नाही, त्यामुळे कोणालाही गमावलेले मानले नाही.",
     "analyzer.outcome.interrupted": "तुम्ही यादी सोडली, त्यामुळे अद्यतन थांबले. जे वाचले ते जतन केले आहे.",
-    "analyzer.outcome.limit": "यादी पानांची दैनिक मर्यादा गाठली. ते उद्या पुढे चालेल.",
+    "analyzer.outcome.limit": "एक मर्यादा गाठली: आजची सूची पाने किंवा एका सूचीत 3,000 खाती. जे वाचले ते जतन केले आहे, आणि कोणालाही गेलेले म्हणून चिन्हांकित केले जात नाही.",
     "analyzer.outcome.other": "अद्यतन संपले.",
     "analyzer.outcome.page_timeout": "तुमच्या {list} यादीचे एक पान 20 सेकंदांत लोड झाले नाही. याचा अर्थ Instagram यादीच्या विनंत्या मंदावत असू शकते, म्हणून MyInsta लगेच थांबले.",
     "analyzer.outcome.quick_done": "ओळखीची खाती येईपर्यंत नवीनतम फॉलोअर्स वाचले गेले.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "आता उपलब्ध नाही",
     "analyzer.update.none_left": "आज काहीही उरले नाही",
     "analyzer.update.not_now": "उपलब्ध नाही",
+    "analyzer.update.partial": "एका सूचीत 3,000 पेक्षा जास्त खाती आहेत: हे अद्यतन ती वरून एका मर्यादेपर्यंत वाचते. ते वाचलेल्या खात्यांची नवीन नावे आणि वापरकर्तानाव बदल जतन करते, पण कोण गेले किंवा कोण तुम्हाला फॉलो करत नाही हे सांगू शकत नाही.",
     "analyzer.update.notify": "उपलब्ध झाल्यावर मला कळवा",
     "analyzer.update.quick_help": "फॉलोअर्सचा वरचा भाग वाचते, जिथे सर्वात नवीन असतात, ओळखीची खाती भेटेपर्यंत. नवीन फॉलोअर्स शोधते.",
     "analyzer.update.quick_pages": "1 ते 3 पाने",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "प्ले",
     "media.center.users_sort.size": "सर्वाधिक जागा",
     "media.viewer.capture": "फ्रेम कॅप्चर करा",
+    "media.viewer.details": "तपशील",
+    "media.viewer.chat_missing": "हे संभाषण आता या फोनवर नाही",
+    "media.center.select_none": "सर्व निवड काढा",
     "media.viewer.captured": "फ्रेम फोटो म्हणून जतन केली",
     "media.viewer.capture_failed": "ही फ्रेम जतन करता आली नाही",
     "media.center.empty_filter": "या फिल्टरसह इथे काहीही नाही.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "आवाजाची फाइल कॉपी करता आली नाही",
     "settings.conversation_sounds.title": "संभाषणांचे आवाज",
     "settings.conversation_sounds.summary": "प्रत्येक चॅट किंवा गटासाठी वेगळा सूचनेचा आवाज, म्हणजे Instagram न उघडता कोणी लिहिले ते कळते. चॅटमध्ये MyInsta पर्याय बटणावरून (⋮) तो सेट करा; या यादीत स्वतःचा आवाज असलेली चॅट दिसतात.",
-    "settings.section.notifications": "सूचना"
+    "settings.section.notifications": "सूचना",
+    "settings.update.notes_missing": "आवृत्तीच्या नोंदी दिलेल्या नाहीत.",
+    "analyzer.run.refuse.too_large": "तुमच्या याद्या पूर्ण अद्यतनासाठी खूप मोठ्या आहेत. ते प्रत्येक यादीत 3,000 खात्यांपर्यंत चालते."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} विकसक फ्लॅग आयात झाला.",
       "other": "{count} विकसक फ्लॅग आयात झाले."
     },
+    "settings.backup.items": {
+      "one": "{count} आयटम",
+      "other": "{count} आयटम"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} खाते",
+      "other": "{count} खाती"
+    },
+    "settings.backup.people": {
+      "one": "सूचींमध्ये {count} व्यक्ती",
+      "other": "सूचींमध्ये {count} लोक"
+    },
+    "settings.backup.import_history": {
+      "one": "तुमच्या इतिहासात {count} आयटम जोडते. येथे आधीच असलेले आयटम राहतात.",
+      "other": "तुमच्या इतिहासात {count} आयटम जोडते. येथे आधीच असलेले आयटम राहतात."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "अॅनालायझर पुनर्स्थापित होणारी खाती: {count}. ज्या खात्याचा अॅनालायझर डेटा या फोनवर आहे, ते स्वतःचा डेटा ठेवते.",
+      "other": "अॅनालायझर पुनर्स्थापित होणारी खाती: {count}. ज्या खात्याचा अॅनालायझर डेटा या फोनवर आहे, ते स्वतःचा डेटा ठेवते."
+    },
+    "settings.backup.imported_history": {
+      "one": "इतिहासात {count} आयटम जोडले.",
+      "other": "इतिहासात {count} आयटम जोडले."
+    },
+    "settings.backup.imported_previews": {
+      "one": "इतिहासाची {count} पूर्वावलोकने जोडली.",
+      "other": "इतिहासाची {count} पूर्वावलोकने जोडली."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "अॅनालायझर पुनर्स्थापित झालेली खाती: {count}.",
+      "other": "अॅनालायझर पुनर्स्थापित झालेली खाती: {count}."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "या फोनवर आधीच अॅनालायझर डेटा असलेली आणि तो ठेवलेली खाती: {count}.",
+      "other": "या फोनवर आधीच अॅनालायझर डेटा असलेली आणि तो ठेवलेली खाती: {count}."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "या फोनवर पिन केलेल्या {count} चॅट",
+      "other": "या फोनवर पिन केलेल्या {count} चॅट"
+    },
+    "settings.backup.messages": {
+      "one": "{count} संदेश",
+      "other": "{count} संदेश"
+    },
+    "settings.backup.files": {
+      "one": "{count} फाइल",
+      "other": "{count} फाइल्स"
+    },
+    "settings.backup.import_pins": {
+      "one": "या फोनवरील चॅटमध्ये {count} पिन केलेल्या चॅट जोडते.",
+      "other": "या फोनवरील चॅटमध्ये {count} पिन केलेल्या चॅट जोडते."
+    },
+    "settings.backup.import_unsent": {
+      "one": "तुमच्या संग्रहात {count} संदेश जोडते. येथे आधीच असलेले संदेश राहतात.",
+      "other": "तुमच्या संग्रहात {count} संदेश जोडते. येथे आधीच असलेले संदेश राहतात."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} पिन केलेल्या चॅट जोडल्या.",
+      "other": "{count} पिन केलेल्या चॅट जोडल्या."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "मागे घेतलेले {count} संदेश जोडले.",
+      "other": "मागे घेतलेले {count} संदेश जोडले."
+    },
+    "settings.backup.imported_files": {
+      "one": "जतन केलेले {count} फोटो, व्हिडिओ आणि व्हॉइस संदेश जोडले.",
+      "other": "जतन केलेले {count} फोटो, व्हिडिओ आणि व्हॉइस संदेश जोडले."
+    },
     "settings.content_filters.entries": {
       "one": "{count} नोंद",
       "other": "{count} नोंदी"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} फॉलोइंग",
       "other": "{count} फॉलोइंग"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "{date} पासून किमान {count} लोकांनी तुम्हाला फॉलो करणे थांबवले. तुमचे फॉलोअर्स इतके जास्त आहेत की संपूर्ण सूची वाचता येत नाही, म्हणून MyInsta कोण ते सांगू शकत नाही.",
+      "other": "{date} पासून किमान {count} लोकांनी तुम्हाला फॉलो करणे थांबवले. तुमचे फॉलोअर्स इतके जास्त आहेत की संपूर्ण सूची वाचता येत नाही, म्हणून MyInsta कोण ते सांगू शकत नाही."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram वर {count} फॉलोअर दिसतो आणि तुमच्या जतन केलेल्या यादीत {known} आहेत. जलद तपासणी नवीन कोण ते शोधते; कोण गेले ते फक्त पूर्ण अद्यतन सांगू शकते.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} युजर",
       "other": "{count} युजर"
+    },
+    "navigation.quick.new": {
+      "one": "{count} नवीन",
+      "other": "{count} नवीन"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "मागे घेतलेले {count} नवीन संदेश",
+      "other": "मागे घेतलेले {count} नवीन संदेश"
     }
   }
 }

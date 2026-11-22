@@ -356,6 +356,20 @@
     "media.highlight.download": "Tải Tin nổi bật",
     "media.highlight.loading": "Đang tải Tin nổi bật…",
     "media.highlight.select": "Chọn Tin nổi bật",
+    "media.release.collapsed": "Đã thu gọn",
+    "media.release.expanded": "Đã mở rộng",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Bản dựng",
+    "media.release.footer.channel": "Kênh",
+    "media.release.footer.version": "Phiên bản",
+    "media.release.heading": "Phiên bản {version} — {channel}, bản dựng {build}",
+    "media.release.section.added": "Đã thêm ({count})",
+    "media.release.section.fixed": "Đã sửa ({count})",
+    "media.release.section.gestures": "Cử chỉ ẩn ({count})",
+    "media.release.section.improved": "Đã cải thiện ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Đã gỡ bỏ ({count})",
+    "media.release.section.security": "Bảo mật ({count})",
     "media.select.button": "Chọn bài viết và Tin nổi bật",
     "media.select.limit": "Tối đa {count} mục mỗi lần",
     "media.select.not_selected": "Chưa chọn",
@@ -692,6 +706,7 @@
     "media.unsent.on": "ĐÃ BẬT THU THẬP",
     "media.unsent.once": "Xem một lần",
     "media.unsent.open_conversation": "Mở cuộc trò chuyện",
+    "media.unsent.other_account": "Đã nhận ở tài khoản khác · Chưa bao giờ đến điện thoại này",
     "media.unsent.pause": "Tạm dừng phát",
     "media.unsent.photo": "Ảnh",
     "media.unsent.photos": "Ảnh",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Cổ điển",
     "navigation.appearance.compact": "Thu gọn khi cuộn",
     "navigation.appearance.compact_help": "Khi cuộn, thanh thu lại chỉ còn thẻ đã chọn, trên mọi thẻ. Ở bố cục tách riêng, Tìm kiếm giữ bong bóng riêng.",
+    "navigation.appearance.compact_reels": "Ẩn thanh trên Reels",
+    "navigation.appearance.compact_reels_help": "Trên Reels, khi cuộn, toàn bộ thanh sẽ ẩn để video lấp đầy màn hình. Tắt: thanh vẫn hiện trên Reels khi bạn cuộn.",
     "navigation.appearance.continue": "Tiếp tục chỉnh sửa",
     "navigation.appearance.contrast": "Một số màu biểu tượng có thể có độ tương phản thấp trên nội dung sáng hoặc tối. Hãy tăng độ đục hoặc chỉnh màu điều hướng trong Giao diện.",
     "navigation.appearance.dimensions": "Kích thước và khoảng cách",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Chỉ báo quan hệ trên trang cá nhân",
     "settings.advanced_settings.summary": "Cài đặt nhà phát triển Instagram và công cụ thành viên MyInsta bị giới hạn.",
     "settings.advanced_settings.title": "Tùy chọn nâng cao",
-    "settings.allow_screenshots_dms.aliases": "chụp ảnh màn hình",
-    "settings.allow_screenshots_dms.summary": "Cho phép chụp màn hình trong tin nhắn riêng tại nơi Instagram thường chặn.",
-    "settings.allow_screenshots_dms.title": "Cho phép chụp màn hình trong tin nhắn riêng",
+    "settings.allow_screenshots_dms.aliases": "chụp ảnh màn hình ghi màn hình quay màn hình video screenshot recording",
+    "settings.allow_screenshots_dms.summary": "Chụp và ghi màn hình ở mọi nơi trong Instagram, kể cả tin nhắn riêng, phương tiện xem một lần và tin. Instagram không được thông báo.",
+    "settings.allow_screenshots_dms.title": "Cho phép chụp và ghi màn hình",
     "settings.auto_ota_update.summary": "Kiểm tra khi mở hoặc quay lại Instagram. Thông báo và hiện ghi chú phát hành mới trên Trang chủ. Việc tải xuống vẫn là thủ công.",
     "settings.auto_ota_update.title": "Kiểm tra tự động",
     "settings.back.instagram": "Quay lại Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Chọn nơi lưu bản sao lưu.",
     "settings.backup.export_failed": "Xuất thất bại: {reason}",
     "settings.backup.export_flags": "Lưu thêm cờ nhà phát triển đã sửa của tài khoản hiện tại.",
-    "settings.backup.export_help": "Lưu cài đặt MyInsta vào bản sao lưu JSON. Cờ nhà phát triển là tùy chọn.",
+    "settings.backup.export_help": "Lưu bản sao lưu MyInsta thành một tệp ZIP. Chọn nội dung được đưa vào.",
     "settings.backup.file_failed": "Không thể xử lý tệp đã chọn",
     "settings.backup.flags": "Bao gồm cờ nhà phát triển",
     "settings.backup.flags_import_unavailable": "Không thể nhập cờ nhà phát triển trong APK này.",
     "settings.backup.flags_missing": "Tệp này không chứa cờ nhà phát triển.",
     "settings.backup.flags_session_changed": "Phiên Instagram đang hoạt động đã thay đổi hoặc không thể giữ lại. Chọn lại tệp để bao gồm DevFlags. Vẫn có thể khôi phục cài đặt MyInsta mà không cần chúng.",
     "settings.backup.flags_unavailable": "Cờ nhà phát triển không khả dụng trong APK này.",
+    "settings.backup.area_locked": "Hãy mở và mở khóa mục này trước để đưa vào.",
+    "settings.backup.part.history": "Lịch sử",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Ảnh xem trước của Lịch sử",
+    "settings.backup.part.previews_detail": "Ảnh xem trước đã lưu: {files} · {size}",
+    "settings.backup.part.analyzer": "Phân tích",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Đang tính dung lượng…",
+    "settings.backup.full": "Sao lưu toàn bộ",
+    "settings.backup.full_help": "Mọi mục bên dưới có trên điện thoại này.",
+    "settings.backup.part.settings": "Cài đặt và chủ đề",
+    "settings.backup.part.settings_detail": "Cài đặt MyInsta và chủ đề đã lưu · {size}",
+    "settings.backup.part.pins": "Cuộc trò chuyện đã ghim",
+    "settings.backup.part.unsent": "Tin nhắn đã thu hồi",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Không bao gồm trò chuyện ẩn.",
+    "settings.backup.part.media": "Phương tiện của tin nhắn đã thu hồi",
+    "settings.backup.part.media_detail": "Ảnh, video và tin nhắn thoại đã lưu: {files} · {size}",
+    "settings.backup.part_unavailable": "Không có trong APK này.",
+    "settings.backup.size_unknown": "Không xác định được dung lượng.",
+    "settings.backup.export_private": "Tệp không được mã hóa. Bất kỳ ai có tệp đều đọc được tin nhắn trong đó.",
+    "settings.backup.nothing_selected": "Chọn ít nhất một phần.",
+    "settings.backup.import_parts": "Chọn nội dung cần khôi phục.",
+    "settings.backup.import_parts_dated": "Bản sao lưu từ {date}. Chọn nội dung cần khôi phục.",
+    "settings.backup.import_merge": "Cuộc trò chuyện đã ghim, tin nhắn đã thu hồi và Lịch sử được thêm vào dữ liệu trên điện thoại này, không có gì bị xóa. Phân tích chỉ được khôi phục cho các tài khoản chưa có dữ liệu Phân tích tại đây. Cài đặt sẽ thay thế cài đặt MyInsta hiện tại của bạn.",
+    "settings.backup.restoring": "Đang khôi phục bản sao lưu…",
+    "settings.backup.restored_title": "Đã khôi phục bản sao lưu",
+    "settings.backup.restored_partly": "Đã khôi phục một phần bản sao lưu",
+    "settings.backup.nothing_new": "Mọi thứ bạn chọn đều đã có trên điện thoại này.",
+    "settings.backup.part_failed": "Không thể khôi phục {part}: {reason}",
     "settings.backup.import_failed": "Nhập thất bại: {reason}",
     "settings.backup.import_flags": "Áp dụng thêm cờ nhà phát triển từ tệp này cho tài khoản hiện tại.",
     "settings.backup.import_help": "Cài đặt MyInsta luôn được nhập. Cờ nhà phát triển chỉ được nhập khi được chọn.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Lưu cài đặt thử nghiệm đã sửa thành bản sao lưu JSON có thể nhập.",
     "settings.backup_experiments.title": "Xuất cài đặt tùy chỉnh",
     "settings.backup_settings.aliases": "sao lưu khôi phục cài đặt bản sao",
-    "settings.backup_settings.summary": "Xuất hoặc khôi phục cài đặt MyInsta. Instagram DevFlags có trình nhập riêng.",
+    "settings.backup_settings.summary": "Xuất hoặc khôi phục cài đặt MyInsta, cuộc trò chuyện đã ghim, tin nhắn đã thu hồi, Lịch sử và Phân tích. Instagram DevFlags có công cụ nhập riêng.",
     "settings.backup_settings.title": "Sao lưu",
     "settings.biometric_device_credential.summary": "Cho phép rõ ràng việc dùng mã PIN, hình vẽ hoặc mật khẩu thiết bị thay cho sinh trắc học. Thiết lập khóa thiết bị trước.",
     "settings.biometric_device_credential.title": "Cho phép khóa màn hình thiết bị",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Chế độ ẩn Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Hiện biểu tượng bóng ma khi có tùy chọn riêng tư nào của Chế độ ẩn đang hoạt động.",
     "settings.ghostmod_status_navbar.title": "Biểu tượng trạng thái ẩn",
+    "settings.ghostmod_status_quick_only.summary": "Chỉ hiện biểu tượng bóng ma khi có tùy chọn có tia chớp đang bật. Các tùy chọn không có tia chớp vẫn bật mà không hiện biểu tượng.",
+    "settings.ghostmod_status_quick_only.title": "Chỉ tùy chọn tia chớp",
     "settings.help_settings.summary": "Hướng dẫn, báo lỗi và cộng đồng MyInsta.",
     "settings.help_settings.title": "Trợ giúp",
     "settings.help_settings.aliases": "Trợ giúp và hỗ trợ Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta và những người đứng sau",
     "settings.home.advanced": "Instagram DevFlags và công cụ giới hạn",
     "settings.home.appearance": "Giao diện, phông chữ, biểu tượng cảm xúc, biểu tượng và điều hướng",
-    "settings.home.backup": "Xuất hoặc khôi phục cài đặt MyInsta",
+    "settings.home.backup": "Xuất hoặc khôi phục bản sao lưu MyInsta",
     "settings.home.distraction": "Chặn nội dung, gợi ý và Meta AI",
     "settings.home.downloads": "Lưu, chất lượng video và bộ nhớ đệm",
     "settings.home.feed": "Trang chủ, bài viết, lượt thích và cử chỉ",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Đã xem sau khi trả lời",
     "settings.selected_description": "Đã chọn · {description}",
     "settings.settings_export.aliases": "sao lưu xuất cài đặt",
-    "settings.settings_export.summary": "Lưu cài đặt MyInsta với lựa chọn rõ ràng, không bắt buộc cho Instagram DevFlags.",
-    "settings.settings_export.title": "Xuất cài đặt MyInsta",
+    "settings.settings_export.summary": "Chọn nội dung cần lưu: cài đặt, cuộc trò chuyện đã ghim, tin nhắn đã thu hồi, Lịch sử, Phân tích và phương tiện của chúng.",
+    "settings.settings_export.title": "Xuất bản sao lưu",
     "settings.settings_import.aliases": "sao lưu nhập khôi phục cài đặt",
-    "settings.settings_import.summary": "Xem trước và khôi phục bản sao lưu MyInsta. Dùng Tùy chọn nâng cao cho Instagram DevFlags độc lập.",
-    "settings.settings_import.title": "Nhập cài đặt MyInsta",
+    "settings.settings_import.summary": "Khôi phục bản sao lưu MyInsta hoặc tệp cài đặt từ phiên bản cũ hơn. Dùng Tùy chọn nâng cao cho Instagram DevFlags độc lập.",
+    "settings.settings_import.title": "Nhập bản sao lưu",
     "settings.settings_page.summary": "Riêng tư, nội dung và Instagram mang dấu ấn của bạn hơn.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Lưu bài viết, reel, tin, tin nhắn và Instants vào thư mục riêng (posts, reels, stories, dm, instants), bên trong thư mục tên người dùng nếu bật.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Vấn đề đã biết",
     "settings.update.not_checked": "Chưa kiểm tra",
     "settings.update.notes_label": "{version} · Ghi chú phát hành",
-    "settings.update.notes_missing": "Không có ghi chú phát hành.",
     "settings.update.page": "Trang phát hành",
     "settings.update.rollback": "Quay về phiên bản trước",
     "settings.update.security": "Bảo mật",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Đặt lại tất cả",
     "navigation.reset_all_confirm": "Navbar và thanh công cụ của mọi loại màn hình trở về thứ tự của Instagram và loại màn hình trở về mặc định của Instagram. Các devflag của riêng bạn được giữ nguyên. Sau đó Instagram sẽ khởi động lại.",
     "navigation.quick.analyzer": "Phân tích",
+    "navigation.quick.analyzer_summary": "Người theo dõi và thay đổi tài khoản",
+    "navigation.quick.analyzer_week": "Tuần này: {new} người theo dõi mới, mất {lost}",
     "navigation.quick.double_tap": "Chạm đúp Trang chủ",
     "navigation.quick.double_tap_summary": "Lần chạm thứ hai mở menu thay cho lần chạm thứ hai của Instagram.",
     "navigation.quick.ghost": "Chế độ ẩn",
     "navigation.quick.ghost_off": "Tắt",
     "navigation.quick.ghost_on": "Bật",
     "navigation.quick.history": "Lịch sử",
+    "navigation.quick.history_summary": "Bài viết, Reels và tin bạn đã xem",
     "navigation.quick.media_center": "Trung tâm đa phương tiện",
+    "navigation.quick.media_center_summary": "Tải xuống và yêu thích",
     "navigation.quick.opens_with": "Mở bằng",
     "navigation.quick.settings": "Cài đặt MyInsta",
+    "navigation.quick.settings_summary": "Chủ đề, Glass, cử chỉ và sao lưu",
     "navigation.quick.shortcuts": "Lối tắt",
     "navigation.quick.summary": "Vuốt từ Trang chủ vào màn hình để mở lối tắt tới MyInsta. Chạm và nhấn giữ Trang chủ vẫn hoạt động như trước.",
     "navigation.quick.swipe": "Vuốt từ Trang chủ",
     "navigation.quick.swipe_summary": "Trượt lên một lối tắt rồi nhấc ngón tay để mở.",
     "navigation.quick.title": "Điều hướng nhanh",
     "navigation.quick.unsent": "Tin nhắn đã thu hồi",
+    "navigation.quick.unsent_summary": "Tin nhắn đã xóa được giữ trên điện thoại này",
     "navigation.screen.title": "Loại màn hình",
     "navigation.screen.help": "Instagram dựng thẻ và thanh công cụ của màn hình đã chọn sau khi khởi động lại. Mặc định của Instagram xóa các devflag kiểu màn hình, nên màn hình riêng của tài khoản bạn trở lại.",
     "navigation.screen.default": "Mặc định của Instagram",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Đã đạt giới hạn trang danh sách hôm nay. Hãy thử lại vào ngày mai.",
     "analyzer.run.refuse.quick_budget": "Bạn đã dùng hết lượt kiểm tra nhanh hôm nay. Hãy thử lại vào ngày mai.",
     "analyzer.run.refuse.running": "Một lần cập nhật đang chạy.",
-    "analyzer.run.refuse.too_large": "Danh sách của bạn quá lớn để cập nhật đầy đủ. Hỗ trợ tối đa 3.000 tài khoản mỗi danh sách.",
     "analyzer.run.stop.account": "Cập nhật đã dừng vì tài khoản đã đổi.",
     "analyzer.run.stop.arm_timeout": "Cập nhật đã hủy vì danh sách không được mở kịp.",
     "analyzer.run.stop.cancelled": "Cập nhật đã hủy.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Đang theo dõi không được mở kịp. Người theo dõi đã được lưu.",
     "analyzer.run.stop.incomplete": "Danh sách không khớp với số liệu của Instagram, nên không ai bị đánh dấu là đã mất.",
     "analyzer.run.stop.interrupted": "Cập nhật đã dừng vì bạn rời danh sách. Những gì đã đọc được lưu.",
-    "analyzer.run.stop.limit": "Cập nhật đã dừng ở giới hạn mỗi ngày. Những gì đã đọc được lưu.",
+    "analyzer.run.stop.limit": "Cập nhật đã dừng ở một giới hạn. Phần đã đọc được lưu.",
     "analyzer.run.stop.page_timeout": "Một trang không tải được trong 20 giây nên cập nhật đã dừng. Cập nhật bị tạm dừng một thời gian.",
     "analyzer.run.stop.safety": "Cập nhật đã dừng để giữ an toàn cho tài khoản. Cập nhật bị tạm dừng một thời gian.",
     "analyzer.run.stop.stalled": "Danh sách ngừng tải nên cập nhật đã dừng. Cập nhật bị tạm dừng một thời gian.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Danh sách {list} của bạn đã được đọc đến cuối.",
     "analyzer.outcome.incomplete": "Danh sách {list} của bạn đã được đọc đến cuối, nhưng không khớp với số liệu của Instagram, nên không ai bị đánh dấu là đã mất.",
     "analyzer.outcome.interrupted": "Bạn đã rời danh sách nên cập nhật đã dừng. Những gì đã đọc được lưu.",
-    "analyzer.outcome.limit": "Đã đạt giới hạn trang danh sách mỗi ngày. Sẽ tiếp tục vào ngày mai.",
+    "analyzer.outcome.limit": "Đã chạm một giới hạn: các trang danh sách của hôm nay, hoặc 3.000 tài khoản trong một danh sách. Phần đã đọc được lưu và không ai bị đánh dấu là đã rời đi.",
     "analyzer.outcome.other": "Cập nhật đã kết thúc.",
     "analyzer.outcome.page_timeout": "Một trang của danh sách {list} của bạn không tải được trong 20 giây. Điều đó có thể nghĩa là Instagram đang làm chậm yêu cầu danh sách, nên MyInsta đã dừng ngay.",
     "analyzer.outcome.quick_done": "Đã đọc những người theo dõi mới nhất cho đến khi xuất hiện các tài khoản đã biết.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Chưa dùng được",
     "analyzer.update.none_left": "Hết lượt hôm nay",
     "analyzer.update.not_now": "Chưa khả dụng",
+    "analyzer.update.partial": "Một danh sách có hơn 3.000 tài khoản: lần cập nhật này đọc từ đầu danh sách đến một giới hạn. Nó giữ tên mới và thay đổi tên người dùng của các tài khoản đã đọc, nhưng không thể biết ai đã rời đi hoặc ai không theo dõi bạn.",
     "analyzer.update.notify": "Thông báo cho tôi khi khả dụng",
     "analyzer.update.quick_help": "Đọc phần đầu Người theo dõi, nơi có người mới nhất, cho đến khi gặp các tài khoản đã biết. Tìm người theo dõi mới.",
     "analyzer.update.quick_pages": "1 đến 3 trang",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Phát",
     "media.center.users_sort.size": "Nhiều dung lượng nhất",
     "media.viewer.capture": "Chụp khung hình",
+    "media.viewer.details": "Chi tiết",
+    "media.viewer.chat_missing": "Cuộc trò chuyện này không còn trên điện thoại này",
+    "media.center.select_none": "Bỏ chọn tất cả",
     "media.viewer.captured": "Đã lưu khung hình thành ảnh",
     "media.viewer.capture_failed": "Không thể lưu khung hình",
     "media.center.empty_filter": "Không có gì với bộ lọc này.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Không thể sao chép tệp âm thanh",
     "settings.conversation_sounds.title": "Âm báo trò chuyện",
     "settings.conversation_sounds.summary": "Mỗi cuộc trò chuyện hoặc nhóm một âm báo khác nhau, để bạn biết ai đã nhắn mà không cần mở Instagram. Đặt trong cuộc trò chuyện bằng nút tùy chọn MyInsta (⋮); danh sách này hiện các cuộc trò chuyện đã có âm báo riêng.",
-    "settings.section.notifications": "THÔNG BÁO"
+    "settings.section.notifications": "THÔNG BÁO",
+    "settings.update.notes_missing": "Không có ghi chú phát hành.",
+    "analyzer.run.refuse.too_large": "Danh sách của bạn quá lớn để cập nhật đầy đủ. Hỗ trợ tối đa 3.000 tài khoản mỗi danh sách."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3372,6 +3430,57 @@
     "settings.backup.imported_flags": {
       "other": "Đã nhập {count} cờ nhà phát triển."
     },
+    "settings.backup.items": {
+      "other": "{count} mục"
+    },
+    "settings.backup.accounts": {
+      "other": "{count} tài khoản"
+    },
+    "settings.backup.people": {
+      "other": "{count} người trong danh sách"
+    },
+    "settings.backup.import_history": {
+      "other": "Thêm {count} mục vào Lịch sử của bạn. Các mục đã có ở đây được giữ lại."
+    },
+    "settings.backup.import_analyzer": {
+      "other": "Khôi phục Phân tích của {count} tài khoản. Tài khoản đã có dữ liệu Phân tích trên điện thoại này giữ dữ liệu của mình."
+    },
+    "settings.backup.imported_history": {
+      "other": "Đã thêm {count} mục vào Lịch sử."
+    },
+    "settings.backup.imported_previews": {
+      "other": "Đã thêm {count} ảnh xem trước vào Lịch sử."
+    },
+    "settings.backup.imported_analyzer": {
+      "other": "Đã khôi phục Phân tích của {count} tài khoản."
+    },
+    "settings.backup.analyzer_kept": {
+      "other": "{count} tài khoản đã có dữ liệu Phân tích trên điện thoại này và được giữ nguyên."
+    },
+    "settings.backup.part.pins_detail": {
+      "other": "{count} cuộc trò chuyện được ghim trên điện thoại này"
+    },
+    "settings.backup.messages": {
+      "other": "{count} tin nhắn"
+    },
+    "settings.backup.files": {
+      "other": "{count} tệp"
+    },
+    "settings.backup.import_pins": {
+      "other": "Thêm {count} cuộc trò chuyện đã ghim vào các cuộc trò chuyện trên điện thoại này."
+    },
+    "settings.backup.import_unsent": {
+      "other": "Thêm {count} tin nhắn vào kho lưu trữ của bạn. Các tin nhắn đã có ở đây được giữ lại."
+    },
+    "settings.backup.imported_pins": {
+      "other": "Đã thêm {count} cuộc trò chuyện đã ghim."
+    },
+    "settings.backup.imported_unsent": {
+      "other": "Đã thêm {count} tin nhắn đã thu hồi."
+    },
+    "settings.backup.imported_files": {
+      "other": "Đã thêm {count} ảnh, video và tin nhắn thoại đã lưu."
+    },
     "settings.content_filters.entries": {
       "other": "{count} mục"
     },
@@ -3404,6 +3513,9 @@
     },
     "analyzer.dashboard.following": {
       "other": "{count} đang theo dõi"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "other": "Ít nhất {count} người đã bỏ theo dõi bạn kể từ {date}. Bạn có quá nhiều người theo dõi để đọc hết danh sách, nên MyInsta không thể biết là ai."
     },
     "analyzer.dashboard.mismatch": {
       "other": "Instagram hiển thị {count} người theo dõi còn danh sách đã lưu của bạn có {known}. Kiểm tra nhanh tìm người mới; chỉ cập nhật đầy đủ mới cho biết ai đã rời đi."
@@ -3563,6 +3675,12 @@
     },
     "media.center.users_count": {
       "other": "{count} người"
+    },
+    "navigation.quick.new": {
+      "other": "{count} mới"
+    },
+    "navigation.quick.unsent_new": {
+      "other": "{count} tin nhắn thu hồi mới"
     }
   }
 }

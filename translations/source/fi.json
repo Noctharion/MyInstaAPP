@@ -356,6 +356,20 @@
     "media.highlight.download": "Lataa kohokohta",
     "media.highlight.loading": "Ladataan kohokohtaa…",
     "media.highlight.select": "Valitse kohokohtia",
+    "media.release.collapsed": "Suljettu",
+    "media.release.expanded": "Avattu",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Koontiversio",
+    "media.release.footer.channel": "Kanava",
+    "media.release.footer.version": "Versio",
+    "media.release.heading": "Versio {version} — {channel}, koontiversio {build}",
+    "media.release.section.added": "Uutta ({count})",
+    "media.release.section.fixed": "Korjattu ({count})",
+    "media.release.section.gestures": "Piilotetut eleet ({count})",
+    "media.release.section.improved": "Parannettu ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Poistettu ({count})",
+    "media.release.section.security": "Tietoturva ({count})",
     "media.select.button": "Valitse julkaisuja ja kohokohtia",
     "media.select.limit": "Enintään {count} kohdetta kerrallaan",
     "media.select.not_selected": "Ei valittu",
@@ -692,6 +706,7 @@
     "media.unsent.on": "TALTIOINTI PÄÄLLÄ",
     "media.unsent.once": "Katso kerran",
     "media.unsent.open_conversation": "Avaa keskustelu",
+    "media.unsent.other_account": "Vastaanotettu toisella tilillä · Ei koskaan saapunut tähän puhelimeen",
     "media.unsent.pause": "Keskeytä toisto",
     "media.unsent.photo": "Kuva",
     "media.unsent.photos": "Kuvat",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Perinteinen",
     "navigation.appearance.compact": "Kompakti vieritettäessä",
     "navigation.appearance.compact_help": "Vieritys kutistaa palkin valittuun välilehteen kaikilla välilehdillä. Erillisessä asettelussa haulla säilyy oma kuplansa.",
+    "navigation.appearance.compact_reels": "Piilota palkki Reelsissä",
+    "navigation.appearance.compact_reels_help": "Reelsissä vierittäminen piilottaa koko palkin, jotta video täyttää näytön. Pois: palkki pysyy näkyvissä Reelsissä vierittäessäsi.",
     "navigation.appearance.continue": "Jatka muokkausta",
     "navigation.appearance.contrast": "Joidenkin kuvakkeiden värien kontrasti voi olla heikko kirkkaan tai tumman sisällön päällä. Lisää peittävyyttä tai muuta navigoinnin värejä Teemoissa.",
     "navigation.appearance.dimensions": "Koko ja välit",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Profiilin seuraamissuhde",
     "settings.advanced_settings.summary": "Instagramin kehittäjäasetukset ja rajatut MyInstan jäsentyökalut.",
     "settings.advanced_settings.title": "Lisäasetukset",
-    "settings.allow_screenshots_dms.aliases": "kuvakaappaus näyttökuva näytön kaappaus",
-    "settings.allow_screenshots_dms.summary": "Salli kuvakaappaukset yksityisviesteissä, joissa Instagram yleensä estää ne.",
-    "settings.allow_screenshots_dms.title": "Salli kuvakaappaukset yksityisviesteissä",
+    "settings.allow_screenshots_dms.aliases": "kuvakaappaus näyttökuva näytön kaappaus näytön tallennus tallenna video recording",
+    "settings.allow_screenshots_dms.summary": "Ota kuvakaappauksia ja tallenna näyttöä kaikkialla Instagramissa, myös yksityisviesteissä, kerran katsottavassa mediassa ja tarinoissa. Instagramille ei kerrota.",
+    "settings.allow_screenshots_dms.title": "Salli kuvakaappaukset ja näytön tallennus",
     "settings.auto_ota_update.summary": "Tarkista, kun Instagram avataan tai siihen palataan. Ilmoita uusista versioista ja näytä niiden julkaisutiedot Etusivulla. Lataukset pysyvät manuaalisina.",
     "settings.auto_ota_update.title": "Automaattiset tarkistukset",
     "settings.back.instagram": "Takaisin Instagramiin",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Valitse varmuuskopion tallennuspaikka.",
     "settings.backup.export_failed": "Vienti epäonnistui: {reason}",
     "settings.backup.export_flags": "Tallenna myös nykyisen tilin muutetut kehittäjäliput.",
-    "settings.backup.export_help": "Tallenna MyInstan asetukset JSON-varmuuskopioon. Kehittäjäliput ovat valinnaisia.",
+    "settings.backup.export_help": "Tallenna MyInsta-varmuuskopio yhdeksi ZIP-tiedostoksi. Valitse, mitä se sisältää.",
     "settings.backup.file_failed": "Valittua tiedostoa ei voitu käsitellä",
     "settings.backup.flags": "Sisällytä kehittäjäliput",
     "settings.backup.flags_import_unavailable": "Kehittäjälippuja ei voi tuoda tässä APK:ssa.",
     "settings.backup.flags_missing": "Tiedostossa ei ole kehittäjälippuja.",
     "settings.backup.flags_session_changed": "Aktiivinen Instagram-istunto on vaihtunut tai sitä ei voitu säilyttää. Sisällytä DevFlags valitsemalla tiedosto uudelleen. MyInstan asetukset voi silti palauttaa ilman niitä.",
     "settings.backup.flags_unavailable": "Kehittäjäliput eivät ole saatavilla tässä APK:ssa.",
+    "settings.backup.area_locked": "Avaa tämä osio ja poista sen lukitus ensin, jotta voit sisällyttää sen.",
+    "settings.backup.part.history": "Historia",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Historian esikatselut",
+    "settings.backup.part.previews_detail": "Tallennetut esikatselut: {files} · {size}",
+    "settings.backup.part.analyzer": "Analyysi",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Lasketaan kokoa…",
+    "settings.backup.full": "Täysi varmuuskopio",
+    "settings.backup.full_help": "Kaikki alla oleva, mitä tässä puhelimessa on.",
+    "settings.backup.part.settings": "Asetukset ja teemat",
+    "settings.backup.part.settings_detail": "MyInstan asetukset ja tallennetut teemat · {size}",
+    "settings.backup.part.pins": "Kiinnitetyt keskustelut",
+    "settings.backup.part.unsent": "Perutut viestit",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Piilotetut keskustelut jätetään pois.",
+    "settings.backup.part.media": "Peruttujen viestien media",
+    "settings.backup.part.media_detail": "Tallennetut kuvat, videot ja ääniviestit: {files} · {size}",
+    "settings.backup.part_unavailable": "Ei saatavilla tässä APK:ssa.",
+    "settings.backup.size_unknown": "Koko ei ole saatavilla.",
+    "settings.backup.export_private": "Tiedostoa ei ole salattu. Kuka tahansa, jolla se on, voi lukea sen sisältämät viestit.",
+    "settings.backup.nothing_selected": "Valitse vähintään yksi osa.",
+    "settings.backup.import_parts": "Valitse, mitä palautetaan.",
+    "settings.backup.import_parts_dated": "Varmuuskopio {date}. Valitse, mitä palautetaan.",
+    "settings.backup.import_merge": "Kiinnitetyt keskustelut, perutut viestit ja Historia lisätään tämän puhelimen tietoihin, eikä mitään poisteta. Analyysi palautetaan vain tileille, joilla ei ole täällä Analyysin tietoja. Asetukset korvaavat nykyiset MyInstan asetuksesi.",
+    "settings.backup.restoring": "Palautetaan varmuuskopiota…",
+    "settings.backup.restored_title": "Varmuuskopio palautettu",
+    "settings.backup.restored_partly": "Varmuuskopio palautettu osittain",
+    "settings.backup.nothing_new": "Kaikki valitsemasi oli jo tässä puhelimessa.",
+    "settings.backup.part_failed": "Osaa {part} ei voitu palauttaa: {reason}",
     "settings.backup.import_failed": "Tuonti epäonnistui: {reason}",
     "settings.backup.import_flags": "Ota myös tämän tiedoston kehittäjäliput käyttöön nykyisellä tilillä.",
     "settings.backup.import_help": "MyInstan asetukset tuodaan aina. Kehittäjäliput tuodaan vain, jos ne valitaan.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Tallenna muutetut kokeiluasetukset tuotavana JSON-varmuuskopiona.",
     "settings.backup_experiments.title": "Vie mukautetut asetukset",
     "settings.backup_settings.aliases": "varmuuskopio palautus asetukset kopio",
-    "settings.backup_settings.summary": "Vie tai palauta MyInstan asetukset. Instagramin DevFlags-asetuksille on oma tuontitoiminto.",
+    "settings.backup_settings.summary": "Vie tai palauta MyInstan asetukset, kiinnitetyt keskustelut, perutut viestit, Historia ja Analyysi. Instagramin DevFlags-asetuksille on oma tuontitoiminto.",
     "settings.backup_settings.title": "Varmuuskopio",
     "settings.biometric_device_credential.summary": "Salli erikseen laitteen PIN-koodi, kuvio tai salasana biometrisen tunnistuksen vaihtoehdoksi. Määritä ensin laitelukitus.",
     "settings.biometric_device_credential.title": "Salli laitteen näytön lukitus",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Haamutila, haamu, Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Näytä haamukuvake, kun jokin Haamutilan yksityisyysasetus on päällä.",
     "settings.ghostmod_status_navbar.title": "Haamutilan tilakuvake",
+    "settings.ghostmod_status_quick_only.summary": "Näytä haamukuvake vain, kun jokin salamalla merkitty asetus on päällä. Ilman salamaa olevat asetukset pysyvät päällä ilman kuvaketta.",
+    "settings.ghostmod_status_quick_only.title": "Vain salama-asetukset",
     "settings.help_settings.summary": "Oppaat, virheraportit ja MyInsta-yhteisö.",
     "settings.help_settings.title": "Ohje",
     "settings.help_settings.aliases": "Ohje ja tuki, ohje, Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta ja sen tekijät",
     "settings.home.advanced": "Instagramin DevFlags ja rajatut työkalut",
     "settings.home.appearance": "Teemat, fontit, emojit, kuvake ja navigointi",
-    "settings.home.backup": "Vie tai palauta MyInstan asetukset",
+    "settings.home.backup": "Vie tai palauta MyInsta-varmuuskopiosi",
     "settings.home.distraction": "Estä sisältö, ehdotukset ja Meta AI",
     "settings.home.downloads": "Tallennus, videon laatu ja välimuisti",
     "settings.home.feed": "Etusivu, julkaisut, tykkäykset ja eleet",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Nähty vastauksen jälkeen",
     "settings.selected_description": "Valittu · {description}",
     "settings.settings_export.aliases": "varmuuskopio vienti asetukset",
-    "settings.settings_export.summary": "Tallenna MyInstan asetukset. Voit erikseen valita, sisällytetäänkö Instagramin DevFlags-asetukset.",
-    "settings.settings_export.title": "Vie MyInstan asetukset",
+    "settings.settings_export.summary": "Valitse, mitä tallennetaan: asetukset, kiinnitetyt keskustelut, perutut viestit, Historia, Analyysi ja niiden media.",
+    "settings.settings_export.title": "Vie varmuuskopio",
     "settings.settings_import.aliases": "varmuuskopio tuonti palautus asetukset",
-    "settings.settings_import.summary": "Esikatsele ja palauta MyInsta-varmuuskopio. Erilliset Instagramin DevFlags-asetukset tuodaan Lisäasetuksissa.",
-    "settings.settings_import.title": "Tuo MyInstan asetukset",
+    "settings.settings_import.summary": "Palauta MyInsta-varmuuskopio tai vanhemman version asetustiedosto. Erilliset Instagramin DevFlags-asetukset tuodaan Lisäasetuksissa.",
+    "settings.settings_import.title": "Tuo varmuuskopio",
     "settings.settings_page.summary": "Yksityisyys, media ja henkilökohtaisempi Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Tallenna julkaisut, Reels, tarinat, viestit ja Instantsit omiin kansioihinsa (posts, reels, stories, dm, instants), käyttäjänimikansion sisään, kun se on käytössä.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Tunnetut ongelmat",
     "settings.update.not_checked": "Ei vielä tarkistettu",
     "settings.update.notes_label": "{version} · Julkaisutiedot",
-    "settings.update.notes_missing": "Julkaisutietoja ei annettu.",
     "settings.update.page": "Julkaisusivu",
     "settings.update.rollback": "Palaa aiempaan versioon",
     "settings.update.security": "Tietoturva",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Palauta kaikki",
     "navigation.reset_all_confirm": "Jokaisen näyttötyypin navigointipalkki ja työkalupalkki palaavat Instagramin järjestykseen ja näyttötyyppi Instagramin oletukseen. Omat devflagisi säilyvät sellaisinaan. Sen jälkeen Instagram käynnistyy uudelleen.",
     "navigation.quick.analyzer": "Analyysi",
+    "navigation.quick.analyzer_summary": "Seuraajat ja tilin muutokset",
+    "navigation.quick.analyzer_week": "Tällä viikolla: {new} uutta seuraajaa, {lost} menetetty",
     "navigation.quick.double_tap": "Etusivun kaksoisnapautus",
     "navigation.quick.double_tap_summary": "Toinen napautus avaa valikon Instagramin oman toisen napautuksen sijaan.",
     "navigation.quick.ghost": "Haamutila",
     "navigation.quick.ghost_off": "Pois",
     "navigation.quick.ghost_on": "Päällä",
     "navigation.quick.history": "Historia",
+    "navigation.quick.history_summary": "Näkemäsi julkaisut, Reels-videot ja tarinat",
     "navigation.quick.media_center": "Mediakeskus",
+    "navigation.quick.media_center_summary": "Lataukset ja suosikit",
     "navigation.quick.opens_with": "Avaustapa",
     "navigation.quick.settings": "MyInstan asetukset",
+    "navigation.quick.settings_summary": "Teemat, Glass, eleet ja varmuuskopio",
     "navigation.quick.shortcuts": "Pikakuvakkeet",
     "navigation.quick.summary": "Pyyhkäise Etusivu-painikkeesta näytölle päin, niin saat MyInstan pikakuvakkeet. Napautus ja pitkä painallus toimivat Etusivulla kuten ennenkin.",
     "navigation.quick.swipe": "Pyyhkäisy Etusivulta",
     "navigation.quick.swipe_summary": "Liu'uta pikakuvakkeen päälle ja nosta sormi avataksesi sen.",
     "navigation.quick.title": "Pikasiirtyminen",
     "navigation.quick.unsent": "Perutut viestit",
+    "navigation.quick.unsent_summary": "Poistetut viestit tallessa tässä puhelimessa",
     "navigation.screen.title": "Näyttötyyppi",
     "navigation.screen.help": "Instagram rakentaa valitun näytön välilehdet ja työkalupalkin uudelleenkäynnistyksen jälkeen. Instagramin oletus poistaa näyttötyypin devflagit, joten tilisi oma näyttö palaa.",
     "navigation.screen.default": "Instagramin oletus",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Tämän päivän luettelosivujen raja on täynnä. Yritä huomenna uudelleen.",
     "analyzer.run.refuse.quick_budget": "Olet käyttänyt tämän päivän pikatarkistukset. Yritä huomenna uudelleen.",
     "analyzer.run.refuse.running": "Päivitys on jo käynnissä.",
-    "analyzer.run.refuse.too_large": "Luettelosi ovat liian suuria täyspäivitykseen. Se toimii enintään 3 000 tilin luetteloille.",
     "analyzer.run.stop.account": "Päivitys pysähtyi, koska tili vaihtui.",
     "analyzer.run.stop.arm_timeout": "Päivitys peruttiin, koska luetteloa ei avattu ajoissa.",
     "analyzer.run.stop.cancelled": "Päivitys peruttu.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Seurataan-luetteloa ei avattu ajoissa. Seuraajat on tallennettu.",
     "analyzer.run.stop.incomplete": "Luettelo ei vastannut Instagramin lukua, joten ketään ei merkitty menetetyksi.",
     "analyzer.run.stop.interrupted": "Päivitys pysähtyi, koska poistuit luettelosta. Luettu tallennettiin.",
-    "analyzer.run.stop.limit": "Päivitys pysähtyi päivärajaan. Luettu tallennettiin.",
+    "analyzer.run.stop.limit": "Päivitys pysähtyi rajaan. Luettu tallennettiin.",
     "analyzer.run.stop.page_timeout": "Sivu ei latautunut 20 sekunnissa, joten päivitys pysähtyi. Päivitykset ovat tauolla jonkin aikaa.",
     "analyzer.run.stop.safety": "Päivitys pysäytettiin tilisi suojaamiseksi. Päivitykset ovat tauolla jonkin aikaa.",
     "analyzer.run.stop.stalled": "Luettelo lakkasi latautumasta, joten päivitys pysähtyi. Päivitykset ovat tauolla jonkin aikaa.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Luettelo ({list}) luettiin loppuun.",
     "analyzer.outcome.incomplete": "Luettelo ({list}) luettiin loppuun, mutta se ei vastannut Instagramin lukua, joten ketään ei merkitty menetetyksi.",
     "analyzer.outcome.interrupted": "Poistuit luettelosta, joten päivitys pysähtyi. Luettu tallennettiin.",
-    "analyzer.outcome.limit": "Luettelosivujen päiväraja saavutettiin. Päivitys jatkuu huomenna.",
+    "analyzer.outcome.limit": "Raja saavutettiin: tämän päivän luettelosivut tai 3 000 tiliä yhdessä luettelossa. Luettu tallennettiin, eikä ketään merkitä lähteneeksi.",
     "analyzer.outcome.other": "Päivitys päättyi.",
     "analyzer.outcome.page_timeout": "Luettelon ({list}) sivu ei latautunut 20 sekunnissa. Se voi tarkoittaa, että Instagram hidastaa luettelopyyntöjä, joten MyInsta pysähtyi heti.",
     "analyzer.outcome.quick_done": "Uusimmat seuraajat luettiin, kunnes vastaan tuli jo tunnettuja tilejä.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Ei käytettävissä nyt",
     "analyzer.update.none_left": "Ei jäljellä tänään",
     "analyzer.update.not_now": "Ei käytettävissä",
+    "analyzer.update.partial": "Luettelossa on yli 3 000 tiliä: tämä päivitys lukee sen ylhäältä alkaen rajaan asti. Se tallentaa lukemiensa tilien uudet nimet ja käyttäjänimien muutokset, mutta ei voi tietää, kuka lähti tai kuka ei seuraa sinua.",
     "analyzer.update.notify": "Ilmoita, kun se on saatavilla",
     "analyzer.update.quick_help": "Lukee Seuraajat-luettelon alun, jossa uusimmat ovat, kunnes vastaan tulee jo tunnettuja tilejä. Löytää uudet seuraajat.",
     "analyzer.update.quick_pages": "1–3 sivua",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Toista",
     "media.center.users_sort.size": "Eniten tilaa",
     "media.viewer.capture": "Tallenna ruutu",
+    "media.viewer.details": "Tiedot",
+    "media.viewer.chat_missing": "Tämä keskustelu ei ole enää tässä puhelimessa",
+    "media.center.select_none": "Poista valinnat",
     "media.viewer.captured": "Ruutu tallennettu kuvana",
     "media.viewer.capture_failed": "Ruutua ei voitu tallentaa",
     "media.center.empty_filter": "Tällä suodattimella ei ole mitään.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Äänitiedostoa ei voitu kopioida",
     "settings.conversation_sounds.title": "Keskustelujen äänet",
     "settings.conversation_sounds.summary": "Eri ilmoitusääni jokaiselle keskustelulle tai ryhmälle, joten tiedät kirjoittajan avaamatta Instagramia. Aseta se keskustelussa MyInsta-asetuspainikkeesta (⋮); tässä luettelossa näkyvät keskustelut, joilla on oma ääni.",
-    "settings.section.notifications": "ILMOITUKSET"
+    "settings.section.notifications": "ILMOITUKSET",
+    "settings.update.notes_missing": "Julkaisutietoja ei annettu.",
+    "analyzer.run.refuse.too_large": "Luettelosi ovat liian suuria täyspäivitykseen. Se toimii enintään 3 000 tilin luetteloille."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} kehittäjälippu tuotu.",
       "other": "{count} kehittäjälippua tuotu."
     },
+    "settings.backup.items": {
+      "one": "{count} kohde",
+      "other": "{count} kohdetta"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} tili",
+      "other": "{count} tiliä"
+    },
+    "settings.backup.people": {
+      "one": "{count} henkilö luetteloissa",
+      "other": "{count} henkilöä luetteloissa"
+    },
+    "settings.backup.import_history": {
+      "one": "Lisää Historiaan {count} kohteen. Jo täällä olevat kohteet säilyvät.",
+      "other": "Lisää Historiaan {count} kohdetta. Jo täällä olevat kohteet säilyvät."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Palauttaa Analyysin tileille: {count}. Tili, jolla on jo Analyysin tietoja tässä puhelimessa, säilyttää omansa.",
+      "other": "Palauttaa Analyysin tileille: {count}. Tili, jolla on jo Analyysin tietoja tässä puhelimessa, säilyttää omansa."
+    },
+    "settings.backup.imported_history": {
+      "one": "Historiaan lisättiin {count} kohde.",
+      "other": "Historiaan lisättiin {count} kohdetta."
+    },
+    "settings.backup.imported_previews": {
+      "one": "Historiaan lisättiin {count} esikatselu.",
+      "other": "Historiaan lisättiin {count} esikatselua."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Analyysi palautettiin tileille: {count}.",
+      "other": "Analyysi palautettiin tileille: {count}."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} tilillä oli jo Analyysin tietoja tässä puhelimessa, ja ne säilytettiin.",
+      "other": "{count} tilillä oli jo Analyysin tietoja tässä puhelimessa, ja ne säilytettiin."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} keskustelu kiinnitetty tähän puhelimeen",
+      "other": "{count} keskustelua kiinnitetty tähän puhelimeen"
+    },
+    "settings.backup.messages": {
+      "one": "{count} viesti",
+      "other": "{count} viestiä"
+    },
+    "settings.backup.files": {
+      "one": "{count} tiedosto",
+      "other": "{count} tiedostoa"
+    },
+    "settings.backup.import_pins": {
+      "one": "Lisää {count} kiinnitetyn keskustelun tämän puhelimen keskustelujen joukkoon.",
+      "other": "Lisää {count} kiinnitettyä keskustelua tämän puhelimen keskustelujen joukkoon."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Lisää arkistoosi {count} viestin. Jo täällä olevat viestit säilyvät.",
+      "other": "Lisää arkistoosi {count} viestiä. Jo täällä olevat viestit säilyvät."
+    },
+    "settings.backup.imported_pins": {
+      "one": "Lisättiin {count} kiinnitetty keskustelu.",
+      "other": "Lisättiin {count} kiinnitettyä keskustelua."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "Lisättiin {count} peruttu viesti.",
+      "other": "Lisättiin {count} peruttua viestiä."
+    },
+    "settings.backup.imported_files": {
+      "one": "Lisätyt tallennetut kuvat, videot ja ääniviestit: {count}.",
+      "other": "Lisätyt tallennetut kuvat, videot ja ääniviestit: {count}."
+    },
     "settings.content_filters.entries": {
       "one": "{count} merkintä",
       "other": "{count} merkintää"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} seurattua",
       "other": "{count} seurattua"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Ainakin {count} lopetti seuraamisesi {date} jälkeen. Seuraajia on liikaa koko luettelon lukemiseen, joten MyInsta ei voi kertoa, ketkä.",
+      "other": "Ainakin {count} lopetti seuraamisesi {date} jälkeen. Seuraajia on liikaa koko luettelon lukemiseen, joten MyInsta ei voi kertoa, ketkä."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram näyttää {count} seuraajan, ja tallennetussa luettelossasi on {known}. Pikatarkistus löytää uudet; vain täyspäivitys kertoo, kuka lähti.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} käyttäjä",
       "other": "{count} käyttäjää"
+    },
+    "navigation.quick.new": {
+      "one": "{count} uusi",
+      "other": "{count} uutta"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} uusi peruttu viesti",
+      "other": "{count} uutta peruttua viestiä"
     }
   }
 }

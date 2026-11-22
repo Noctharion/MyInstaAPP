@@ -356,6 +356,20 @@
     "media.highlight.download": "하이라이트 다운로드",
     "media.highlight.loading": "하이라이트 로드 중…",
     "media.highlight.select": "하이라이트 선택",
+    "media.release.collapsed": "접힘",
+    "media.release.expanded": "펼쳐짐",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "빌드",
+    "media.release.footer.channel": "채널",
+    "media.release.footer.version": "버전",
+    "media.release.heading": "버전 {version} — {channel} 빌드 {build}",
+    "media.release.section.added": "추가됨 ({count})",
+    "media.release.section.fixed": "수정됨 ({count})",
+    "media.release.section.gestures": "숨은 제스처 ({count})",
+    "media.release.section.improved": "개선됨 ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "삭제됨 ({count})",
+    "media.release.section.security": "보안 ({count})",
     "media.select.button": "게시물 및 하이라이트 선택",
     "media.select.limit": "한 번에 최대 {count}개까지",
     "media.select.not_selected": "선택 안 됨",
@@ -692,6 +706,7 @@
     "media.unsent.on": "수집 켜짐",
     "media.unsent.once": "1회 보기",
     "media.unsent.open_conversation": "대화 열기",
+    "media.unsent.other_account": "다른 계정에서 받음 · 이 휴대폰에는 도착하지 않음",
     "media.unsent.pause": "재생 일시 정지",
     "media.unsent.photo": "사진",
     "media.unsent.photos": "사진",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "클래식",
     "navigation.appearance.compact": "스크롤 중 간소화",
     "navigation.appearance.compact_help": "모든 탭에서 스크롤하면 바가 선택한 탭만 남도록 줄어듭니다. 분리 레이아웃에서는 검색이 별도의 버블을 유지합니다.",
+    "navigation.appearance.compact_reels": "릴스에서 바 숨기기",
+    "navigation.appearance.compact_reels_help": "릴스에서 스크롤하면 바 전체가 숨겨져 동영상이 화면을 가득 채웁니다. 끔: 스크롤하는 동안에도 릴스에서 바가 유지됩니다.",
     "navigation.appearance.continue": "계속 편집",
     "navigation.appearance.contrast": "밝거나 어두운 콘텐츠 위에서는 일부 아이콘 색상의 대비가 낮을 수 있습니다. 불투명도를 높이거나 테마에서 탐색바 색상을 조정하세요.",
     "navigation.appearance.dimensions": "크기 및 간격",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "프로필 팔로우 관계 표시",
     "settings.advanced_settings.summary": "Instagram 개발자 설정과 사용이 제한된 MyInsta 회원 도구.",
     "settings.advanced_settings.title": "고급 옵션",
-    "settings.allow_screenshots_dms.aliases": "스크린샷 화면 캡처",
-    "settings.allow_screenshots_dms.summary": "Instagram이 일반적으로 차단하는 DM에서도 스크린샷을 허용합니다.",
-    "settings.allow_screenshots_dms.title": "DM에서 스크린샷 허용",
+    "settings.allow_screenshots_dms.aliases": "스크린샷 화면 캡처 화면 녹화 녹화 동영상 screenshot recording",
+    "settings.allow_screenshots_dms.summary": "DM, 한 번만 볼 수 있는 미디어, 스토리를 포함해 Instagram 어디서나 스크린샷을 찍고 화면을 녹화합니다. Instagram에는 알려지지 않습니다.",
+    "settings.allow_screenshots_dms.title": "스크린샷 및 화면 녹화 허용",
     "settings.auto_ota_update.summary": "Instagram을 열거나 돌아올 때 확인합니다. 홈에서 새 릴리스 노트를 표시하고 알립니다. 다운로드는 직접 해야 합니다.",
     "settings.auto_ota_update.title": "자동 확인",
     "settings.back.instagram": "Instagram으로 돌아가기",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "백업을 저장할 위치를 선택하세요.",
     "settings.backup.export_failed": "내보내기 실패: {reason}",
     "settings.backup.export_flags": "현재 계정에서 수정한 개발자 플래그도 저장합니다.",
-    "settings.backup.export_help": "MyInsta 설정을 JSON 백업으로 저장합니다. 개발자 플래그 포함은 선택 사항입니다.",
+    "settings.backup.export_help": "MyInsta 백업을 ZIP 파일 하나로 저장합니다. 포함할 항목을 선택하세요.",
     "settings.backup.file_failed": "선택한 파일을 처리할 수 없음",
     "settings.backup.flags": "개발자 플래그 포함",
     "settings.backup.flags_import_unavailable": "이 APK에서는 개발자 플래그를 가져올 수 없습니다.",
     "settings.backup.flags_missing": "이 파일에는 개발자 플래그가 없습니다.",
     "settings.backup.flags_session_changed": "활성 Instagram 세션이 변경되었거나 유지되지 못했습니다. DevFlags를 포함하려면 파일을 다시 선택하세요. DevFlags 없이 MyInsta 설정만 복원할 수도 있습니다.",
     "settings.backup.flags_unavailable": "이 APK에서는 개발자 플래그를 사용할 수 없습니다.",
+    "settings.backup.area_locked": "포함하려면 먼저 이 항목을 열고 잠금을 해제하세요.",
+    "settings.backup.part.history": "기록",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "기록 미리보기",
+    "settings.backup.part.previews_detail": "저장된 미리보기: {files} · {size}",
+    "settings.backup.part.analyzer": "분석기",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "크기 계산 중…",
+    "settings.backup.full": "전체 백업",
+    "settings.backup.full_help": "아래 항목 중 이 휴대폰에 있는 모든 것.",
+    "settings.backup.part.settings": "설정 및 테마",
+    "settings.backup.part.settings_detail": "MyInsta 설정 및 저장된 테마 · {size}",
+    "settings.backup.part.pins": "고정된 채팅",
+    "settings.backup.part.unsent": "전송이 취소된 메시지",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. 숨긴 채팅은 제외됩니다.",
+    "settings.backup.part.media": "전송 취소 메시지의 미디어",
+    "settings.backup.part.media_detail": "저장된 사진, 동영상, 음성 메시지: {files} · {size}",
+    "settings.backup.part_unavailable": "이 APK에서는 사용할 수 없습니다.",
+    "settings.backup.size_unknown": "크기를 알 수 없습니다.",
+    "settings.backup.export_private": "파일이 암호화되지 않습니다. 파일을 가진 사람은 누구나 안의 메시지를 읽을 수 있습니다.",
+    "settings.backup.nothing_selected": "하나 이상 선택하세요.",
+    "settings.backup.import_parts": "복원할 항목을 선택하세요.",
+    "settings.backup.import_parts_dated": "{date} 백업입니다. 복원할 항목을 선택하세요.",
+    "settings.backup.import_merge": "고정된 채팅, 전송이 취소된 메시지, 기록은 이 휴대폰에 있는 데이터에 추가되며 아무것도 삭제되지 않습니다. 분석기는 여기에 분석기 데이터가 없는 계정에만 복원됩니다. 설정은 현재 MyInsta 설정을 대체합니다.",
+    "settings.backup.restoring": "백업 복원 중…",
+    "settings.backup.restored_title": "백업 복원됨",
+    "settings.backup.restored_partly": "백업이 일부만 복원됨",
+    "settings.backup.nothing_new": "선택한 항목이 모두 이미 이 휴대폰에 있었습니다.",
+    "settings.backup.part_failed": "{part}을(를) 복원하지 못했습니다: {reason}",
     "settings.backup.import_failed": "가져오기 실패: {reason}",
     "settings.backup.import_flags": "이 파일의 개발자 플래그도 현재 계정에 적용합니다.",
     "settings.backup.import_help": "MyInsta 설정은 항상 가져옵니다. 개발자 플래그는 선택한 경우에만 가져옵니다.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "수정한 실험 설정을 가져올 수 있는 JSON 백업으로 저장합니다.",
     "settings.backup_experiments.title": "사용자 지정 설정 내보내기",
     "settings.backup_settings.aliases": "백업 복원 설정 사본",
-    "settings.backup_settings.summary": "MyInsta 설정을 내보내거나 복원합니다. Instagram DevFlags에는 별도의 가져오기 도구가 있습니다.",
+    "settings.backup_settings.summary": "MyInsta 설정, 고정된 채팅, 전송이 취소된 메시지, 기록, 분석기를 내보내거나 복원합니다. Instagram DevFlags에는 별도의 가져오기 기능이 있습니다.",
     "settings.backup_settings.title": "백업",
     "settings.biometric_device_credential.summary": "생체 인증 대신 기기의 PIN, 패턴 또는 비밀번호 사용을 명시적으로 허용합니다. 먼저 기기 잠금을 설정하세요.",
     "settings.biometric_device_credential.title": "기기 화면 잠금 허용",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "고스트 모드, 고스트",
     "settings.ghostmod_status_navbar.summary": "고스트 모드 개인정보 옵션 중 하나라도 켜져 있으면 고스트 아이콘을 표시합니다.",
     "settings.ghostmod_status_navbar.title": "고스트 상태 아이콘",
+    "settings.ghostmod_status_quick_only.summary": "번개 표시가 있는 옵션이 켜져 있을 때만 고스트 아이콘을 표시합니다. 번개 표시가 없는 옵션은 아이콘 없이 켜진 상태로 유지됩니다.",
+    "settings.ghostmod_status_quick_only.title": "번개 옵션만",
     "settings.help_settings.summary": "가이드, 오류 신고, MyInsta 커뮤니티.",
     "settings.help_settings.title": "도움말",
     "settings.help_settings.aliases": "도움말 및 지원, 도움말, 지원",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta와 함께 만드는 사람들",
     "settings.home.advanced": "Instagram DevFlags와 제한된 도구",
     "settings.home.appearance": "테마, 글꼴, 이모지, 아이콘, 탐색",
-    "settings.home.backup": "MyInsta 설정 내보내기 또는 복원",
+    "settings.home.backup": "MyInsta 백업 내보내기 또는 복원",
     "settings.home.distraction": "콘텐츠, 추천, Meta AI 차단",
     "settings.home.downloads": "저장, 동영상 품질, 캐시",
     "settings.home.feed": "홈, 게시물, 좋아요, 제스처",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "답장 후 읽음 표시",
     "settings.selected_description": "선택됨 · {description}",
     "settings.settings_export.aliases": "백업 내보내기 설정",
-    "settings.settings_export.summary": "MyInsta 설정을 저장하며 Instagram DevFlags 포함 여부를 명시적으로 선택할 수 있습니다.",
-    "settings.settings_export.title": "MyInsta 설정 내보내기",
+    "settings.settings_export.summary": "저장할 항목 선택: 설정, 고정된 채팅, 전송이 취소된 메시지, 기록, 분석기 및 해당 미디어.",
+    "settings.settings_export.title": "백업 내보내기",
     "settings.settings_import.aliases": "백업 가져오기 복원 설정",
-    "settings.settings_import.summary": "MyInsta 백업을 미리 보고 복원합니다. 독립된 Instagram DevFlags는 고급 옵션을 사용하세요.",
-    "settings.settings_import.title": "MyInsta 설정 가져오기",
+    "settings.settings_import.summary": "MyInsta 백업이나 이전 버전의 설정 파일을 복원합니다. 독립된 Instagram DevFlags는 고급 옵션을 사용하세요.",
+    "settings.settings_import.title": "백업 가져오기",
     "settings.settings_page.summary": "개인정보 보호, 미디어, 더 나다운 Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "게시물, 릴스, 스토리, 메시지, Instants를 각각의 폴더(posts, reels, stories, dm, instants)에 저장합니다. 사용자 이름 폴더가 켜져 있으면 그 안에 만듭니다.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "알려진 문제",
     "settings.update.not_checked": "아직 확인하지 않음",
     "settings.update.notes_label": "{version} · 릴리스 노트",
-    "settings.update.notes_missing": "릴리스 노트가 제공되지 않았습니다.",
     "settings.update.page": "릴리스 페이지",
     "settings.update.rollback": "이전 버전으로 되돌리기",
     "settings.update.security": "보안",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "모두 초기화",
     "navigation.reset_all_confirm": "모든 화면 유형의 탐색바와 도구 모음이 Instagram 순서로 돌아가고 화면 유형은 Instagram 기본값으로 돌아갑니다. 직접 설정한 devflag는 그대로 유지됩니다. 그런 다음 Instagram이 다시 시작됩니다.",
     "navigation.quick.analyzer": "분석기",
+    "navigation.quick.analyzer_summary": "팔로워 및 계정 변경 사항",
+    "navigation.quick.analyzer_week": "이번 주: 새 팔로워 {new}명, 줄어든 팔로워 {lost}명",
     "navigation.quick.double_tap": "홈 두 번 탭",
     "navigation.quick.double_tap_summary": "두 번째 탭을 하면 Instagram의 기본 두 번째 탭 동작 대신 메뉴가 열립니다.",
     "navigation.quick.ghost": "고스트 모드",
     "navigation.quick.ghost_off": "꺼짐",
     "navigation.quick.ghost_on": "켜짐",
     "navigation.quick.history": "기록",
+    "navigation.quick.history_summary": "내가 본 게시물, 릴스, 스토리",
     "navigation.quick.media_center": "미디어 센터",
+    "navigation.quick.media_center_summary": "다운로드 및 즐겨찾기",
     "navigation.quick.opens_with": "여는 방법",
     "navigation.quick.settings": "MyInsta 설정",
+    "navigation.quick.settings_summary": "테마, Glass, 제스처, 백업",
     "navigation.quick.shortcuts": "바로가기",
     "navigation.quick.summary": "홈에서 화면 안쪽으로 스와이프하면 MyInsta 바로가기가 나타납니다. 홈을 탭하거나 길게 누르는 동작은 이전과 같습니다.",
     "navigation.quick.swipe": "홈에서 스와이프",
     "navigation.quick.swipe_summary": "바로가기 위로 밀고 손가락을 떼면 열립니다.",
     "navigation.quick.title": "빠른 탐색",
     "navigation.quick.unsent": "전송이 취소된 메시지",
+    "navigation.quick.unsent_summary": "이 휴대폰에 보관된 삭제된 메시지",
     "navigation.screen.title": "화면 유형",
     "navigation.screen.help": "Instagram은 다시 시작한 후 선택한 화면의 탭과 도구 모음을 구성합니다. Instagram 기본값은 화면 유형 devflag를 제거하므로 계정 고유의 화면으로 돌아갑니다.",
     "navigation.screen.default": "Instagram 기본값",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "오늘의 목록 페이지 한도에 도달했습니다. 내일 다시 시도하세요.",
     "analyzer.run.refuse.quick_budget": "오늘의 빠른 확인을 모두 사용했습니다. 내일 다시 시도하세요.",
     "analyzer.run.refuse.running": "이미 업데이트가 진행 중입니다.",
-    "analyzer.run.refuse.too_large": "목록이 너무 커서 전체 업데이트를 할 수 없습니다. 목록당 3,000개 계정까지 가능합니다.",
     "analyzer.run.stop.account": "계정이 바뀌어 업데이트를 중지했습니다.",
     "analyzer.run.stop.arm_timeout": "목록을 제때 열지 않아 업데이트를 취소했습니다.",
     "analyzer.run.stop.cancelled": "업데이트를 취소했습니다.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "팔로잉을 제때 열지 않았습니다. 팔로워는 저장되었습니다.",
     "analyzer.run.stop.incomplete": "목록이 Instagram의 수와 맞지 않아 떠난 사람으로 표시한 계정이 없습니다.",
     "analyzer.run.stop.interrupted": "목록을 벗어나 업데이트가 중지되었습니다. 읽은 내용은 저장됩니다.",
-    "analyzer.run.stop.limit": "하루 한도에서 업데이트가 중지되었습니다. 읽은 내용은 저장됩니다.",
+    "analyzer.run.stop.limit": "한도에 도달해 업데이트가 중지되었습니다. 읽은 내용은 저장되었습니다.",
     "analyzer.run.stop.page_timeout": "한 페이지가 20초 안에 로드되지 않아 업데이트가 중지되었습니다. 한동안 업데이트가 일시중지됩니다.",
     "analyzer.run.stop.safety": "계정을 안전하게 지키기 위해 업데이트가 중지되었습니다. 한동안 업데이트가 일시중지됩니다.",
     "analyzer.run.stop.stalled": "목록 로드가 멈춰 업데이트가 중지되었습니다. 한동안 업데이트가 일시중지됩니다.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "{list}을(를) 끝까지 읽었습니다.",
     "analyzer.outcome.incomplete": "{list}을(를) 끝까지 읽었지만 Instagram의 수와 맞지 않아 떠난 사람으로 표시한 계정이 없습니다.",
     "analyzer.outcome.interrupted": "목록을 벗어나 업데이트가 중지되었습니다. 읽은 내용은 저장됩니다.",
-    "analyzer.outcome.limit": "하루 목록 페이지 한도에 도달했습니다. 내일 이어서 진행합니다.",
+    "analyzer.outcome.limit": "한도에 도달했습니다: 오늘의 목록 페이지 수 또는 한 목록의 계정 3,000개. 읽은 내용은 저장되었으며 아무도 떠난 것으로 표시되지 않습니다.",
     "analyzer.outcome.other": "업데이트가 끝났습니다.",
     "analyzer.outcome.page_timeout": "{list}의 한 페이지가 20초 안에 로드되지 않았습니다. Instagram이 목록 요청을 늦추고 있을 수 있어 MyInsta가 즉시 중지했습니다.",
     "analyzer.outcome.quick_done": "이미 아는 계정이 나올 때까지 최신 팔로워를 읽었습니다.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "지금은 사용 불가",
     "analyzer.update.none_left": "오늘 소진",
     "analyzer.update.not_now": "사용 불가",
+    "analyzer.update.partial": "목록에 계정이 3,000개 넘게 있습니다. 이 업데이트는 목록을 위에서부터 한도까지 읽습니다. 읽은 계정의 새 이름과 사용자 이름 변경은 저장하지만, 누가 떠났는지 또는 누가 나를 팔로우하지 않는지는 알 수 없습니다.",
     "analyzer.update.notify": "사용할 수 있게 되면 알림 받기",
     "analyzer.update.quick_help": "가장 최근 팔로워가 있는 팔로워 목록 맨 위부터, 이미 아는 계정이 나올 때까지 읽습니다. 새 팔로워를 찾습니다.",
     "analyzer.update.quick_pages": "1~3페이지",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "재생",
     "media.center.users_sort.size": "용량 큰 순",
     "media.viewer.capture": "프레임 캡처",
+    "media.viewer.details": "세부정보",
+    "media.viewer.chat_missing": "이 대화는 더 이상 이 휴대폰에 없습니다",
+    "media.center.select_none": "모두 선택 해제",
     "media.viewer.captured": "프레임을 사진으로 저장함",
     "media.viewer.capture_failed": "프레임을 저장할 수 없음",
     "media.center.empty_filter": "이 필터에 해당하는 항목이 없습니다.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "소리 파일을 복사할 수 없음",
     "settings.conversation_sounds.title": "대화 알림 소리",
     "settings.conversation_sounds.summary": "채팅이나 그룹마다 다른 알림 소리를 설정해 Instagram을 열지 않고도 누가 보냈는지 알 수 있습니다. 채팅의 MyInsta 옵션 버튼(⋮)에서 설정하며, 이 목록에는 소리가 설정된 채팅이 표시됩니다.",
-    "settings.section.notifications": "알림"
+    "settings.section.notifications": "알림",
+    "settings.update.notes_missing": "릴리스 노트가 제공되지 않았습니다.",
+    "analyzer.run.refuse.too_large": "목록이 너무 커서 전체 업데이트를 할 수 없습니다. 목록당 3,000개 계정까지 가능합니다."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3372,6 +3430,57 @@
     "settings.backup.imported_flags": {
       "other": "개발자 플래그 {count}개를 가져왔습니다."
     },
+    "settings.backup.items": {
+      "other": "항목 {count}개"
+    },
+    "settings.backup.accounts": {
+      "other": "계정 {count}개"
+    },
+    "settings.backup.people": {
+      "other": "목록의 {count}명"
+    },
+    "settings.backup.import_history": {
+      "other": "기록에 항목 {count}개를 추가합니다. 이미 있는 항목은 유지됩니다."
+    },
+    "settings.backup.import_analyzer": {
+      "other": "계정 {count}개의 분석기를 복원합니다. 이 휴대폰에 분석기 데이터가 있는 계정은 자체 데이터를 유지합니다."
+    },
+    "settings.backup.imported_history": {
+      "other": "기록 항목 {count}개를 추가했습니다."
+    },
+    "settings.backup.imported_previews": {
+      "other": "기록 미리보기 {count}개를 추가했습니다."
+    },
+    "settings.backup.imported_analyzer": {
+      "other": "계정 {count}개의 분석기를 복원했습니다."
+    },
+    "settings.backup.analyzer_kept": {
+      "other": "계정 {count}개는 이 휴대폰에 이미 분석기 데이터가 있어 그대로 유지했습니다."
+    },
+    "settings.backup.part.pins_detail": {
+      "other": "이 휴대폰에 고정된 채팅 {count}개"
+    },
+    "settings.backup.messages": {
+      "other": "메시지 {count}개"
+    },
+    "settings.backup.files": {
+      "other": "파일 {count}개"
+    },
+    "settings.backup.import_pins": {
+      "other": "고정된 채팅 {count}개를 이 휴대폰의 채팅에 추가합니다."
+    },
+    "settings.backup.import_unsent": {
+      "other": "보관함에 메시지 {count}개를 추가합니다. 이미 있는 메시지는 유지됩니다."
+    },
+    "settings.backup.imported_pins": {
+      "other": "고정된 채팅 {count}개를 추가했습니다."
+    },
+    "settings.backup.imported_unsent": {
+      "other": "전송이 취소된 메시지 {count}개를 추가했습니다."
+    },
+    "settings.backup.imported_files": {
+      "other": "저장된 사진, 동영상, 음성 메시지 {count}개를 추가했습니다."
+    },
     "settings.content_filters.entries": {
       "other": "항목 {count}개"
     },
@@ -3404,6 +3513,9 @@
     },
     "analyzer.dashboard.following": {
       "other": "팔로잉 {count}명"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "other": "{date} 이후 최소 {count}명이 나를 언팔로우했습니다. 팔로워가 너무 많아 목록 전체를 읽을 수 없어 MyInsta가 누구인지 알 수 없습니다."
     },
     "analyzer.dashboard.mismatch": {
       "other": "Instagram에는 팔로워가 {count}명으로 표시되지만 저장된 목록에는 {known}명이 있습니다. 빠른 확인으로 새 팔로워를 찾을 수 있고, 누가 떠났는지는 전체 업데이트로만 알 수 있습니다."
@@ -3563,6 +3675,12 @@
     },
     "media.center.users_count": {
       "other": "계정 {count}개"
+    },
+    "navigation.quick.new": {
+      "other": "새 항목 {count}개"
+    },
+    "navigation.quick.unsent_new": {
+      "other": "전송이 취소된 새 메시지 {count}개"
     }
   }
 }

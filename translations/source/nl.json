@@ -356,6 +356,20 @@
     "media.highlight.download": "Hoogtepunt downloaden",
     "media.highlight.loading": "Hoogtepunt laden…",
     "media.highlight.select": "Hoogtepunten selecteren",
+    "media.release.collapsed": "Ingeklapt",
+    "media.release.expanded": "Uitgeklapt",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Build",
+    "media.release.footer.channel": "Kanaal",
+    "media.release.footer.version": "Versie",
+    "media.release.heading": "Versie {version} — {channel}-build {build}",
+    "media.release.section.added": "Toegevoegd ({count})",
+    "media.release.section.fixed": "Opgelost ({count})",
+    "media.release.section.gestures": "Verborgen gebaren ({count})",
+    "media.release.section.improved": "Verbeterd ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Verwijderd ({count})",
+    "media.release.section.security": "Beveiliging ({count})",
     "media.select.button": "Berichten en hoogtepunten selecteren",
     "media.select.limit": "Maximaal {count} items tegelijk",
     "media.select.not_selected": "Niet geselecteerd",
@@ -692,6 +706,7 @@
     "media.unsent.on": "VASTLEGGEN AAN",
     "media.unsent.once": "Eenmaal bekijken",
     "media.unsent.open_conversation": "Gesprek openen",
+    "media.unsent.other_account": "Ontvangen op een ander account · Nooit op deze telefoon aangekomen",
     "media.unsent.pause": "Afspelen pauzeren",
     "media.unsent.photo": "Foto",
     "media.unsent.photos": "Foto's",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Klassiek",
     "navigation.appearance.compact": "Compact tijdens scrollen",
     "navigation.appearance.compact_help": "Scrollen verkleint de balk tot het geselecteerde tabblad, op elk tabblad. In de gescheiden indeling houdt Zoeken een eigen bubbel.",
+    "navigation.appearance.compact_reels": "Balk verbergen op Reels",
+    "navigation.appearance.compact_reels_help": "Op Reels verbergt scrollen de hele balk, zodat de video het scherm vult. Uit: de balk blijft op Reels staan terwijl je scrolt.",
     "navigation.appearance.continue": "Verder bewerken",
     "navigation.appearance.contrast": "Sommige pictogramkleuren hebben mogelijk weinig contrast op lichte of donkere inhoud. Verhoog de dekking of pas de navigatiekleuren aan in Thema's.",
     "navigation.appearance.dimensions": "Grootte en tussenruimte",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Relatie-indicator op profielen",
     "settings.advanced_settings.summary": "Instagram-ontwikkelaarsinstellingen en beperkte MyInsta-ledenhulpmiddelen.",
     "settings.advanced_settings.title": "Geavanceerde opties",
-    "settings.allow_screenshots_dms.aliases": "schermafbeelding screenshot vastleggen",
-    "settings.allow_screenshots_dms.summary": "Sta schermafbeeldingen toe in privéberichten waar Instagram ze normaal blokkeert.",
-    "settings.allow_screenshots_dms.title": "Schermafbeeldingen in privéberichten toestaan",
+    "settings.allow_screenshots_dms.aliases": "schermafbeelding screenshot vastleggen opname opnemen video recording",
+    "settings.allow_screenshots_dms.summary": "Maak schermafbeeldingen en schermopnamen overal in Instagram, ook in privéberichten, eenmalig te bekijken media en verhalen. Instagram krijgt niets te horen.",
+    "settings.allow_screenshots_dms.title": "Schermafbeeldingen en schermopname toestaan",
     "settings.auto_ota_update.summary": "Controleer bij het openen van of terugkeren naar Instagram. Meld nieuwe versies en toon uitgaveopmerkingen op de startpagina. Downloaden blijft handmatig.",
     "settings.auto_ota_update.title": "Automatische controles",
     "settings.back.instagram": "Terug naar Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Kies waar je de back-up wilt opslaan.",
     "settings.backup.export_failed": "Export mislukt: {reason}",
     "settings.backup.export_flags": "Sla ook de gewijzigde ontwikkelaarsflags van het huidige account op.",
-    "settings.backup.export_help": "Sla je MyInsta-instellingen op in een JSON-back-up. Ontwikkelaarsflags zijn optioneel.",
+    "settings.backup.export_help": "Sla een MyInsta-back-up op als één ZIP-bestand. Kies wat erin komt.",
     "settings.backup.file_failed": "Het geselecteerde bestand kon niet worden verwerkt",
     "settings.backup.flags": "Ontwikkelaarsflags opnemen",
     "settings.backup.flags_import_unavailable": "Ontwikkelaarsflags kunnen in deze APK niet worden geïmporteerd.",
     "settings.backup.flags_missing": "Dit bestand bevat geen ontwikkelaarsflags.",
     "settings.backup.flags_session_changed": "De actieve Instagram-sessie is gewijzigd of kon niet worden behouden. Selecteer het bestand opnieuw om DevFlags op te nemen. MyInsta-instellingen kunnen nog steeds zonder deze flags worden hersteld.",
     "settings.backup.flags_unavailable": "Ontwikkelaarsflags zijn niet beschikbaar in deze APK.",
+    "settings.backup.area_locked": "Open en ontgrendel dit onderdeel eerst om het op te nemen.",
+    "settings.backup.part.history": "Historie",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Voorbeelden van Historie",
+    "settings.backup.part.previews_detail": "Opgeslagen voorbeelden: {files} · {size}",
+    "settings.backup.part.analyzer": "Analyzer",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Grootte berekenen…",
+    "settings.backup.full": "Volledige back-up",
+    "settings.backup.full_help": "Alles hieronder wat op deze telefoon staat.",
+    "settings.backup.part.settings": "Instellingen en thema's",
+    "settings.backup.part.settings_detail": "MyInsta-instellingen en opgeslagen thema's · {size}",
+    "settings.backup.part.pins": "Vastgezette chats",
+    "settings.backup.part.unsent": "Ingetrokken berichten",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Verborgen chats blijven buiten beschouwing.",
+    "settings.backup.part.media": "Media van ingetrokken berichten",
+    "settings.backup.part.media_detail": "Opgeslagen foto's, video's en spraakberichten: {files} · {size}",
+    "settings.backup.part_unavailable": "Niet beschikbaar in deze APK.",
+    "settings.backup.size_unknown": "Grootte niet beschikbaar.",
+    "settings.backup.export_private": "Het bestand is niet versleuteld. Iedereen die het heeft, kan de berichten erin lezen.",
+    "settings.backup.nothing_selected": "Kies minstens één onderdeel.",
+    "settings.backup.import_parts": "Kies wat je wilt herstellen.",
+    "settings.backup.import_parts_dated": "Back-up van {date}. Kies wat je wilt herstellen.",
+    "settings.backup.import_merge": "Vastgezette chats, ingetrokken berichten en Historie worden toegevoegd aan die op deze telefoon, en er wordt niets verwijderd. De Analyzer komt alleen terug voor accounts zonder Analyzer-gegevens hier. Instellingen vervangen je huidige MyInsta-instellingen.",
+    "settings.backup.restoring": "Back-up herstellen…",
+    "settings.backup.restored_title": "Back-up hersteld",
+    "settings.backup.restored_partly": "Back-up gedeeltelijk hersteld",
+    "settings.backup.nothing_new": "Alles wat je koos stond al op deze telefoon.",
+    "settings.backup.part_failed": "{part} kon niet worden hersteld: {reason}",
     "settings.backup.import_failed": "Import mislukt: {reason}",
     "settings.backup.import_flags": "Pas ook de ontwikkelaarsflags uit dit bestand toe op het huidige account.",
     "settings.backup.import_help": "MyInsta-instellingen worden altijd geïmporteerd. Ontwikkelaarsflags worden alleen geïmporteerd als je ze selecteert.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Sla je gewijzigde experimentinstellingen op als een importeerbare JSON-back-up.",
     "settings.backup_experiments.title": "Aangepaste instellingen exporteren",
     "settings.backup_settings.aliases": "back-up herstellen instellingen kopie",
-    "settings.backup_settings.summary": "Exporteer of herstel MyInsta-instellingen. Instagram-DevFlags hebben een eigen importfunctie.",
+    "settings.backup_settings.summary": "Exporteer of herstel MyInsta-instellingen, vastgezette chats, ingetrokken berichten, Historie en de Analyzer. Instagram-DevFlags hebben een eigen importfunctie.",
     "settings.backup_settings.title": "Back-up",
     "settings.biometric_device_credential.summary": "Sta de pincode, het patroon of wachtwoord van je apparaat uitdrukkelijk toe als alternatief voor biometrie. Stel eerst apparaatvergrendeling in.",
     "settings.biometric_device_credential.title": "Schermvergrendeling toestaan",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Spookmodus",
     "settings.ghostmod_status_navbar.summary": "Toon het spookpictogram als er een privacyoptie van Spookmodus actief is.",
     "settings.ghostmod_status_navbar.title": "Spookstatuspictogram",
+    "settings.ghostmod_status_quick_only.summary": "Toon het spookpictogram alleen als een optie met bliksem aan staat. Opties zonder bliksem blijven aan zonder pictogram.",
+    "settings.ghostmod_status_quick_only.title": "Alleen bliksemopties",
     "settings.help_settings.summary": "Handleidingen, foutmeldingen en de MyInsta-community.",
     "settings.help_settings.title": "Hulp",
     "settings.help_settings.aliases": "Hulp en ondersteuning",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta en de mensen erachter",
     "settings.home.advanced": "Instagram-DevFlags en beperkte hulpmiddelen",
     "settings.home.appearance": "Thema's, lettertypen, emoji, pictogram en navigatie",
-    "settings.home.backup": "MyInsta-instellingen exporteren of herstellen",
+    "settings.home.backup": "Je MyInsta-back-up exporteren of herstellen",
     "settings.home.distraction": "Blokkeer inhoud, suggesties en Meta AI",
     "settings.home.downloads": "Opslaan, videokwaliteit en cache",
     "settings.home.feed": "Startpagina, berichten, likes en gebaren",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Gezien na een antwoord",
     "settings.selected_description": "Geselecteerd · {description}",
     "settings.settings_export.aliases": "back-up exporteren instellingen",
-    "settings.settings_export.summary": "Sla MyInsta-instellingen op, met een expliciete optionele keuze voor Instagram-DevFlags.",
-    "settings.settings_export.title": "MyInsta-instellingen exporteren",
+    "settings.settings_export.summary": "Kies wat je opslaat: instellingen, vastgezette chats, ingetrokken berichten, Historie, de Analyzer en hun media.",
+    "settings.settings_export.title": "Back-up exporteren",
     "settings.settings_import.aliases": "back-up importeren herstellen instellingen",
-    "settings.settings_import.summary": "Bekijk en herstel een MyInsta-back-up. Gebruik Geavanceerde opties voor afzonderlijke Instagram-DevFlags.",
-    "settings.settings_import.title": "MyInsta-instellingen importeren",
+    "settings.settings_import.summary": "Herstel een MyInsta-back-up of een instellingenbestand van een oudere versie. Gebruik Geavanceerde opties voor afzonderlijke Instagram-DevFlags.",
+    "settings.settings_import.title": "Back-up importeren",
     "settings.settings_page.summary": "Privacy, media en een persoonlijker Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Sla berichten, reels, verhalen, chatberichten en Instants op in eigen mappen (posts, reels, stories, dm, instants), binnen de gebruikersnaammap als die aanstaat.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Bekende problemen",
     "settings.update.not_checked": "Nog niet gecontroleerd",
     "settings.update.notes_label": "{version} · Uitgaveopmerkingen",
-    "settings.update.notes_missing": "Er zijn geen uitgaveopmerkingen opgegeven.",
     "settings.update.page": "Uitgavepagina",
     "settings.update.rollback": "Terug naar vorige versie",
     "settings.update.security": "Beveiliging",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Alles herstellen",
     "navigation.reset_all_confirm": "De navigatiebalk en werkbalk van elk schermtype keren terug naar de volgorde van Instagram en het schermtype keert terug naar de Instagram-standaard. Je eigen devflags blijven zoals ze zijn. Daarna herstart Instagram.",
     "navigation.quick.analyzer": "Analyzer",
+    "navigation.quick.analyzer_summary": "Volgers en accountwijzigingen",
+    "navigation.quick.analyzer_week": "Deze week: {new} nieuwe volgers, {lost} kwijt",
     "navigation.quick.double_tap": "Dubbeltik op Start",
     "navigation.quick.double_tap_summary": "De tweede tik opent het menu in plaats van de tweede tik van Instagram zelf.",
     "navigation.quick.ghost": "Spookmodus",
     "navigation.quick.ghost_off": "Uit",
     "navigation.quick.ghost_on": "Aan",
     "navigation.quick.history": "Historie",
+    "navigation.quick.history_summary": "Berichten, Reels en verhalen die je zag",
     "navigation.quick.media_center": "Mediacentrum",
+    "navigation.quick.media_center_summary": "Downloads en favorieten",
     "navigation.quick.opens_with": "Opent met",
     "navigation.quick.settings": "MyInsta-instellingen",
+    "navigation.quick.settings_summary": "Thema's, Glass, gebaren en back-up",
     "navigation.quick.shortcuts": "Snelkoppelingen",
     "navigation.quick.summary": "Veeg vanaf Start het scherm in voor snelkoppelingen naar MyInsta. Tikken en vasthouden op Start werken zoals voorheen.",
     "navigation.quick.swipe": "Vegen vanaf Start",
     "navigation.quick.swipe_summary": "Schuif naar een snelkoppeling en til je vinger op om hem te openen.",
     "navigation.quick.title": "Snelle navigatie",
     "navigation.quick.unsent": "Ingetrokken berichten",
+    "navigation.quick.unsent_summary": "Verwijderde berichten, bewaard op deze telefoon",
     "navigation.screen.title": "Schermtype",
     "navigation.screen.help": "Instagram bouwt de tabbladen en werkbalk van het gekozen scherm na een herstart. Instagram-standaard verwijdert de devflags voor het schermtype, dus het eigen scherm van je account komt terug.",
     "navigation.screen.default": "Instagram-standaard",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "De limiet van lijstpagina's voor vandaag is bereikt. Probeer het morgen opnieuw.",
     "analyzer.run.refuse.quick_budget": "Je hebt de snelle checks van vandaag gebruikt. Probeer het morgen opnieuw.",
     "analyzer.run.refuse.running": "Er loopt al een update.",
-    "analyzer.run.refuse.too_large": "Je lijsten zijn te groot voor een volledige update. Het werkt tot 3.000 accounts per lijst.",
     "analyzer.run.stop.account": "Update gestopt omdat het account is gewijzigd.",
     "analyzer.run.stop.arm_timeout": "Update geannuleerd omdat de lijst niet op tijd is geopend.",
     "analyzer.run.stop.cancelled": "Update geannuleerd.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Volgend is niet op tijd geopend. Volgers is opgeslagen.",
     "analyzer.run.stop.incomplete": "De lijst kwam niet overeen met het aantal van Instagram, dus niemand is als verloren gemarkeerd.",
     "analyzer.run.stop.interrupted": "Update gestopt omdat je de lijst hebt verlaten. Wat is gelezen, is opgeslagen.",
-    "analyzer.run.stop.limit": "Update gestopt bij de dagelijkse limiet. Wat is gelezen, is opgeslagen.",
+    "analyzer.run.stop.limit": "Update gestopt bij een limiet. Wat is gelezen, is opgeslagen.",
     "analyzer.run.stop.page_timeout": "Een pagina is niet binnen 20 seconden geladen, dus de update is gestopt. Updates zijn een tijdje gepauzeerd.",
     "analyzer.run.stop.safety": "Update gestopt om je account veilig te houden. Updates zijn een tijdje gepauzeerd.",
     "analyzer.run.stop.stalled": "De lijst stopte met laden, dus de update is gestopt. Updates zijn een tijdje gepauzeerd.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Je lijst {list} is tot het einde gelezen.",
     "analyzer.outcome.incomplete": "Je lijst {list} is tot het einde gelezen, maar kwam niet overeen met het aantal van Instagram, dus niemand is als verloren gemarkeerd.",
     "analyzer.outcome.interrupted": "Je hebt de lijst verlaten, dus de update is gestopt. Wat is gelezen, is opgeslagen.",
-    "analyzer.outcome.limit": "De dagelijkse limiet voor lijstpagina's is bereikt. Morgen gaat het verder.",
+    "analyzer.outcome.limit": "Er is een limiet bereikt: de lijstpagina's van vandaag of 3000 accounts in één lijst. Wat is gelezen, is opgeslagen, en niemand wordt als vertrokken gemarkeerd.",
     "analyzer.outcome.other": "De update is beëindigd.",
     "analyzer.outcome.page_timeout": "Een pagina van je lijst {list} is niet binnen 20 seconden geladen. Dat kan betekenen dat Instagram lijstverzoeken afremt, dus MyInsta stopte meteen.",
     "analyzer.outcome.quick_done": "De nieuwste volgers zijn gelezen tot bekende accounts verschenen.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Nu niet beschikbaar",
     "analyzer.update.none_left": "Vandaag geen meer",
     "analyzer.update.not_now": "Niet beschikbaar",
+    "analyzer.update.partial": "Een lijst heeft meer dan 3000 accounts: deze update leest hem van boven tot een limiet. Hij bewaart nieuwe namen en gewijzigde gebruikersnamen van de accounts die hij leest, maar kan niet zien wie is vertrokken of wie jou niet volgt.",
     "analyzer.update.notify": "Laat het me weten als hij beschikbaar is",
     "analyzer.update.quick_help": "Leest de bovenkant van Volgers, waar de nieuwste staan, tot het accounts tegenkomt die het al kent. Vindt nieuwe volgers.",
     "analyzer.update.quick_pages": "1-3 pagina's",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Afspelen",
     "media.center.users_sort.size": "Grootte",
     "media.viewer.capture": "Frame opslaan",
+    "media.viewer.details": "Details",
+    "media.viewer.chat_missing": "Dit gesprek staat niet meer op deze telefoon",
+    "media.center.select_none": "Alles deselecteren",
     "media.viewer.captured": "Frame als foto opgeslagen",
     "media.viewer.capture_failed": "Kan frame niet opslaan",
     "media.center.empty_filter": "Niets hier met dit filter.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Kan het geluidsbestand niet kopiëren",
     "settings.conversation_sounds.title": "Gespreksgeluiden",
     "settings.conversation_sounds.summary": "Een ander meldingsgeluid voor elke chat of groep, zodat je weet wie er schreef zonder Instagram te openen. Stel het in een chat in via de MyInsta-optieknop (⋮); deze lijst toont de chats die er een hebben.",
-    "settings.section.notifications": "MELDINGEN"
+    "settings.section.notifications": "MELDINGEN",
+    "settings.update.notes_missing": "Er zijn geen uitgaveopmerkingen opgegeven.",
+    "analyzer.run.refuse.too_large": "Je lijsten zijn te groot voor een volledige update. Het werkt tot 3.000 accounts per lijst."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} ontwikkelaarsflag geïmporteerd.",
       "other": "{count} ontwikkelaarsflags geïmporteerd."
     },
+    "settings.backup.items": {
+      "one": "{count} item",
+      "other": "{count} items"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} account",
+      "other": "{count} accounts"
+    },
+    "settings.backup.people": {
+      "one": "{count} persoon in de lijsten",
+      "other": "{count} personen in de lijsten"
+    },
+    "settings.backup.import_history": {
+      "one": "Voegt {count} item toe aan je Historie. Items die er al zijn, blijven.",
+      "other": "Voegt {count} items toe aan je Historie. Items die er al zijn, blijven."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Herstelt de Analyzer van {count} account. Een account met Analyzer-gegevens op deze telefoon houdt die van zichzelf.",
+      "other": "Herstelt de Analyzer van {count} accounts. Een account met Analyzer-gegevens op deze telefoon houdt die van zichzelf."
+    },
+    "settings.backup.imported_history": {
+      "one": "{count} Historie-item toegevoegd.",
+      "other": "{count} Historie-items toegevoegd."
+    },
+    "settings.backup.imported_previews": {
+      "one": "{count} Historie-voorbeeld toegevoegd.",
+      "other": "{count} Historie-voorbeelden toegevoegd."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Analyzer van {count} account hersteld.",
+      "other": "Analyzer van {count} accounts hersteld."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} account had al Analyzer-gegevens op deze telefoon en heeft die gehouden.",
+      "other": "{count} accounts hadden al Analyzer-gegevens op deze telefoon en hebben die gehouden."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} chat vastgezet op deze telefoon",
+      "other": "{count} chats vastgezet op deze telefoon"
+    },
+    "settings.backup.messages": {
+      "one": "{count} bericht",
+      "other": "{count} berichten"
+    },
+    "settings.backup.files": {
+      "one": "{count} bestand",
+      "other": "{count} bestanden"
+    },
+    "settings.backup.import_pins": {
+      "one": "Voegt {count} vastgezette chat toe aan die op deze telefoon.",
+      "other": "Voegt {count} vastgezette chats toe aan die op deze telefoon."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Voegt {count} bericht toe aan je archief. Berichten die er al zijn, blijven.",
+      "other": "Voegt {count} berichten toe aan je archief. Berichten die er al zijn, blijven."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} vastgezette chat toegevoegd.",
+      "other": "{count} vastgezette chats toegevoegd."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "{count} ingetrokken bericht toegevoegd.",
+      "other": "{count} ingetrokken berichten toegevoegd."
+    },
+    "settings.backup.imported_files": {
+      "one": "{count} opgeslagen foto, video of spraakbericht toegevoegd.",
+      "other": "{count} opgeslagen foto's, video's en spraakberichten toegevoegd."
+    },
     "settings.content_filters.entries": {
       "one": "{count} item",
       "other": "{count} items"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} volgend",
       "other": "{count} volgend"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Minstens {count} persoon volgt je sinds {date} niet meer. Je hebt te veel volgers om de lijst helemaal te lezen, dus MyInsta kan niet zeggen wie.",
+      "other": "Minstens {count} personen volgen je sinds {date} niet meer. Je hebt te veel volgers om de lijst helemaal te lezen, dus MyInsta kan niet zeggen wie."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram toont {count} volger en je opgeslagen lijst heeft er {known}. Een snelle check vindt wie nieuw is; alleen een volledige update laat zien wie is vertrokken.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} gebruiker",
       "other": "{count} gebruikers"
+    },
+    "navigation.quick.new": {
+      "one": "{count} nieuw",
+      "other": "{count} nieuw"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} nieuw ingetrokken bericht",
+      "other": "{count} nieuwe ingetrokken berichten"
     }
   }
 }

@@ -356,6 +356,20 @@
     "media.highlight.download": "Last ned høydepunkt",
     "media.highlight.loading": "Laster inn høydepunkt…",
     "media.highlight.select": "Velg høydepunkter",
+    "media.release.collapsed": "Skjult",
+    "media.release.expanded": "Utvidet",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Bygg",
+    "media.release.footer.channel": "Kanal",
+    "media.release.footer.version": "Versjon",
+    "media.release.heading": "Versjon {version} — {channel}, bygg {build}",
+    "media.release.section.added": "Nytt ({count})",
+    "media.release.section.fixed": "Rettet ({count})",
+    "media.release.section.gestures": "Skjulte bevegelser ({count})",
+    "media.release.section.improved": "Forbedret ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Fjernet ({count})",
+    "media.release.section.security": "Sikkerhet ({count})",
     "media.select.button": "Velg innlegg og høydepunkter",
     "media.select.limit": "Opptil {count} elementer om gangen",
     "media.select.not_selected": "Ikke valgt",
@@ -692,6 +706,7 @@
     "media.unsent.on": "REGISTRERING PÅ",
     "media.unsent.once": "Vis én gang",
     "media.unsent.open_conversation": "Åpne samtale",
+    "media.unsent.other_account": "Mottatt på en annen konto · Kom aldri fram til denne telefonen",
     "media.unsent.pause": "Sett avspilling på pause",
     "media.unsent.photo": "Foto",
     "media.unsent.photos": "Bilder",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Klassisk",
     "navigation.appearance.compact": "Kompakt ved rulling",
     "navigation.appearance.compact_help": "Rulling reduserer linjen til den valgte fanen, på alle faner. I det adskilte oppsettet beholder Søk sin egen boble.",
+    "navigation.appearance.compact_reels": "Skjul linjen på Reels",
+    "navigation.appearance.compact_reels_help": "På Reels skjuler rulling hele linjen, slik at videoen fyller skjermen. Av: linjen blir værende på Reels mens du ruller.",
     "navigation.appearance.continue": "Fortsett å redigere",
     "navigation.appearance.contrast": "Noen ikonfarger kan få lav kontrast over lyst eller mørkt innhold. Øk dekkevnen eller juster navigasjonsfargene i Temaer.",
     "navigation.appearance.dimensions": "Størrelse og avstand",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Forholdsindikator på profiler",
     "settings.advanced_settings.summary": "Instagram-utviklerinnstillinger og begrensede MyInsta-medlemsverktøy.",
     "settings.advanced_settings.title": "Avanserte alternativer",
-    "settings.allow_screenshots_dms.aliases": "skjermbilde screenshot skjermopptak",
-    "settings.allow_screenshots_dms.summary": "Tillat skjermbilder i direktemeldinger der Instagram vanligvis blokkerer dem.",
-    "settings.allow_screenshots_dms.title": "Tillat skjermbilder i direktemeldinger",
+    "settings.allow_screenshots_dms.aliases": "skjermbilde screenshot skjermopptak ta opp video recording",
+    "settings.allow_screenshots_dms.summary": "Ta skjermbilder og skjermopptak overalt i Instagram, også i direktemeldinger, engangsmedier og historier. Instagram får ikke beskjed.",
+    "settings.allow_screenshots_dms.title": "Tillat skjermbilder og skjermopptak",
     "settings.auto_ota_update.summary": "Kontroller når du åpner eller går tilbake til Instagram. Varsle og vis nye versjonsmerknader på Hjem. Nedlastinger forblir manuelle.",
     "settings.auto_ota_update.title": "Automatiske kontroller",
     "settings.back.instagram": "Tilbake til Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Velg hvor sikkerhetskopien skal lagres.",
     "settings.backup.export_failed": "Eksport mislyktes: {reason}",
     "settings.backup.export_flags": "Lagre også den gjeldende kontoens endrede utviklerflagg.",
-    "settings.backup.export_help": "Lagre MyInsta-innstillingene dine i en JSON-sikkerhetskopi. Utviklerflagg er valgfrie.",
+    "settings.backup.export_help": "Lagre en MyInsta-sikkerhetskopi som én ZIP-fil. Velg hva den skal inneholde.",
     "settings.backup.file_failed": "Kunne ikke behandle den valgte filen",
     "settings.backup.flags": "Ta med utviklerflagg",
     "settings.backup.flags_import_unavailable": "Utviklerflagg kan ikke importeres i denne APK-en.",
     "settings.backup.flags_missing": "Denne filen inneholder ikke utviklerflagg.",
     "settings.backup.flags_session_changed": "Den aktive Instagram-økten er endret eller kunne ikke beholdes. Velg filen på nytt for å ta med DevFlags. MyInsta-innstillinger kan fortsatt gjenopprettes uten dem.",
     "settings.backup.flags_unavailable": "Utviklerflagg er utilgjengelige i denne APK-en.",
+    "settings.backup.area_locked": "Åpne og lås opp denne delen først for å ta den med.",
+    "settings.backup.part.history": "Historikk",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Forhåndsvisninger i Historikk",
+    "settings.backup.part.previews_detail": "Lagrede forhåndsvisninger: {files} · {size}",
+    "settings.backup.part.analyzer": "Analyzer",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Beregner størrelse…",
+    "settings.backup.full": "Full sikkerhetskopi",
+    "settings.backup.full_help": "Alt nedenfor som denne telefonen har.",
+    "settings.backup.part.settings": "Innstillinger og temaer",
+    "settings.backup.part.settings_detail": "MyInsta-innstillinger og lagrede temaer · {size}",
+    "settings.backup.part.pins": "Festede samtaler",
+    "settings.backup.part.unsent": "Tilbakekalte meldinger",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Skjulte samtaler tas ikke med.",
+    "settings.backup.part.media": "Medier fra tilbakekalte meldinger",
+    "settings.backup.part.media_detail": "Lagrede bilder, videoer og talemeldinger: {files} · {size}",
+    "settings.backup.part_unavailable": "Ikke tilgjengelig i denne APK-en.",
+    "settings.backup.size_unknown": "Størrelsen er ikke tilgjengelig.",
+    "settings.backup.export_private": "Filen er ikke kryptert. Alle som har den, kan lese meldingene i den.",
+    "settings.backup.nothing_selected": "Velg minst én del.",
+    "settings.backup.import_parts": "Velg hva som skal gjenopprettes.",
+    "settings.backup.import_parts_dated": "Sikkerhetskopi fra {date}. Velg hva som skal gjenopprettes.",
+    "settings.backup.import_merge": "Festede samtaler, tilbakekalte meldinger og Historikk legges til dem på denne telefonen, og ingenting fjernes. Analyzer gjenopprettes bare for kontoer uten Analyzer-data her. Innstillingene erstatter de nåværende MyInsta-innstillingene dine.",
+    "settings.backup.restoring": "Gjenoppretter sikkerhetskopien…",
+    "settings.backup.restored_title": "Sikkerhetskopien er gjenopprettet",
+    "settings.backup.restored_partly": "Sikkerhetskopien er delvis gjenopprettet",
+    "settings.backup.nothing_new": "Alt du valgte, fantes allerede på denne telefonen.",
+    "settings.backup.part_failed": "{part} kunne ikke gjenopprettes: {reason}",
     "settings.backup.import_failed": "Import mislyktes: {reason}",
     "settings.backup.import_flags": "Bruk også denne filens utviklerflagg på den gjeldende kontoen.",
     "settings.backup.import_help": "MyInsta-innstillinger importeres alltid. Utviklerflagg importeres bare når de velges.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Lagre de endrede eksperimentinnstillingene som en importerbar JSON-sikkerhetskopi.",
     "settings.backup_experiments.title": "Eksporter tilpassede innstillinger",
     "settings.backup_settings.aliases": "sikkerhetskopi gjenopprett innstillinger kopi",
-    "settings.backup_settings.summary": "Eksporter eller gjenopprett MyInsta-innstillinger. Instagram DevFlags har sin egen importfunksjon.",
+    "settings.backup_settings.summary": "Eksporter eller gjenopprett MyInsta-innstillinger, festede samtaler, tilbakekalte meldinger, Historikk og Analyzer. Instagram DevFlags har sin egen importfunksjon.",
     "settings.backup_settings.title": "Sikkerhetskopi",
     "settings.biometric_device_credential.summary": "Tillat uttrykkelig enhetens PIN-kode, mønster eller passord som alternativ til biometri. Konfigurer en enhetslås først.",
     "settings.biometric_device_credential.title": "Tillat enhetens skjermlås",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Spøkelsesmodus",
     "settings.ghostmod_status_navbar.summary": "Vis spøkelsesikonet når et personvernvalg i Spøkelsesmodus er aktivt.",
     "settings.ghostmod_status_navbar.title": "Spøkelsesstatusikon",
+    "settings.ghostmod_status_quick_only.summary": "Vis spøkelsesikonet bare når et alternativ med lynet er på. Alternativer uten lynet forblir på uten ikonet.",
+    "settings.ghostmod_status_quick_only.title": "Bare alternativer med lyn",
     "settings.help_settings.summary": "Veiledninger, feilrapporter og MyInsta-fellesskapet.",
     "settings.help_settings.title": "Hjelp",
     "settings.help_settings.aliases": "Hjelp og støtte",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta og menneskene bak det",
     "settings.home.advanced": "Instagram DevFlags og begrensede verktøy",
     "settings.home.appearance": "Temaer, skrifttyper, emoji, ikon og navigasjon",
-    "settings.home.backup": "Eksporter eller gjenopprett MyInsta-innstillinger",
+    "settings.home.backup": "Eksporter eller gjenopprett MyInsta-sikkerhetskopien din",
     "settings.home.distraction": "Blokker innhold, forslag og Meta AI",
     "settings.home.downloads": "Lagring, videokvalitet og buffer",
     "settings.home.feed": "Hjem, innlegg, likerklikk og bevegelser",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Sett etter svar",
     "settings.selected_description": "Valgt · {description}",
     "settings.settings_export.aliases": "sikkerhetskopi eksport innstillinger",
-    "settings.settings_export.summary": "Lagre MyInsta-innstillinger med et uttrykkelig, valgfritt valg for Instagram DevFlags.",
-    "settings.settings_export.title": "Eksporter MyInsta-innstillinger",
+    "settings.settings_export.summary": "Velg hva som skal lagres: innstillinger, festede samtaler, tilbakekalte meldinger, Historikk, Analyzer og mediene deres.",
+    "settings.settings_export.title": "Eksporter sikkerhetskopi",
     "settings.settings_import.aliases": "sikkerhetskopi import gjenopprett innstillinger",
-    "settings.settings_import.summary": "Forhåndsvis og gjenopprett en MyInsta-sikkerhetskopi. Selvstendige Instagram DevFlags bruker Avanserte alternativer.",
-    "settings.settings_import.title": "Importer MyInsta-innstillinger",
+    "settings.settings_import.summary": "Gjenopprett en MyInsta-sikkerhetskopi eller en innstillingsfil fra en eldre versjon. Selvstendige Instagram DevFlags bruker Avanserte alternativer.",
+    "settings.settings_import.title": "Importer sikkerhetskopi",
     "settings.settings_page.summary": "Personvern, medier og et mer personlig Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Lagre innlegg, reels, historier, meldinger og Instants i hver sin mappe (posts, reels, stories, dm, instants), inne i brukernavnmappen når den er på.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Kjente feil",
     "settings.update.not_checked": "Ikke sjekket ennå",
     "settings.update.notes_label": "{version} · Versjonsmerknader",
-    "settings.update.notes_missing": "Ingen versjonsmerknader ble oppgitt.",
     "settings.update.page": "Utgivelsesside",
     "settings.update.rollback": "Gå tilbake til forrige versjon",
     "settings.update.security": "Sikkerhet",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Tilbakestill alt",
     "navigation.reset_all_confirm": "Navigasjonslinjen og verktøylinjen for alle skjermtyper går tilbake til Instagrams rekkefølge, og skjermtypen går tilbake til Instagrams standard. Dine egne devflag forblir som de er. Deretter starter Instagram på nytt.",
     "navigation.quick.analyzer": "Analyzer",
+    "navigation.quick.analyzer_summary": "Følgere og kontoendringer",
+    "navigation.quick.analyzer_week": "Denne uken: {new} nye følgere, {lost} mistet",
     "navigation.quick.double_tap": "Dobbelttrykk på Hjem",
     "navigation.quick.double_tap_summary": "Det andre trykket åpner menyen i stedet for Instagrams eget andre trykk.",
     "navigation.quick.ghost": "Spøkelsesmodus",
     "navigation.quick.ghost_off": "Av",
     "navigation.quick.ghost_on": "På",
     "navigation.quick.history": "Historikk",
+    "navigation.quick.history_summary": "Innlegg, Reels og historier du har sett",
     "navigation.quick.media_center": "Mediesenter",
+    "navigation.quick.media_center_summary": "Nedlastinger og favoritter",
     "navigation.quick.opens_with": "Åpnes med",
     "navigation.quick.settings": "MyInsta-innstillinger",
+    "navigation.quick.settings_summary": "Temaer, Glass, bevegelser og sikkerhetskopi",
     "navigation.quick.shortcuts": "Snarveier",
     "navigation.quick.summary": "Sveip fra Hjem mot skjermen for snarveier til MyInsta. Trykk og langt trykk på Hjem fungerer som før.",
     "navigation.quick.swipe": "Sveip fra Hjem",
     "navigation.quick.swipe_summary": "Skyv til en snarvei og løft fingeren for å åpne den.",
     "navigation.quick.title": "Hurtignavigering",
     "navigation.quick.unsent": "Tilbakekalte meldinger",
+    "navigation.quick.unsent_summary": "Slettede meldinger lagret på denne telefonen",
     "navigation.screen.title": "Skjermtype",
     "navigation.screen.help": "Instagram bygger fanene og verktøylinjen til den valgte skjermen etter en omstart. Instagram-standard fjerner skjermtype-devflags, så kontoens egen skjerm kommer tilbake.",
     "navigation.screen.default": "Instagrams standard",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Dagens grense for listesider er nådd. Prøv igjen i morgen.",
     "analyzer.run.refuse.quick_budget": "Du har brukt dagens hurtigsjekker. Prøv igjen i morgen.",
     "analyzer.run.refuse.running": "En oppdatering pågår allerede.",
-    "analyzer.run.refuse.too_large": "Listene dine er for store for en fullsjekk. Det fungerer opptil 3 000 kontoer per liste.",
     "analyzer.run.stop.account": "Oppdateringen stoppet fordi kontoen ble byttet.",
     "analyzer.run.stop.arm_timeout": "Oppdateringen ble avbrutt fordi listen ikke ble åpnet i tide.",
     "analyzer.run.stop.cancelled": "Oppdateringen ble avbrutt.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Følger ble ikke åpnet i tide. Følgere er lagret.",
     "analyzer.run.stop.incomplete": "Listen stemte ikke med Instagrams tall, så ingen ble markert som tapt.",
     "analyzer.run.stop.interrupted": "Oppdateringen stoppet fordi du forlot listen. Det som ble lest, er lagret.",
-    "analyzer.run.stop.limit": "Oppdateringen stoppet ved den daglige grensen. Det som ble lest, er lagret.",
+    "analyzer.run.stop.limit": "Oppdateringen stoppet ved en grense. Det som ble lest, er lagret.",
     "analyzer.run.stop.page_timeout": "En side ble ikke lastet innen 20 sekunder, så oppdateringen stoppet. Oppdateringer er satt på pause en stund.",
     "analyzer.run.stop.safety": "Oppdateringen stoppet for å beskytte kontoen din. Oppdateringer er satt på pause en stund.",
     "analyzer.run.stop.stalled": "Listen sluttet å laste, så oppdateringen stoppet. Oppdateringer er satt på pause en stund.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "{list} ble lest til slutten.",
     "analyzer.outcome.incomplete": "{list} ble lest til slutten, men stemte ikke med Instagrams tall, så ingen ble markert som tapt.",
     "analyzer.outcome.interrupted": "Du forlot listen, så oppdateringen stoppet. Det som ble lest, er lagret.",
-    "analyzer.outcome.limit": "Den daglige grensen for listesider ble nådd. Det fortsetter i morgen.",
+    "analyzer.outcome.limit": "En grense ble nådd: dagens listesider eller 3 000 kontoer i én liste. Det som ble lest, er lagret, og ingen merkes som gått.",
     "analyzer.outcome.other": "Oppdateringen ble avsluttet.",
     "analyzer.outcome.page_timeout": "En side av {list} ble ikke lastet innen 20 sekunder. Det kan bety at Instagram bremser listeforespørsler, så MyInsta stoppet med en gang.",
     "analyzer.outcome.quick_done": "De nyeste følgerne ble lest til kjente kontoer dukket opp.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Ikke tilgjengelig nå",
     "analyzer.update.none_left": "Ingen igjen i dag",
     "analyzer.update.not_now": "Utilgjengelig",
+    "analyzer.update.partial": "En liste har over 3 000 kontoer: denne oppdateringen leser den ovenfra og ned til en grense. Den lagrer nye navn og endrede brukernavn for kontoene den leser, men kan ikke se hvem som har gått, eller hvem som ikke følger deg.",
     "analyzer.update.notify": "Varsle meg når den er tilgjengelig",
     "analyzer.update.quick_help": "Leser toppen av Følgere, der de nyeste er, til den møter kontoer den allerede kjenner. Finner nye følgere.",
     "analyzer.update.quick_pages": "1 til 3 sider",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Spill av",
     "media.center.users_sort.size": "Mest plass",
     "media.viewer.capture": "Lagre bilde",
+    "media.viewer.details": "Detaljer",
+    "media.viewer.chat_missing": "Denne samtalen er ikke lenger på denne telefonen",
+    "media.center.select_none": "Fjern alle valg",
     "media.viewer.captured": "Bildet er lagret som foto",
     "media.viewer.capture_failed": "Kunne ikke lagre bildet",
     "media.center.empty_filter": "Ingenting her med dette filteret.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Kunne ikke kopiere lydfilen",
     "settings.conversation_sounds.title": "Samtalelyder",
     "settings.conversation_sounds.summary": "En egen varsellyd for hver chat eller gruppe, så du vet hvem som skrev uten å åpne Instagram. Angi den i en chat fra MyInsta-valgknappen (⋮); denne listen viser chattene som har en.",
-    "settings.section.notifications": "VARSLER"
+    "settings.section.notifications": "VARSLER",
+    "settings.update.notes_missing": "Ingen versjonsmerknader ble oppgitt.",
+    "analyzer.run.refuse.too_large": "Listene dine er for store for en fullsjekk. Det fungerer opptil 3 000 kontoer per liste."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} utviklerflagg importert.",
       "other": "{count} utviklerflagg importert."
     },
+    "settings.backup.items": {
+      "one": "{count} element",
+      "other": "{count} elementer"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} konto",
+      "other": "{count} kontoer"
+    },
+    "settings.backup.people": {
+      "one": "{count} person i listene",
+      "other": "{count} personer i listene"
+    },
+    "settings.backup.import_history": {
+      "one": "Legger til {count} element i Historikk. Elementer som allerede er her, beholdes.",
+      "other": "Legger til {count} elementer i Historikk. Elementer som allerede er her, beholdes."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Gjenoppretter Analyzer for {count} konto. En konto med Analyzer-data på denne telefonen beholder sine egne.",
+      "other": "Gjenoppretter Analyzer for {count} kontoer. En konto med Analyzer-data på denne telefonen beholder sine egne."
+    },
+    "settings.backup.imported_history": {
+      "one": "{count} Historikk-element lagt til.",
+      "other": "{count} Historikk-elementer lagt til."
+    },
+    "settings.backup.imported_previews": {
+      "one": "{count} forhåndsvisning i Historikk lagt til.",
+      "other": "{count} forhåndsvisninger i Historikk lagt til."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Analyzer gjenopprettet for {count} konto.",
+      "other": "Analyzer gjenopprettet for {count} kontoer."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} konto hadde allerede Analyzer-data på denne telefonen og beholdt dem.",
+      "other": "{count} kontoer hadde allerede Analyzer-data på denne telefonen og beholdt dem."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} samtale festet på denne telefonen",
+      "other": "{count} samtaler festet på denne telefonen"
+    },
+    "settings.backup.messages": {
+      "one": "{count} melding",
+      "other": "{count} meldinger"
+    },
+    "settings.backup.files": {
+      "one": "{count} fil",
+      "other": "{count} filer"
+    },
+    "settings.backup.import_pins": {
+      "one": "Legger til {count} festet samtale til dem på denne telefonen.",
+      "other": "Legger til {count} festede samtaler til dem på denne telefonen."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Legger til {count} melding i arkivet ditt. Meldinger som allerede er her, beholdes.",
+      "other": "Legger til {count} meldinger i arkivet ditt. Meldinger som allerede er her, beholdes."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} festet samtale lagt til.",
+      "other": "{count} festede samtaler lagt til."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "{count} tilbakekalt melding lagt til.",
+      "other": "{count} tilbakekalte meldinger lagt til."
+    },
+    "settings.backup.imported_files": {
+      "one": "{count} lagret bilde, video eller talemelding lagt til.",
+      "other": "{count} lagrede bilder, videoer og talemeldinger lagt til."
+    },
     "settings.content_filters.entries": {
       "one": "{count} oppføring",
       "other": "{count} oppføringer"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} følger",
       "other": "{count} følger"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Minst {count} person har sluttet å følge deg siden {date}. Du har for mange følgere til at hele listen kan leses, så MyInsta kan ikke si hvem.",
+      "other": "Minst {count} personer har sluttet å følge deg siden {date}. Du har for mange følgere til at hele listen kan leses, så MyInsta kan ikke si hvem."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram viser {count} følger, og den lagrede listen din har {known}. En hurtigsjekk finner hvem som er ny; bare en fullsjekk kan vise hvem som har gått.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} bruker",
       "other": "{count} brukere"
+    },
+    "navigation.quick.new": {
+      "one": "{count} ny",
+      "other": "{count} nye"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} ny tilbakekalt melding",
+      "other": "{count} nye tilbakekalte meldinger"
     }
   }
 }

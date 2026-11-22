@@ -356,6 +356,20 @@
     "media.highlight.download": "Hent højdepunkt",
     "media.highlight.loading": "Indlæser højdepunkt…",
     "media.highlight.select": "Vælg højdepunkter",
+    "media.release.collapsed": "Skjult",
+    "media.release.expanded": "Udvidet",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Build",
+    "media.release.footer.channel": "Kanal",
+    "media.release.footer.version": "Version",
+    "media.release.heading": "Version {version} — {channel}-build {build}",
+    "media.release.section.added": "Nyt ({count})",
+    "media.release.section.fixed": "Rettet ({count})",
+    "media.release.section.gestures": "Skjulte bevægelser ({count})",
+    "media.release.section.improved": "Forbedret ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Fjernet ({count})",
+    "media.release.section.security": "Sikkerhed ({count})",
     "media.select.button": "Vælg opslag og højdepunkter",
     "media.select.limit": "Op til {count} elementer ad gangen",
     "media.select.not_selected": "Ikke valgt",
@@ -692,6 +706,7 @@
     "media.unsent.on": "INDFANGNING TIL",
     "media.unsent.once": "Vis én gang",
     "media.unsent.open_conversation": "Åbn samtale",
+    "media.unsent.other_account": "Modtaget på en anden konto · Nåede aldrig frem til denne telefon",
     "media.unsent.pause": "Sæt afspilning på pause",
     "media.unsent.photo": "Foto",
     "media.unsent.photos": "Fotos",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Klassisk",
     "navigation.appearance.compact": "Kompakt under scrolling",
     "navigation.appearance.compact_help": "Scrolling formindsker linjen til den valgte fane, på alle faner. I det adskilte layout beholder Søgning sin egen boble.",
+    "navigation.appearance.compact_reels": "Skjul bjælken på Reels",
+    "navigation.appearance.compact_reels_help": "På Reels skjuler scrolling hele bjælken, så videoen fylder skærmen. Fra: bjælken bliver på Reels, mens du scroller.",
     "navigation.appearance.continue": "Fortsæt redigering",
     "navigation.appearance.contrast": "Nogle ikonfarver kan have lav kontrast over lyst eller mørkt indhold. Øg uigennemsigtigheden, eller justér navigationsfarverne i Temaer.",
     "navigation.appearance.dimensions": "Størrelse og afstand",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Relationsindikator på profiler",
     "settings.advanced_settings.summary": "Instagram-udviklerindstillinger og begrænsede MyInsta-medlemsværktøjer.",
     "settings.advanced_settings.title": "Avancerede indstillinger",
-    "settings.allow_screenshots_dms.aliases": "skærmbillede screenshot skærmoptagelse",
-    "settings.allow_screenshots_dms.summary": "Tillad skærmbilleder i privatbeskeder, hvor Instagram normalt blokerer dem.",
-    "settings.allow_screenshots_dms.title": "Tillad skærmbilleder i privatbeskeder",
+    "settings.allow_screenshots_dms.aliases": "skærmbillede screenshot skærmoptagelse optag video recording",
+    "settings.allow_screenshots_dms.summary": "Tag skærmbilleder og optag skærmen overalt i Instagram, også i privatbeskeder, medier til visning én gang og historier. Instagram får det ikke at vide.",
+    "settings.allow_screenshots_dms.title": "Tillad skærmbilleder og skærmoptagelse",
     "settings.auto_ota_update.summary": "Kontrollér, når du åbner eller vender tilbage til Instagram. Giv besked, og vis nye udgivelsesnoter på Start. Downloads forbliver manuelle.",
     "settings.auto_ota_update.title": "Automatiske kontroller",
     "settings.back.instagram": "Tilbage til Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Vælg, hvor sikkerhedskopien skal gemmes.",
     "settings.backup.export_failed": "Eksport mislykkedes: {reason}",
     "settings.backup.export_flags": "Gem også den nuværende kontos ændrede udviklerflag.",
-    "settings.backup.export_help": "Gem dine MyInsta-indstillinger i en JSON-sikkerhedskopi. Udviklerflag er valgfrie.",
+    "settings.backup.export_help": "Gem en MyInsta-sikkerhedskopi som én ZIP-fil. Vælg, hvad den skal indeholde.",
     "settings.backup.file_failed": "Den valgte fil kunne ikke behandles",
     "settings.backup.flags": "Medtag udviklerflag",
     "settings.backup.flags_import_unavailable": "Udviklerflag kan ikke importeres i denne APK.",
     "settings.backup.flags_missing": "Denne fil indeholder ikke udviklerflag.",
     "settings.backup.flags_session_changed": "Den aktive Instagram-session er ændret eller kunne ikke bevares. Vælg filen igen for at medtage DevFlags. MyInsta-indstillinger kan stadig gendannes uden dem.",
     "settings.backup.flags_unavailable": "Udviklerflag er utilgængelige i denne APK.",
+    "settings.backup.area_locked": "Åbn og lås dette område op først for at tage det med.",
+    "settings.backup.part.history": "Historik",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Forhåndsvisninger i Historik",
+    "settings.backup.part.previews_detail": "Gemte forhåndsvisninger: {files} · {size}",
+    "settings.backup.part.analyzer": "Analyzer",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Beregner størrelse…",
+    "settings.backup.full": "Fuld sikkerhedskopi",
+    "settings.backup.full_help": "Alt nedenfor, som denne telefon har.",
+    "settings.backup.part.settings": "Indstillinger og temaer",
+    "settings.backup.part.settings_detail": "MyInsta-indstillinger og gemte temaer · {size}",
+    "settings.backup.part.pins": "Fastgjorte chats",
+    "settings.backup.part.unsent": "Tilbagekaldte beskeder",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Skjulte chats er ikke med.",
+    "settings.backup.part.media": "Medier fra tilbagekaldte beskeder",
+    "settings.backup.part.media_detail": "Gemte billeder, videoer og talebeskeder: {files} · {size}",
+    "settings.backup.part_unavailable": "Ikke tilgængelig i denne APK.",
+    "settings.backup.size_unknown": "Størrelsen er ikke tilgængelig.",
+    "settings.backup.export_private": "Filen er ikke krypteret. Alle, der har den, kan læse beskederne i den.",
+    "settings.backup.nothing_selected": "Vælg mindst én del.",
+    "settings.backup.import_parts": "Vælg, hvad der skal gendannes.",
+    "settings.backup.import_parts_dated": "Sikkerhedskopi fra {date}. Vælg, hvad der skal gendannes.",
+    "settings.backup.import_merge": "Fastgjorte chats, tilbagekaldte beskeder og Historik føjes til dem på denne telefon, og intet fjernes. Analyzer gendannes kun for konti uden Analyzer-data her. Indstillingerne erstatter dine nuværende MyInsta-indstillinger.",
+    "settings.backup.restoring": "Gendanner sikkerhedskopien…",
+    "settings.backup.restored_title": "Sikkerhedskopien er gendannet",
+    "settings.backup.restored_partly": "Sikkerhedskopien er delvist gendannet",
+    "settings.backup.nothing_new": "Alt det valgte var allerede på denne telefon.",
+    "settings.backup.part_failed": "{part} kunne ikke gendannes: {reason}",
     "settings.backup.import_failed": "Import mislykkedes: {reason}",
     "settings.backup.import_flags": "Anvend også denne fils udviklerflag på den nuværende konto.",
     "settings.backup.import_help": "MyInsta-indstillinger importeres altid. Udviklerflag importeres kun, når de vælges.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Gem dine ændrede eksperimentindstillinger som en JSON-sikkerhedskopi, der kan importeres.",
     "settings.backup_experiments.title": "Eksportér tilpassede indstillinger",
     "settings.backup_settings.aliases": "sikkerhedskopi gendan indstillinger kopi",
-    "settings.backup_settings.summary": "Eksportér eller gendan MyInsta-indstillinger. Instagram DevFlags har deres egen importfunktion.",
+    "settings.backup_settings.summary": "Eksportér eller gendan MyInsta-indstillinger, fastgjorte chats, tilbagekaldte beskeder, Historik og Analyzer. Instagram DevFlags har deres egen importfunktion.",
     "settings.backup_settings.title": "Sikkerhedskopi",
     "settings.biometric_device_credential.summary": "Tillad udtrykkeligt enhedens pinkode, mønster eller adgangskode som alternativ til biometri. Konfigurér først en enhedslås.",
     "settings.biometric_device_credential.title": "Tillad enhedens skærmlås",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Spøgelsestilstand, spøgelse, Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Vis spøgelsesikonet, når et privatlivsvalg i Spøgelsestilstand er aktivt.",
     "settings.ghostmod_status_navbar.title": "Spøgelsesstatusikon",
+    "settings.ghostmod_status_quick_only.summary": "Vis spøgelsesikonet kun, når et valg med lynet er slået til. Valg uden lynet forbliver slået til uden ikonet.",
+    "settings.ghostmod_status_quick_only.title": "Kun valg med lyn",
     "settings.help_settings.summary": "Vejledninger, fejlrapporter og MyInsta-fællesskabet.",
     "settings.help_settings.title": "Hjælp",
     "settings.help_settings.aliases": "Hjælp og support, hjælp, Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta og personerne bag det",
     "settings.home.advanced": "Instagram DevFlags og begrænsede værktøjer",
     "settings.home.appearance": "Temaer, skrifttyper, emojis, ikon og navigation",
-    "settings.home.backup": "Eksportér eller gendan MyInsta-indstillinger",
+    "settings.home.backup": "Eksportér eller gendan din MyInsta-sikkerhedskopi",
     "settings.home.distraction": "Bloker indhold, forslag og Meta AI",
     "settings.home.downloads": "Gemning, videokvalitet og cache",
     "settings.home.feed": "Start, opslag, likes og gestusser",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Set efter svar",
     "settings.selected_description": "Valgt · {description}",
     "settings.settings_export.aliases": "sikkerhedskopi eksport indstillinger",
-    "settings.settings_export.summary": "Gem MyInsta-indstillinger med et udtrykkeligt, valgfrit valg om Instagram DevFlags.",
-    "settings.settings_export.title": "Eksportér MyInsta-indstillinger",
+    "settings.settings_export.summary": "Vælg, hvad der skal gemmes: indstillinger, fastgjorte chats, tilbagekaldte beskeder, Historik, Analyzer og deres medier.",
+    "settings.settings_export.title": "Eksportér sikkerhedskopi",
     "settings.settings_import.aliases": "sikkerhedskopi import gendan indstillinger",
-    "settings.settings_import.summary": "Se og gendan en MyInsta-sikkerhedskopi. Selvstændige Instagram DevFlags bruger Avancerede indstillinger.",
-    "settings.settings_import.title": "Importér MyInsta-indstillinger",
+    "settings.settings_import.summary": "Gendan en MyInsta-sikkerhedskopi eller en indstillingsfil fra en ældre version. Selvstændige Instagram DevFlags bruger Avancerede indstillinger.",
+    "settings.settings_import.title": "Importér sikkerhedskopi",
     "settings.settings_page.summary": "Privatliv, medier og et mere personligt Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Gem opslag, reels, historier, beskeder og Instants i hver sin mappe (posts, reels, stories, dm, instants) inde i brugernavnemappen, når den er slået til.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Kendte problemer",
     "settings.update.not_checked": "Endnu ikke kontrolleret",
     "settings.update.notes_label": "{version} · Udgivelsesnoter",
-    "settings.update.notes_missing": "Der blev ikke angivet udgivelsesnoter.",
     "settings.update.page": "Udgivelsesside",
     "settings.update.rollback": "Tilbage til tidligere version",
     "settings.update.security": "Sikkerhed",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Nulstil alt",
     "navigation.reset_all_confirm": "Alle skærmtypers navigationslinje og værktøjslinje vender tilbage til Instagrams rækkefølge, og skærmtypen vender tilbage til Instagrams standard. Dine egne devflags forbliver, som de er. Derefter genstarter Instagram.",
     "navigation.quick.analyzer": "Analyzer",
+    "navigation.quick.analyzer_summary": "Følgere og kontoændringer",
+    "navigation.quick.analyzer_week": "Denne uge: {new} nye følgere, {lost} mistet",
     "navigation.quick.double_tap": "Dobbelttryk på Start",
     "navigation.quick.double_tap_summary": "Det andet tryk åbner menuen i stedet for Instagrams eget andet tryk.",
     "navigation.quick.ghost": "Spøgelsestilstand",
     "navigation.quick.ghost_off": "Fra",
     "navigation.quick.ghost_on": "Til",
     "navigation.quick.history": "Historik",
+    "navigation.quick.history_summary": "Opslag, Reels og historier, du har set",
     "navigation.quick.media_center": "Mediecenter",
+    "navigation.quick.media_center_summary": "Downloads og favoritter",
     "navigation.quick.opens_with": "Åbner med",
     "navigation.quick.settings": "MyInsta-indstillinger",
+    "navigation.quick.settings_summary": "Temaer, Glass, bevægelser og sikkerhedskopi",
     "navigation.quick.shortcuts": "Genveje",
     "navigation.quick.summary": "Stryg fra Start ind på skærmen for genveje til MyInsta. Tryk og hold på Start virker som før.",
     "navigation.quick.swipe": "Stryg fra Start",
     "navigation.quick.swipe_summary": "Glid hen på en genvej, og løft fingeren for at åbne den.",
     "navigation.quick.title": "Hurtig navigation",
     "navigation.quick.unsent": "Tilbagekaldte beskeder",
+    "navigation.quick.unsent_summary": "Slettede beskeder gemt på denne telefon",
     "navigation.screen.title": "Skærmtype",
     "navigation.screen.help": "Instagram opbygger den valgte skærms faner og værktøjslinje efter en genstart. Instagram-standard fjerner skærmtype-devflagene, så din kontos egen skærm vender tilbage.",
     "navigation.screen.default": "Instagrams standard",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Dagens grænse for listesider er nået. Prøv igen i morgen.",
     "analyzer.run.refuse.quick_budget": "Du har brugt dagens hurtigtjek. Prøv igen i morgen.",
     "analyzer.run.refuse.running": "En opdatering kører allerede.",
-    "analyzer.run.refuse.too_large": "Dine lister er for store til et fuldtjek. Det virker op til 3.000 konti pr. liste.",
     "analyzer.run.stop.account": "Opdateringen stoppede, fordi kontoen skiftede.",
     "analyzer.run.stop.arm_timeout": "Opdateringen blev annulleret, fordi listen ikke blev åbnet i tide.",
     "analyzer.run.stop.cancelled": "Opdateringen blev annulleret.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Følger blev ikke åbnet i tide. Følgere er gemt.",
     "analyzer.run.stop.incomplete": "Listen matchede ikke Instagrams tal, så ingen blev markeret som mistet.",
     "analyzer.run.stop.interrupted": "Opdateringen stoppede, fordi du forlod listen. Det læste er gemt.",
-    "analyzer.run.stop.limit": "Opdateringen stoppede ved den daglige grænse. Det læste er gemt.",
+    "analyzer.run.stop.limit": "Opdateringen stoppede ved en grænse. Det læste er gemt.",
     "analyzer.run.stop.page_timeout": "En side blev ikke indlæst inden for 20 sekunder, så opdateringen stoppede. Opdateringer er sat på pause et stykke tid.",
     "analyzer.run.stop.safety": "Opdateringen stoppede for at beskytte din konto. Opdateringer er sat på pause et stykke tid.",
     "analyzer.run.stop.stalled": "Listen holdt op med at indlæse, så opdateringen stoppede. Opdateringer er sat på pause et stykke tid.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "{list} blev læst til ende.",
     "analyzer.outcome.incomplete": "{list} blev læst til ende, men matchede ikke Instagrams tal, så ingen blev markeret som mistet.",
     "analyzer.outcome.interrupted": "Du forlod listen, så opdateringen stoppede. Det læste er gemt.",
-    "analyzer.outcome.limit": "Den daglige grænse for listesider blev nået. Det fortsætter i morgen.",
+    "analyzer.outcome.limit": "En grænse blev nået: dagens listesider eller 3.000 konti på én liste. Det læste er gemt, og ingen markeres som gået.",
     "analyzer.outcome.other": "Opdateringen sluttede.",
     "analyzer.outcome.page_timeout": "En side af {list} blev ikke indlæst inden for 20 sekunder. Det kan betyde, at Instagram sænker farten på listeanmodninger, så MyInsta stoppede med det samme.",
     "analyzer.outcome.quick_done": "De nyeste følgere blev læst, indtil kendte konti dukkede op.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Ikke tilgængelig nu",
     "analyzer.update.none_left": "Ingen tilbage",
     "analyzer.update.not_now": "Ikke tilgængelig",
+    "analyzer.update.partial": "En liste har over 3.000 konti: denne opdatering læser den oppefra indtil en grænse. Den gemmer nye navne og ændrede brugernavne for de konti, den læser, men kan ikke se, hvem der er gået, eller hvem der ikke følger dig.",
     "analyzer.update.notify": "Giv mig besked, når det er tilgængeligt",
     "analyzer.update.quick_help": "Læser toppen af Følgere, hvor de nyeste er, indtil den møder konti, den allerede kender. Finder nye følgere.",
     "analyzer.update.quick_pages": "1 til 3 sider",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Afspil",
     "media.center.users_sort.size": "Mest plads",
     "media.viewer.capture": "Gem billede",
+    "media.viewer.details": "Detaljer",
+    "media.viewer.chat_missing": "Denne samtale er ikke længere på denne telefon",
+    "media.center.select_none": "Fravælg alle",
     "media.viewer.captured": "Billede gemt som foto",
     "media.viewer.capture_failed": "Kunne ikke gemme billedet",
     "media.center.empty_filter": "Intet her med dette filter.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Lydfilen kunne ikke kopieres",
     "settings.conversation_sounds.title": "Samtalelyde",
     "settings.conversation_sounds.summary": "En anden notifikationslyd for hver chat eller gruppe, så du ved, hvem der skrev, uden at åbne Instagram. Indstil den i en chat via MyInsta-indstillingsknappen (⋮); listen viser de chats, der har en.",
-    "settings.section.notifications": "NOTIFIKATIONER"
+    "settings.section.notifications": "NOTIFIKATIONER",
+    "settings.update.notes_missing": "Der blev ikke angivet udgivelsesnoter.",
+    "analyzer.run.refuse.too_large": "Dine lister er for store til et fuldtjek. Det virker op til 3.000 konti pr. liste."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} udviklerflag importeret.",
       "other": "{count} udviklerflag importeret."
     },
+    "settings.backup.items": {
+      "one": "{count} element",
+      "other": "{count} elementer"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} konto",
+      "other": "{count} konti"
+    },
+    "settings.backup.people": {
+      "one": "{count} person på listerne",
+      "other": "{count} personer på listerne"
+    },
+    "settings.backup.import_history": {
+      "one": "Føjer {count} element til din Historik. Elementer, der allerede er her, bevares.",
+      "other": "Føjer {count} elementer til din Historik. Elementer, der allerede er her, bevares."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Gendanner Analyzer for {count} konto. En konto med Analyzer-data på denne telefon beholder sine egne.",
+      "other": "Gendanner Analyzer for {count} konti. En konto med Analyzer-data på denne telefon beholder sine egne."
+    },
+    "settings.backup.imported_history": {
+      "one": "{count} Historik-element tilføjet.",
+      "other": "{count} Historik-elementer tilføjet."
+    },
+    "settings.backup.imported_previews": {
+      "one": "{count} forhåndsvisning i Historik tilføjet.",
+      "other": "{count} forhåndsvisninger i Historik tilføjet."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Analyzer gendannet for {count} konto.",
+      "other": "Analyzer gendannet for {count} konti."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} konto havde allerede Analyzer-data på denne telefon og beholdt dem.",
+      "other": "{count} konti havde allerede Analyzer-data på denne telefon og beholdt dem."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} chat fastgjort på denne telefon",
+      "other": "{count} chats fastgjort på denne telefon"
+    },
+    "settings.backup.messages": {
+      "one": "{count} besked",
+      "other": "{count} beskeder"
+    },
+    "settings.backup.files": {
+      "one": "{count} fil",
+      "other": "{count} filer"
+    },
+    "settings.backup.import_pins": {
+      "one": "Føjer {count} fastgjort chat til dem på denne telefon.",
+      "other": "Føjer {count} fastgjorte chats til dem på denne telefon."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Føjer {count} besked til dit arkiv. Beskeder, der allerede er her, bevares.",
+      "other": "Føjer {count} beskeder til dit arkiv. Beskeder, der allerede er her, bevares."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} fastgjort chat tilføjet.",
+      "other": "{count} fastgjorte chats tilføjet."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "{count} tilbagekaldt besked tilføjet.",
+      "other": "{count} tilbagekaldte beskeder tilføjet."
+    },
+    "settings.backup.imported_files": {
+      "one": "{count} gemt billede, video eller talebesked tilføjet.",
+      "other": "{count} gemte billeder, videoer og talebeskeder tilføjet."
+    },
     "settings.content_filters.entries": {
       "one": "{count} post",
       "other": "{count} poster"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} følger",
       "other": "{count} følger"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Mindst {count} person er stoppet med at følge dig siden {date}. Du har for mange følgere til, at hele listen kan læses, så MyInsta kan ikke sige hvem.",
+      "other": "Mindst {count} personer er stoppet med at følge dig siden {date}. Du har for mange følgere til, at hele listen kan læses, så MyInsta kan ikke sige hvem."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram viser {count} følger, og din gemte liste har {known}. Et hurtigtjek finder, hvem der er ny; kun et fuldtjek kan vise, hvem der er gået.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} bruger",
       "other": "{count} brugere"
+    },
+    "navigation.quick.new": {
+      "one": "{count} ny",
+      "other": "{count} nye"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} ny tilbagekaldt besked",
+      "other": "{count} nye tilbagekaldte beskeder"
     }
   }
 }

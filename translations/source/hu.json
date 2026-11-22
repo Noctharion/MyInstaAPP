@@ -356,6 +356,20 @@
     "media.highlight.download": "Kiemelés letöltése",
     "media.highlight.loading": "Kiemelés betöltése…",
     "media.highlight.select": "Kiemelések kijelölése",
+    "media.release.collapsed": "Összecsukva",
+    "media.release.expanded": "Kibontva",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Build",
+    "media.release.footer.channel": "Csatorna",
+    "media.release.footer.version": "Verzió",
+    "media.release.heading": "{version} verzió — {channel} build {build}",
+    "media.release.section.added": "Új ({count})",
+    "media.release.section.fixed": "Javítva ({count})",
+    "media.release.section.gestures": "Rejtett gesztusok ({count})",
+    "media.release.section.improved": "Fejlesztve ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Eltávolítva ({count})",
+    "media.release.section.security": "Biztonság ({count})",
     "media.select.button": "Bejegyzések és kiemelések kijelölése",
     "media.select.limit": "Egyszerre legfeljebb {count} elem",
     "media.select.not_selected": "Nincs kijelölve",
@@ -692,6 +706,7 @@
     "media.unsent.on": "RÖGZÍTÉS BEKAPCSOLVA",
     "media.unsent.once": "Egyszer megtekinthető",
     "media.unsent.open_conversation": "Beszélgetés megnyitása",
+    "media.unsent.other_account": "Másik fiókon érkezett · Erre a telefonra sosem jutott el",
     "media.unsent.pause": "Lejátszás szüneteltetése",
     "media.unsent.photo": "Fotó",
     "media.unsent.photos": "Fotók",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Klasszikus",
     "navigation.appearance.compact": "Kompakt görgetéskor",
     "navigation.appearance.compact_help": "Görgetéskor a sáv a kiválasztott fülre zsugorodik, minden fülön. Különálló Keresés elrendezésben a Keresés megtartja a saját buborékját.",
+    "navigation.appearance.compact_reels": "Sáv elrejtése a Reelsben",
+    "navigation.appearance.compact_reels_help": "A Reelsben a görgetés az egész sávot elrejti, így a videó kitölti a képernyőt. Ki: a sáv görgetés közben is a Reelsben marad.",
     "navigation.appearance.continue": "Szerkesztés folytatása",
     "navigation.appearance.contrast": "Egyes ikonszínek alacsony kontrasztúak lehetnek világos vagy sötét tartalom felett. Növeld a fedettséget, vagy állítsd a navigáció színeit a Témákban.",
     "navigation.appearance.dimensions": "Méret és térköz",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Követési kapcsolat jelzése a profilon",
     "settings.advanced_settings.summary": "Instagram-fejlesztői beállítások és korlátozott MyInsta-tagi eszközök.",
     "settings.advanced_settings.title": "Haladó lehetőségek",
-    "settings.allow_screenshots_dms.aliases": "képernyőkép képernyőfotó rögzítés",
-    "settings.allow_screenshots_dms.summary": "Képernyőképek engedélyezése a DM-ekben ott is, ahol az Instagram általában tiltja.",
-    "settings.allow_screenshots_dms.title": "Képernyőképek engedélyezése a DM-ekben",
+    "settings.allow_screenshots_dms.aliases": "képernyőkép képernyőfotó rögzítés képernyőfelvétel felvétel videó recording",
+    "settings.allow_screenshots_dms.summary": "Készíts képernyőképet és képernyőfelvételt bárhol az Instagramon, a DM-ekben, az egyszer megtekinthető médiákban és a történetekben is. Az Instagram nem kap róla értesítést.",
+    "settings.allow_screenshots_dms.title": "Képernyőképek és képernyőfelvétel engedélyezése",
     "settings.auto_ota_update.summary": "Ellenőrzés az Instagram megnyitásakor vagy az alkalmazásba visszatérve. Értesítést küld, és a Kezdőlapon megjeleníti az új kiadási megjegyzéseket. A letöltés kézi marad.",
     "settings.auto_ota_update.title": "Automatikus ellenőrzés",
     "settings.back.instagram": "Vissza az Instagramhoz",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Válaszd ki a biztonsági mentés helyét.",
     "settings.backup.export_failed": "Az exportálás sikertelen: {reason}",
     "settings.backup.export_flags": "Az aktuális fiók módosított fejlesztői jelzőinek mentése is.",
-    "settings.backup.export_help": "MyInsta-beállításaid mentése JSON biztonsági mentésbe. A fejlesztői jelzők opcionálisak.",
+    "settings.backup.export_help": "MyInsta-mentés készítése egyetlen ZIP-fájlba. Válaszd ki, mit tartalmazzon.",
     "settings.backup.file_failed": "A kiválasztott fájlt nem sikerült feldolgozni",
     "settings.backup.flags": "Fejlesztői jelzők hozzáadása",
     "settings.backup.flags_import_unavailable": "Ebben az APK-ban nem importálhatók fejlesztői jelzők.",
     "settings.backup.flags_missing": "Ez a fájl nem tartalmaz fejlesztői jelzőket.",
     "settings.backup.flags_session_changed": "Az aktív Instagram-munkamenet megváltozott, vagy nem sikerült megtartani. A DevFlags hozzáadásához válaszd ki újra a fájlt. A MyInsta beállításai nélkülük is visszaállíthatók.",
     "settings.backup.flags_unavailable": "Ebben az APK-ban nem érhetők el fejlesztői jelzők.",
+    "settings.backup.area_locked": "A felvételéhez előbb nyisd meg és oldd fel ezt a részt.",
+    "settings.backup.part.history": "Előzmények",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Előzmények előnézetei",
+    "settings.backup.part.previews_detail": "Mentett előnézetek: {files} · {size}",
+    "settings.backup.part.analyzer": "Elemző",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Méret kiszámítása…",
+    "settings.backup.full": "Teljes mentés",
+    "settings.backup.full_help": "Minden lenti elem, ami ezen a telefonon megvan.",
+    "settings.backup.part.settings": "Beállítások és témák",
+    "settings.backup.part.settings_detail": "MyInsta-beállítások és mentett témák · {size}",
+    "settings.backup.part.pins": "Kitűzött csevegések",
+    "settings.backup.part.unsent": "Visszavont üzenetek",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. A rejtett csevegések kimaradnak.",
+    "settings.backup.part.media": "Visszavont üzenetek médiái",
+    "settings.backup.part.media_detail": "Mentett fotók, videók és hangüzenetek: {files} · {size}",
+    "settings.backup.part_unavailable": "Ebben az APK-ban nem érhető el.",
+    "settings.backup.size_unknown": "A méret nem érhető el.",
+    "settings.backup.export_private": "A fájl nincs titkosítva. Bárki, akinél megvan, elolvashatja a benne lévő üzeneteket.",
+    "settings.backup.nothing_selected": "Válassz legalább egy részt.",
+    "settings.backup.import_parts": "Válaszd ki, mit állítasz vissza.",
+    "settings.backup.import_parts_dated": "Mentés ekkor: {date}. Válaszd ki, mit állítasz vissza.",
+    "settings.backup.import_merge": "A kitűzött csevegések, a visszavont üzenetek és az Előzmények hozzáadódnak a telefonon lévőkhöz, és semmi sem törlődik. Az Elemző csak azoknál a fiókoknál tér vissza, amelyeknek itt nincsenek Elemző-adatai. A beállítások felülírják a jelenlegi MyInsta-beállításaidat.",
+    "settings.backup.restoring": "Mentés visszaállítása…",
+    "settings.backup.restored_title": "Mentés visszaállítva",
+    "settings.backup.restored_partly": "Mentés részben visszaállítva",
+    "settings.backup.nothing_new": "Minden kiválasztott elem már megvolt ezen a telefonon.",
+    "settings.backup.part_failed": "Nem sikerült visszaállítani: {part}. {reason}",
     "settings.backup.import_failed": "Az importálás sikertelen: {reason}",
     "settings.backup.import_flags": "E fájl fejlesztői jelzőinek alkalmazása is az aktuális fiókra.",
     "settings.backup.import_help": "A MyInsta beállításai mindig importálva lesznek. A fejlesztői jelzők csak kijelölés esetén.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Módosított kísérleti beállításaid mentése importálható JSON biztonsági mentésként.",
     "settings.backup_experiments.title": "Egyéni beállítások exportálása",
     "settings.backup_settings.aliases": "biztonsági mentés visszaállítás beállítások másolat",
-    "settings.backup_settings.summary": "MyInsta-beállítások exportálása vagy visszaállítása. Az Instagram DevFlags külön importálóval rendelkezik.",
+    "settings.backup_settings.summary": "MyInsta-beállítások, kitűzött csevegések, visszavont üzenetek, Előzmények és az Elemző exportálása vagy visszaállítása. Az Instagram DevFlags külön importálóval rendelkezik.",
     "settings.backup_settings.title": "Biztonsági mentés",
     "settings.biometric_device_credential.summary": "Kifejezetten engedélyezd az eszköz PIN-kódját, mintáját vagy jelszavát a biometria alternatívájaként. Előbb állíts be eszközzárat.",
     "settings.biometric_device_credential.title": "Eszköz képernyőzárának engedélyezése",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Szellem mód, szellem",
     "settings.ghostmod_status_navbar.summary": "Szellemikon megjelenítése, ha a Szellem mód bármely adatvédelmi beállítása aktív.",
     "settings.ghostmod_status_navbar.title": "Szellemállapot ikonja",
+    "settings.ghostmod_status_quick_only.summary": "A szellemikon csak akkor jelenik meg, ha egy villámmal jelölt opció be van kapcsolva. A villám nélküli opciók ikon nélkül maradnak bekapcsolva.",
+    "settings.ghostmod_status_quick_only.title": "Csak villámos opciók",
     "settings.help_settings.summary": "Útmutatók, hibajelentések és a MyInsta közössége.",
     "settings.help_settings.title": "Súgó",
     "settings.help_settings.aliases": "Súgó és támogatás, súgó, segítség",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta és a mögötte álló emberek",
     "settings.home.advanced": "Instagram DevFlags és korlátozott eszközök",
     "settings.home.appearance": "Témák, betűtípusok, emojik, ikon és navigáció",
-    "settings.home.backup": "MyInsta-beállítások exportálása vagy visszaállítása",
+    "settings.home.backup": "MyInsta-mentés exportálása vagy visszaállítása",
     "settings.home.distraction": "Tartalom, ajánlások és Meta AI letiltása",
     "settings.home.downloads": "Mentés, videóminőség és gyorsítótár",
     "settings.home.feed": "Kezdőlap, bejegyzések, lájkok és gesztusok",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Látva jelzés válasz után",
     "settings.selected_description": "Kiválasztva · {description}",
     "settings.settings_export.aliases": "biztonsági mentés exportálás beállítások",
-    "settings.settings_export.summary": "MyInsta-beállítások mentése, az Instagram DevFlags külön, opcionális kiválasztásával.",
-    "settings.settings_export.title": "MyInsta-beállítások exportálása",
+    "settings.settings_export.summary": "Válaszd ki, mit mentesz: beállítások, kitűzött csevegések, visszavont üzenetek, Előzmények, Elemző és ezek médiái.",
+    "settings.settings_export.title": "Mentés exportálása",
     "settings.settings_import.aliases": "biztonsági mentés importálás visszaállítás beállítások",
-    "settings.settings_import.summary": "MyInsta-mentés előnézete és visszaállítása. Önálló Instagram DevFlags esetén használd a Haladó lehetőségeket.",
-    "settings.settings_import.title": "MyInsta-beállítások importálása",
+    "settings.settings_import.summary": "MyInsta-mentés vagy egy régebbi verzió beállításfájljának visszaállítása. Önálló Instagram DevFlags esetén használd a Haladó lehetőségeket.",
+    "settings.settings_import.title": "Mentés importálása",
     "settings.settings_page.summary": "Adatvédelem, média és személyesebb Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Posztok, Reelsek, történetek, üzenetek és Instantok mentése külön mappákba (posts, reels, stories, dm, instants), a felhasználónév-mappán belül, ha az be van kapcsolva.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Ismert hibák",
     "settings.update.not_checked": "Még nincs ellenőrizve",
     "settings.update.notes_label": "{version} · Kiadási megjegyzések",
-    "settings.update.notes_missing": "Nincsenek kiadási megjegyzések.",
     "settings.update.page": "Kiadás oldala",
     "settings.update.rollback": "Visszaállás korábbi verzióra",
     "settings.update.security": "Biztonság",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Összes visszaállítása",
     "navigation.reset_all_confirm": "Minden képernyőtípus navigációs sávja és eszköztára visszaáll az Instagram sorrendjére, a képernyőtípus pedig az Instagram alapértelmezettjére. A saját devflagjeid változatlanok maradnak. Ezután az Instagram újraindul.",
     "navigation.quick.analyzer": "Elemző",
+    "navigation.quick.analyzer_summary": "Követők és fiókváltozások",
+    "navigation.quick.analyzer_week": "Ezen a héten: {new} új követő, {lost} elvesztett",
     "navigation.quick.double_tap": "Dupla koppintás a Kezdőlapra",
     "navigation.quick.double_tap_summary": "A második koppintás a menüt nyitja meg az Instagram saját második koppintása helyett.",
     "navigation.quick.ghost": "Szellem mód",
     "navigation.quick.ghost_off": "Ki",
     "navigation.quick.ghost_on": "Be",
     "navigation.quick.history": "Előzmények",
+    "navigation.quick.history_summary": "Bejegyzések, Reels-videók és történetek, amelyeket láttál",
     "navigation.quick.media_center": "Médiaközpont",
+    "navigation.quick.media_center_summary": "Letöltések és kedvencek",
     "navigation.quick.opens_with": "Megnyitás módja",
     "navigation.quick.settings": "MyInsta-beállítások",
+    "navigation.quick.settings_summary": "Témák, Glass, gesztusok és mentés",
     "navigation.quick.shortcuts": "Parancsikonok",
     "navigation.quick.summary": "Húzz a Kezdőlap gombtól a képernyő felé a MyInsta parancsikonjaihoz. A Kezdőlap koppintása és nyomva tartása a korábbiak szerint működik.",
     "navigation.quick.swipe": "Húzás a Kezdőlapról",
     "navigation.quick.swipe_summary": "Csúsztasd az ujjad egy parancsikonra, majd emeld fel a megnyitáshoz.",
     "navigation.quick.title": "Gyors navigáció",
     "navigation.quick.unsent": "Visszavont üzenetek",
+    "navigation.quick.unsent_summary": "Törölt üzenetek, ezen a telefonon megőrizve",
     "navigation.screen.title": "Képernyőtípus",
     "navigation.screen.help": "Az Instagram újraindítás után építi fel a kiválasztott képernyő füleit és eszköztárát. Az Instagram alapértelmezett eltávolítja a képernyőtípus devflagjeit, így a fiókod saját képernyője tér vissza.",
     "navigation.screen.default": "Instagram alapértelmezett",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "A mai listaoldal-korlát elérve. Próbáld újra holnap.",
     "analyzer.run.refuse.quick_budget": "Felhasználtad a mai gyorskontrollokat. Próbáld újra holnap.",
     "analyzer.run.refuse.running": "Egy frissítés már fut.",
-    "analyzer.run.refuse.too_large": "A listáid túl nagyok a teljes frissítéshez. Listánként legfeljebb 3000 fiókig működik.",
     "analyzer.run.stop.account": "A frissítés leállt, mert a fiók megváltozott.",
     "analyzer.run.stop.arm_timeout": "A frissítés megszakadt, mert nem nyitottad meg időben a listát.",
     "analyzer.run.stop.cancelled": "Frissítés megszakítva.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "A Követések nem lett megnyitva időben. A Követők mentve.",
     "analyzer.run.stop.incomplete": "A lista nem egyezett az Instagram számával, ezért senki sem lett elveszettnek jelölve.",
     "analyzer.run.stop.interrupted": "A frissítés leállt, mert kiléptél a listából. A beolvasott adatok mentve lettek.",
-    "analyzer.run.stop.limit": "A frissítés a napi korlátnál leállt. A beolvasott adatok mentve lettek.",
+    "analyzer.run.stop.limit": "A frissítés egy korlátnál leállt. A beolvasott adatok mentve lettek.",
     "analyzer.run.stop.page_timeout": "Egy oldal 20 másodpercen belül nem töltődött be, ezért a frissítés leállt. A frissítések egy időre szünetelnek.",
     "analyzer.run.stop.safety": "A frissítés a fiókod védelmében leállt. A frissítések egy időre szünetelnek.",
     "analyzer.run.stop.stalled": "A lista nem töltődött tovább, ezért a frissítés leállt. A frissítések egy időre szünetelnek.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "A lista ({list}) végig be lett olvasva.",
     "analyzer.outcome.incomplete": "A lista ({list}) végig be lett olvasva, de nem egyezett az Instagram számával, ezért senki sem lett elveszettnek jelölve.",
     "analyzer.outcome.interrupted": "Kiléptél a listából, ezért a frissítés leállt. A beolvasott adatok mentve lettek.",
-    "analyzer.outcome.limit": "A listaoldalak napi korlátja elérve. Holnap folytatódik.",
+    "analyzer.outcome.limit": "Korlát elérve: a mai listaoldalak vagy egy listán 3000 fiók. A beolvasott adatok mentve lettek, és senki sincs távozottként megjelölve.",
     "analyzer.outcome.other": "A frissítés véget ért.",
     "analyzer.outcome.page_timeout": "A lista ({list}) egyik oldala 20 másodpercen belül nem töltődött be. Ez azt jelentheti, hogy az Instagram lassítja a listakéréseket, ezért a MyInsta azonnal leállt.",
     "analyzer.outcome.quick_done": "A legújabb követők beolvasása addig tartott, amíg ismert fiókok nem jelentek meg.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Most nem érhető el",
     "analyzer.update.none_left": "Mára nem maradt",
     "analyzer.update.not_now": "Nem érhető el",
+    "analyzer.update.partial": "Egy listán több mint 3000 fiók van: ez a frissítés felülről olvassa egy korlátig. Megőrzi a beolvasott fiókok új neveit és felhasználónév-változásait, de nem tudja megállapítani, ki ment el, vagy ki nem követ téged.",
     "analyzer.update.notify": "Értesítést kérek, ha elérhető",
     "analyzer.update.quick_help": "Beolvassa a Követők tetejét, ahol a legújabbak vannak, amíg már ismert fiókokkal nem találkozik. Megtalálja az új követőket.",
     "analyzer.update.quick_pages": "1–3 oldal",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Lejátszás",
     "media.center.users_sort.size": "Legtöbb tárhely",
     "media.viewer.capture": "Képkocka mentése",
+    "media.viewer.details": "Részletek",
+    "media.viewer.chat_missing": "Ez a beszélgetés már nincs ezen a telefonon",
+    "media.center.select_none": "Kijelölés törlése",
     "media.viewer.captured": "Képkocka fotóként mentve",
     "media.viewer.capture_failed": "A képkocka nem menthető",
     "media.center.empty_filter": "Ezzel a szűrővel nincs itt semmi.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Nem sikerült a hangfájl másolása",
     "settings.conversation_sounds.title": "Beszélgetések hangjai",
     "settings.conversation_sounds.summary": "Minden csevegéshez vagy csoporthoz más értesítési hang, így az Instagram megnyitása nélkül is tudod, ki írt. Egy csevegésben a MyInsta beállítások gombjával (⋮) állíthatod be; ez a lista azokat a csevegéseket mutatja, amelyeknek van saját hangja.",
-    "settings.section.notifications": "ÉRTESÍTÉSEK"
+    "settings.section.notifications": "ÉRTESÍTÉSEK",
+    "settings.update.notes_missing": "Nincsenek kiadási megjegyzések.",
+    "analyzer.run.refuse.too_large": "A listáid túl nagyok a teljes frissítéshez. Listánként legfeljebb 3000 fiókig működik."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} fejlesztői jelző importálva.",
       "other": "{count} fejlesztői jelző importálva."
     },
+    "settings.backup.items": {
+      "one": "{count} elem",
+      "other": "{count} elem"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} fiók",
+      "other": "{count} fiók"
+    },
+    "settings.backup.people": {
+      "one": "{count} személy a listákon",
+      "other": "{count} személy a listákon"
+    },
+    "settings.backup.import_history": {
+      "one": "{count} elemet ad hozzá az Előzményekhez. A már meglévő elemek megmaradnak.",
+      "other": "{count} elemet ad hozzá az Előzményekhez. A már meglévő elemek megmaradnak."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "{count} fiók Elemzőjét állítja vissza. Az a fiók, amelynek már vannak Elemző-adatai ezen a telefonon, megtartja a sajátjait.",
+      "other": "{count} fiók Elemzőjét állítja vissza. Az a fiók, amelynek már vannak Elemző-adatai ezen a telefonon, megtartja a sajátjait."
+    },
+    "settings.backup.imported_history": {
+      "one": "{count} elem hozzáadva az Előzményekhez.",
+      "other": "{count} elem hozzáadva az Előzményekhez."
+    },
+    "settings.backup.imported_previews": {
+      "one": "{count} Előzmények-előnézet hozzáadva.",
+      "other": "{count} Előzmények-előnézet hozzáadva."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "{count} fiók Elemzője visszaállítva.",
+      "other": "{count} fiók Elemzője visszaállítva."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} fióknak már voltak Elemző-adatai ezen a telefonon, és megtartotta őket.",
+      "other": "{count} fióknak már voltak Elemző-adatai ezen a telefonon, és megtartotta őket."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} kitűzött csevegés ezen a telefonon",
+      "other": "{count} kitűzött csevegés ezen a telefonon"
+    },
+    "settings.backup.messages": {
+      "one": "{count} üzenet",
+      "other": "{count} üzenet"
+    },
+    "settings.backup.files": {
+      "one": "{count} fájl",
+      "other": "{count} fájl"
+    },
+    "settings.backup.import_pins": {
+      "one": "{count} kitűzött csevegést ad hozzá a telefonon lévőkhöz.",
+      "other": "{count} kitűzött csevegést ad hozzá a telefonon lévőkhöz."
+    },
+    "settings.backup.import_unsent": {
+      "one": "{count} üzenetet ad hozzá az archívumodhoz. A már meglévő üzenetek megmaradnak.",
+      "other": "{count} üzenetet ad hozzá az archívumodhoz. A már meglévő üzenetek megmaradnak."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} kitűzött csevegés hozzáadva.",
+      "other": "{count} kitűzött csevegés hozzáadva."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "{count} visszavont üzenet hozzáadva.",
+      "other": "{count} visszavont üzenet hozzáadva."
+    },
+    "settings.backup.imported_files": {
+      "one": "{count} mentett fotó, videó vagy hangüzenet hozzáadva.",
+      "other": "{count} mentett fotó, videó vagy hangüzenet hozzáadva."
+    },
     "settings.content_filters.entries": {
       "one": "{count} tétel",
       "other": "{count} tétel"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} követés",
       "other": "{count} követés"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Legalább {count} ember nem követ téged {date} óta. Túl sok követőd van ahhoz, hogy a teljes lista beolvasható legyen, ezért a MyInsta nem tudja megmondani, kik.",
+      "other": "Legalább {count} ember nem követ téged {date} óta. Túl sok követőd van ahhoz, hogy a teljes lista beolvasható legyen, ezért a MyInsta nem tudja megmondani, kik."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Az Instagram {count} követőt mutat, a mentett listádon pedig {known} van. A gyorskontroll megtalálja az újakat; csak a teljes frissítés mutatja meg, ki ment el.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} felhasználó",
       "other": "{count} felhasználó"
+    },
+    "navigation.quick.new": {
+      "one": "{count} új",
+      "other": "{count} új"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} új visszavont üzenet",
+      "other": "{count} új visszavont üzenet"
     }
   }
 }

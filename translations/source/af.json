@@ -356,6 +356,20 @@
     "media.highlight.download": "Laai hoogtepunt af",
     "media.highlight.loading": "Laai hoogtepunt…",
     "media.highlight.select": "Kies hoogtepunte",
+    "media.release.collapsed": "Ingevou",
+    "media.release.expanded": "Uitgevou",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Bouweergawe",
+    "media.release.footer.channel": "Kanaal",
+    "media.release.footer.version": "Weergawe",
+    "media.release.heading": "Weergawe {version} — {channel}, bouweergawe {build}",
+    "media.release.section.added": "Bygevoeg ({count})",
+    "media.release.section.fixed": "Reggestel ({count})",
+    "media.release.section.gestures": "Versteekte gebare ({count})",
+    "media.release.section.improved": "Verbeter ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Verwyder ({count})",
+    "media.release.section.security": "Sekuriteit ({count})",
     "media.select.button": "Kies plasings en hoogtepunte",
     "media.select.limit": "Tot {count} items op 'n slag",
     "media.select.not_selected": "Nie gekies nie",
@@ -692,6 +706,7 @@
     "media.unsent.on": "VASLEGGING AAN",
     "media.unsent.once": "Bekyk een keer",
     "media.unsent.open_conversation": "Maak gesprek oop",
+    "media.unsent.other_account": "Op ’n ander rekening ontvang · Het nooit hierdie foon bereik nie",
     "media.unsent.pause": "Onderbreek afspeel",
     "media.unsent.photo": "Foto",
     "media.unsent.photos": "Foto's",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Klassiek",
     "navigation.appearance.compact": "Kompak tydens blaai",
     "navigation.appearance.compact_help": "Blaai verklein die balk tot die gekose oortjie, op elke oortjie. In die geskeide uitleg hou Soek sy eie borrel.",
+    "navigation.appearance.compact_reels": "Versteek die balk op Reels",
+    "navigation.appearance.compact_reels_help": "Op Reels versteek blaai die hele balk sodat die video die skerm vul. Af: die balk bly op Reels terwyl jy blaai.",
     "navigation.appearance.continue": "Wysig verder",
     "navigation.appearance.contrast": "Sommige ikoonkleure kan lae kontras oor helder of donker inhoud hê. Verhoog die ondeursigtigheid of pas die navigasiekleure aan in Temas.",
     "navigation.appearance.dimensions": "Grootte en spasiëring",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Profiel se volgverhouding-aanwyser",
     "settings.advanced_settings.summary": "Instagram-ontwikkelaarinstellings en beperkte MyInsta-lidnutsgoed.",
     "settings.advanced_settings.title": "Gevorderde opsies",
-    "settings.allow_screenshots_dms.aliases": "skermkiekie skermvaslegging",
-    "settings.allow_screenshots_dms.summary": "Laat skermkiekies toe in DM's waar Instagram dit normaalweg blokkeer.",
-    "settings.allow_screenshots_dms.title": "Laat skermkiekies in DM's toe",
+    "settings.allow_screenshots_dms.aliases": "skermkiekie skermvaslegging skermopname opneem video screenshot recording",
+    "settings.allow_screenshots_dms.summary": "Neem skermkiekies en neem die skerm op oral in Instagram, insluitend DM’s, eenmalige media en Stories. Instagram word nie ingelig nie.",
+    "settings.allow_screenshots_dms.title": "Laat skermkiekies en skermopname toe",
     "settings.auto_ota_update.summary": "Kontroleer wanneer jy Instagram oopmaak of daarna terugkeer. Stel jou in kennis en wys nuwe vrystellingsnotas op Tuis. Aflaaie bly handmatig.",
     "settings.auto_ota_update.title": "Outomatiese kontroles",
     "settings.back.instagram": "Terug na Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Kies waar om die rugsteun te stoor.",
     "settings.backup.export_failed": "Uitvoer het misluk: {reason}",
     "settings.backup.export_flags": "Stoor ook die huidige rekening se gewysigde ontwikkelaarvlae.",
-    "settings.backup.export_help": "Stoor jou MyInsta-instellings in 'n JSON-rugsteun. Ontwikkelaarvlae is opsioneel.",
+    "settings.backup.export_help": "Stoor ’n MyInsta-rugsteun as een ZIP-lêer. Kies wat dit insluit.",
     "settings.backup.file_failed": "Die gekose lêer kon nie verwerk word nie",
     "settings.backup.flags": "Sluit ontwikkelaarvlae in",
     "settings.backup.flags_import_unavailable": "Ontwikkelaarvlae kan nie in hierdie APK ingevoer word nie.",
     "settings.backup.flags_missing": "Hierdie lêer bevat nie ontwikkelaarvlae nie.",
     "settings.backup.flags_session_changed": "Die aktiewe Instagram-sessie het verander of kon nie behou word nie. Kies die lêer weer om DevFlags in te sluit. MyInsta-instellings kan steeds daarsonder herstel word.",
     "settings.backup.flags_unavailable": "Ontwikkelaarvlae is nie in hierdie APK beskikbaar nie.",
+    "settings.backup.area_locked": "Maak hierdie afdeling eers oop en ontsluit dit om dit in te sluit.",
+    "settings.backup.part.history": "Historie",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Historie-voorskoue",
+    "settings.backup.part.previews_detail": "Gestoorde voorskoue: {files} · {size}",
+    "settings.backup.part.analyzer": "Analyzer",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Bereken grootte…",
+    "settings.backup.full": "Volledige rugsteun",
+    "settings.backup.full_help": "Alles hieronder wat op hierdie foon is.",
+    "settings.backup.part.settings": "Instellings en temas",
+    "settings.backup.part.settings_detail": "MyInsta-instellings en gestoorde temas · {size}",
+    "settings.backup.part.pins": "Vasgespelde kletse",
+    "settings.backup.part.unsent": "Teruggetrekte boodskappe",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Versteekte kletse word uitgelaat.",
+    "settings.backup.part.media": "Media van teruggetrekte boodskappe",
+    "settings.backup.part.media_detail": "Gestoorde foto’s, video’s en stemboodskappe: {files} · {size}",
+    "settings.backup.part_unavailable": "Nie in hierdie APK beskikbaar nie.",
+    "settings.backup.size_unknown": "Grootte nie beskikbaar nie.",
+    "settings.backup.export_private": "Die lêer is nie geënkripteer nie. Enigiemand wat dit het, kan die boodskappe daarin lees.",
+    "settings.backup.nothing_selected": "Kies minstens een deel.",
+    "settings.backup.import_parts": "Kies wat om te herstel.",
+    "settings.backup.import_parts_dated": "Rugsteun van {date}. Kies wat om te herstel.",
+    "settings.backup.import_merge": "Vasgespelde kletse, teruggetrekte boodskappe en Historie word by dié op hierdie foon gevoeg, en niks word verwyder nie. Die Analyzer word net herstel vir rekeninge sonder Analyzer-data hier. Instellings vervang jou huidige MyInsta-instellings.",
+    "settings.backup.restoring": "Herstel rugsteun…",
+    "settings.backup.restored_title": "Rugsteun herstel",
+    "settings.backup.restored_partly": "Rugsteun gedeeltelik herstel",
+    "settings.backup.nothing_new": "Alles wat jy gekies het, was reeds op hierdie foon.",
+    "settings.backup.part_failed": "{part} kon nie herstel word nie: {reason}",
     "settings.backup.import_failed": "Invoer het misluk: {reason}",
     "settings.backup.import_flags": "Pas ook hierdie lêer se ontwikkelaarvlae op die huidige rekening toe.",
     "settings.backup.import_help": "MyInsta-instellings word altyd ingevoer. Ontwikkelaarvlae word slegs ingevoer wanneer gekies.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Stoor jou gewysigde eksperimentinstellings as 'n invoerbare JSON-rugsteun.",
     "settings.backup_experiments.title": "Voer pasgemaakte instellings uit",
     "settings.backup_settings.aliases": "rugsteun herstel instellings kopie",
-    "settings.backup_settings.summary": "Voer MyInsta-instellings uit of herstel hulle. Instagram DevFlags het hul eie invoerder.",
+    "settings.backup_settings.summary": "Voer MyInsta-instellings, vasgespelde kletse, teruggetrekte boodskappe, Historie en die Analyzer uit of herstel dit. Instagram DevFlags het hul eie invoerder.",
     "settings.backup_settings.title": "Rugsteun",
     "settings.biometric_device_credential.summary": "Laat die toestel se PIN, patroon of wagwoord uitdruklik as alternatief vir biometrie toe. Stel eers toestelvergrendeling op.",
     "settings.biometric_device_credential.title": "Laat toestel se skermslot toe",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Spookmodus, spook, Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Wys die spookikoon terwyl enige Spookmodus-privaatheidsopsie aktief is.",
     "settings.ghostmod_status_navbar.title": "Spookstatusikoon",
+    "settings.ghostmod_status_quick_only.summary": "Wys die spookikoon net terwyl ’n opsie met die weerlig aan is. Opsies sonder die weerlig bly aan sonder die ikoon.",
+    "settings.ghostmod_status_quick_only.title": "Net weerligopsies",
     "settings.help_settings.summary": "Gidse, foutverslae en die MyInsta-gemeenskap.",
     "settings.help_settings.title": "Hulp",
     "settings.help_settings.aliases": "Hulp en ondersteuning, hulp, Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta en die mense daaragter",
     "settings.home.advanced": "Instagram DevFlags en beperkte nutsgoed",
     "settings.home.appearance": "Temas, lettertipes, emoji, ikoon en navigasie",
-    "settings.home.backup": "Voer MyInsta-instellings uit of herstel hulle",
+    "settings.home.backup": "Voer jou MyInsta-rugsteun uit of herstel dit",
     "settings.home.distraction": "Blokkeer inhoud, voorstelle en Meta AI",
     "settings.home.downloads": "Stoor, videogehalte en kasgeheue",
     "settings.home.feed": "Tuis, plasings, hou-van-aksies en gebare",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Gesien ná 'n antwoord",
     "settings.selected_description": "Gekies · {description}",
     "settings.settings_export.aliases": "rugsteun uitvoer instellings",
-    "settings.settings_export.summary": "Stoor MyInsta-instellings met 'n uitdruklike opsionele keuse vir Instagram DevFlags.",
-    "settings.settings_export.title": "Voer MyInsta-instellings uit",
+    "settings.settings_export.summary": "Kies wat om te stoor: instellings, vasgespelde kletse, teruggetrekte boodskappe, Historie, die Analyzer en hul media.",
+    "settings.settings_export.title": "Voer rugsteun uit",
     "settings.settings_import.aliases": "rugsteun invoer herstel instellings",
-    "settings.settings_import.summary": "Bekyk en herstel 'n MyInsta-rugsteun. Gebruik Gevorderde opsies vir losstaande Instagram DevFlags.",
-    "settings.settings_import.title": "Voer MyInsta-instellings in",
+    "settings.settings_import.summary": "Herstel ’n MyInsta-rugsteun of ’n instellingslêer van ’n ouer weergawe. Gebruik Gevorderde opsies vir losstaande Instagram DevFlags.",
+    "settings.settings_import.title": "Voer rugsteun in",
     "settings.settings_page.summary": "Privaatheid, media en 'n meer persoonlike Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Stoor plasings, reels, stories, boodskappe en Instants in hul eie vouers (posts, reels, stories, dm, instants), binne die gebruikersnaamvouer wanneer dit aan is.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Bekende probleme",
     "settings.update.not_checked": "Nog nie nagegaan nie",
     "settings.update.notes_label": "{version} · Vrystellingsnotas",
-    "settings.update.notes_missing": "Geen vrystellingsnotas is verskaf nie.",
     "settings.update.page": "Vrystellingsbladsy",
     "settings.update.rollback": "Terugrol",
     "settings.update.security": "Sekuriteit",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Stel alles terug",
     "navigation.reset_all_confirm": "Elke skermtipe se navigasiebalk en nutsbalk keer terug na Instagram se volgorde en die skermtipe keer terug na Instagram se verstek. Jou eie devflags bly soos hulle is. Instagram herbegin dan.",
     "navigation.quick.analyzer": "Analyzer",
+    "navigation.quick.analyzer_summary": "Volgers en rekeningveranderinge",
+    "navigation.quick.analyzer_week": "Hierdie week: {new} nuwe volgers, {lost} verloor",
     "navigation.quick.double_tap": "Dubbeltik op Tuis",
     "navigation.quick.double_tap_summary": "Die tweede tik maak die kieslys oop in plaas van Instagram se eie tweede tik.",
     "navigation.quick.ghost": "Spookmodus",
     "navigation.quick.ghost_off": "Af",
     "navigation.quick.ghost_on": "Aan",
     "navigation.quick.history": "Historie",
+    "navigation.quick.history_summary": "Plasings, Reels en Stories wat jy gesien het",
     "navigation.quick.media_center": "Mediasentrum",
+    "navigation.quick.media_center_summary": "Aflaaie en gunstelinge",
     "navigation.quick.opens_with": "Maak oop met",
     "navigation.quick.settings": "MyInsta-instellings",
+    "navigation.quick.settings_summary": "Temas, Glass, gebare en rugsteun",
     "navigation.quick.shortcuts": "Kortpaaie",
     "navigation.quick.summary": "Swiep van Tuis na die skerm toe vir kortpaaie na MyInsta. Tik en inhou op Tuis werk soos voorheen.",
     "navigation.quick.swipe": "Swiep van Tuis af",
     "navigation.quick.swipe_summary": "Gly na 'n kortpad en lig jou vinger om dit oop te maak.",
     "navigation.quick.title": "Vinnige navigasie",
     "navigation.quick.unsent": "Teruggetrekte boodskappe",
+    "navigation.quick.unsent_summary": "Geskrapte boodskappe wat op hierdie foon gehou word",
     "navigation.screen.title": "Skermtipe",
     "navigation.screen.help": "Instagram bou die gekose skerm se oortjies en nutsbalk ná 'n herbegin. Instagram se verstek verwyder die skermtipe-devflags, so jou rekening se eie skerm kom terug.",
     "navigation.screen.default": "Instagram se verstek",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Vandag se limiet van lysbladsye is bereik. Probeer môre weer.",
     "analyzer.run.refuse.quick_budget": "Jy het vandag se kitskontroles gebruik. Probeer môre weer.",
     "analyzer.run.refuse.running": "'n Opdatering loop reeds.",
-    "analyzer.run.refuse.too_large": "Jou lyste is te groot vir 'n volledige opdatering. Dit werk tot 3 000 rekeninge per lys.",
     "analyzer.run.stop.account": "Opdatering gestop omdat die rekening verander het.",
     "analyzer.run.stop.arm_timeout": "Opdatering gekanselleer omdat die lys nie betyds oopgemaak is nie.",
     "analyzer.run.stop.cancelled": "Opdatering gekanselleer.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Volg is nie betyds oopgemaak nie. Volgers is gestoor.",
     "analyzer.run.stop.incomplete": "Die lys het nie met Instagram se telling ooreengestem nie, so niemand is as verloor gemerk nie.",
     "analyzer.run.stop.interrupted": "Opdatering gestop omdat jy die lys verlaat het. Wat gelees is, is gestoor.",
-    "analyzer.run.stop.limit": "Opdatering by die daaglikse limiet gestop. Wat gelees is, is gestoor.",
+    "analyzer.run.stop.limit": "Opdatering het by ’n limiet gestop. Wat gelees is, is gestoor.",
     "analyzer.run.stop.page_timeout": "'n Bladsy het nie binne 20 sekondes gelaai nie, so die opdatering het gestop. Opdaterings is vir 'n tydjie onderbreek.",
     "analyzer.run.stop.safety": "Opdatering gestop om jou rekening veilig te hou. Opdaterings is vir 'n tydjie onderbreek.",
     "analyzer.run.stop.stalled": "Die lys het gestop laai, so die opdatering het gestop. Opdaterings is vir 'n tydjie onderbreek.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "Jou {list} is tot aan die einde gelees.",
     "analyzer.outcome.incomplete": "Jou {list} is tot aan die einde gelees, maar het nie met Instagram se telling ooreengestem nie, so niemand is as verloor gemerk nie.",
     "analyzer.outcome.interrupted": "Jy het die lys verlaat, so die opdatering het gestop. Wat gelees is, is gestoor.",
-    "analyzer.outcome.limit": "Die daaglikse limiet van lysbladsye is bereik. Dit gaan môre voort.",
+    "analyzer.outcome.limit": "’n Limiet is bereik: vandag se lysbladsye, of 3 000 rekeninge in een lys. Wat gelees is, is gestoor, en niemand word as weg gemerk nie.",
     "analyzer.outcome.other": "Die opdatering het geëindig.",
     "analyzer.outcome.page_timeout": "'n Bladsy van jou {list} het nie binne 20 sekondes gelaai nie. Dit kan beteken Instagram vertraag lysversoeke, so MyInsta het dadelik gestop.",
     "analyzer.outcome.quick_done": "Die nuutste volgers is gelees totdat bekende rekeninge verskyn het.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Nou nie beskikbaar",
     "analyzer.update.none_left": "Geen meer vandag",
     "analyzer.update.not_now": "Nie beskikbaar",
+    "analyzer.update.partial": "’n Lys het meer as 3 000 rekeninge: hierdie opdatering lees dit van bo af tot by ’n limiet. Dit hou nuwe name en gebruikernaamveranderinge van die rekeninge wat dit lees, maar kan nie sê wie weg is of wie jou nie volg nie.",
     "analyzer.update.notify": "Laat weet my wanneer dit beskikbaar is",
     "analyzer.update.quick_help": "Lees die bopunt van Volgers, waar die nuutste is, totdat dit rekeninge raakloop wat dit reeds ken. Vind nuwe volgers.",
     "analyzer.update.quick_pages": "1 tot 3 bladsye",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Speel",
     "media.center.users_sort.size": "Grootte",
     "media.viewer.capture": "Vang raam",
+    "media.viewer.details": "Besonderhede",
+    "media.viewer.chat_missing": "Hierdie gesprek is nie meer op hierdie foon nie",
+    "media.center.select_none": "Ontkies alles",
     "media.viewer.captured": "Raam as foto gestoor",
     "media.viewer.capture_failed": "Kon nie hierdie raam stoor nie",
     "media.center.empty_filter": "Niks hier met hierdie filter nie.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Kon nie die klanklêer kopieer nie",
     "settings.conversation_sounds.title": "Gesprekklanke",
     "settings.conversation_sounds.summary": "'n Ander kennisgewingklank vir elke klets of groep, sodat jy weet wie geskryf het sonder om Instagram oop te maak. Stel dit in 'n klets met die MyInsta-opsiesknoppie (⋮); hierdie lys wys die kletse wat een het.",
-    "settings.section.notifications": "KENNISGEWINGS"
+    "settings.section.notifications": "KENNISGEWINGS",
+    "settings.update.notes_missing": "Geen vrystellingsnotas is verskaf nie.",
+    "analyzer.run.refuse.too_large": "Jou lyste is te groot vir 'n volledige opdatering. Dit werk tot 3 000 rekeninge per lys."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} ontwikkelaarvlag ingevoer.",
       "other": "{count} ontwikkelaarvlae ingevoer."
     },
+    "settings.backup.items": {
+      "one": "{count} item",
+      "other": "{count} items"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} rekening",
+      "other": "{count} rekeninge"
+    },
+    "settings.backup.people": {
+      "one": "{count} persoon in die lyste",
+      "other": "{count} mense in die lyste"
+    },
+    "settings.backup.import_history": {
+      "one": "Voeg {count} item by jou Historie. Items wat reeds hier is, bly.",
+      "other": "Voeg {count} items by jou Historie. Items wat reeds hier is, bly."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "Herstel die Analyzer van {count} rekening. ’n Rekening met Analyzer-data op hierdie foon hou sy eie.",
+      "other": "Herstel die Analyzer van {count} rekeninge. ’n Rekening met Analyzer-data op hierdie foon hou sy eie."
+    },
+    "settings.backup.imported_history": {
+      "one": "{count} Historie-item bygevoeg.",
+      "other": "{count} Historie-items bygevoeg."
+    },
+    "settings.backup.imported_previews": {
+      "one": "{count} Historie-voorskou bygevoeg.",
+      "other": "{count} Historie-voorskoue bygevoeg."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "Analyzer van {count} rekening herstel.",
+      "other": "Analyzer van {count} rekeninge herstel."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} rekening het reeds Analyzer-data op hierdie foon gehad en dit gehou.",
+      "other": "{count} rekeninge het reeds Analyzer-data op hierdie foon gehad en dit gehou."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} klets op hierdie foon vasgespeld",
+      "other": "{count} kletse op hierdie foon vasgespeld"
+    },
+    "settings.backup.messages": {
+      "one": "{count} boodskap",
+      "other": "{count} boodskappe"
+    },
+    "settings.backup.files": {
+      "one": "{count} lêer",
+      "other": "{count} lêers"
+    },
+    "settings.backup.import_pins": {
+      "one": "Voeg {count} vasgespelde klets by dié op hierdie foon.",
+      "other": "Voeg {count} vasgespelde kletse by dié op hierdie foon."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Voeg {count} boodskap by jou argief. Boodskappe wat reeds hier is, bly.",
+      "other": "Voeg {count} boodskappe by jou argief. Boodskappe wat reeds hier is, bly."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} vasgespelde klets bygevoeg.",
+      "other": "{count} vasgespelde kletse bygevoeg."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "{count} teruggetrekte boodskap bygevoeg.",
+      "other": "{count} teruggetrekte boodskappe bygevoeg."
+    },
+    "settings.backup.imported_files": {
+      "one": "{count} gestoorde foto, video of stemboodskap bygevoeg.",
+      "other": "{count} gestoorde foto’s, video’s en stemboodskappe bygevoeg."
+    },
     "settings.content_filters.entries": {
       "one": "{count} inskrywing",
       "other": "{count} inskrywings"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} volg",
       "other": "{count} volg"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "Minstens {count} persoon volg jou sedert {date} nie meer nie. Jy het te veel volgers om die hele lys te lees, dus kan MyInsta nie sê wie nie.",
+      "other": "Minstens {count} mense volg jou sedert {date} nie meer nie. Jy het te veel volgers om die hele lys te lees, dus kan MyInsta nie sê wie nie."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram wys {count} volger en jou gestoorde lys het {known}. 'n Kitskontrole vind wie nuut is; net 'n volledige opdatering kan sê wie weg is.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} gebruiker",
       "other": "{count} gebruikers"
+    },
+    "navigation.quick.new": {
+      "one": "{count} nuut",
+      "other": "{count} nuut"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} nuwe teruggetrekte boodskap",
+      "other": "{count} nuwe teruggetrekte boodskappe"
     }
   }
 }

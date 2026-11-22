@@ -356,6 +356,20 @@
     "media.highlight.download": "ดาวน์โหลดไฮไลต์",
     "media.highlight.loading": "กำลังโหลดไฮไลต์…",
     "media.highlight.select": "เลือกไฮไลต์",
+    "media.release.collapsed": "ยุบอยู่",
+    "media.release.expanded": "ขยายอยู่",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "บิลด์",
+    "media.release.footer.channel": "ช่อง",
+    "media.release.footer.version": "เวอร์ชัน",
+    "media.release.heading": "เวอร์ชัน {version} — {channel} บิลด์ {build}",
+    "media.release.section.added": "เพิ่มใหม่ ({count})",
+    "media.release.section.fixed": "แก้ไขแล้ว ({count})",
+    "media.release.section.gestures": "ท่าทางที่ซ่อนอยู่ ({count})",
+    "media.release.section.improved": "ปรับปรุงแล้ว ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "นำออกแล้ว ({count})",
+    "media.release.section.security": "ความปลอดภัย ({count})",
     "media.select.button": "เลือกโพสต์และไฮไลต์",
     "media.select.limit": "ได้สูงสุด {count} รายการต่อครั้ง",
     "media.select.not_selected": "ยังไม่เลือก",
@@ -692,6 +706,7 @@
     "media.unsent.on": "เปิดการเก็บสำเนา",
     "media.unsent.once": "ดูครั้งเดียว",
     "media.unsent.open_conversation": "เปิดการสนทนา",
+    "media.unsent.other_account": "ได้รับในบัญชีอื่น · ไม่เคยมาถึงโทรศัพท์เครื่องนี้",
     "media.unsent.pause": "หยุดเล่นชั่วคราว",
     "media.unsent.photo": "รูปภาพ",
     "media.unsent.photos": "รูปภาพ",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "คลาสสิก",
     "navigation.appearance.compact": "ย่อเมื่อเลื่อน",
     "navigation.appearance.compact_help": "การเลื่อนจะย่อแถบให้เหลือเฉพาะแท็บที่เลือก ในทุกแท็บ ในเลย์เอาต์แบบแยก การค้นหายังคงมีบับเบิลของตัวเอง",
+    "navigation.appearance.compact_reels": "ซ่อนแถบในรีลส์",
+    "navigation.appearance.compact_reels_help": "ในรีลส์ การเลื่อนจะซ่อนทั้งแถบเพื่อให้วิดีโอเต็มหน้าจอ ปิด: แถบยังอยู่ในรีลส์ขณะเลื่อน",
     "navigation.appearance.continue": "แก้ไขต่อ",
     "navigation.appearance.contrast": "สีไอคอนบางสีอาจมีคอนทราสต์ต่ำบนเนื้อหาที่สว่างหรือมืด เพิ่มความทึบหรือปรับสีการนำทางในธีม",
     "navigation.appearance.dimensions": "ขนาดและระยะห่าง",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "ตัวบ่งชี้ความสัมพันธ์บนโปรไฟล์",
     "settings.advanced_settings.summary": "การตั้งค่านักพัฒนา Instagram และเครื่องมือสมาชิก MyInsta ที่จำกัดการเข้าถึง",
     "settings.advanced_settings.title": "ตัวเลือกขั้นสูง",
-    "settings.allow_screenshots_dms.aliases": "ภาพหน้าจอ จับภาพหน้าจอ",
-    "settings.allow_screenshots_dms.summary": "อนุญาตให้จับภาพหน้าจอในข้อความส่วนตัวที่ Instagram มักบล็อกไว้",
-    "settings.allow_screenshots_dms.title": "อนุญาตภาพหน้าจอในข้อความส่วนตัว",
+    "settings.allow_screenshots_dms.aliases": "ภาพหน้าจอ จับภาพหน้าจอ บันทึกหน้าจอ อัดหน้าจอ วิดีโอ screenshot recording",
+    "settings.allow_screenshots_dms.summary": "จับภาพหน้าจอและบันทึกหน้าจอได้ทุกที่ใน Instagram รวมถึงข้อความส่วนตัว สื่อที่ดูได้ครั้งเดียว และสตอรี่ โดย Instagram จะไม่ได้รับแจ้ง",
+    "settings.allow_screenshots_dms.title": "อนุญาตภาพหน้าจอและการบันทึกหน้าจอ",
     "settings.auto_ota_update.summary": "ตรวจสอบเมื่อเปิดหรือกลับมาที่ Instagram แจ้งเตือนและแสดงบันทึกประจำรุ่นใหม่บนหน้าหลัก การดาวน์โหลดยังต้องทำด้วยตนเอง",
     "settings.auto_ota_update.title": "ตรวจสอบอัตโนมัติ",
     "settings.back.instagram": "กลับไปที่ Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "เลือกตำแหน่งบันทึกข้อมูลสำรอง",
     "settings.backup.export_failed": "ส่งออกไม่สำเร็จ: {reason}",
     "settings.backup.export_flags": "บันทึกแฟล็กนักพัฒนาที่แก้ไขของบัญชีปัจจุบันด้วย",
-    "settings.backup.export_help": "บันทึกการตั้งค่า MyInsta เป็นข้อมูลสำรอง JSON เลือกได้ว่าจะรวมแฟล็กนักพัฒนาหรือไม่",
+    "settings.backup.export_help": "บันทึกข้อมูลสำรอง MyInsta เป็นไฟล์ ZIP ไฟล์เดียว เลือกสิ่งที่จะรวมไว้",
     "settings.backup.file_failed": "ประมวลผลไฟล์ที่เลือกไม่ได้",
     "settings.backup.flags": "รวมแฟล็กนักพัฒนา",
     "settings.backup.flags_import_unavailable": "นำเข้าแฟล็กนักพัฒนาใน APK นี้ไม่ได้",
     "settings.backup.flags_missing": "ไฟล์นี้ไม่มีแฟล็กนักพัฒนา",
     "settings.backup.flags_session_changed": "เซสชัน Instagram ที่ใช้งานอยู่เปลี่ยนไปหรือคงไว้ไม่ได้ เลือกไฟล์อีกครั้งเพื่อรวม DevFlags ยังคืนค่าการตั้งค่า MyInsta โดยไม่รวมแฟล็กเหล่านี้ได้",
     "settings.backup.flags_unavailable": "แฟล็กนักพัฒนาไม่พร้อมใช้งานใน APK นี้",
+    "settings.backup.area_locked": "เปิดและปลดล็อกส่วนนี้ก่อนเพื่อรวมไว้",
+    "settings.backup.part.history": "ประวัติ",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "ภาพตัวอย่างในประวัติ",
+    "settings.backup.part.previews_detail": "ภาพตัวอย่างที่บันทึกไว้: {files} · {size}",
+    "settings.backup.part.analyzer": "ตัววิเคราะห์",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "กำลังคำนวณขนาด…",
+    "settings.backup.full": "สำรองข้อมูลทั้งหมด",
+    "settings.backup.full_help": "ทุกอย่างด้านล่างที่มีในโทรศัพท์เครื่องนี้",
+    "settings.backup.part.settings": "การตั้งค่าและธีม",
+    "settings.backup.part.settings_detail": "การตั้งค่า MyInsta และธีมที่บันทึกไว้ · {size}",
+    "settings.backup.part.pins": "แชทที่ปักหมุด",
+    "settings.backup.part.unsent": "ข้อความที่ยกเลิกการส่ง",
+    "settings.backup.part.unsent_detail": "{messages} · {size} ไม่รวมแชทที่ซ่อน",
+    "settings.backup.part.media": "สื่อของข้อความที่ยกเลิกการส่ง",
+    "settings.backup.part.media_detail": "รูปภาพ วิดีโอ และข้อความเสียงที่บันทึกไว้: {files} · {size}",
+    "settings.backup.part_unavailable": "ไม่มีใน APK นี้",
+    "settings.backup.size_unknown": "ไม่ทราบขนาด",
+    "settings.backup.export_private": "ไฟล์นี้ไม่ได้เข้ารหัส ใครก็ตามที่มีไฟล์นี้สามารถอ่านข้อความในไฟล์ได้",
+    "settings.backup.nothing_selected": "เลือกอย่างน้อยหนึ่งส่วน",
+    "settings.backup.import_parts": "เลือกสิ่งที่จะคืนค่า",
+    "settings.backup.import_parts_dated": "ข้อมูลสำรองจาก {date} เลือกสิ่งที่จะคืนค่า",
+    "settings.backup.import_merge": "แชทที่ปักหมุด ข้อความที่ยกเลิกการส่ง และประวัติ จะถูกเพิ่มเข้ากับที่มีอยู่ในโทรศัพท์เครื่องนี้ และไม่มีอะไรถูกลบ ตัววิเคราะห์จะกลับมาเฉพาะบัญชีที่ยังไม่มีข้อมูลตัววิเคราะห์ที่นี่ การตั้งค่าจะแทนที่การตั้งค่า MyInsta ปัจจุบันของคุณ",
+    "settings.backup.restoring": "กำลังคืนค่าข้อมูลสำรอง…",
+    "settings.backup.restored_title": "คืนค่าข้อมูลสำรองแล้ว",
+    "settings.backup.restored_partly": "คืนค่าข้อมูลสำรองได้บางส่วน",
+    "settings.backup.nothing_new": "ทุกอย่างที่เลือกมีอยู่ในโทรศัพท์เครื่องนี้แล้ว",
+    "settings.backup.part_failed": "คืนค่า {part} ไม่ได้: {reason}",
     "settings.backup.import_failed": "นำเข้าไม่สำเร็จ: {reason}",
     "settings.backup.import_flags": "ใช้แฟล็กนักพัฒนาจากไฟล์นี้กับบัญชีปัจจุบันด้วย",
     "settings.backup.import_help": "นำเข้าการตั้งค่า MyInsta เสมอ ส่วนนำเข้าแฟล็กนักพัฒนาเฉพาะเมื่อเลือกไว้",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "บันทึกการตั้งค่าทดลองที่แก้ไขเป็นข้อมูลสำรอง JSON ที่นำเข้าได้",
     "settings.backup_experiments.title": "ส่งออกการตั้งค่าที่กำหนดเอง",
     "settings.backup_settings.aliases": "สำรอง คืนค่า การตั้งค่า สำเนา",
-    "settings.backup_settings.summary": "ส่งออกหรือคืนค่าการตั้งค่า MyInsta ส่วน Instagram DevFlags มีเครื่องมือนำเข้าของตนเอง",
+    "settings.backup_settings.summary": "ส่งออกหรือคืนค่าการตั้งค่า MyInsta แชทที่ปักหมุด ข้อความที่ยกเลิกการส่ง ประวัติ และตัววิเคราะห์ ส่วน Instagram DevFlags มีตัวนำเข้าของตัวเอง",
     "settings.backup_settings.title": "สำรองข้อมูล",
     "settings.biometric_device_credential.summary": "อนุญาตให้ใช้ PIN รูปแบบ หรือรหัสผ่านของอุปกรณ์แทนชีวมิติอย่างชัดเจน ตั้งค่าการล็อกอุปกรณ์ก่อน",
     "settings.biometric_device_credential.title": "อนุญาตการล็อกหน้าจออุปกรณ์",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "โหมดผี Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "แสดงไอคอนผีเมื่อเปิดตัวเลือกความเป็นส่วนตัวใดก็ตามของโหมดผี",
     "settings.ghostmod_status_navbar.title": "ไอคอนสถานะผี",
+    "settings.ghostmod_status_quick_only.summary": "แสดงไอคอนผีเฉพาะเมื่อเปิดตัวเลือกที่มีสายฟ้า ตัวเลือกที่ไม่มีสายฟ้ายังเปิดอยู่โดยไม่แสดงไอคอน",
+    "settings.ghostmod_status_quick_only.title": "เฉพาะตัวเลือกสายฟ้า",
     "settings.help_settings.summary": "คู่มือ รายงานข้อผิดพลาด และชุมชน MyInsta",
     "settings.help_settings.title": "ความช่วยเหลือ",
     "settings.help_settings.aliases": "ความช่วยเหลือและการสนับสนุน Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta และผู้ที่อยู่เบื้องหลัง",
     "settings.home.advanced": "Instagram DevFlags และเครื่องมือที่จำกัดการใช้",
     "settings.home.appearance": "ธีม แบบอักษร อีโมจิ ไอคอน และการนำทาง",
-    "settings.home.backup": "ส่งออกหรือคืนค่าการตั้งค่า MyInsta",
+    "settings.home.backup": "ส่งออกหรือคืนค่าข้อมูลสำรอง MyInsta ของคุณ",
     "settings.home.distraction": "บล็อกเนื้อหา คำแนะนำ และ Meta AI",
     "settings.home.downloads": "การบันทึก คุณภาพวิดีโอ และแคช",
     "settings.home.feed": "หน้าหลัก โพสต์ ถูกใจ และท่าทาง",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "ดูแล้วหลังตอบกลับ",
     "settings.selected_description": "เลือกแล้ว · {description}",
     "settings.settings_export.aliases": "สำรอง ส่งออก การตั้งค่า",
-    "settings.settings_export.summary": "บันทึกการตั้งค่า MyInsta พร้อมตัวเลือกที่ชัดเจนว่าจะรวม Instagram DevFlags หรือไม่",
-    "settings.settings_export.title": "ส่งออกการตั้งค่า MyInsta",
+    "settings.settings_export.summary": "เลือกสิ่งที่จะบันทึก: การตั้งค่า แชทที่ปักหมุด ข้อความที่ยกเลิกการส่ง ประวัติ ตัววิเคราะห์ และสื่อของสิ่งเหล่านี้",
+    "settings.settings_export.title": "ส่งออกข้อมูลสำรอง",
     "settings.settings_import.aliases": "สำรอง นำเข้า คืนค่า การตั้งค่า",
-    "settings.settings_import.summary": "ดูตัวอย่างและคืนค่าข้อมูลสำรอง MyInsta ส่วน Instagram DevFlags แบบแยกเดี่ยวให้ใช้ตัวเลือกขั้นสูง",
-    "settings.settings_import.title": "นำเข้าการตั้งค่า MyInsta",
+    "settings.settings_import.summary": "คืนค่าข้อมูลสำรอง MyInsta หรือไฟล์การตั้งค่าจากเวอร์ชันเก่า ส่วน Instagram DevFlags แบบแยกเดี่ยวให้ใช้ตัวเลือกขั้นสูง",
+    "settings.settings_import.title": "นำเข้าข้อมูลสำรอง",
     "settings.settings_page.summary": "ความเป็นส่วนตัว สื่อ และ Instagram ที่เป็นตัวคุณมากขึ้น",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "บันทึกโพสต์ รีลส์ สตอรี่ ข้อความ และ Instants ในโฟลเดอร์ของตัวเอง (posts, reels, stories, dm, instants) ภายในโฟลเดอร์ชื่อผู้ใช้เมื่อเปิดอยู่",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "ปัญหาที่ทราบ",
     "settings.update.not_checked": "ยังไม่ตรวจสอบ",
     "settings.update.notes_label": "{version} · บันทึกประจำรุ่น",
-    "settings.update.notes_missing": "ไม่มีบันทึกประจำรุ่นให้มา",
     "settings.update.page": "หน้ารุ่นเผยแพร่",
     "settings.update.rollback": "ย้อนกลับเวอร์ชัน",
     "settings.update.security": "ความปลอดภัย",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "รีเซ็ตทั้งหมด",
     "navigation.reset_all_confirm": "แถบนำทางและแถบเครื่องมือของทุกประเภทหน้าจอจะกลับไปเป็นลำดับของ Instagram และประเภทหน้าจอจะกลับเป็นค่าเริ่มต้นของ Instagram devflag ของคุณเองจะคงเดิม จากนั้น Instagram จะรีสตาร์ท",
     "navigation.quick.analyzer": "ตัววิเคราะห์",
+    "navigation.quick.analyzer_summary": "ผู้ติดตามและการเปลี่ยนแปลงของบัญชี",
+    "navigation.quick.analyzer_week": "สัปดาห์นี้: ผู้ติดตามใหม่ {new} คน หายไป {lost} คน",
     "navigation.quick.double_tap": "แตะหน้าหลักสองครั้ง",
     "navigation.quick.double_tap_summary": "การแตะครั้งที่สองจะเปิดเมนูแทนการแตะครั้งที่สองของ Instagram",
     "navigation.quick.ghost": "โหมดผี",
     "navigation.quick.ghost_off": "ปิด",
     "navigation.quick.ghost_on": "เปิด",
     "navigation.quick.history": "ประวัติ",
+    "navigation.quick.history_summary": "โพสต์ รีลส์ และสตอรี่ที่คุณเคยดู",
     "navigation.quick.media_center": "ศูนย์สื่อ",
+    "navigation.quick.media_center_summary": "ดาวน์โหลดและรายการโปรด",
     "navigation.quick.opens_with": "เปิดด้วย",
     "navigation.quick.settings": "การตั้งค่า MyInsta",
+    "navigation.quick.settings_summary": "ธีม Glass ท่าทาง และสำรองข้อมูล",
     "navigation.quick.shortcuts": "ทางลัด",
     "navigation.quick.summary": "ปัดจากหน้าหลักเข้าหาหน้าจอเพื่อเปิดทางลัดไปยัง MyInsta การแตะและการแตะค้างที่หน้าหลักทำงานเหมือนเดิม",
     "navigation.quick.swipe": "ปัดจากหน้าหลัก",
     "navigation.quick.swipe_summary": "เลื่อนไปที่ทางลัดแล้วยกนิ้วขึ้นเพื่อเปิด",
     "navigation.quick.title": "การนำทางด่วน",
     "navigation.quick.unsent": "ข้อความที่ยกเลิกการส่ง",
+    "navigation.quick.unsent_summary": "ข้อความที่ถูกลบซึ่งเก็บไว้ในโทรศัพท์เครื่องนี้",
     "navigation.screen.title": "ประเภทหน้าจอ",
     "navigation.screen.help": "Instagram จะสร้างแท็บและแถบเครื่องมือของหน้าจอที่เลือกหลังรีสตาร์ท ค่าเริ่มต้นของ Instagram จะลบ devflag ประเภทหน้าจอ หน้าจอเดิมของบัญชีคุณจึงกลับมา",
     "navigation.screen.default": "ค่าเริ่มต้นของ Instagram",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "ถึงขีดจำกัดหน้ารายชื่อของวันนี้แล้ว ลองอีกครั้งพรุ่งนี้",
     "analyzer.run.refuse.quick_budget": "คุณใช้การตรวจแบบเร็วของวันนี้หมดแล้ว ลองอีกครั้งพรุ่งนี้",
     "analyzer.run.refuse.running": "มีการอัปเดตกำลังทำงานอยู่แล้ว",
-    "analyzer.run.refuse.too_large": "รายชื่อของคุณใหญ่เกินไปสำหรับการอัปเดตทั้งหมด ใช้ได้ถึง 3,000 บัญชีต่อรายชื่อ",
     "analyzer.run.stop.account": "อัปเดตหยุดเพราะบัญชีเปลี่ยน",
     "analyzer.run.stop.arm_timeout": "ยกเลิกการอัปเดตเพราะไม่ได้เปิดรายชื่อทันเวลา",
     "analyzer.run.stop.cancelled": "ยกเลิกการอัปเดตแล้ว",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "ไม่ได้เปิดกำลังติดตามทันเวลา บันทึกผู้ติดตามไว้แล้ว",
     "analyzer.run.stop.incomplete": "รายชื่อไม่ตรงกับยอดของ Instagram จึงไม่มีใครถูกทำเครื่องหมายว่าหายไป",
     "analyzer.run.stop.interrupted": "อัปเดตหยุดเพราะคุณออกจากรายชื่อ สิ่งที่อ่านแล้วถูกบันทึกไว้",
-    "analyzer.run.stop.limit": "อัปเดตหยุดที่ขีดจำกัดรายวัน สิ่งที่อ่านแล้วถูกบันทึกไว้",
+    "analyzer.run.stop.limit": "การอัปเดตหยุดที่ขีดจำกัด สิ่งที่อ่านแล้วถูกบันทึกไว้",
     "analyzer.run.stop.page_timeout": "หน้าหนึ่งไม่โหลดภายใน 20 วินาที การอัปเดตจึงหยุด จะหยุดอัปเดตชั่วคราวสักพัก",
     "analyzer.run.stop.safety": "อัปเดตหยุดเพื่อความปลอดภัยของบัญชี จะหยุดอัปเดตชั่วคราวสักพัก",
     "analyzer.run.stop.stalled": "รายชื่อหยุดโหลด การอัปเดตจึงหยุด จะหยุดอัปเดตชั่วคราวสักพัก",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "อ่าน{list}ของคุณจนสุดแล้ว",
     "analyzer.outcome.incomplete": "อ่าน{list}ของคุณจนสุดแล้ว แต่ไม่ตรงกับยอดของ Instagram จึงไม่มีใครถูกทำเครื่องหมายว่าหายไป",
     "analyzer.outcome.interrupted": "คุณออกจากรายชื่อ การอัปเดตจึงหยุด สิ่งที่อ่านแล้วถูกบันทึกไว้",
-    "analyzer.outcome.limit": "ถึงขีดจำกัดรายวันของหน้ารายชื่อแล้ว จะทำต่อพรุ่งนี้",
+    "analyzer.outcome.limit": "ถึงขีดจำกัดแล้ว: หน้ารายการของวันนี้ หรือ 3,000 บัญชีในรายการเดียว สิ่งที่อ่านแล้วถูกบันทึกไว้ และไม่มีใครถูกทำเครื่องหมายว่าออกไป",
     "analyzer.outcome.other": "การอัปเดตสิ้นสุดแล้ว",
     "analyzer.outcome.page_timeout": "หน้าหนึ่งของ{list}ไม่โหลดภายใน 20 วินาที ซึ่งอาจหมายความว่า Instagram กำลังชะลอคำขอรายชื่อ MyInsta จึงหยุดทันที",
     "analyzer.outcome.quick_done": "อ่านผู้ติดตามใหม่ล่าสุดจนเจอบัญชีที่รู้จักแล้ว",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "ใช้ไม่ได้ตอนนี้",
     "analyzer.update.none_left": "วันนี้หมดแล้ว",
     "analyzer.update.not_now": "ใช้ไม่ได้",
+    "analyzer.update.partial": "มีรายการหนึ่งที่มีบัญชีมากกว่า 3,000 บัญชี การอัปเดตนี้จะอ่านจากด้านบนจนถึงขีดจำกัด โดยเก็บชื่อใหม่และการเปลี่ยนชื่อผู้ใช้ของบัญชีที่อ่าน แต่บอกไม่ได้ว่าใครออกไปหรือใครไม่ได้ติดตามคุณ",
     "analyzer.update.notify": "แจ้งฉันเมื่อใช้ได้",
     "analyzer.update.quick_help": "อ่านด้านบนของผู้ติดตามที่มีคนล่าสุด จนเจอบัญชีที่รู้จักแล้ว ใช้หาผู้ติดตามใหม่",
     "analyzer.update.quick_pages": "1 ถึง 3 หน้า",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "เล่น",
     "media.center.users_sort.size": "ใช้พื้นที่มากที่สุด",
     "media.viewer.capture": "จับภาพเฟรม",
+    "media.viewer.details": "รายละเอียด",
+    "media.viewer.chat_missing": "การสนทนานี้ไม่อยู่ในโทรศัพท์เครื่องนี้แล้ว",
+    "media.center.select_none": "ยกเลิกเลือกทั้งหมด",
     "media.viewer.captured": "บันทึกเฟรมเป็นรูปภาพแล้ว",
     "media.viewer.capture_failed": "บันทึกเฟรมนี้ไม่ได้",
     "media.center.empty_filter": "ไม่มีรายการที่ตรงกับตัวกรองนี้",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "คัดลอกไฟล์เสียงไม่ได้",
     "settings.conversation_sounds.title": "เสียงการสนทนา",
     "settings.conversation_sounds.summary": "เสียงแจ้งเตือนต่างกันสำหรับแต่ละแชทหรือกลุ่ม เพื่อให้รู้ว่าใครส่งมาโดยไม่ต้องเปิด Instagram ตั้งค่าในแชทจากปุ่มตัวเลือก MyInsta (⋮) รายการนี้แสดงแชทที่มีเสียงของตัวเอง",
-    "settings.section.notifications": "การแจ้งเตือน"
+    "settings.section.notifications": "การแจ้งเตือน",
+    "settings.update.notes_missing": "ไม่มีบันทึกประจำรุ่นให้มา",
+    "analyzer.run.refuse.too_large": "รายชื่อของคุณใหญ่เกินไปสำหรับการอัปเดตทั้งหมด ใช้ได้ถึง 3,000 บัญชีต่อรายชื่อ"
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3372,6 +3430,57 @@
     "settings.backup.imported_flags": {
       "other": "นำเข้าแฟล็กนักพัฒนา {count} รายการแล้ว"
     },
+    "settings.backup.items": {
+      "other": "{count} รายการ"
+    },
+    "settings.backup.accounts": {
+      "other": "{count} บัญชี"
+    },
+    "settings.backup.people": {
+      "other": "{count} คนในรายการ"
+    },
+    "settings.backup.import_history": {
+      "other": "เพิ่ม {count} รายการในประวัติของคุณ รายการที่มีอยู่แล้วจะยังอยู่"
+    },
+    "settings.backup.import_analyzer": {
+      "other": "คืนค่าตัววิเคราะห์ของ {count} บัญชี บัญชีที่มีข้อมูลตัววิเคราะห์ในโทรศัพท์นี้แล้วจะเก็บข้อมูลของตัวเองไว้"
+    },
+    "settings.backup.imported_history": {
+      "other": "เพิ่ม {count} รายการในประวัติแล้ว"
+    },
+    "settings.backup.imported_previews": {
+      "other": "เพิ่มภาพตัวอย่างในประวัติ {count} ภาพแล้ว"
+    },
+    "settings.backup.imported_analyzer": {
+      "other": "คืนค่าตัววิเคราะห์ของ {count} บัญชีแล้ว"
+    },
+    "settings.backup.analyzer_kept": {
+      "other": "{count} บัญชีมีข้อมูลตัววิเคราะห์ในโทรศัพท์นี้อยู่แล้วและเก็บไว้"
+    },
+    "settings.backup.part.pins_detail": {
+      "other": "แชทที่ปักหมุดในโทรศัพท์นี้ {count} รายการ"
+    },
+    "settings.backup.messages": {
+      "other": "{count} ข้อความ"
+    },
+    "settings.backup.files": {
+      "other": "{count} ไฟล์"
+    },
+    "settings.backup.import_pins": {
+      "other": "เพิ่มแชทที่ปักหมุด {count} รายการเข้ากับที่มีในโทรศัพท์นี้"
+    },
+    "settings.backup.import_unsent": {
+      "other": "เพิ่ม {count} ข้อความในคลังของคุณ ข้อความที่มีอยู่แล้วจะยังอยู่"
+    },
+    "settings.backup.imported_pins": {
+      "other": "เพิ่มแชทที่ปักหมุด {count} รายการแล้ว"
+    },
+    "settings.backup.imported_unsent": {
+      "other": "เพิ่มข้อความที่ยกเลิกการส่ง {count} ข้อความแล้ว"
+    },
+    "settings.backup.imported_files": {
+      "other": "เพิ่มรูปภาพ วิดีโอ และข้อความเสียงที่บันทึกไว้ {count} รายการแล้ว"
+    },
     "settings.content_filters.entries": {
       "other": "{count} รายการ"
     },
@@ -3404,6 +3513,9 @@
     },
     "analyzer.dashboard.following": {
       "other": "กำลังติดตาม {count}"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "other": "มีอย่างน้อย {count} คนเลิกติดตามคุณตั้งแต่ {date} ผู้ติดตามของคุณมีมากเกินกว่าจะอ่านรายการได้ทั้งหมด MyInsta จึงบอกไม่ได้ว่าเป็นใคร"
     },
     "analyzer.dashboard.mismatch": {
       "other": "Instagram แสดงผู้ติดตาม {count} คน แต่รายชื่อที่บันทึกไว้มี {known} การตรวจแบบเร็วจะหาคนใหม่ได้ แต่ต้องอัปเดตทั้งหมดจึงจะรู้ว่าใครหายไป"
@@ -3563,6 +3675,12 @@
     },
     "media.center.users_count": {
       "other": "ผู้ใช้ {count} คน"
+    },
+    "navigation.quick.new": {
+      "other": "ใหม่ {count}"
+    },
+    "navigation.quick.unsent_new": {
+      "other": "ข้อความที่ยกเลิกการส่งใหม่ {count} ข้อความ"
     }
   }
 }

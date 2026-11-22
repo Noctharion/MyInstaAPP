@@ -356,6 +356,20 @@
     "media.highlight.download": "హైలైట్‌ను డౌన్‌లోడ్ చేయండి",
     "media.highlight.loading": "హైలైట్ లోడ్ అవుతోంది…",
     "media.highlight.select": "హైలైట్‌లను ఎంచుకోండి",
+    "media.release.collapsed": "కుదించబడింది",
+    "media.release.expanded": "విస్తరించబడింది",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "బిల్డ్",
+    "media.release.footer.channel": "ఛానెల్",
+    "media.release.footer.version": "వెర్షన్",
+    "media.release.heading": "వెర్షన్ {version} — {channel} బిల్డ్ {build}",
+    "media.release.section.added": "జోడించినవి ({count})",
+    "media.release.section.fixed": "సరిచేసినవి ({count})",
+    "media.release.section.gestures": "దాగిన సంజ్ఞలు ({count})",
+    "media.release.section.improved": "మెరుగుపరిచినవి ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "తీసివేసినవి ({count})",
+    "media.release.section.security": "భద్రత ({count})",
     "media.select.button": "పోస్ట్‌లు, హైలైట్‌లను ఎంచుకోండి",
     "media.select.limit": "ఒకేసారి గరిష్ఠంగా {count} అంశాలు",
     "media.select.not_selected": "ఎంచుకోలేదు",
@@ -692,6 +706,7 @@
     "media.unsent.on": "సంగ్రహణ ప్రారంభించబడింది",
     "media.unsent.once": "ఒక్కసారి చూడండి",
     "media.unsent.open_conversation": "సంభాషణను తెరవండి",
+    "media.unsent.other_account": "మరో ఖాతాలో అందింది · ఈ ఫోన్‌కు ఎప్పుడూ చేరలేదు",
     "media.unsent.pause": "ప్లే చేయడాన్ని పాజ్ చేయండి",
     "media.unsent.photo": "ఫోటో",
     "media.unsent.photos": "ఫోటోలు",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "క్లాసిక్",
     "navigation.appearance.compact": "స్క్రోల్ చేసేటప్పుడు కాంపాక్ట్",
     "navigation.appearance.compact_help": "స్క్రోల్ చేస్తే ప్రతి ట్యాబ్‌లో బార్ ఎంచుకున్న ట్యాబ్‌కు కుదించబడుతుంది. వేరు చేసిన లేఅవుట్‌లో, శోధనకు దాని సొంత బబుల్ ఉంటుంది.",
+    "navigation.appearance.compact_reels": "Reelsలో బార్‌ను దాచు",
+    "navigation.appearance.compact_reels_help": "Reelsలో స్క్రోల్ చేస్తే బార్ మొత్తం దాగిపోతుంది, కాబట్టి వీడియో స్క్రీన్ నిండా ఉంటుంది. ఆఫ్: స్క్రోల్ చేసేటప్పుడు బార్ Reelsలో ఉంటుంది.",
     "navigation.appearance.continue": "సవరణ కొనసాగించండి",
     "navigation.appearance.contrast": "కొన్ని ఐకాన్ రంగులు ప్రకాశవంతమైన లేదా ముదురు కంటెంట్‌పై తక్కువ కాంట్రాస్ట్ కలిగి ఉండవచ్చు. అపారదర్శకతను పెంచండి లేదా థీమ్‌లలో నావిగేషన్ రంగులను సర్దుబాటు చేయండి.",
     "navigation.appearance.dimensions": "పరిమాణం & అంతరం",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "ప్రొఫైల్ సంబంధ సూచిక",
     "settings.advanced_settings.summary": "Instagram డెవలపర్ సెట్టింగ్‌లు, పరిమిత MyInsta సభ్య సాధనాలు.",
     "settings.advanced_settings.title": "అధునాతన ఎంపికలు",
-    "settings.allow_screenshots_dms.aliases": "స్క్రీన్‌షాట్ స్క్రీన్ సంగ్రహణ",
-    "settings.allow_screenshots_dms.summary": "Instagram సాధారణంగా నిరోధించే చోట DMలలో స్క్రీన్‌షాట్‌లను అనుమతించండి.",
-    "settings.allow_screenshots_dms.title": "DMలలో స్క్రీన్‌షాట్‌లను అనుమతించండి",
+    "settings.allow_screenshots_dms.aliases": "స్క్రీన్‌షాట్ స్క్రీన్ సంగ్రహణ స్క్రీన్ రికార్డింగ్ రికార్డ్ వీడియో screenshot recording",
+    "settings.allow_screenshots_dms.summary": "DMలు, ఒక్కసారి చూసే మీడియా, స్టోరీలతో సహా Instagram అంతటా స్క్రీన్‌షాట్‌లు తీసి, స్క్రీన్‌ను రికార్డ్ చేయండి. Instagramకు తెలియజేయబడదు.",
+    "settings.allow_screenshots_dms.title": "స్క్రీన్‌షాట్, స్క్రీన్ రికార్డింగ్ అనుమతించు",
     "settings.auto_ota_update.summary": "Instagram తెరిచినప్పుడు లేదా తిరిగి వచ్చినప్పుడు తనిఖీ చేయండి. హోమ్‌లో నోటిఫికేషన్, కొత్త విడుదల గమనికలు చూపండి. డౌన్‌లోడ్‌లు చేతితోనే చేయాలి.",
     "settings.auto_ota_update.title": "స్వయంచాలక తనిఖీలు",
     "settings.back.instagram": "Instagramకు తిరిగి వెళ్లండి",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "బ్యాకప్‌ను ఎక్కడ సేవ్ చేయాలో ఎంచుకోండి.",
     "settings.backup.export_failed": "ఎగుమతి విఫలమైంది: {reason}",
     "settings.backup.export_flags": "ప్రస్తుత ఖాతాలో మార్చిన డెవలపర్ ఫ్లాగ్‌లను కూడా సేవ్ చేయండి.",
-    "settings.backup.export_help": "మీ MyInsta సెట్టింగ్‌లను JSON బ్యాకప్‌గా సేవ్ చేయండి. డెవలపర్ ఫ్లాగ్‌లు ఐచ్ఛికం.",
+    "settings.backup.export_help": "MyInsta బ్యాకప్‌ను ఒకే ZIP ఫైల్‌గా సేవ్ చేయండి. అందులో ఏముండాలో ఎంచుకోండి.",
     "settings.backup.file_failed": "ఎంచుకున్న ఫైల్‌ను ప్రాసెస్ చేయలేకపోయాం",
     "settings.backup.flags": "డెవలపర్ ఫ్లాగ్‌లను చేర్చండి",
     "settings.backup.flags_import_unavailable": "ఈ APKలో డెవలపర్ ఫ్లాగ్‌లను దిగుమతి చేయలేము.",
     "settings.backup.flags_missing": "ఈ ఫైల్‌లో డెవలపర్ ఫ్లాగ్‌లు లేవు.",
     "settings.backup.flags_session_changed": "క్రియాశీల Instagram సెషన్ మారింది లేదా దాన్ని ఉంచలేకపోయాం. DevFlagsను చేర్చడానికి ఫైల్‌ను మళ్లీ ఎంచుకోండి. అవి లేకుండానే MyInsta సెట్టింగ్‌లను పునరుద్ధరించవచ్చు.",
     "settings.backup.flags_unavailable": "ఈ APKలో డెవలపర్ ఫ్లాగ్‌లు అందుబాటులో లేవు.",
+    "settings.backup.area_locked": "దీన్ని చేర్చడానికి ముందుగా ఈ విభాగాన్ని తెరిచి అన్‌లాక్ చేయండి.",
+    "settings.backup.part.history": "చరిత్ర",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "చరిత్ర ప్రివ్యూలు",
+    "settings.backup.part.previews_detail": "సేవ్ చేసిన ప్రివ్యూలు: {files} · {size}",
+    "settings.backup.part.analyzer": "విశ్లేషకం",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "పరిమాణాన్ని లెక్కిస్తోంది…",
+    "settings.backup.full": "పూర్తి బ్యాకప్",
+    "settings.backup.full_help": "కింద ఉన్నవాటిలో ఈ ఫోన్‌లో ఉన్నదంతా.",
+    "settings.backup.part.settings": "సెట్టింగ్‌లు మరియు థీమ్‌లు",
+    "settings.backup.part.settings_detail": "MyInsta సెట్టింగ్‌లు మరియు సేవ్ చేసిన థీమ్‌లు · {size}",
+    "settings.backup.part.pins": "పిన్ చేసిన చాట్‌లు",
+    "settings.backup.part.unsent": "వెనక్కి తీసుకున్న సందేశాలు",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. దాచిన సంభాషణలు చేర్చబడవు.",
+    "settings.backup.part.media": "వెనక్కి తీసుకున్న సందేశాల మీడియా",
+    "settings.backup.part.media_detail": "సేవ్ చేసిన ఫోటోలు, వీడియోలు, వాయిస్ సందేశాలు: {files} · {size}",
+    "settings.backup.part_unavailable": "ఈ APKలో అందుబాటులో లేదు.",
+    "settings.backup.size_unknown": "పరిమాణం అందుబాటులో లేదు.",
+    "settings.backup.export_private": "ఫైల్ ఎన్‌క్రిప్ట్ చేయబడలేదు. అది ఉన్న ఎవరైనా అందులోని సందేశాలను చదవగలరు.",
+    "settings.backup.nothing_selected": "కనీసం ఒక భాగాన్ని ఎంచుకోండి.",
+    "settings.backup.import_parts": "ఏమి పునరుద్ధరించాలో ఎంచుకోండి.",
+    "settings.backup.import_parts_dated": "{date} నాటి బ్యాకప్. ఏమి పునరుద్ధరించాలో ఎంచుకోండి.",
+    "settings.backup.import_merge": "పిన్ చేసిన చాట్‌లు, వెనక్కి తీసుకున్న సందేశాలు, చరిత్ర ఈ ఫోన్‌లో ఉన్నవాటికి జోడించబడతాయి, ఏదీ తీసివేయబడదు. ఇక్కడ విశ్లేషకం డేటా లేని ఖాతాలకు మాత్రమే విశ్లేషకం తిరిగి వస్తుంది. సెట్టింగ్‌లు మీ ప్రస్తుత MyInsta సెట్టింగ్‌లను భర్తీ చేస్తాయి.",
+    "settings.backup.restoring": "బ్యాకప్‌ను పునరుద్ధరిస్తోంది…",
+    "settings.backup.restored_title": "బ్యాకప్ పునరుద్ధరించబడింది",
+    "settings.backup.restored_partly": "బ్యాకప్ పాక్షికంగా పునరుద్ధరించబడింది",
+    "settings.backup.nothing_new": "మీరు ఎంచుకున్నదంతా ఇప్పటికే ఈ ఫోన్‌లో ఉంది.",
+    "settings.backup.part_failed": "{part}ను పునరుద్ధరించలేకపోయాము: {reason}",
     "settings.backup.import_failed": "దిగుమతి విఫలమైంది: {reason}",
     "settings.backup.import_flags": "ఈ ఫైల్ డెవలపర్ ఫ్లాగ్‌లను ప్రస్తుత ఖాతాకు కూడా వర్తింపజేయండి.",
     "settings.backup.import_help": "MyInsta సెట్టింగ్‌లు ఎల్లప్పుడూ దిగుమతి అవుతాయి. డెవలపర్ ఫ్లాగ్‌లు ఎంచుకున్నప్పుడే దిగుమతి అవుతాయి.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "మార్చిన ప్రయోగాల సెట్టింగ్‌లను దిగుమతి చేయగల JSON బ్యాకప్‌గా సేవ్ చేయండి.",
     "settings.backup_experiments.title": "అనుకూల సెట్టింగ్‌లను ఎగుమతి చేయండి",
     "settings.backup_settings.aliases": "బ్యాకప్ పునరుద్ధరణ సెట్టింగ్‌లు కాపీ",
-    "settings.backup_settings.summary": "MyInsta సెట్టింగ్‌లను ఎగుమతి లేదా పునరుద్ధరించండి. Instagram DevFlagsకు ప్రత్యేక దిగుమతి సాధనం ఉంది.",
+    "settings.backup_settings.summary": "MyInsta సెట్టింగ్‌లు, పిన్ చేసిన చాట్‌లు, వెనక్కి తీసుకున్న సందేశాలు, చరిత్ర, విశ్లేషకంను ఎగుమతి చేయండి లేదా పునరుద్ధరించండి. Instagram DevFlagsకు ప్రత్యేక దిగుమతి సాధనం ఉంది.",
     "settings.backup_settings.title": "బ్యాకప్",
     "settings.biometric_device_credential.summary": "బయోమెట్రిక్స్‌కు బదులుగా పరికర PIN, నమూనా లేదా పాస్‌వర్డ్‌ను స్పష్టంగా అనుమతించండి. ముందుగా పరికర లాక్ అమర్చండి.",
     "settings.biometric_device_credential.title": "పరికర స్క్రీన్ లాక్‌ను అనుమతించండి",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "ఘోస్ట్ మోడ్ Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "ఏ ఘోస్ట్ మోడ్ గోప్యత ఎంపిక అమలులో ఉన్నా ఘోస్ట్ ఐకాన్ చూపండి.",
     "settings.ghostmod_status_navbar.title": "ఘోస్ట్ స్థితి ఐకాన్",
+    "settings.ghostmod_status_quick_only.summary": "మెరుపు ఉన్న ఎంపిక ఆన్‌లో ఉన్నప్పుడు మాత్రమే ఘోస్ట్ ఐకాన్ చూపండి. మెరుపు లేని ఎంపికలు ఐకాన్ లేకుండానే ఆన్‌లో ఉంటాయి.",
+    "settings.ghostmod_status_quick_only.title": "మెరుపు ఎంపికలు మాత్రమే",
     "settings.help_settings.summary": "మార్గదర్శకాలు, బగ్ నివేదికలు, MyInsta కమ్యూనిటీ.",
     "settings.help_settings.title": "సహాయం",
     "settings.help_settings.aliases": "సహాయం మరియు మద్దతు Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta మరియు దాని వెనుక ఉన్న వ్యక్తులు",
     "settings.home.advanced": "Instagram DevFlags మరియు పరిమిత సాధనాలు",
     "settings.home.appearance": "థీమ్‌లు, ఫాంట్‌లు, ఎమోజీ, ఐకాన్, నావిగేషన్",
-    "settings.home.backup": "MyInsta సెట్టింగ్‌లను ఎగుమతి లేదా పునరుద్ధరించండి",
+    "settings.home.backup": "మీ MyInsta బ్యాకప్‌ను ఎగుమతి లేదా పునరుద్ధరించండి",
     "settings.home.distraction": "కంటెంట్, సూచనలు, Meta AIని నిరోధించండి",
     "settings.home.downloads": "సేవ్ చేయడం, వీడియో నాణ్యత, కాష్",
     "settings.home.feed": "హోమ్, పోస్ట్‌లు, లైక్‌లు, సంజ్ఞలు",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "ప్రత్యుత్తరం తర్వాత చూసినట్లు గుర్తించండి",
     "settings.selected_description": "ఎంచుకున్నారు · {description}",
     "settings.settings_export.aliases": "బ్యాకప్ ఎగుమతి సెట్టింగ్‌లు",
-    "settings.settings_export.summary": "Instagram DevFlagsను చేర్చేందుకు స్పష్టమైన ఐచ్ఛిక ఎంపికతో MyInsta సెట్టింగ్‌లను సేవ్ చేయండి.",
-    "settings.settings_export.title": "MyInsta సెట్టింగ్‌లను ఎగుమతి చేయండి",
+    "settings.settings_export.summary": "ఏమి సేవ్ చేయాలో ఎంచుకోండి: సెట్టింగ్‌లు, పిన్ చేసిన చాట్‌లు, వెనక్కి తీసుకున్న సందేశాలు, చరిత్ర, విశ్లేషకం మరియు వాటి మీడియా.",
+    "settings.settings_export.title": "బ్యాకప్‌ను ఎగుమతి చేయండి",
     "settings.settings_import.aliases": "బ్యాకప్ దిగుమతి పునరుద్ధరణ సెట్టింగ్‌లు",
-    "settings.settings_import.summary": "MyInsta బ్యాకప్‌ను ముందుగా చూసి పునరుద్ధరించండి. విడిగా ఉన్న Instagram DevFlags కోసం అధునాతన ఎంపికలను వాడండి.",
-    "settings.settings_import.title": "MyInsta సెట్టింగ్‌లను దిగుమతి చేయండి",
+    "settings.settings_import.summary": "MyInsta బ్యాకప్‌ను లేదా పాత వెర్షన్ సెట్టింగ్‌ల ఫైల్‌ను పునరుద్ధరించండి. ప్రత్యేక Instagram DevFlags కోసం అధునాతన ఎంపికలను ఉపయోగించండి.",
+    "settings.settings_import.title": "బ్యాకప్‌ను దిగుమతి చేయండి",
     "settings.settings_page.summary": "గోప్యత, మీడియా, మీకు నచ్చిన Instagram అనుభవం.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "పోస్ట్‌లు, Reels, స్టోరీలు, సందేశాలు, Instantsను వాటి స్వంత ఫోల్డర్‌లలో (posts, reels, stories, dm, instants) సేవ్ చేయండి; అది ఆన్‌లో ఉంటే వినియోగదారు పేరు ఫోల్డర్ లోపల.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "తెలిసిన సమస్యలు",
     "settings.update.not_checked": "ఇంకా తనిఖీ చేయలేదు",
     "settings.update.notes_label": "{version} · విడుదల గమనికలు",
-    "settings.update.notes_missing": "విడుదల గమనికలు అందించలేదు.",
     "settings.update.page": "విడుదల పేజీ",
     "settings.update.rollback": "మునుపటి వెర్షన్‌కు తిరగడం",
     "settings.update.security": "భద్రత",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "అన్నీ రీసెట్ చేయండి",
     "navigation.reset_all_confirm": "ప్రతి స్క్రీన్ రకం నావిగేషన్ బార్, టూల్‌బార్ Instagram క్రమానికి తిరిగి వస్తాయి మరియు స్క్రీన్ రకం Instagram డిఫాల్ట్‌కు తిరిగి వస్తుంది. మీ స్వంత devflag‌లు అలాగే ఉంటాయి. ఆ తర్వాత Instagram రీస్టార్ట్ అవుతుంది.",
     "navigation.quick.analyzer": "విశ్లేషకం",
+    "navigation.quick.analyzer_summary": "అనుచరులు మరియు ఖాతా మార్పులు",
+    "navigation.quick.analyzer_week": "ఈ వారం: {new} కొత్త అనుచరులు, {lost} వెళ్లిపోయారు",
     "navigation.quick.double_tap": "హోమ్‌పై డబుల్ ట్యాప్",
     "navigation.quick.double_tap_summary": "రెండో ట్యాప్ Instagram సొంత రెండో ట్యాప్‌కు బదులు మెనూను తెరుస్తుంది.",
     "navigation.quick.ghost": "ఘోస్ట్ మోడ్",
     "navigation.quick.ghost_off": "ఆఫ్",
     "navigation.quick.ghost_on": "ఆన్",
     "navigation.quick.history": "చరిత్ర",
+    "navigation.quick.history_summary": "మీరు చూసిన పోస్ట్‌లు, Reels మరియు స్టోరీలు",
     "navigation.quick.media_center": "మీడియా కేంద్రం",
+    "navigation.quick.media_center_summary": "డౌన్‌లోడ్‌లు మరియు ఇష్టమైనవి",
     "navigation.quick.opens_with": "తెరిచే విధానం",
     "navigation.quick.settings": "MyInsta సెట్టింగ్‌లు",
+    "navigation.quick.settings_summary": "థీమ్‌లు, Glass, సంజ్ఞలు మరియు బ్యాకప్",
     "navigation.quick.shortcuts": "షార్ట్‌కట్‌లు",
     "navigation.quick.summary": "MyInsta షార్ట్‌కట్‌ల కోసం హోమ్ నుండి స్క్రీన్ వైపు స్వైప్ చేయండి. హోమ్‌ను నొక్కడం, నొక్కి పట్టుకోవడం మునుపటిలాగే పనిచేస్తాయి.",
     "navigation.quick.swipe": "హోమ్ నుండి స్వైప్",
     "navigation.quick.swipe_summary": "షార్ట్‌కట్ పైకి వేలిని జారించి, వేలు ఎత్తితే అది తెరుచుకుంటుంది.",
     "navigation.quick.title": "త్వరిత నావిగేషన్",
     "navigation.quick.unsent": "వెనక్కి తీసుకున్న సందేశాలు",
+    "navigation.quick.unsent_summary": "ఈ ఫోన్‌లో ఉంచిన తొలగించిన సందేశాలు",
     "navigation.screen.title": "స్క్రీన్ రకం",
     "navigation.screen.help": "రీస్టార్ట్ తర్వాత Instagram ఎంచుకున్న స్క్రీన్ ట్యాబ్‌లను, టూల్‌బార్‌ను నిర్మిస్తుంది. Instagram డిఫాల్ట్ స్క్రీన్ రకం devflagలను తీసివేస్తుంది, కాబట్టి మీ ఖాతా స్వంత స్క్రీన్ తిరిగి వస్తుంది.",
     "navigation.screen.default": "Instagram డిఫాల్ట్",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "ఈ రోజు జాబితా పేజీల పరిమితి చేరింది. రేపు ప్రయత్నించండి.",
     "analyzer.run.refuse.quick_budget": "మీరు ఈ రోజు త్వరిత తనిఖీలను వాడేశారు. రేపు ప్రయత్నించండి.",
     "analyzer.run.refuse.running": "ఒక నవీకరణ ఇప్పటికే నడుస్తోంది.",
-    "analyzer.run.refuse.too_large": "మీ జాబితాలు పూర్తి నవీకరణకు చాలా పెద్దవి. ఇది ఒక్కో జాబితాకు 3,000 ఖాతాల వరకు పనిచేస్తుంది.",
     "analyzer.run.stop.account": "ఖాతా మారడంతో నవీకరణ ఆగింది.",
     "analyzer.run.stop.arm_timeout": "జాబితా సమయానికి తెరవకపోవడంతో నవీకరణ రద్దయింది.",
     "analyzer.run.stop.cancelled": "నవీకరణ రద్దయింది.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "అనుసరిస్తున్నవి సమయానికి తెరవలేదు. అనుచరులు సేవ్ అయ్యారు.",
     "analyzer.run.stop.incomplete": "జాబితా Instagram లెక్కతో సరిపోలలేదు, కాబట్టి ఎవరినీ కోల్పోయినవారిగా గుర్తించలేదు.",
     "analyzer.run.stop.interrupted": "మీరు జాబితా నుండి బయటకు వెళ్లడంతో నవీకరణ ఆగింది. చదివినవి సేవ్ అయ్యాయి.",
-    "analyzer.run.stop.limit": "రోజువారీ పరిమితి వద్ద నవీకరణ ఆగింది. చదివినవి సేవ్ అయ్యాయి.",
+    "analyzer.run.stop.limit": "ఒక పరిమితి వద్ద నవీకరణ ఆగింది. చదివినవి సేవ్ అయ్యాయి.",
     "analyzer.run.stop.page_timeout": "ఒక పేజీ 20 సెకన్లలో లోడ్ కాకపోవడంతో నవీకరణ ఆగింది. కొంతకాలం నవీకరణలు నిలిపివేయబడ్డాయి.",
     "analyzer.run.stop.safety": "మీ ఖాతాను సురక్షితంగా ఉంచడానికి నవీకరణ ఆగింది. కొంతకాలం నవీకరణలు నిలిపివేయబడ్డాయి.",
     "analyzer.run.stop.stalled": "జాబితా లోడ్ కావడం ఆగిపోవడంతో నవీకరణ ఆగింది. కొంతకాలం నవీకరణలు నిలిపివేయబడ్డాయి.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "మీ {list} చివరి వరకు చదివాం.",
     "analyzer.outcome.incomplete": "మీ {list} చివరి వరకు చదివాం, కానీ అది Instagram లెక్కతో సరిపోలలేదు, కాబట్టి ఎవరినీ కోల్పోయినవారిగా గుర్తించలేదు.",
     "analyzer.outcome.interrupted": "మీరు జాబితా నుండి బయటకు వెళ్లడంతో నవీకరణ ఆగింది. చదివినవి సేవ్ అయ్యాయి.",
-    "analyzer.outcome.limit": "జాబితా పేజీల రోజువారీ పరిమితి చేరింది. రేపు కొనసాగుతుంది.",
+    "analyzer.outcome.limit": "ఒక పరిమితి చేరింది: ఈరోజు జాబితా పేజీలు లేదా ఒక జాబితాలో 3,000 ఖాతాలు. చదివినవి సేవ్ అయ్యాయి, ఎవరినీ వెళ్లిపోయినట్లు గుర్తించలేదు.",
     "analyzer.outcome.other": "నవీకరణ ముగిసింది.",
     "analyzer.outcome.page_timeout": "మీ {list}లోని ఒక పేజీ 20 సెకన్లలో లోడ్ కాలేదు. Instagram జాబితా అభ్యర్థనలను నెమ్మది చేస్తోందని దీని అర్థం కావచ్చు, అందుకే MyInsta వెంటనే ఆపింది.",
     "analyzer.outcome.quick_done": "తెలిసిన ఖాతాలు కనిపించే వరకు కొత్త అనుచరులను చదివాం.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "ఇప్పుడు అందుబాటులో లేదు",
     "analyzer.update.none_left": "ఈ రోజు మిగలలేదు",
     "analyzer.update.not_now": "అందుబాటులో లేదు",
+    "analyzer.update.partial": "ఒక జాబితాలో 3,000 కంటే ఎక్కువ ఖాతాలు ఉన్నాయి: ఈ నవీకరణ దాన్ని పై నుంచి ఒక పరిమితి వరకు చదువుతుంది. చదివిన ఖాతాల కొత్త పేర్లు, వినియోగదారు పేరు మార్పులను ఉంచుతుంది, కానీ ఎవరు వెళ్లిపోయారో లేదా ఎవరు మిమ్మల్ని అనుసరించడం లేదో తెలుసుకోలేదు.",
     "analyzer.update.notify": "అందుబాటులోకి వస్తే నాకు తెలియజేయండి",
     "analyzer.update.quick_help": "కొత్తవారు ఉండే అనుచరుల పైభాగాన్ని, ఇప్పటికే తెలిసిన ఖాతాలు కనిపించే వరకు చదువుతుంది. కొత్త అనుచరులను కనుగొంటుంది.",
     "analyzer.update.quick_pages": "1 నుండి 3 పేజీలు",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "ప్లే",
     "media.center.users_sort.size": "ఎక్కువ స్థలం",
     "media.viewer.capture": "ఫ్రేమ్‌ను సేవ్ చేయండి",
+    "media.viewer.details": "వివరాలు",
+    "media.viewer.chat_missing": "ఈ సంభాషణ ఇకపై ఈ ఫోన్‌లో లేదు",
+    "media.center.select_none": "అన్నీ ఎంపిక తీసివేయి",
     "media.viewer.captured": "ఫ్రేమ్ ఫోటోగా సేవ్ అయింది",
     "media.viewer.capture_failed": "ఈ ఫ్రేమ్‌ను సేవ్ చేయలేకపోయాం",
     "media.center.empty_filter": "ఈ ఫిల్టర్‌తో ఇక్కడ ఏమీ లేదు.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "సౌండ్ ఫైల్‌ను కాపీ చేయలేకపోయాం",
     "settings.conversation_sounds.title": "సంభాషణ సౌండ్‌లు",
     "settings.conversation_sounds.summary": "ప్రతి చాట్ లేదా గ్రూప్‌కు వేరే నోటిఫికేషన్ సౌండ్, దాంతో Instagram తెరవకుండానే ఎవరు రాశారో తెలుస్తుంది. చాట్‌లో MyInsta ఎంపికల బటన్ (⋮) నుండి సెట్ చేయండి; సౌండ్ ఉన్న చాట్‌లను ఈ జాబితా చూపుతుంది.",
-    "settings.section.notifications": "నోటిఫికేషన్‌లు"
+    "settings.section.notifications": "నోటిఫికేషన్‌లు",
+    "settings.update.notes_missing": "విడుదల గమనికలు అందించలేదు.",
+    "analyzer.run.refuse.too_large": "మీ జాబితాలు పూర్తి నవీకరణకు చాలా పెద్దవి. ఇది ఒక్కో జాబితాకు 3,000 ఖాతాల వరకు పనిచేస్తుంది."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} డెవలపర్ ఫ్లాగ్ దిగుమతి అయింది.",
       "other": "{count} డెవలపర్ ఫ్లాగ్‌లు దిగుమతి అయ్యాయి."
     },
+    "settings.backup.items": {
+      "one": "{count} అంశం",
+      "other": "{count} అంశాలు"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} ఖాతా",
+      "other": "{count} ఖాతాలు"
+    },
+    "settings.backup.people": {
+      "one": "జాబితాల్లో {count} మంది",
+      "other": "జాబితాల్లో {count} మంది"
+    },
+    "settings.backup.import_history": {
+      "one": "మీ చరిత్రకు జోడించే అంశాలు: {count}. ఇప్పటికే ఉన్న అంశాలు అలాగే ఉంటాయి.",
+      "other": "మీ చరిత్రకు జోడించే అంశాలు: {count}. ఇప్పటికే ఉన్న అంశాలు అలాగే ఉంటాయి."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "విశ్లేషకం పునరుద్ధరించే ఖాతాలు: {count}. ఈ ఫోన్‌లో విశ్లేషకం డేటా ఉన్న ఖాతా తన డేటానే ఉంచుకుంటుంది.",
+      "other": "విశ్లేషకం పునరుద్ధరించే ఖాతాలు: {count}. ఈ ఫోన్‌లో విశ్లేషకం డేటా ఉన్న ఖాతా తన డేటానే ఉంచుకుంటుంది."
+    },
+    "settings.backup.imported_history": {
+      "one": "చరిత్రకు జోడించిన అంశాలు: {count}.",
+      "other": "చరిత్రకు జోడించిన అంశాలు: {count}."
+    },
+    "settings.backup.imported_previews": {
+      "one": "చరిత్రకు జోడించిన ప్రివ్యూలు: {count}.",
+      "other": "చరిత్రకు జోడించిన ప్రివ్యూలు: {count}."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "విశ్లేషకం పునరుద్ధరించిన ఖాతాలు: {count}.",
+      "other": "విశ్లేషకం పునరుద్ధరించిన ఖాతాలు: {count}."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "ఈ ఫోన్‌లో ఇప్పటికే విశ్లేషకం డేటా ఉండి దాన్ని ఉంచుకున్న ఖాతాలు: {count}.",
+      "other": "ఈ ఫోన్‌లో ఇప్పటికే విశ్లేషకం డేటా ఉండి దాన్ని ఉంచుకున్న ఖాతాలు: {count}."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "ఈ ఫోన్‌లో పిన్ చేసిన చాట్‌లు: {count}",
+      "other": "ఈ ఫోన్‌లో పిన్ చేసిన చాట్‌లు: {count}"
+    },
+    "settings.backup.messages": {
+      "one": "{count} సందేశం",
+      "other": "{count} సందేశాలు"
+    },
+    "settings.backup.files": {
+      "one": "{count} ఫైల్",
+      "other": "{count} ఫైల్‌లు"
+    },
+    "settings.backup.import_pins": {
+      "one": "ఈ ఫోన్‌లో ఉన్నవాటికి జోడించే పిన్ చేసిన చాట్‌లు: {count}.",
+      "other": "ఈ ఫోన్‌లో ఉన్నవాటికి జోడించే పిన్ చేసిన చాట్‌లు: {count}."
+    },
+    "settings.backup.import_unsent": {
+      "one": "మీ ఆర్కైవ్‌కు జోడించే సందేశాలు: {count}. ఇప్పటికే ఉన్న సందేశాలు అలాగే ఉంటాయి.",
+      "other": "మీ ఆర్కైవ్‌కు జోడించే సందేశాలు: {count}. ఇప్పటికే ఉన్న సందేశాలు అలాగే ఉంటాయి."
+    },
+    "settings.backup.imported_pins": {
+      "one": "జోడించిన పిన్ చేసిన చాట్‌లు: {count}.",
+      "other": "జోడించిన పిన్ చేసిన చాట్‌లు: {count}."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "జోడించిన వెనక్కి తీసుకున్న సందేశాలు: {count}.",
+      "other": "జోడించిన వెనక్కి తీసుకున్న సందేశాలు: {count}."
+    },
+    "settings.backup.imported_files": {
+      "one": "జోడించిన సేవ్ చేసిన ఫోటోలు, వీడియోలు, వాయిస్ సందేశాలు: {count}.",
+      "other": "జోడించిన సేవ్ చేసిన ఫోటోలు, వీడియోలు, వాయిస్ సందేశాలు: {count}."
+    },
     "settings.content_filters.entries": {
       "one": "{count} ఎంట్రీ",
       "other": "{count} ఎంట్రీలు"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} అనుసరిస్తున్నవి",
       "other": "{count} అనుసరిస్తున్నవి"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "{date} నుంచి కనీసం {count} మంది మిమ్మల్ని అనుసరించడం ఆపేశారు. మొత్తం జాబితాను చదవలేనంత మంది అనుచరులు మీకు ఉన్నారు, కాబట్టి ఎవరో MyInsta చెప్పలేదు.",
+      "other": "{date} నుంచి కనీసం {count} మంది మిమ్మల్ని అనుసరించడం ఆపేశారు. మొత్తం జాబితాను చదవలేనంత మంది అనుచరులు మీకు ఉన్నారు, కాబట్టి ఎవరో MyInsta చెప్పలేదు."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram {count} అనుచరుడిని చూపుతోంది, మీ సేవ్ చేసిన జాబితాలో {known} మంది ఉన్నారు. త్వరిత తనిఖీ కొత్తవారిని కనుగొంటుంది; ఎవరు వెళ్లిపోయారో పూర్తి నవీకరణ మాత్రమే చెప్పగలదు.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} యూజర్",
       "other": "{count} యూజర్లు"
+    },
+    "navigation.quick.new": {
+      "one": "{count} కొత్తవి",
+      "other": "{count} కొత్తవి"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "కొత్త వెనక్కి తీసుకున్న సందేశాలు: {count}",
+      "other": "కొత్త వెనక్కి తీసుకున్న సందేశాలు: {count}"
     }
   }
 }

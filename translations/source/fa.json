@@ -356,6 +356,20 @@
     "media.highlight.download": "بارگیری هایلایت",
     "media.highlight.loading": "در حال بارگذاری هایلایت…",
     "media.highlight.select": "انتخاب هایلایت‌ها",
+    "media.release.collapsed": "جمع‌شده",
+    "media.release.expanded": "بازشده",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "ساخت",
+    "media.release.footer.channel": "کانال",
+    "media.release.footer.version": "نسخه",
+    "media.release.heading": "نسخهٔ {version} — {channel}، ساخت {build}",
+    "media.release.section.added": "افزوده‌ها ({count})",
+    "media.release.section.fixed": "رفع‌شده‌ها ({count})",
+    "media.release.section.gestures": "ژست‌های پنهان ({count})",
+    "media.release.section.improved": "بهبودها ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "حذف‌شده‌ها ({count})",
+    "media.release.section.security": "امنیت ({count})",
     "media.select.button": "انتخاب پست‌ها و هایلایت‌ها",
     "media.select.limit": "حداکثر {count} مورد در هر بار",
     "media.select.not_selected": "انتخاب‌نشده",
@@ -692,6 +706,7 @@
     "media.unsent.on": "ثبت فعال",
     "media.unsent.once": "یک بار مشاهده",
     "media.unsent.open_conversation": "باز کردن گفتگو",
+    "media.unsent.other_account": "در حساب دیگری دریافت شد · هرگز به این گوشی نرسید",
     "media.unsent.pause": "مکث پخش",
     "media.unsent.photo": "عکس",
     "media.unsent.photos": "عکس‌ها",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "کلاسیک",
     "navigation.appearance.compact": "فشرده هنگام پیمایش",
     "navigation.appearance.compact_help": "پیمایش، نوار را در همهٔ زبانه‌ها به زبانهٔ انتخاب‌شده کاهش می‌دهد. در چیدمان جداشده، جستجو حباب خودش را نگه می‌دارد.",
+    "navigation.appearance.compact_reels": "پنهان کردن نوار در Reels",
+    "navigation.appearance.compact_reels_help": "در Reels، پیمایش کل نوار را پنهان می‌کند تا ویدیو صفحه را پر کند. خاموش: نوار هنگام پیمایش در Reels می‌ماند.",
     "navigation.appearance.continue": "ادامهٔ ویرایش",
     "navigation.appearance.contrast": "ممکن است رنگ برخی نمادها روی محتوای روشن یا تیره کنتراست کمی داشته باشد. کدری را افزایش دهید یا رنگ‌های پیمایش را در پوسته‌ها تنظیم کنید.",
     "navigation.appearance.dimensions": "اندازه و فاصله",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "نشانگر رابطهٔ دنبال‌کردن در نمایه",
     "settings.advanced_settings.summary": "تنظیمات توسعه‌دهندهٔ Instagram و ابزارهای محدود اعضای MyInsta.",
     "settings.advanced_settings.title": "گزینه‌های پیشرفته",
-    "settings.allow_screenshots_dms.aliases": "عکس صفحه نماگرفت ثبت",
-    "settings.allow_screenshots_dms.summary": "اجازهٔ گرفتن عکس صفحه در پیام‌های خصوصی که Instagram معمولاً آن را مسدود می‌کند.",
-    "settings.allow_screenshots_dms.title": "اجازهٔ عکس صفحه در پیام‌های خصوصی",
+    "settings.allow_screenshots_dms.aliases": "عکس صفحه نماگرفت ثبت ضبط صفحه ضبط ویدیو screenshot recording",
+    "settings.allow_screenshots_dms.summary": "در همه‌جای Instagram، از جمله پیام‌های خصوصی، رسانه‌های یک‌بار دیدنی و داستان‌ها، عکس صفحه بگیرید و صفحه را ضبط کنید. به Instagram اطلاع داده نمی‌شود.",
+    "settings.allow_screenshots_dms.title": "اجازهٔ عکس صفحه و ضبط صفحه",
     "settings.auto_ota_update.summary": "بررسی هنگام باز کردن یا بازگشت به Instagram. اعلان و نمایش یادداشت نسخه‌های جدید در صفحهٔ اصلی. بارگیری‌ها دستی می‌مانند.",
     "settings.auto_ota_update.title": "بررسی خودکار",
     "settings.back.instagram": "بازگشت به Instagram",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "محل ذخیرهٔ پشتیبان را انتخاب کنید.",
     "settings.backup.export_failed": "برون‌بری ناموفق بود: {reason}",
     "settings.backup.export_flags": "گزینه‌های تغییریافتهٔ توسعه‌دهندهٔ حساب فعلی را نیز ذخیره کنید.",
-    "settings.backup.export_help": "ذخیرهٔ تنظیمات MyInsta در پشتیبان JSON. گزینه‌های توسعه‌دهنده اختیاری هستند.",
+    "settings.backup.export_help": "یک پشتیبان MyInsta را در یک فایل ZIP ذخیره کنید. انتخاب کنید چه چیزهایی در آن باشد.",
     "settings.backup.file_failed": "پردازش فایل انتخاب‌شده ممکن نشد",
     "settings.backup.flags": "گنجاندن گزینه‌های توسعه‌دهنده",
     "settings.backup.flags_import_unavailable": "درون‌ریزی گزینه‌های توسعه‌دهنده در این APK ممکن نیست.",
     "settings.backup.flags_missing": "این فایل گزینه‌های توسعه‌دهنده ندارد.",
     "settings.backup.flags_session_changed": "نشست فعال Instagram تغییر کرد یا حفظ آن ممکن نشد. برای گنجاندن DevFlags فایل را دوباره انتخاب کنید. تنظیمات MyInsta همچنان بدون آن‌ها قابل بازگردانی است.",
     "settings.backup.flags_unavailable": "گزینه‌های توسعه‌دهنده در این APK در دسترس نیستند.",
+    "settings.backup.area_locked": "برای گنجاندن این بخش، ابتدا آن را باز کنید و قفلش را بردارید.",
+    "settings.backup.part.history": "تاریخچه",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "پیش‌نمایش‌های تاریخچه",
+    "settings.backup.part.previews_detail": "پیش‌نمایش‌های ذخیره‌شده: {files} · {size}",
+    "settings.backup.part.analyzer": "تحلیلگر",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "در حال محاسبهٔ اندازه…",
+    "settings.backup.full": "پشتیبان کامل",
+    "settings.backup.full_help": "همهٔ موارد زیر که در این گوشی هست.",
+    "settings.backup.part.settings": "تنظیمات و پوسته‌ها",
+    "settings.backup.part.settings_detail": "تنظیمات MyInsta و پوسته‌های ذخیره‌شده · {size}",
+    "settings.backup.part.pins": "گفتگوهای سنجاق‌شده",
+    "settings.backup.part.unsent": "پیام‌های لغو ارسال‌شده",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. گفتگوهای پنهان کنار گذاشته می‌شوند.",
+    "settings.backup.part.media": "رسانهٔ پیام‌های لغو ارسال‌شده",
+    "settings.backup.part.media_detail": "عکس‌ها، ویدیوها و پیام‌های صوتی ذخیره‌شده: {files} · {size}",
+    "settings.backup.part_unavailable": "در این APK در دسترس نیست.",
+    "settings.backup.size_unknown": "اندازه در دسترس نیست.",
+    "settings.backup.export_private": "فایل رمزگذاری نشده است. هر کسی آن را داشته باشد می‌تواند پیام‌های درون آن را بخواند.",
+    "settings.backup.nothing_selected": "دست‌کم یک بخش را انتخاب کنید.",
+    "settings.backup.import_parts": "انتخاب کنید چه چیزی بازگردانی شود.",
+    "settings.backup.import_parts_dated": "پشتیبان {date}. انتخاب کنید چه چیزی بازگردانی شود.",
+    "settings.backup.import_merge": "گفتگوهای سنجاق‌شده، پیام‌های لغو ارسال‌شده و تاریخچه به موارد موجود در این گوشی افزوده می‌شوند و چیزی حذف نمی‌شود. تحلیلگر فقط برای حساب‌هایی برمی‌گردد که اینجا دادهٔ تحلیلگر ندارند. تنظیمات جای تنظیمات فعلی MyInsta شما را می‌گیرند.",
+    "settings.backup.restoring": "در حال بازگردانی پشتیبان…",
+    "settings.backup.restored_title": "پشتیبان بازگردانی شد",
+    "settings.backup.restored_partly": "پشتیبان تا حدی بازگردانی شد",
+    "settings.backup.nothing_new": "همهٔ موارد انتخاب‌شده از قبل در این گوشی بودند.",
+    "settings.backup.part_failed": "بازگردانی {part} ممکن نشد: {reason}",
     "settings.backup.import_failed": "درون‌ریزی ناموفق بود: {reason}",
     "settings.backup.import_flags": "گزینه‌های توسعه‌دهندهٔ این فایل را نیز روی حساب فعلی اعمال کنید.",
     "settings.backup.import_help": "تنظیمات MyInsta همیشه درون‌ریزی می‌شوند. گزینه‌های توسعه‌دهنده فقط در صورت انتخاب درون‌ریزی می‌شوند.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "ذخیرهٔ تنظیمات تغییریافتهٔ آزمایش‌ها به‌صورت پشتیبان JSON قابل درون‌ریزی.",
     "settings.backup_experiments.title": "برون‌بری تنظیمات سفارشی",
     "settings.backup_settings.aliases": "پشتیبان بازگردانی تنظیمات کپی",
-    "settings.backup_settings.summary": "برون‌بری یا بازگردانی تنظیمات MyInsta. DevFlags در Instagram ابزار درون‌ریزی جداگانه دارد.",
+    "settings.backup_settings.summary": "برون‌بری یا بازگردانی تنظیمات MyInsta، گفتگوهای سنجاق‌شده، پیام‌های لغو ارسال‌شده، تاریخچه و تحلیلگر. DevFlags در Instagram ابزار درون‌ریزی جداگانه دارد.",
     "settings.backup_settings.title": "پشتیبان‌گیری",
     "settings.biometric_device_credential.summary": "اجازهٔ صریح به پین، الگو یا گذرواژهٔ دستگاه به‌عنوان جایگزین زیست‌سنجی. ابتدا قفل دستگاه را تنظیم کنید.",
     "settings.biometric_device_credential.title": "اجازه به قفل صفحهٔ دستگاه",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "حالت روح، روح، Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "نمایش نماد روح هنگام فعال بودن هر گزینهٔ حریم خصوصی حالت روح.",
     "settings.ghostmod_status_navbar.title": "نماد وضعیت روح",
+    "settings.ghostmod_status_quick_only.summary": "نماد روح فقط وقتی نمایش داده شود که گزینه‌ای با علامت رعد روشن باشد. گزینه‌های بدون رعد بدون نماد روشن می‌مانند.",
+    "settings.ghostmod_status_quick_only.title": "فقط گزینه‌های رعد",
     "settings.help_settings.summary": "راهنماها، گزارش خطا و جامعهٔ MyInsta.",
     "settings.help_settings.title": "راهنما",
     "settings.help_settings.aliases": "راهنما و پشتیبانی، راهنما، Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta و افراد پشت آن",
     "settings.home.advanced": "DevFlags در Instagram و ابزارهای محدود",
     "settings.home.appearance": "پوسته، قلم، شکلک، نماد و پیمایش",
-    "settings.home.backup": "برون‌بری یا بازگردانی تنظیمات MyInsta",
+    "settings.home.backup": "برون‌بری یا بازگردانی پشتیبان MyInsta",
     "settings.home.distraction": "مسدودکردن محتوا، پیشنهادها و Meta AI",
     "settings.home.downloads": "ذخیره، کیفیت ویدیو و حافظهٔ پنهان",
     "settings.home.feed": "صفحهٔ اصلی، پست، پسند و حرکات",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "دیده‌شدن پس از پاسخ",
     "settings.selected_description": "انتخاب‌شده · {description}",
     "settings.settings_export.aliases": "پشتیبان برون‌بری تنظیمات",
-    "settings.settings_export.summary": "ذخیرهٔ تنظیمات MyInsta با انتخاب صریح و اختیاری DevFlags در Instagram.",
-    "settings.settings_export.title": "برون‌بری تنظیمات MyInsta",
+    "settings.settings_export.summary": "انتخاب کنید چه چیزی ذخیره شود: تنظیمات، گفتگوهای سنجاق‌شده، پیام‌های لغو ارسال‌شده، تاریخچه، تحلیلگر و رسانه‌های آن‌ها.",
+    "settings.settings_export.title": "برون‌بری پشتیبان",
     "settings.settings_import.aliases": "پشتیبان درون‌ریزی بازگردانی تنظیمات",
-    "settings.settings_import.summary": "پیش‌نمایش و بازگردانی پشتیبان MyInsta. برای DevFlags مستقل Instagram از گزینه‌های پیشرفته استفاده کنید.",
-    "settings.settings_import.title": "درون‌ریزی تنظیمات MyInsta",
+    "settings.settings_import.summary": "بازگردانی پشتیبان MyInsta یا فایل تنظیمات نسخه‌ای قدیمی‌تر. برای DevFlags مستقل Instagram از گزینه‌های پیشرفته استفاده کنید.",
+    "settings.settings_import.title": "درون‌ریزی پشتیبان",
     "settings.settings_page.summary": "حریم خصوصی، رسانه و Instagram شخصی‌تر.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "پست‌ها، reels، داستان‌ها، پیام‌ها و Instants را در پوشه‌های جدا (posts, reels, stories, dm, instants) ذخیره کنید، داخل پوشهٔ نام کاربری در صورت روشن بودن آن.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "مشکلات شناخته‌شده",
     "settings.update.not_checked": "هنوز بررسی نشده",
     "settings.update.notes_label": "{version} · یادداشت‌های انتشار",
-    "settings.update.notes_missing": "یادداشت انتشاری ارائه نشده است.",
     "settings.update.page": "صفحهٔ انتشار",
     "settings.update.rollback": "بازگشت به نسخهٔ قبلی",
     "settings.update.security": "امنیت",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "بازنشانی همه",
     "navigation.reset_all_confirm": "نوار پیمایش و نوار ابزار هر نوع صفحه به ترتیب Instagram برمی‌گردد و نوع صفحه به پیش‌فرض Instagram برمی‌گردد. devflagهای خودتان همان‌طور که هست می‌مانند. سپس Instagram دوباره راه‌اندازی می‌شود.",
     "navigation.quick.analyzer": "تحلیلگر",
+    "navigation.quick.analyzer_summary": "دنبال‌کنندگان و تغییرات حساب",
+    "navigation.quick.analyzer_week": "این هفته: {new} دنبال‌کنندهٔ جدید، {lost} از دست رفته",
     "navigation.quick.double_tap": "دو بار زدن صفحهٔ اصلی",
     "navigation.quick.double_tap_summary": "زدن دوم به‌جای عملکرد زدن دوم خود Instagram، منو را باز می‌کند.",
     "navigation.quick.ghost": "حالت روح",
     "navigation.quick.ghost_off": "خاموش",
     "navigation.quick.ghost_on": "روشن",
     "navigation.quick.history": "تاریخچه",
+    "navigation.quick.history_summary": "پست‌ها، Reels و داستان‌هایی که دیده‌اید",
     "navigation.quick.media_center": "مرکز رسانه",
+    "navigation.quick.media_center_summary": "بارگیری‌ها و برگزیده‌ها",
     "navigation.quick.opens_with": "باز شدن با",
     "navigation.quick.settings": "تنظیمات MyInsta",
+    "navigation.quick.settings_summary": "پوسته‌ها، Glass، ژست‌ها و پشتیبان",
     "navigation.quick.shortcuts": "میان‌برها",
     "navigation.quick.summary": "برای میان‌برهای MyInsta، از دکمهٔ صفحهٔ اصلی به سمت صفحه بکشید. زدن و نگه‌داشتن صفحهٔ اصلی مثل قبل کار می‌کند.",
     "navigation.quick.swipe": "کشیدن از صفحهٔ اصلی",
     "navigation.quick.swipe_summary": "روی یک میان‌بر بکشید و انگشتتان را بردارید تا باز شود.",
     "navigation.quick.title": "پیمایش سریع",
     "navigation.quick.unsent": "پیام‌های لغو ارسال‌شده",
+    "navigation.quick.unsent_summary": "پیام‌های حذف‌شده که در این گوشی نگه داشته شده‌اند",
     "navigation.screen.title": "نوع صفحه",
     "navigation.screen.help": "Instagram زبانه‌ها و نوار ابزار صفحهٔ انتخاب‌شده را بعد از راه‌اندازی دوباره می‌سازد. «پیش‌فرض Instagram» devflagهای نوع صفحه را برمی‌دارد، پس صفحهٔ خود حساب شما برمی‌گردد.",
     "navigation.screen.default": "پیش‌فرض Instagram",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "سقف امروز صفحه‌های فهرست پر شده است. فردا دوباره امتحان کنید.",
     "analyzer.run.refuse.quick_budget": "بررسی‌های سریع امروز را مصرف کرده‌اید. فردا دوباره امتحان کنید.",
     "analyzer.run.refuse.running": "یک به‌روزرسانی از قبل در حال اجراست.",
-    "analyzer.run.refuse.too_large": "فهرست‌های شما برای به‌روزرسانی کامل بزرگ‌اند. تا 3,000 حساب در هر فهرست کار می‌کند.",
     "analyzer.run.stop.account": "به‌روزرسانی متوقف شد چون حساب تغییر کرد.",
     "analyzer.run.stop.arm_timeout": "به‌روزرسانی لغو شد چون فهرست به‌موقع باز نشد.",
     "analyzer.run.stop.cancelled": "به‌روزرسانی لغو شد.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "زبانهٔ دنبال‌شده‌ها به‌موقع باز نشد. دنبال‌کنندگان ذخیره شد.",
     "analyzer.run.stop.incomplete": "فهرست با شمار Instagram مطابقت نداشت، پس کسی ازدست‌رفته علامت نخورد.",
     "analyzer.run.stop.interrupted": "به‌روزرسانی متوقف شد چون از فهرست خارج شدید. آنچه خوانده شد ذخیره است.",
-    "analyzer.run.stop.limit": "به‌روزرسانی در سقف روزانه متوقف شد. آنچه خوانده شد ذخیره است.",
+    "analyzer.run.stop.limit": "به‌روزرسانی در یک سقف متوقف شد. آنچه خوانده شد ذخیره است.",
     "analyzer.run.stop.page_timeout": "صفحه‌ای در 20 ثانیه بارگیری نشد، پس به‌روزرسانی متوقف شد. به‌روزرسانی‌ها مدتی متوقف‌اند.",
     "analyzer.run.stop.safety": "به‌روزرسانی برای ایمنی حساب شما متوقف شد. به‌روزرسانی‌ها مدتی متوقف‌اند.",
     "analyzer.run.stop.stalled": "بارگیری فهرست متوقف شد، پس به‌روزرسانی متوقف شد. به‌روزرسانی‌ها مدتی متوقف‌اند.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "فهرست {list} شما تا آخر خوانده شد.",
     "analyzer.outcome.incomplete": "فهرست {list} شما تا آخر خوانده شد، اما با شمار Instagram مطابقت نداشت، پس کسی ازدست‌رفته علامت نخورد.",
     "analyzer.outcome.interrupted": "از فهرست خارج شدید، پس به‌روزرسانی متوقف شد. آنچه خوانده شد ذخیره است.",
-    "analyzer.outcome.limit": "سقف روزانهٔ صفحه‌های فهرست پر شد. فردا ادامه می‌یابد.",
+    "analyzer.outcome.limit": "به یک سقف رسید: صفحه‌های فهرست امروز یا 3000 حساب در یک فهرست. آنچه خوانده شد ذخیره است و هیچ‌کس به‌عنوان رفته علامت‌گذاری نمی‌شود.",
     "analyzer.outcome.other": "به‌روزرسانی پایان یافت.",
     "analyzer.outcome.page_timeout": "صفحه‌ای از فهرست {list} شما در 20 ثانیه بارگیری نشد. این می‌تواند یعنی Instagram درخواست‌های فهرست را کند می‌کند، پس MyInsta بلافاصله متوقف شد.",
     "analyzer.outcome.quick_done": "جدیدترین دنبال‌کنندگان تا ظاهر شدن حساب‌های شناخته‌شده خوانده شدند.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "اکنون در دسترس نیست",
     "analyzer.update.none_left": "امروز چیزی نمانده",
     "analyzer.update.not_now": "در دسترس نیست",
+    "analyzer.update.partial": "یک فهرست بیش از 3000 حساب دارد: این به‌روزرسانی آن را از بالا تا یک سقف می‌خواند. نام‌های جدید و تغییر نام کاربری حساب‌هایی را که می‌خواند نگه می‌دارد، اما نمی‌تواند بفهمد چه کسی رفته یا چه کسی شما را دنبال نمی‌کند.",
     "analyzer.update.notify": "وقتی در دسترس شد خبرم کن",
     "analyzer.update.quick_help": "بالای دنبال‌کنندگان، جایی که تازه‌ترین‌ها هستند، را می‌خواند تا به حساب‌های شناخته‌شده برسد. دنبال‌کنندگان جدید را پیدا می‌کند.",
     "analyzer.update.quick_pages": "1 تا 3 صفحه",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "پخش",
     "media.center.users_sort.size": "بیشترین حجم",
     "media.viewer.capture": "ثبت فریم",
+    "media.viewer.details": "جزئیات",
+    "media.viewer.chat_missing": "این گفتگو دیگر در این گوشی نیست",
+    "media.center.select_none": "لغو انتخاب همه",
     "media.viewer.captured": "فریم به‌صورت عکس ذخیره شد",
     "media.viewer.capture_failed": "ذخیرهٔ این فریم ممکن نشد",
     "media.center.empty_filter": "با این فیلتر چیزی اینجا نیست.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "کپی فایل صدا ممکن نشد",
     "settings.conversation_sounds.title": "صداهای گفتگو",
     "settings.conversation_sounds.summary": "صدای اعلان متفاوت برای هر گفتگو یا گروه، تا بدون باز کردن Instagram بدانید چه کسی نوشته است. آن را در گفتگو از دکمهٔ گزینه‌های MyInsta (⋮) تنظیم کنید؛ این فهرست گفتگوهایی را که صدا دارند نشان می‌دهد.",
-    "settings.section.notifications": "اعلان‌ها"
+    "settings.section.notifications": "اعلان‌ها",
+    "settings.update.notes_missing": "یادداشت انتشاری ارائه نشده است.",
+    "analyzer.run.refuse.too_large": "فهرست‌های شما برای به‌روزرسانی کامل بزرگ‌اند. تا 3,000 حساب در هر فهرست کار می‌کند."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} گزینهٔ توسعه‌دهنده درون‌ریزی شد.",
       "other": "{count} گزینهٔ توسعه‌دهنده درون‌ریزی شد."
     },
+    "settings.backup.items": {
+      "one": "{count} مورد",
+      "other": "{count} مورد"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} حساب",
+      "other": "{count} حساب"
+    },
+    "settings.backup.people": {
+      "one": "{count} نفر در فهرست‌ها",
+      "other": "{count} نفر در فهرست‌ها"
+    },
+    "settings.backup.import_history": {
+      "one": "{count} مورد به تاریخچهٔ شما افزوده می‌شود. موارد موجود حفظ می‌شوند.",
+      "other": "{count} مورد به تاریخچهٔ شما افزوده می‌شود. موارد موجود حفظ می‌شوند."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "تحلیلگر {count} حساب بازگردانی می‌شود. حسابی که در این گوشی دادهٔ تحلیلگر دارد دادهٔ خودش را نگه می‌دارد.",
+      "other": "تحلیلگر {count} حساب بازگردانی می‌شود. حسابی که در این گوشی دادهٔ تحلیلگر دارد دادهٔ خودش را نگه می‌دارد."
+    },
+    "settings.backup.imported_history": {
+      "one": "{count} مورد به تاریخچه افزوده شد.",
+      "other": "{count} مورد به تاریخچه افزوده شد."
+    },
+    "settings.backup.imported_previews": {
+      "one": "{count} پیش‌نمایش تاریخچه افزوده شد.",
+      "other": "{count} پیش‌نمایش تاریخچه افزوده شد."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "تحلیلگر {count} حساب بازگردانی شد.",
+      "other": "تحلیلگر {count} حساب بازگردانی شد."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} حساب از قبل در این گوشی دادهٔ تحلیلگر داشتند و آن را نگه داشتند.",
+      "other": "{count} حساب از قبل در این گوشی دادهٔ تحلیلگر داشتند و آن را نگه داشتند."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "{count} گفتگوی سنجاق‌شده در این گوشی",
+      "other": "{count} گفتگوی سنجاق‌شده در این گوشی"
+    },
+    "settings.backup.messages": {
+      "one": "{count} پیام",
+      "other": "{count} پیام"
+    },
+    "settings.backup.files": {
+      "one": "{count} فایل",
+      "other": "{count} فایل"
+    },
+    "settings.backup.import_pins": {
+      "one": "{count} گفتگوی سنجاق‌شده به موارد این گوشی افزوده می‌شود.",
+      "other": "{count} گفتگوی سنجاق‌شده به موارد این گوشی افزوده می‌شود."
+    },
+    "settings.backup.import_unsent": {
+      "one": "{count} پیام به بایگانی شما افزوده می‌شود. پیام‌های موجود حفظ می‌شوند.",
+      "other": "{count} پیام به بایگانی شما افزوده می‌شود. پیام‌های موجود حفظ می‌شوند."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} گفتگوی سنجاق‌شده افزوده شد.",
+      "other": "{count} گفتگوی سنجاق‌شده افزوده شد."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "{count} پیام لغو ارسال‌شده افزوده شد.",
+      "other": "{count} پیام لغو ارسال‌شده افزوده شد."
+    },
+    "settings.backup.imported_files": {
+      "one": "{count} عکس، ویدیو یا پیام صوتی ذخیره‌شده افزوده شد.",
+      "other": "{count} عکس، ویدیو یا پیام صوتی ذخیره‌شده افزوده شد."
+    },
     "settings.content_filters.entries": {
       "one": "{count} مورد",
       "other": "{count} مورد"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} دنبال‌شده",
       "other": "{count} دنبال‌شده"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "دست‌کم {count} نفر از {date} دیگر شما را دنبال نمی‌کنند. دنبال‌کنندگان شما برای خواندن کل فهرست بیش از حد زیادند، پس MyInsta نمی‌تواند بگوید چه کسانی.",
+      "other": "دست‌کم {count} نفر از {date} دیگر شما را دنبال نمی‌کنند. دنبال‌کنندگان شما برای خواندن کل فهرست بیش از حد زیادند، پس MyInsta نمی‌تواند بگوید چه کسانی."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram {count} دنبال‌کننده نشان می‌دهد و فهرست ذخیره‌شده شما {known} دارد. بررسی سریع جدیدها را پیدا می‌کند؛ فقط به‌روزرسانی کامل می‌تواند بگوید چه کسی رفته است.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} کاربر",
       "other": "{count} کاربر"
+    },
+    "navigation.quick.new": {
+      "one": "{count} جدید",
+      "other": "{count} جدید"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "{count} پیام لغو ارسال‌شدهٔ جدید",
+      "other": "{count} پیام لغو ارسال‌شدهٔ جدید"
     }
   }
 }

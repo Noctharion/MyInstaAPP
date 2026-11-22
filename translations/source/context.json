@@ -2977,6 +2977,137 @@
       ],
       "placeholders": {}
     },
+    "media.release.collapsed": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {}
+    },
+    "media.release.expanded": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {}
+    },
+    "media.release.footer.base": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {}
+    },
+    "media.release.footer.build": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {}
+    },
+    "media.release.footer.channel": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {}
+    },
+    "media.release.footer.version": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {}
+    },
+    "media.release.heading": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/UpdatePrompt.java"
+      ],
+      "placeholders": {
+        "build": "Runtime value: build. Keep the name intact; move the placeholder to fit the translated sentence.",
+        "channel": "Runtime value: channel. Keep the name intact; move the placeholder to fit the translated sentence.",
+        "version": "Runtime value: version. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.release.section.added": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.release.section.fixed": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.release.section.gestures": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.release.section.improved": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.release.section.other": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence.",
+        "label": "Runtime value: label. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.release.section.removed": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.release.section.security": {
+      "kind": "strings",
+      "context": "media / release",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseNotesView.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
     "media.select.button": {
       "kind": "strings",
       "context": "Profile top bar button (accessibility label) that starts or ends Mass Selection.",
@@ -5855,6 +5986,14 @@
       ],
       "placeholders": {}
     },
+    "media.unsent.other_account": {
+      "kind": "strings",
+      "context": "media / unsent",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/unsent/UnsentScreen.java"
+      ],
+      "placeholders": {}
+    },
     "media.unsent.pause": {
       "kind": "strings",
       "context": "media / unsent",
@@ -6574,6 +6713,22 @@
     "navigation.appearance.compact_help": {
       "kind": "strings",
       "context": "Navbar editor. Global appearance/size preview requires Apply; Cancel never writes. Scrolling reduces the bar to the selected tab, on every tab. In the separated layout, Search keeps its own bubble.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.appearance.compact_reels": {
+      "kind": "strings",
+      "context": "Navbar editor. Global appearance/size preview requires Apply; Cancel never writes. Switch under Compact while scrolling: on Reels the whole bar hides while scrolling",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.appearance.compact_reels_help": {
+      "kind": "strings",
+      "context": "Navbar editor. Global appearance/size preview requires Apply; Cancel never writes. On Reels, scrolling hides the whole bar so the video fills the screen. Off: the bar stays on Reels while you scroll.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
       ],
@@ -7837,6 +7992,430 @@
       }
     },
     "settings.backup.imported_flags": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.area_locked": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part.history": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part.history_detail": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "items": "An item count such as “3 items”, already translated. Do not rename.",
+        "size": "A file size such as 12 KB, already formatted. Do not rename."
+      }
+    },
+    "settings.backup.part.previews": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part.previews_detail": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "files": "A file count such as “4 files”, already translated. Do not rename.",
+        "size": "A file size such as 12 KB, already formatted. Do not rename."
+      }
+    },
+    "settings.backup.part.analyzer": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part.analyzer_detail": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "accounts": "An account count such as “2 accounts”, already translated. Do not rename.",
+        "people": "A count such as “120 people in the lists”, already translated. Do not rename."
+      }
+    },
+    "settings.backup.items": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.accounts": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.people": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.import_history": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.import_analyzer": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.imported_history": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.imported_previews": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.imported_analyzer": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.analyzer_kept": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.calculating": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.full": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.full_help": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part.settings": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part.settings_detail": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "size": "A file size such as 12 KB, already formatted. Do not rename."
+      }
+    },
+    "settings.backup.part.pins": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part.unsent": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part.unsent_detail": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "messages": "A message count such as “3 messages”, already translated. Do not rename.",
+        "size": "A file size such as 12 KB, already formatted. Do not rename."
+      }
+    },
+    "settings.backup.part.media": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part.media_detail": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "files": "A file count such as “4 files”, already translated. Do not rename.",
+        "size": "A file size such as 12 KB, already formatted. Do not rename."
+      }
+    },
+    "settings.backup.part_unavailable": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.size_unknown": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.export_private": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.nothing_selected": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.import_parts": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.import_parts_dated": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "date": "Date and time the backup was made, already formatted. Do not rename."
+      }
+    },
+    "settings.backup.import_merge": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.restoring": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.restored_title": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.restored_partly": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.nothing_new": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.backup.part_failed": {
+      "kind": "strings",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "part": "Name of a backup part, such as “Pinned chats”. Do not rename.",
+        "reason": "Why the restore failed, already translated. Do not rename."
+      }
+    },
+    "settings.backup.part.pins_detail": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.messages": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.files": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.import_pins": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.import_unsent": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.imported_pins": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.imported_unsent": {
+      "kind": "plurals",
+      "context": "settings / backup",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.backup.imported_files": {
       "kind": "plurals",
       "context": "settings / backup",
       "sources": [
@@ -9766,6 +10345,18 @@
     "settings.ghostmod_status_navbar.title": {
       "kind": "strings",
       "context": "settings / ghostmod_status_navbar",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.ghostmod_status_quick_only.summary": {
+      "kind": "strings",
+      "context": "settings / ghostmod_status_quick_only",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.ghostmod_status_quick_only.title": {
+      "kind": "strings",
+      "context": "settings / ghostmod_status_quick_only",
       "sources": [],
       "placeholders": {}
     },
@@ -13901,14 +14492,6 @@
         "version": "Runtime value: version. Keep the name intact; move the placeholder to fit the translated sentence."
       }
     },
-    "settings.update.notes_missing": {
-      "kind": "strings",
-      "context": "settings / update",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
-      ],
-      "placeholders": {}
-    },
     "settings.update.page": {
       "kind": "strings",
       "context": "settings / update",
@@ -17955,6 +18538,25 @@
       ],
       "placeholders": {}
     },
+    "navigation.quick.analyzer_summary": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under Analyzer in the menu; keep it short.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.analyzer_week": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. Screen reader text for the Analyzer badge \"+new / −lost\" (last 7 days).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {
+        "new": "A number of followers, already formatted. Do not rename.",
+        "lost": "A number of followers, already formatted. Do not rename."
+      }
+    },
     "navigation.quick.double_tap": {
       "kind": "strings",
       "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
@@ -18003,6 +18605,14 @@
       ],
       "placeholders": {}
     },
+    "navigation.quick.history_summary": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under History in the menu; keep it short.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
     "navigation.quick.media_center": {
       "kind": "strings",
       "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
@@ -18010,6 +18620,24 @@
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
       "placeholders": {}
+    },
+    "navigation.quick.media_center_summary": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under Media Center in the menu; keep it short.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.new": {
+      "kind": "plurals",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. Small badge on Media Center: downloads finished since Media Center was last opened.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
     },
     "navigation.quick.opens_with": {
       "kind": "strings",
@@ -18022,6 +18650,14 @@
     "navigation.quick.settings": {
       "kind": "strings",
       "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.settings_summary": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under MyInsta settings in the menu; keep it short.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -18070,6 +18706,24 @@
     "navigation.quick.unsent": {
       "kind": "strings",
       "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.quick.unsent_new": {
+      "kind": "plurals",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. Screen reader text for the Unsent Messages count badge.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "navigation.quick.unsent_summary": {
+      "kind": "strings",
+      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under Unsent Messages in the menu; keep it short.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19319,14 +19973,6 @@
     },
     "analyzer.run.refuse.running": {
       "context": "Why an update cannot start: another one is running or waiting for a list.",
-      "kind": "strings",
-      "placeholders": {},
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerRun.java"
-      ]
-    },
-    "analyzer.run.refuse.too_large": {
-      "context": "Why a full update cannot start: Followers or Following has more than 3,000 accounts.",
       "kind": "strings",
       "placeholders": {},
       "sources": [
@@ -20842,7 +21488,7 @@
     },
     "analyzer.outcome.limit": {
       "kind": "strings",
-      "context": "Why an update ended, on the result screen and in the update log. The daily page budget ran out during an update.",
+      "context": "Why an update ended, on the result screen and in the update log. The daily page budget ran out, or a list reached the 3,000-account limit of one update.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerScreenText.java"
       ],
@@ -21688,6 +22334,14 @@
       ],
       "placeholders": {}
     },
+    "analyzer.update.partial": {
+      "kind": "strings",
+      "context": "Note on the Full update option when Followers or Following has more than 3,000 accounts: the update reads that list only partly, from the top.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerScreen.java"
+      ],
+      "placeholders": {}
+    },
     "analyzer.update.notify": {
       "kind": "strings",
       "context": "Switch on the update sheet, below the options, when today's Full update was already used. Turns on a notification for when it is available again.",
@@ -21852,6 +22506,17 @@
       ],
       "placeholders": {
         "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "kind": "plurals",
+      "context": "Alert card for accounts whose followers list is too large to read whole: how many people left at least, proven by the follower count, without names.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerScreen.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename.",
+        "date": "A date, already formatted."
       }
     },
     "analyzer.dashboard.mismatch": {
@@ -26129,6 +26794,30 @@
       "context": "Media Center video player button: saves the frame on screen as a photo.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.details": {
+      "kind": "strings",
+      "context": "Media Center viewer: top-bar info button that opens the details panel (same as swiping up).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
+      ],
+      "placeholders": {}
+    },
+    "media.viewer.chat_missing": {
+      "kind": "strings",
+      "context": "Media Center details: toast when the conversation of a saved message photo or video is not in Instagram's message cache anymore.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaActions.java"
+      ],
+      "placeholders": {}
+    },
+    "media.center.select_none": {
+      "kind": "strings",
+      "context": "Media Center selection bar: clears the selection when every item on screen is selected (the opposite of Select all).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaActions.java"
       ],
       "placeholders": {}
     },

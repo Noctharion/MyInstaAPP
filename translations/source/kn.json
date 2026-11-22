@@ -356,6 +356,20 @@
     "media.highlight.download": "ಹೈಲೈಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
     "media.highlight.loading": "ಹೈಲೈಟ್ ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
     "media.highlight.select": "ಹೈಲೈಟ್‌ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
+    "media.release.collapsed": "ಸಂಕುಚಿತ",
+    "media.release.expanded": "ವಿಸ್ತರಿತ",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "ಬಿಲ್ಡ್",
+    "media.release.footer.channel": "ಚಾನೆಲ್",
+    "media.release.footer.version": "ಆವೃತ್ತಿ",
+    "media.release.heading": "ಆವೃತ್ತಿ {version} — {channel} ಬಿಲ್ಡ್ {build}",
+    "media.release.section.added": "ಸೇರಿಸಲಾಗಿದೆ ({count})",
+    "media.release.section.fixed": "ಸರಿಪಡಿಸಲಾಗಿದೆ ({count})",
+    "media.release.section.gestures": "ಮರೆಮಾಡಿದ ಸನ್ನೆಗಳು ({count})",
+    "media.release.section.improved": "ಸುಧಾರಿಸಲಾಗಿದೆ ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "ತೆಗೆದುಹಾಕಲಾಗಿದೆ ({count})",
+    "media.release.section.security": "ಭದ್ರತೆ ({count})",
     "media.select.button": "ಪೋಸ್ಟ್‌ಗಳು ಮತ್ತು ಹೈಲೈಟ್‌ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ",
     "media.select.limit": "ಒಮ್ಮೆಗೆ ಗರಿಷ್ಠ {count} ಐಟಂಗಳು",
     "media.select.not_selected": "ಆಯ್ಕೆಯಾಗಿಲ್ಲ",
@@ -692,6 +706,7 @@
     "media.unsent.on": "ಸೆರೆಹಿಡಿಯುವುದು ಆನ್",
     "media.unsent.once": "ಒಮ್ಮೆ ವೀಕ್ಷಿಸಿ",
     "media.unsent.open_conversation": "ಸಂಭಾಷಣೆ ತೆರೆಯಿರಿ",
+    "media.unsent.other_account": "ಇನ್ನೊಂದು ಖಾತೆಯಲ್ಲಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ · ಈ ಫೋನ್‌ಗೆ ಎಂದಿಗೂ ತಲುಪಿಲ್ಲ",
     "media.unsent.pause": "ಪ್ಲೇ ಮಾಡುವುದನ್ನು ವಿರಾಮಗೊಳಿಸಿ",
     "media.unsent.photo": "ಫೋಟೋ",
     "media.unsent.photos": "ಫೋಟೋಗಳು",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "ಕ್ಲಾಸಿಕ್",
     "navigation.appearance.compact": "ಸ್ಕ್ರಾಲ್ ಮಾಡುವಾಗ ಕಾಂಪ್ಯಾಕ್ಟ್",
     "navigation.appearance.compact_help": "ಸ್ಕ್ರಾಲ್ ಮಾಡಿದಾಗ ಪ್ರತಿ ಟ್ಯಾಬ್‌ನಲ್ಲೂ ಬಾರ್ ಆಯ್ದ ಟ್ಯಾಬ್‌ಗೆ ಕುಗ್ಗುತ್ತದೆ. ಪ್ರತ್ಯೇಕ ಲೇಔಟ್‌ನಲ್ಲಿ, ಹುಡುಕಾಟ ತನ್ನದೇ ಬಬಲ್ ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
+    "navigation.appearance.compact_reels": "ರೀಲ್ಸ್‌ನಲ್ಲಿ ಬಾರ್ ಮರೆಮಾಡಿ",
+    "navigation.appearance.compact_reels_help": "ರೀಲ್ಸ್‌ನಲ್ಲಿ ಸ್ಕ್ರಾಲ್ ಮಾಡಿದರೆ ಇಡೀ ಬಾರ್ ಮರೆಯಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ವೀಡಿಯೊ ಪರದೆ ತುಂಬುತ್ತದೆ. ಆಫ್: ಸ್ಕ್ರಾಲ್ ಮಾಡುವಾಗ ಬಾರ್ ರೀಲ್ಸ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ.",
     "navigation.appearance.continue": "ಸಂಪಾದನೆ ಮುಂದುವರಿಸಿ",
     "navigation.appearance.contrast": "ಕೆಲವು ಐಕಾನ್ ಬಣ್ಣಗಳು ಪ್ರಕಾಶಮಾನ ಅಥವಾ ಗಾಢ ವಿಷಯದ ಮೇಲೆ ಕಡಿಮೆ ಕಾಂಟ್ರಾಸ್ಟ್ ಹೊಂದಿರಬಹುದು. ಅಪಾರದರ್ಶಕತೆ ಹೆಚ್ಚಿಸಿ ಅಥವಾ ಥೀಮ್‌ಗಳಲ್ಲಿ ನ್ಯಾವಿಗೇಶನ್ ಬಣ್ಣಗಳನ್ನು ಹೊಂದಿಸಿ.",
     "navigation.appearance.dimensions": "ಗಾತ್ರ ಮತ್ತು ಅಂತರ",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "ಪ್ರೊಫೈಲ್ ಸಂಬಂಧ ಸೂಚಕ",
     "settings.advanced_settings.summary": "Instagram ಡೆವಲಪರ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ನಿರ್ಬಂಧಿತ MyInsta ಸದಸ್ಯರ ಸಾಧನಗಳು.",
     "settings.advanced_settings.title": "ಸುಧಾರಿತ ಆಯ್ಕೆಗಳು",
-    "settings.allow_screenshots_dms.aliases": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಪರದೆ ಸೆರೆಹಿಡಿತ",
-    "settings.allow_screenshots_dms.summary": "Instagram ಸಾಮಾನ್ಯವಾಗಿ ನಿರ್ಬಂಧಿಸುವ ನೇರ ಸಂದೇಶಗಳಲ್ಲಿ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳಿಗೆ ಅನುಮತಿಸಿ.",
-    "settings.allow_screenshots_dms.title": "ನೇರ ಸಂದೇಶಗಳಲ್ಲಿ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನುಮತಿಸಿ",
+    "settings.allow_screenshots_dms.aliases": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಪರದೆ ಸೆರೆಹಿಡಿತ ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡಿಂಗ್ ರೆಕಾರ್ಡ್ ವೀಡಿಯೊ screenshot recording",
+    "settings.allow_screenshots_dms.summary": "ನೇರ ಸಂದೇಶಗಳು, ಒಮ್ಮೆ ನೋಡುವ ಮಾಧ್ಯಮ ಮತ್ತು ಸ್ಟೋರಿಗಳು ಸೇರಿದಂತೆ Instagram ನ ಎಲ್ಲೆಡೆ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆಯಿರಿ ಮತ್ತು ಪರದೆಯನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ. Instagram ಗೆ ತಿಳಿಸಲಾಗುವುದಿಲ್ಲ.",
+    "settings.allow_screenshots_dms.title": "ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಮತ್ತು ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡಿಂಗ್ ಅನುಮತಿಸಿ",
     "settings.auto_ota_update.summary": "Instagram ತೆರೆಯುವಾಗ ಅಥವಾ ಅದಕ್ಕೆ ಮರಳುವಾಗ ಪರಿಶೀಲಿಸಿ. ಮುಖಪುಟದಲ್ಲಿ ಹೊಸ ಬಿಡುಗಡೆಯ ಅಧಿಸೂಚನೆ ಮತ್ತು ಟಿಪ್ಪಣಿಗಳನ್ನು ತೋರಿಸಿ. ಡೌನ್‌ಲೋಡ್ ಕೈಯಾರೆ ಮಾಡಬೇಕು.",
     "settings.auto_ota_update.title": "ಸ್ವಯಂಚಾಲಿತ ಪರಿಶೀಲನೆ",
     "settings.back.instagram": "Instagramಗೆ ಹಿಂತಿರುಗಿ",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "ಬ್ಯಾಕಪ್ ಎಲ್ಲಿ ಉಳಿಸಬೇಕೆಂದು ಆಯ್ಕೆ ಮಾಡಿ.",
     "settings.backup.export_failed": "ರಫ್ತು ವಿಫಲವಾಗಿದೆ: {reason}",
     "settings.backup.export_flags": "ಪ್ರಸ್ತುತ ಖಾತೆಯ ಬದಲಿಸಿದ ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನೂ ಉಳಿಸಿ.",
-    "settings.backup.export_help": "MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು JSON ಬ್ಯಾಕಪ್‌ನಲ್ಲಿ ಉಳಿಸಿ. ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳು ಐಚ್ಛಿಕ.",
+    "settings.backup.export_help": "MyInsta ಬ್ಯಾಕಪ್ ಅನ್ನು ಒಂದೇ ZIP ಫೈಲ್ ಆಗಿ ಉಳಿಸಿ. ಅದರಲ್ಲಿ ಏನಿರಬೇಕು ಎಂದು ಆಯ್ಕೆ ಮಾಡಿ.",
     "settings.backup.file_failed": "ಆಯ್ಕೆ ಮಾಡಿದ ಫೈಲ್ ಸಂಸ್ಕರಿಸಲಾಗಲಿಲ್ಲ",
     "settings.backup.flags": "ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನು ಸೇರಿಸಿ",
     "settings.backup.flags_import_unavailable": "ಈ APKಯಲ್ಲಿ ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗುವುದಿಲ್ಲ.",
     "settings.backup.flags_missing": "ಈ ಫೈಲ್‌ನಲ್ಲಿ ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳಿಲ್ಲ.",
     "settings.backup.flags_session_changed": "ಸಕ್ರಿಯ Instagram ಸೆಷನ್ ಬದಲಾಗಿದೆ ಅಥವಾ ಉಳಿಸಿಕೊಳ್ಳಲಾಗಲಿಲ್ಲ. DevFlags ಸೇರಿಸಲು ಫೈಲ್ ಮತ್ತೆ ಆಯ್ಕೆ ಮಾಡಿ. ಅವುಗಳಿಲ್ಲದೆಯೂ MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಬಹುದು.",
     "settings.backup.flags_unavailable": "ಈ APKಯಲ್ಲಿ ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳು ಲಭ್ಯವಿಲ್ಲ.",
+    "settings.backup.area_locked": "ಇದನ್ನು ಸೇರಿಸಲು ಮೊದಲು ಈ ವಿಭಾಗವನ್ನು ತೆರೆದು ಅನ್‌ಲಾಕ್ ಮಾಡಿ.",
+    "settings.backup.part.history": "ಇತಿಹಾಸ",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "ಇತಿಹಾಸದ ಪೂರ್ವವೀಕ್ಷಣೆಗಳು",
+    "settings.backup.part.previews_detail": "ಉಳಿಸಿದ ಪೂರ್ವವೀಕ್ಷಣೆಗಳು: {files} · {size}",
+    "settings.backup.part.analyzer": "ವಿಶ್ಲೇಷಕ",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "ಗಾತ್ರ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತಿದೆ…",
+    "settings.backup.full": "ಪೂರ್ಣ ಬ್ಯಾಕಪ್",
+    "settings.backup.full_help": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಈ ಫೋನ್‌ನಲ್ಲಿರುವ ಎಲ್ಲವೂ.",
+    "settings.backup.part.settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಥೀಮ್‌ಗಳು",
+    "settings.backup.part.settings_detail": "MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಉಳಿಸಿದ ಥೀಮ್‌ಗಳು · {size}",
+    "settings.backup.part.pins": "ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು",
+    "settings.backup.part.unsent": "ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. ಮರೆಮಾಡಿದ ಸಂಭಾಷಣೆಗಳನ್ನು ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ.",
+    "settings.backup.part.media": "ಹಿಂಪಡೆದ ಸಂದೇಶಗಳ ಮಾಧ್ಯಮ",
+    "settings.backup.part.media_detail": "ಉಳಿಸಿದ ಫೋಟೋಗಳು, ವೀಡಿಯೊಗಳು ಮತ್ತು ಧ್ವನಿ ಸಂದೇಶಗಳು: {files} · {size}",
+    "settings.backup.part_unavailable": "ಈ APK ಯಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ.",
+    "settings.backup.size_unknown": "ಗಾತ್ರ ಲಭ್ಯವಿಲ್ಲ.",
+    "settings.backup.export_private": "ಫೈಲ್ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿಲ್ಲ. ಅದನ್ನು ಹೊಂದಿರುವ ಯಾರಾದರೂ ಅದರಲ್ಲಿರುವ ಸಂದೇಶಗಳನ್ನು ಓದಬಹುದು.",
+    "settings.backup.nothing_selected": "ಕನಿಷ್ಠ ಒಂದು ಭಾಗವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.",
+    "settings.backup.import_parts": "ಏನನ್ನು ಮರುಸ್ಥಾಪಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆ ಮಾಡಿ.",
+    "settings.backup.import_parts_dated": "{date} ರ ಬ್ಯಾಕಪ್. ಏನನ್ನು ಮರುಸ್ಥಾಪಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆ ಮಾಡಿ.",
+    "settings.backup.import_merge": "ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು, ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು ಮತ್ತು ಇತಿಹಾಸವನ್ನು ಈ ಫೋನ್‌ನಲ್ಲಿರುವವುಗಳಿಗೆ ಸೇರಿಸಲಾಗುತ್ತದೆ, ಏನನ್ನೂ ತೆಗೆದುಹಾಕಲಾಗುವುದಿಲ್ಲ. ಇಲ್ಲಿ ವಿಶ್ಲೇಷಕ ಡೇಟಾ ಇಲ್ಲದ ಖಾತೆಗಳಿಗೆ ಮಾತ್ರ ವಿಶ್ಲೇಷಕ ಮರಳಿ ಬರುತ್ತದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು ನಿಮ್ಮ ಈಗಿನ MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬದಲಿಸುತ್ತವೆ.",
+    "settings.backup.restoring": "ಬ್ಯಾಕಪ್ ಮರುಸ್ಥಾಪಿಸಲಾಗುತ್ತಿದೆ…",
+    "settings.backup.restored_title": "ಬ್ಯಾಕಪ್ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ",
+    "settings.backup.restored_partly": "ಬ್ಯಾಕಪ್ ಭಾಗಶಃ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ",
+    "settings.backup.nothing_new": "ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಎಲ್ಲವೂ ಈಗಾಗಲೇ ಈ ಫೋನ್‌ನಲ್ಲಿತ್ತು.",
+    "settings.backup.part_failed": "{part} ಮರುಸ್ಥಾಪಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ: {reason}",
     "settings.backup.import_failed": "ಆಮದು ವಿಫಲವಾಗಿದೆ: {reason}",
     "settings.backup.import_flags": "ಈ ಫೈಲ್‌ನ ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನು ಪ್ರಸ್ತುತ ಖಾತೆಗೆ ಕೂಡ ಅನ್ವಯಿಸಿ.",
     "settings.backup.import_help": "MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಯಾವಾಗಲೂ ಆಮದು ಮಾಡಲಾಗುತ್ತದೆ. ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿದಾಗ ಮಾತ್ರ ಆಮದು ಮಾಡಲಾಗುತ್ತದೆ.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "ಬದಲಿಸಿದ ಪ್ರಯೋಗ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಬಹುದಾದ JSON ಬ್ಯಾಕಪ್ ಆಗಿ ಉಳಿಸಿ.",
     "settings.backup_experiments.title": "ಕಸ್ಟಮ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ರಫ್ತು ಮಾಡಿ",
     "settings.backup_settings.aliases": "ಬ್ಯಾಕಪ್ ಮರುಸ್ಥಾಪನೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಪ್ರತಿ",
-    "settings.backup_settings.summary": "MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ರಫ್ತು ಅಥವಾ ಮರುಸ್ಥಾಪಿಸಿ. Instagram DevFlagsಗೆ ಪ್ರತ್ಯೇಕ ಆಮದು ಸೌಲಭ್ಯವಿದೆ.",
+    "settings.backup_settings.summary": "MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು, ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು, ಇತಿಹಾಸ ಮತ್ತು ವಿಶ್ಲೇಷಕವನ್ನು ರಫ್ತು ಅಥವಾ ಮರುಸ್ಥಾಪಿಸಿ. Instagram DevFlags ಗೆ ಪ್ರತ್ಯೇಕ ಆಮದು ಸಾಧನವಿದೆ.",
     "settings.backup_settings.title": "ಬ್ಯಾಕಪ್",
     "settings.biometric_device_credential.summary": "ಬಯೋಮೆಟ್ರಿಕ್‌ಗೆ ಪರ್ಯಾಯವಾಗಿ ಸಾಧನದ PIN, ಮಾದರಿ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್‌ಗೆ ಸ್ಪಷ್ಟ ಅನುಮತಿ ನೀಡಿ. ಮೊದಲು ಸಾಧನದ ಲಾಕ್ ಹೊಂದಿಸಿ.",
     "settings.biometric_device_credential.title": "ಸಾಧನದ ಸ್ಕ್ರೀನ್ ಲಾಕ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "ಘೋಸ್ಟ್ ಮೋಡ್, ಘೋಸ್ಟ್",
     "settings.ghostmod_status_navbar.summary": "ಘೋಸ್ಟ್ ಮೋಡ್‌ನ ಯಾವುದೇ ಗೌಪ್ಯತೆ ಆಯ್ಕೆ ಸಕ್ರಿಯವಾಗಿದ್ದಾಗ ಘೋಸ್ಟ್ ಐಕಾನ್ ತೋರಿಸಿ.",
     "settings.ghostmod_status_navbar.title": "ಘೋಸ್ಟ್ ಸ್ಥಿತಿ ಐಕಾನ್",
+    "settings.ghostmod_status_quick_only.summary": "ಮಿಂಚು ಇರುವ ಆಯ್ಕೆ ಆನ್ ಆಗಿರುವಾಗ ಮಾತ್ರ ಘೋಸ್ಟ್ ಐಕಾನ್ ತೋರಿಸಿ. ಮಿಂಚು ಇಲ್ಲದ ಆಯ್ಕೆಗಳು ಐಕಾನ್ ಇಲ್ಲದೆ ಆನ್ ಆಗಿರುತ್ತವೆ.",
+    "settings.ghostmod_status_quick_only.title": "ಮಿಂಚಿನ ಆಯ್ಕೆಗಳು ಮಾತ್ರ",
     "settings.help_settings.summary": "ಮಾರ್ಗದರ್ಶಿಗಳು, ದೋಷ ವರದಿಗಳು ಮತ್ತು MyInsta ಸಮುದಾಯ.",
     "settings.help_settings.title": "ಸಹಾಯ",
     "settings.help_settings.aliases": "ಸಹಾಯ ಮತ್ತು ಬೆಂಬಲ, ಸಹಾಯ, ಬೆಂಬಲ",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta ಮತ್ತು ಅದರ ಹಿಂದಿರುವ ಜನರು",
     "settings.home.advanced": "Instagram DevFlags ಮತ್ತು ನಿರ್ಬಂಧಿತ ಸಾಧನಗಳು",
     "settings.home.appearance": "ಥೀಮ್, ಫಾಂಟ್, ಇಮೋಜಿ, ಐಕಾನ್ ಮತ್ತು ನ್ಯಾವಿಗೇಶನ್",
-    "settings.home.backup": "MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ರಫ್ತು ಅಥವಾ ಮರುಸ್ಥಾಪಿಸಿ",
+    "settings.home.backup": "ನಿಮ್ಮ MyInsta ಬ್ಯಾಕಪ್ ರಫ್ತು ಅಥವಾ ಮರುಸ್ಥಾಪಿಸಿ",
     "settings.home.distraction": "ವಿಷಯ, ಸಲಹೆಗಳು ಮತ್ತು Meta AI ನಿರ್ಬಂಧಿಸಿ",
     "settings.home.downloads": "ಉಳಿಸುವುದು, ವೀಡಿಯೊ ಗುಣಮಟ್ಟ ಮತ್ತು ಕ್ಯಾಶ್",
     "settings.home.feed": "ಮುಖಪುಟ, ಪೋಸ್ಟ್‌ಗಳು, ಲೈಕ್‌ಗಳು ಮತ್ತು ಸನ್ನೆಗಳು",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "ಉತ್ತರದ ನಂತರ ನೋಡಿದ ದೃಢೀಕರಣ",
     "settings.selected_description": "ಆಯ್ಕೆಯಾಗಿದೆ · {description}",
     "settings.settings_export.aliases": "ಬ್ಯಾಕಪ್ ರಫ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
-    "settings.settings_export.summary": "Instagram DevFlags ಸೇರಿಸುವ ಸ್ಪಷ್ಟ ಐಚ್ಛಿಕ ಆಯ್ಕೆಯೊಂದಿಗೆ MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಿ.",
-    "settings.settings_export.title": "MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ರಫ್ತು ಮಾಡಿ",
+    "settings.settings_export.summary": "ಏನನ್ನು ಉಳಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆ ಮಾಡಿ: ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು, ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು, ಇತಿಹಾಸ, ವಿಶ್ಲೇಷಕ ಮತ್ತು ಅವುಗಳ ಮಾಧ್ಯಮ.",
+    "settings.settings_export.title": "ಬ್ಯಾಕಪ್ ರಫ್ತು ಮಾಡಿ",
     "settings.settings_import.aliases": "ಬ್ಯಾಕಪ್ ಆಮದು ಮರುಸ್ಥಾಪನೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
-    "settings.settings_import.summary": "MyInsta ಬ್ಯಾಕಪ್ ಪೂರ್ವವೀಕ್ಷಿಸಿ ಮತ್ತು ಮರುಸ್ಥಾಪಿಸಿ. ಪ್ರತ್ಯೇಕ Instagram DevFlagsಗೆ ಸುಧಾರಿತ ಆಯ್ಕೆಗಳನ್ನು ಬಳಸಿ.",
-    "settings.settings_import.title": "MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಿ",
+    "settings.settings_import.summary": "MyInsta ಬ್ಯಾಕಪ್ ಅಥವಾ ಹಳೆಯ ಆವೃತ್ತಿಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಫೈಲ್ ಮರುಸ್ಥಾಪಿಸಿ. ಪ್ರತ್ಯೇಕ Instagram DevFlags ಗೆ ಸುಧಾರಿತ ಆಯ್ಕೆಗಳನ್ನು ಬಳಸಿ.",
+    "settings.settings_import.title": "ಬ್ಯಾಕಪ್ ಆಮದು ಮಾಡಿ",
     "settings.settings_page.summary": "ಗೌಪ್ಯತೆ, ಮಾಧ್ಯಮ ಮತ್ತು ಇನ್ನಷ್ಟು ವೈಯಕ್ತಿಕ Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "ಪೋಸ್ಟ್‌ಗಳು, ರೀಲ್ಸ್, ಸ್ಟೋರಿಗಳು, ಸಂದೇಶಗಳು ಮತ್ತು Instants ಅನ್ನು ತಮ್ಮದೇ ಫೋಲ್ಡರ್‌ಗಳಲ್ಲಿ (posts, reels, stories, dm, instants) ಉಳಿಸಿ, ಅದು ಆನ್ ಆಗಿದ್ದರೆ ಬಳಕೆದಾರಹೆಸರಿನ ಫೋಲ್ಡರ್ ಒಳಗೆ.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "ತಿಳಿದಿರುವ ಸಮಸ್ಯೆಗಳು",
     "settings.update.not_checked": "ಇನ್ನೂ ಪರಿಶೀಲಿಸಿಲ್ಲ",
     "settings.update.notes_label": "{version} · ಬಿಡುಗಡೆ ಟಿಪ್ಪಣಿಗಳು",
-    "settings.update.notes_missing": "ಬಿಡುಗಡೆ ಟಿಪ್ಪಣಿಗಳನ್ನು ನೀಡಲಾಗಿಲ್ಲ.",
     "settings.update.page": "ಬಿಡುಗಡೆ ಪುಟ",
     "settings.update.rollback": "ಹಿಂದಿನ ಆವೃತ್ತಿಗೆ ಮರಳಿ",
     "settings.update.security": "ಭದ್ರತೆ",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "ಎಲ್ಲವನ್ನೂ ಮರುಹೊಂದಿಸಿ",
     "navigation.reset_all_confirm": "ಪ್ರತಿ ಪರದೆ ಪ್ರಕಾರದ ನ್ಯಾವಿಗೇಶನ್ ಬಾರ್ ಮತ್ತು ಟೂಲ್‌ಬಾರ್ Instagram ನ ಕ್ರಮಕ್ಕೆ ಮರಳುತ್ತವೆ ಮತ್ತು ಪರದೆ ಪ್ರಕಾರ Instagram ಡೀಫಾಲ್ಟ್‌ಗೆ ಮರಳುತ್ತದೆ. ನಿಮ್ಮ ಸ್ವಂತ devflag ಗಳು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ. ನಂತರ Instagram ಮರುಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
     "navigation.quick.analyzer": "ವಿಶ್ಲೇಷಕ",
+    "navigation.quick.analyzer_summary": "ಅನುಯಾಯಿಗಳು ಮತ್ತು ಖಾತೆ ಬದಲಾವಣೆಗಳು",
+    "navigation.quick.analyzer_week": "ಈ ವಾರ: {new} ಹೊಸ ಅನುಯಾಯಿಗಳು, {lost} ಹೋದವರು",
     "navigation.quick.double_tap": "ಮುಖಪುಟದಲ್ಲಿ ಡಬಲ್ ಟ್ಯಾಪ್",
     "navigation.quick.double_tap_summary": "ಎರಡನೇ ಟ್ಯಾಪ್ Instagram ನ ಸ್ವಂತ ಎರಡನೇ ಟ್ಯಾಪ್ ಬದಲು ಮೆನು ತೆರೆಯುತ್ತದೆ.",
     "navigation.quick.ghost": "ಘೋಸ್ಟ್ ಮೋಡ್",
     "navigation.quick.ghost_off": "ಆಫ್",
     "navigation.quick.ghost_on": "ಆನ್",
     "navigation.quick.history": "ಇತಿಹಾಸ",
+    "navigation.quick.history_summary": "ನೀವು ನೋಡಿದ ಪೋಸ್ಟ್‌ಗಳು, ರೀಲ್ಸ್ ಮತ್ತು ಸ್ಟೋರಿಗಳು",
     "navigation.quick.media_center": "ಮಾಧ್ಯಮ ಕೇಂದ್ರ",
+    "navigation.quick.media_center_summary": "ಡೌನ್‌ಲೋಡ್‌ಗಳು ಮತ್ತು ಮೆಚ್ಚಿನವು",
     "navigation.quick.opens_with": "ತೆರೆಯುವ ವಿಧಾನ",
     "navigation.quick.settings": "MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "navigation.quick.settings_summary": "ಥೀಮ್‌ಗಳು, Glass, ಸನ್ನೆಗಳು ಮತ್ತು ಬ್ಯಾಕಪ್",
     "navigation.quick.shortcuts": "ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು",
     "navigation.quick.summary": "ಮುಖಪುಟದಿಂದ ಪರದೆಯ ಕಡೆಗೆ ಸ್ವೈಪ್ ಮಾಡಿದರೆ MyInsta ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು ಸಿಗುತ್ತವೆ. ಮುಖಪುಟವನ್ನು ಟ್ಯಾಪ್ ಮಾಡುವುದು ಮತ್ತು ಒತ್ತಿಹಿಡಿಯುವುದು ಮೊದಲಿನಂತೆಯೇ ಕೆಲಸ ಮಾಡುತ್ತವೆ.",
     "navigation.quick.swipe": "ಮುಖಪುಟದಿಂದ ಸ್ವೈಪ್",
     "navigation.quick.swipe_summary": "ಶಾರ್ಟ್‌ಕಟ್ ಮೇಲೆ ಬೆರಳು ಜಾರಿಸಿ ಎತ್ತಿದರೆ ಅದು ತೆರೆಯುತ್ತದೆ.",
     "navigation.quick.title": "ತ್ವರಿತ ನ್ಯಾವಿಗೇಶನ್",
     "navigation.quick.unsent": "ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು",
+    "navigation.quick.unsent_summary": "ಈ ಫೋನ್‌ನಲ್ಲಿ ಇಟ್ಟುಕೊಂಡ ಅಳಿಸಿದ ಸಂದೇಶಗಳು",
     "navigation.screen.title": "ಪರದೆ ಪ್ರಕಾರ",
     "navigation.screen.help": "ಮರುಪ್ರಾರಂಭಿಸಿದ ನಂತರ Instagram ಆಯ್ಕೆ ಮಾಡಿದ ಪರದೆಯ ಟ್ಯಾಬ್‌ಗಳು ಮತ್ತು ಟೂಲ್‌ಬಾರ್ ನಿರ್ಮಿಸುತ್ತದೆ. Instagram ಡೀಫಾಲ್ಟ್ ಪರದೆ ಪ್ರಕಾರದ devflags ತೆಗೆದುಹಾಕುತ್ತದೆ, ಆದ್ದರಿಂದ ನಿಮ್ಮ ಖಾತೆಯ ಸ್ವಂತ ಪರದೆ ಮರಳುತ್ತದೆ.",
     "navigation.screen.default": "Instagram ಡೀಫಾಲ್ಟ್",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "ಇಂದಿನ ಪಟ್ಟಿ ಪುಟಗಳ ಮಿತಿ ತಲುಪಿದೆ. ನಾಳೆ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
     "analyzer.run.refuse.quick_budget": "ನೀವು ಇಂದಿನ ತ್ವರಿತ ಪರಿಶೀಲನೆಗಳನ್ನು ಬಳಸಿದ್ದೀರಿ. ನಾಳೆ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
     "analyzer.run.refuse.running": "ನವೀಕರಣ ಈಗಾಗಲೇ ನಡೆಯುತ್ತಿದೆ.",
-    "analyzer.run.refuse.too_large": "ನಿಮ್ಮ ಪಟ್ಟಿಗಳು ಪೂರ್ಣ ನವೀಕರಣಕ್ಕೆ ತುಂಬಾ ದೊಡ್ಡವು. ಇದು ಪ್ರತಿ ಪಟ್ಟಿಗೆ 3,000 ಖಾತೆಗಳವರೆಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
     "analyzer.run.stop.account": "ಖಾತೆ ಬದಲಾಗಿದ್ದರಿಂದ ನವೀಕರಣ ನಿಂತಿತು.",
     "analyzer.run.stop.arm_timeout": "ಪಟ್ಟಿ ಸಮಯಕ್ಕೆ ತೆರೆಯದ ಕಾರಣ ನವೀಕರಣ ರದ್ದಾಯಿತು.",
     "analyzer.run.stop.cancelled": "ನವೀಕರಣ ರದ್ದಾಯಿತು.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "ಅನುಸರಿಸುವವರು ಸಮಯಕ್ಕೆ ತೆರೆಯಲಿಲ್ಲ. ಅನುಯಾಯಿಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ.",
     "analyzer.run.stop.incomplete": "ಪಟ್ಟಿ Instagram ಎಣಿಕೆಗೆ ಹೊಂದಿಕೆಯಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾರನ್ನೂ ಕಳೆದುಕೊಂಡವರೆಂದು ಗುರುತಿಸಿಲ್ಲ.",
     "analyzer.run.stop.interrupted": "ನೀವು ಪಟ್ಟಿಯನ್ನು ಬಿಟ್ಟಿದ್ದರಿಂದ ನವೀಕರಣ ನಿಂತಿತು. ಓದಿದ್ದನ್ನು ಉಳಿಸಲಾಗಿದೆ.",
-    "analyzer.run.stop.limit": "ದೈನಂದಿನ ಮಿತಿಯಲ್ಲಿ ನವೀಕರಣ ನಿಂತಿತು. ಓದಿದ್ದನ್ನು ಉಳಿಸಲಾಗಿದೆ.",
+    "analyzer.run.stop.limit": "ಒಂದು ಮಿತಿಯಲ್ಲಿ ನವೀಕರಣ ನಿಂತಿತು. ಓದಿದ್ದನ್ನು ಉಳಿಸಲಾಗಿದೆ.",
     "analyzer.run.stop.page_timeout": "ಒಂದು ಪುಟ 20 ಸೆಕೆಂಡ್‌ಗಳಲ್ಲಿ ಲೋಡ್ ಆಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ನವೀಕರಣ ನಿಂತಿತು. ನವೀಕರಣಗಳನ್ನು ಸ್ವಲ್ಪ ಕಾಲ ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ.",
     "analyzer.run.stop.safety": "ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಲು ನವೀಕರಣ ನಿಂತಿತು. ನವೀಕರಣಗಳನ್ನು ಸ್ವಲ್ಪ ಕಾಲ ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ.",
     "analyzer.run.stop.stalled": "ಪಟ್ಟಿ ಲೋಡ್ ಆಗುವುದು ನಿಂತಿತು, ಆದ್ದರಿಂದ ನವೀಕರಣ ನಿಂತಿತು. ನವೀಕರಣಗಳನ್ನು ಸ್ವಲ್ಪ ಕಾಲ ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "ನಿಮ್ಮ {list} ಕೊನೆಯವರೆಗೆ ಓದಲಾಗಿದೆ.",
     "analyzer.outcome.incomplete": "ನಿಮ್ಮ {list} ಕೊನೆಯವರೆಗೆ ಓದಲಾಯಿತು, ಆದರೆ ಅದು Instagram ಎಣಿಕೆಗೆ ಹೊಂದಿಕೆಯಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾರನ್ನೂ ಕಳೆದುಕೊಂಡವರೆಂದು ಗುರುತಿಸಿಲ್ಲ.",
     "analyzer.outcome.interrupted": "ನೀವು ಪಟ್ಟಿಯನ್ನು ಬಿಟ್ಟಿದ್ದರಿಂದ ನವೀಕರಣ ನಿಂತಿತು. ಓದಿದ್ದನ್ನು ಉಳಿಸಲಾಗಿದೆ.",
-    "analyzer.outcome.limit": "ಪಟ್ಟಿ ಪುಟಗಳ ದೈನಂದಿನ ಮಿತಿ ತಲುಪಿದೆ. ಅದು ನಾಳೆ ಮುಂದುವರಿಯುತ್ತದೆ.",
+    "analyzer.outcome.limit": "ಒಂದು ಮಿತಿ ತಲುಪಿದೆ: ಇಂದಿನ ಪಟ್ಟಿ ಪುಟಗಳು ಅಥವಾ ಒಂದು ಪಟ್ಟಿಯಲ್ಲಿ 3,000 ಖಾತೆಗಳು. ಓದಿದ್ದನ್ನು ಉಳಿಸಲಾಗಿದೆ, ಯಾರನ್ನೂ ಹೋದವರೆಂದು ಗುರುತಿಸಲಾಗಿಲ್ಲ.",
     "analyzer.outcome.other": "ನವೀಕರಣ ಕೊನೆಗೊಂಡಿತು.",
     "analyzer.outcome.page_timeout": "ನಿಮ್ಮ {list} ನ ಒಂದು ಪುಟ 20 ಸೆಕೆಂಡ್‌ಗಳಲ್ಲಿ ಲೋಡ್ ಆಗಲಿಲ್ಲ. Instagram ಪಟ್ಟಿ ವಿನಂತಿಗಳನ್ನು ನಿಧಾನಗೊಳಿಸುತ್ತಿರಬಹುದು ಎಂದರ್ಥ, ಆದ್ದರಿಂದ MyInsta ತಕ್ಷಣ ನಿಲ್ಲಿಸಿತು.",
     "analyzer.outcome.quick_done": "ತಿಳಿದ ಖಾತೆಗಳು ಬರುವವರೆಗೆ ಹೊಸ ಅನುಯಾಯಿಗಳನ್ನು ಓದಲಾಯಿತು.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "ಈಗ ಲಭ್ಯವಿಲ್ಲ",
     "analyzer.update.none_left": "ಇಂದು ಯಾವುದೂ ಉಳಿದಿಲ್ಲ",
     "analyzer.update.not_now": "ಲಭ್ಯವಿಲ್ಲ",
+    "analyzer.update.partial": "ಒಂದು ಪಟ್ಟಿಯಲ್ಲಿ 3,000 ಕ್ಕೂ ಹೆಚ್ಚು ಖಾತೆಗಳಿವೆ: ಈ ನವೀಕರಣ ಅದನ್ನು ಮೇಲಿನಿಂದ ಒಂದು ಮಿತಿಯವರೆಗೆ ಓದುತ್ತದೆ. ಓದಿದ ಖಾತೆಗಳ ಹೊಸ ಹೆಸರುಗಳು ಮತ್ತು ಬಳಕೆದಾರಹೆಸರು ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸುತ್ತದೆ, ಆದರೆ ಯಾರು ಹೋದರು ಅಥವಾ ಯಾರು ನಿಮ್ಮನ್ನು ಅನುಸರಿಸುವುದಿಲ್ಲ ಎಂದು ತಿಳಿಯಲು ಸಾಧ್ಯವಿಲ್ಲ.",
     "analyzer.update.notify": "ಲಭ್ಯವಾದಾಗ ನನಗೆ ತಿಳಿಸಿ",
     "analyzer.update.quick_help": "ಅನುಯಾಯಿಗಳ ಮೇಲ್ಭಾಗವನ್ನು, ಹೊಸಬರು ಇರುವಲ್ಲಿ, ತಿಳಿದ ಖಾತೆಗಳು ಸಿಗುವವರೆಗೆ ಓದುತ್ತದೆ. ಹೊಸ ಅನುಯಾಯಿಗಳನ್ನು ಕಂಡುಹಿಡಿಯುತ್ತದೆ.",
     "analyzer.update.quick_pages": "1 ರಿಂದ 3 ಪುಟ",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "ಪ್ಲೇ",
     "media.center.users_sort.size": "ಹೆಚ್ಚು ಜಾಗ",
     "media.viewer.capture": "ಫ್ರೇಮ್ ಸೆರೆಹಿಡಿಯಿರಿ",
+    "media.viewer.details": "ವಿವರಗಳು",
+    "media.viewer.chat_missing": "ಈ ಸಂಭಾಷಣೆ ಈಗ ಈ ಫೋನ್‌ನಲ್ಲಿಲ್ಲ",
+    "media.center.select_none": "ಎಲ್ಲ ಆಯ್ಕೆ ತೆಗೆಯಿರಿ",
     "media.viewer.captured": "ಫ್ರೇಮ್ ಅನ್ನು ಫೋಟೋವಾಗಿ ಉಳಿಸಲಾಗಿದೆ",
     "media.viewer.capture_failed": "ಈ ಫ್ರೇಮ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ",
     "media.center.empty_filter": "ಈ ಫಿಲ್ಟರ್‌ನೊಂದಿಗೆ ಇಲ್ಲಿ ಏನೂ ಇಲ್ಲ.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "ಧ್ವನಿ ಫೈಲ್ ನಕಲಿಸಲಾಗಲಿಲ್ಲ",
     "settings.conversation_sounds.title": "ಸಂಭಾಷಣೆ ಧ್ವನಿಗಳು",
     "settings.conversation_sounds.summary": "ಪ್ರತಿ ಚಾಟ್ ಅಥವಾ ಗುಂಪಿಗೆ ಬೇರೆ ಅಧಿಸೂಚನೆ ಧ್ವನಿ, Instagram ತೆರೆಯದೆಯೇ ಯಾರು ಬರೆದರು ಎಂದು ತಿಳಿಯಲು. ಚಾಟ್‌ನಲ್ಲಿ MyInsta ಆಯ್ಕೆಗಳ ಬಟನ್‌ನಿಂದ (⋮) ಹೊಂದಿಸಿ; ಈ ಪಟ್ಟಿ ಧ್ವನಿ ಹೊಂದಿರುವ ಚಾಟ್‌ಗಳನ್ನು ತೋರಿಸುತ್ತದೆ.",
-    "settings.section.notifications": "ಅಧಿಸೂಚನೆಗಳು"
+    "settings.section.notifications": "ಅಧಿಸೂಚನೆಗಳು",
+    "settings.update.notes_missing": "ಬಿಡುಗಡೆ ಟಿಪ್ಪಣಿಗಳನ್ನು ನೀಡಲಾಗಿಲ್ಲ.",
+    "analyzer.run.refuse.too_large": "ನಿಮ್ಮ ಪಟ್ಟಿಗಳು ಪೂರ್ಣ ನವೀಕರಣಕ್ಕೆ ತುಂಬಾ ದೊಡ್ಡವು. ಇದು ಪ್ರತಿ ಪಟ್ಟಿಗೆ 3,000 ಖಾತೆಗಳವರೆಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್ ಆಮದು ಮಾಡಲಾಗಿದೆ.",
       "other": "{count} ಡೆವಲಪರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ."
     },
+    "settings.backup.items": {
+      "one": "{count} ಐಟಂ",
+      "other": "{count} ಐಟಂಗಳು"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} ಖಾತೆ",
+      "other": "{count} ಖಾತೆಗಳು"
+    },
+    "settings.backup.people": {
+      "one": "ಪಟ್ಟಿಗಳಲ್ಲಿ {count} ಜನರು",
+      "other": "ಪಟ್ಟಿಗಳಲ್ಲಿ {count} ಜನರು"
+    },
+    "settings.backup.import_history": {
+      "one": "ನಿಮ್ಮ ಇತಿಹಾಸಕ್ಕೆ ಸೇರಿಸುವ ಐಟಂಗಳು: {count}. ಈಗಾಗಲೇ ಇರುವ ಐಟಂಗಳು ಉಳಿಯುತ್ತವೆ.",
+      "other": "ನಿಮ್ಮ ಇತಿಹಾಸಕ್ಕೆ ಸೇರಿಸುವ ಐಟಂಗಳು: {count}. ಈಗಾಗಲೇ ಇರುವ ಐಟಂಗಳು ಉಳಿಯುತ್ತವೆ."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "ವಿಶ್ಲೇಷಕ ಮರುಸ್ಥಾಪಿಸುವ ಖಾತೆಗಳು: {count}. ಈ ಫೋನ್‌ನಲ್ಲಿ ವಿಶ್ಲೇಷಕ ಡೇಟಾ ಇರುವ ಖಾತೆ ತನ್ನದನ್ನೇ ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
+      "other": "ವಿಶ್ಲೇಷಕ ಮರುಸ್ಥಾಪಿಸುವ ಖಾತೆಗಳು: {count}. ಈ ಫೋನ್‌ನಲ್ಲಿ ವಿಶ್ಲೇಷಕ ಡೇಟಾ ಇರುವ ಖಾತೆ ತನ್ನದನ್ನೇ ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ."
+    },
+    "settings.backup.imported_history": {
+      "one": "ಇತಿಹಾಸಕ್ಕೆ ಸೇರಿಸಿದ ಐಟಂಗಳು: {count}.",
+      "other": "ಇತಿಹಾಸಕ್ಕೆ ಸೇರಿಸಿದ ಐಟಂಗಳು: {count}."
+    },
+    "settings.backup.imported_previews": {
+      "one": "ಇತಿಹಾಸಕ್ಕೆ ಸೇರಿಸಿದ ಪೂರ್ವವೀಕ್ಷಣೆಗಳು: {count}.",
+      "other": "ಇತಿಹಾಸಕ್ಕೆ ಸೇರಿಸಿದ ಪೂರ್ವವೀಕ್ಷಣೆಗಳು: {count}."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "ವಿಶ್ಲೇಷಕ ಮರುಸ್ಥಾಪಿಸಿದ ಖಾತೆಗಳು: {count}.",
+      "other": "ವಿಶ್ಲೇಷಕ ಮರುಸ್ಥಾಪಿಸಿದ ಖಾತೆಗಳು: {count}."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "ಈ ಫೋನ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ವಿಶ್ಲೇಷಕ ಡೇಟಾ ಇದ್ದು ಅದನ್ನು ಉಳಿಸಿಕೊಂಡ ಖಾತೆಗಳು: {count}.",
+      "other": "ಈ ಫೋನ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ವಿಶ್ಲೇಷಕ ಡೇಟಾ ಇದ್ದು ಅದನ್ನು ಉಳಿಸಿಕೊಂಡ ಖಾತೆಗಳು: {count}."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "ಈ ಫೋನ್‌ನಲ್ಲಿ ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು: {count}",
+      "other": "ಈ ಫೋನ್‌ನಲ್ಲಿ ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು: {count}"
+    },
+    "settings.backup.messages": {
+      "one": "{count} ಸಂದೇಶ",
+      "other": "{count} ಸಂದೇಶಗಳು"
+    },
+    "settings.backup.files": {
+      "one": "{count} ಫೈಲ್",
+      "other": "{count} ಫೈಲ್‌ಗಳು"
+    },
+    "settings.backup.import_pins": {
+      "one": "ಈ ಫೋನ್‌ನಲ್ಲಿರುವವುಗಳಿಗೆ ಸೇರಿಸುವ ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು: {count}.",
+      "other": "ಈ ಫೋನ್‌ನಲ್ಲಿರುವವುಗಳಿಗೆ ಸೇರಿಸುವ ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು: {count}."
+    },
+    "settings.backup.import_unsent": {
+      "one": "ನಿಮ್ಮ ಆರ್ಕೈವ್‌ಗೆ ಸೇರಿಸುವ ಸಂದೇಶಗಳು: {count}. ಈಗಾಗಲೇ ಇರುವ ಸಂದೇಶಗಳು ಉಳಿಯುತ್ತವೆ.",
+      "other": "ನಿಮ್ಮ ಆರ್ಕೈವ್‌ಗೆ ಸೇರಿಸುವ ಸಂದೇಶಗಳು: {count}. ಈಗಾಗಲೇ ಇರುವ ಸಂದೇಶಗಳು ಉಳಿಯುತ್ತವೆ."
+    },
+    "settings.backup.imported_pins": {
+      "one": "ಸೇರಿಸಿದ ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು: {count}.",
+      "other": "ಸೇರಿಸಿದ ಪಿನ್ ಮಾಡಿದ ಚಾಟ್‌ಗಳು: {count}."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "ಸೇರಿಸಿದ ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು: {count}.",
+      "other": "ಸೇರಿಸಿದ ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು: {count}."
+    },
+    "settings.backup.imported_files": {
+      "one": "ಸೇರಿಸಿದ ಉಳಿಸಿದ ಫೋಟೋಗಳು, ವೀಡಿಯೊಗಳು ಮತ್ತು ಧ್ವನಿ ಸಂದೇಶಗಳು: {count}.",
+      "other": "ಸೇರಿಸಿದ ಉಳಿಸಿದ ಫೋಟೋಗಳು, ವೀಡಿಯೊಗಳು ಮತ್ತು ಧ್ವನಿ ಸಂದೇಶಗಳು: {count}."
+    },
     "settings.content_filters.entries": {
       "one": "{count} ನಮೂದು",
       "other": "{count} ನಮೂದುಗಳು"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} ಅನುಸರಿಸುವವರು",
       "other": "{count} ಅನುಸರಿಸುವವರು"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "{date} ರಿಂದ ಕನಿಷ್ಠ {count} ಜನರು ನಿಮ್ಮನ್ನು ಅನುಸರಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿದ್ದಾರೆ. ಇಡೀ ಪಟ್ಟಿಯನ್ನು ಓದಲಾಗದಷ್ಟು ಅನುಯಾಯಿಗಳು ನಿಮಗಿದ್ದಾರೆ, ಆದ್ದರಿಂದ ಯಾರು ಎಂದು MyInsta ಹೇಳಲಾಗದು.",
+      "other": "{date} ರಿಂದ ಕನಿಷ್ಠ {count} ಜನರು ನಿಮ್ಮನ್ನು ಅನುಸರಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿದ್ದಾರೆ. ಇಡೀ ಪಟ್ಟಿಯನ್ನು ಓದಲಾಗದಷ್ಟು ಅನುಯಾಯಿಗಳು ನಿಮಗಿದ್ದಾರೆ, ಆದ್ದರಿಂದ ಯಾರು ಎಂದು MyInsta ಹೇಳಲಾಗದು."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram {count} ಅನುಯಾಯಿಯನ್ನು ತೋರಿಸುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ಉಳಿಸಿದ ಪಟ್ಟಿಯಲ್ಲಿ {known} ಇದ್ದಾರೆ. ತ್ವರಿತ ಪರಿಶೀಲನೆ ಹೊಸಬರನ್ನು ಕಂಡುಹಿಡಿಯುತ್ತದೆ; ಯಾರು ಹೋದರು ಎಂದು ಪೂರ್ಣ ನವೀಕರಣ ಮಾತ್ರ ಹೇಳಬಲ್ಲದು.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} ಬಳಕೆದಾರ",
       "other": "{count} ಬಳಕೆದಾರರು"
+    },
+    "navigation.quick.new": {
+      "one": "{count} ಹೊಸದು",
+      "other": "{count} ಹೊಸದು"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "ಹೊಸ ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು: {count}",
+      "other": "ಹೊಸ ಹಿಂಪಡೆದ ಸಂದೇಶಗಳು: {count}"
     }
   }
 }

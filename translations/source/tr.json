@@ -356,6 +356,20 @@
     "media.highlight.download": "Öne çıkanı indir",
     "media.highlight.loading": "Öne çıkan yükleniyor…",
     "media.highlight.select": "Öne çıkanları seç",
+    "media.release.collapsed": "Daraltıldı",
+    "media.release.expanded": "Genişletildi",
+    "media.release.footer.base": "Instagram",
+    "media.release.footer.build": "Derleme",
+    "media.release.footer.channel": "Kanal",
+    "media.release.footer.version": "Sürüm",
+    "media.release.heading": "Sürüm {version} — {channel}, derleme {build}",
+    "media.release.section.added": "Eklenenler ({count})",
+    "media.release.section.fixed": "Düzeltilenler ({count})",
+    "media.release.section.gestures": "Gizli hareketler ({count})",
+    "media.release.section.improved": "İyileştirilenler ({count})",
+    "media.release.section.other": "{label} ({count})",
+    "media.release.section.removed": "Kaldırılanlar ({count})",
+    "media.release.section.security": "Güvenlik ({count})",
     "media.select.button": "Gönderileri ve öne çıkanları seç",
     "media.select.limit": "Bir seferde en fazla {count} öğe",
     "media.select.not_selected": "Seçili değil",
@@ -692,6 +706,7 @@
     "media.unsent.on": "YAKALAMA AÇIK",
     "media.unsent.once": "Bir kez görüntüle",
     "media.unsent.open_conversation": "Sohbeti aç",
+    "media.unsent.other_account": "Başka bir hesapta alındı · Bu telefona hiç ulaşmadı",
     "media.unsent.pause": "Oynatmayı duraklat",
     "media.unsent.photo": "Fotoğraf",
     "media.unsent.photos": "Fotoğraflar",
@@ -776,6 +791,8 @@
     "navigation.appearance.classic": "Klasik",
     "navigation.appearance.compact": "Kaydırırken kompakt",
     "navigation.appearance.compact_help": "Kaydırma, her sekmede çubuğu seçili sekmeye küçültür. Ayrı Arama düzeninde Arama kendi balonunu korur.",
+    "navigation.appearance.compact_reels": "Reels'ta çubuğu gizle",
+    "navigation.appearance.compact_reels_help": "Reels'ta kaydırma tüm çubuğu gizler, böylece video ekranı doldurur. Kapalı: kaydırırken çubuk Reels'ta kalır.",
     "navigation.appearance.continue": "Düzenlemeye devam et",
     "navigation.appearance.contrast": "Bazı simge renkleri parlak veya koyu içeriğin üzerinde düşük kontrastlı olabilir. Opaklığı artırın veya Temalar'da gezinme renklerini ayarlayın.",
     "navigation.appearance.dimensions": "Boyut ve boşluk",
@@ -904,9 +921,9 @@
     "settings.add_follows_indicator.title": "Profil ilişki göstergesi",
     "settings.advanced_settings.summary": "Instagram geliştirici ayarları ve kısıtlı MyInsta üye araçları.",
     "settings.advanced_settings.title": "Gelişmiş seçenekler",
-    "settings.allow_screenshots_dms.aliases": "ekran görüntüsü yakalama çekim",
-    "settings.allow_screenshots_dms.summary": "Instagram'ın normalde engellediği özel mesajlarda ekran görüntülerine izin ver.",
-    "settings.allow_screenshots_dms.title": "Özel mesajlarda ekran görüntülerine izin ver",
+    "settings.allow_screenshots_dms.aliases": "ekran görüntüsü yakalama çekim ekran kaydı kaydet video recording",
+    "settings.allow_screenshots_dms.summary": "Özel mesajlar, tek seferlik medya ve hikâyeler dahil Instagram'ın her yerinde ekran görüntüsü alın ve ekranı kaydedin. Instagram'a bildirilmez.",
+    "settings.allow_screenshots_dms.title": "Ekran görüntüsüne ve ekran kaydına izin ver",
     "settings.auto_ota_update.summary": "Instagram açıldığında veya uygulamaya dönüldüğünde kontrol et. Ana Sayfa'da yeni sürüm notlarını göster ve bildirim ver. İndirmeler elle yapılır.",
     "settings.auto_ota_update.title": "Otomatik kontroller",
     "settings.back.instagram": "Instagram'a dön",
@@ -926,13 +943,42 @@
     "settings.backup.export_destination": "Yedeğin nereye kaydedileceğini seçin.",
     "settings.backup.export_failed": "Dışa aktarma başarısız: {reason}",
     "settings.backup.export_flags": "Geçerli hesabın değiştirilmiş geliştirici bayraklarını da kaydet.",
-    "settings.backup.export_help": "MyInsta ayarlarınızı JSON yedeğine kaydedin. Geliştirici bayrakları isteğe bağlıdır.",
+    "settings.backup.export_help": "MyInsta yedeğini tek bir ZIP dosyası olarak kaydedin. Neleri içereceğini seçin.",
     "settings.backup.file_failed": "Seçilen dosya işlenemedi",
     "settings.backup.flags": "Geliştirici bayraklarını dahil et",
     "settings.backup.flags_import_unavailable": "Bu APK'da geliştirici bayrakları içe aktarılamıyor.",
     "settings.backup.flags_missing": "Bu dosyada geliştirici bayrağı yok.",
     "settings.backup.flags_session_changed": "Etkin Instagram oturumu değişti veya korunamadı. DevFlags eklemek için dosyayı yeniden seçin. MyInsta ayarları bunlar olmadan da geri yüklenebilir.",
     "settings.backup.flags_unavailable": "Bu APK'da geliştirici bayrakları kullanılamıyor.",
+    "settings.backup.area_locked": "Dahil etmek için önce bu bölümü açıp kilidini kaldırın.",
+    "settings.backup.part.history": "Geçmiş",
+    "settings.backup.part.history_detail": "{items} · {size}",
+    "settings.backup.part.previews": "Geçmiş önizlemeleri",
+    "settings.backup.part.previews_detail": "Kaydedilen önizlemeler: {files} · {size}",
+    "settings.backup.part.analyzer": "Analizör",
+    "settings.backup.part.analyzer_detail": "{accounts} · {people}",
+    "settings.backup.calculating": "Boyut hesaplanıyor…",
+    "settings.backup.full": "Tam yedek",
+    "settings.backup.full_help": "Aşağıdakilerden bu telefonda bulunan her şey.",
+    "settings.backup.part.settings": "Ayarlar ve temalar",
+    "settings.backup.part.settings_detail": "MyInsta ayarları ve kaydedilen temalar · {size}",
+    "settings.backup.part.pins": "Sabitlenen sohbetler",
+    "settings.backup.part.unsent": "Gönderimi geri alınan mesajlar",
+    "settings.backup.part.unsent_detail": "{messages} · {size}. Gizli sohbetler dahil edilmez.",
+    "settings.backup.part.media": "Geri alınan mesajların medyası",
+    "settings.backup.part.media_detail": "Kaydedilen fotoğraflar, videolar ve sesli mesajlar: {files} · {size}",
+    "settings.backup.part_unavailable": "Bu APK'da kullanılamaz.",
+    "settings.backup.size_unknown": "Boyut kullanılamıyor.",
+    "settings.backup.export_private": "Dosya şifrelenmemiştir. Dosyaya sahip olan herkes içindeki mesajları okuyabilir.",
+    "settings.backup.nothing_selected": "En az bir bölüm seçin.",
+    "settings.backup.import_parts": "Neyin geri yükleneceğini seçin.",
+    "settings.backup.import_parts_dated": "{date} tarihli yedek. Neyin geri yükleneceğini seçin.",
+    "settings.backup.import_merge": "Sabitlenen sohbetler, gönderimi geri alınan mesajlar ve Geçmiş bu telefondakilere eklenir ve hiçbir şey silinmez. Analizör yalnızca burada Analizör verisi olmayan hesaplar için geri gelir. Ayarlar mevcut MyInsta ayarlarınızın yerini alır.",
+    "settings.backup.restoring": "Yedek geri yükleniyor…",
+    "settings.backup.restored_title": "Yedek geri yüklendi",
+    "settings.backup.restored_partly": "Yedek kısmen geri yüklendi",
+    "settings.backup.nothing_new": "Seçtiğiniz her şey zaten bu telefondaydı.",
+    "settings.backup.part_failed": "{part} geri yüklenemedi: {reason}",
     "settings.backup.import_failed": "İçe aktarma başarısız: {reason}",
     "settings.backup.import_flags": "Bu dosyanın geliştirici bayraklarını geçerli hesaba da uygula.",
     "settings.backup.import_help": "MyInsta ayarları her zaman içe aktarılır. Geliştirici bayrakları yalnızca seçildiğinde içe aktarılır.",
@@ -951,7 +997,7 @@
     "settings.backup_experiments.summary": "Değiştirilmiş deney ayarlarınızı içe aktarılabilir JSON yedeği olarak kaydet.",
     "settings.backup_experiments.title": "Özel ayarları dışa aktar",
     "settings.backup_settings.aliases": "yedek geri yükle ayarlar kopya",
-    "settings.backup_settings.summary": "MyInsta ayarlarını dışa aktarın veya geri yükleyin. Instagram DevFlags için ayrı içe aktarıcı vardır.",
+    "settings.backup_settings.summary": "MyInsta ayarlarını, sabitlenen sohbetleri, gönderimi geri alınan mesajları, Geçmiş'i ve Analizör'ü dışa aktarın veya geri yükleyin. Instagram DevFlags için ayrı içe aktarıcı vardır.",
     "settings.backup_settings.title": "Yedekleme",
     "settings.biometric_device_credential.summary": "Biyometriye alternatif olarak cihaz PIN'ine, desenine veya şifresine açıkça izin verin. Önce bir cihaz kilidi ayarlayın.",
     "settings.biometric_device_credential.title": "Cihaz ekran kilidine izin ver",
@@ -1202,6 +1248,8 @@
     "settings.ghost_mode_settings.aliases": "Hayalet Modu Ghost Mode",
     "settings.ghostmod_status_navbar.summary": "Herhangi bir Hayalet Modu gizlilik seçeneği etkinken hayalet simgesini göster.",
     "settings.ghostmod_status_navbar.title": "Hayalet durum simgesi",
+    "settings.ghostmod_status_quick_only.summary": "Hayalet simgesini yalnızca şimşekli bir seçenek açıkken göster. Şimşeksiz seçenekler simge olmadan açık kalır.",
+    "settings.ghostmod_status_quick_only.title": "Yalnızca şimşekli seçenekler",
     "settings.help_settings.summary": "Kılavuzlar, hata bildirimleri ve MyInsta topluluğu.",
     "settings.help_settings.title": "Yardım",
     "settings.help_settings.aliases": "Yardım ve destek Help & support",
@@ -1309,7 +1357,7 @@
     "settings.home.about": "MyInsta ve arkasındaki kişiler",
     "settings.home.advanced": "Instagram DevFlags ve kısıtlı araçlar",
     "settings.home.appearance": "Temalar, yazı tipleri, emoji, simge ve gezinme",
-    "settings.home.backup": "MyInsta ayarlarını dışa aktar veya geri yükle",
+    "settings.home.backup": "MyInsta yedeğinizi dışa aktarın veya geri yükleyin",
     "settings.home.distraction": "İçeriği, önerileri ve Meta AI'ı engelle",
     "settings.home.downloads": "Kaydetme, video kalitesi ve önbellek",
     "settings.home.feed": "Ana Sayfa, gönderiler, beğeniler ve hareketler",
@@ -1686,11 +1734,11 @@
     "settings.seen_after_reply.title": "Yanıttan sonra görüldü",
     "settings.selected_description": "Seçili · {description}",
     "settings.settings_export.aliases": "yedek dışa aktar ayarlar",
-    "settings.settings_export.summary": "Instagram DevFlags için açık ve isteğe bağlı seçimle MyInsta ayarlarını kaydet.",
-    "settings.settings_export.title": "MyInsta ayarlarını dışa aktar",
+    "settings.settings_export.summary": "Neyin kaydedileceğini seçin: ayarlar, sabitlenen sohbetler, gönderimi geri alınan mesajlar, Geçmiş, Analizör ve bunların medyası.",
+    "settings.settings_export.title": "Yedeği dışa aktar",
     "settings.settings_import.aliases": "yedek içe aktar geri yükle ayarlar",
-    "settings.settings_import.summary": "MyInsta yedeğini önizle ve geri yükle. Bağımsız Instagram DevFlags için Gelişmiş seçenekler'i kullanın.",
-    "settings.settings_import.title": "MyInsta ayarlarını içe aktar",
+    "settings.settings_import.summary": "Bir MyInsta yedeğini veya eski bir sürümün ayar dosyasını geri yükleyin. Bağımsız Instagram DevFlags için Gelişmiş seçenekler'i kullanın.",
+    "settings.settings_import.title": "Yedeği içe aktar",
     "settings.settings_page.summary": "Gizlilik, medya ve daha kişisel bir Instagram.",
     "settings.settings_page.title": "MyInsta",
     "settings.split_media_by_type.summary": "Gönderileri, reels'i, hikâyeleri, mesajları ve Instants'ı kendi klasörlerine (posts, reels, stories, dm, instants) kaydet; kullanıcı adı klasörü açıksa onun içine.",
@@ -1802,7 +1850,6 @@
     "settings.update.known": "Bilinen sorunlar",
     "settings.update.not_checked": "Henüz kontrol edilmedi",
     "settings.update.notes_label": "{version} · Sürüm notları",
-    "settings.update.notes_missing": "Sürüm notları sağlanmadı.",
     "settings.update.page": "Sürüm sayfası",
     "settings.update.rollback": "Önceki sürüme dön",
     "settings.update.security": "Güvenlik",
@@ -2306,21 +2353,27 @@
     "navigation.reset_all_action": "Tümünü sıfırla",
     "navigation.reset_all_confirm": "Her ekran türünün gezinme çubuğu ve araç çubuğu Instagram'ın sırasına, ekran türü de Instagram varsayılanına döner. Kendi devflag'leriniz olduğu gibi kalır. Ardından Instagram yeniden başlar.",
     "navigation.quick.analyzer": "Analizör",
+    "navigation.quick.analyzer_summary": "Takipçiler ve hesap değişiklikleri",
+    "navigation.quick.analyzer_week": "Bu hafta: {new} yeni takipçi, {lost} kayıp",
     "navigation.quick.double_tap": "Ana Sayfa'ya çift dokunma",
     "navigation.quick.double_tap_summary": "İkinci dokunuş, Instagram'ın kendi ikinci dokunuş işlevi yerine menüyü açar.",
     "navigation.quick.ghost": "Hayalet Modu",
     "navigation.quick.ghost_off": "Kapalı",
     "navigation.quick.ghost_on": "Açık",
     "navigation.quick.history": "Geçmiş",
+    "navigation.quick.history_summary": "Gördüğünüz gönderiler, Reels videoları ve hikâyeler",
     "navigation.quick.media_center": "Medya Merkezi",
+    "navigation.quick.media_center_summary": "İndirilenler ve favoriler",
     "navigation.quick.opens_with": "Açma yöntemi",
     "navigation.quick.settings": "MyInsta ayarları",
+    "navigation.quick.settings_summary": "Temalar, Glass, hareketler ve yedekleme",
     "navigation.quick.shortcuts": "Kısayollar",
     "navigation.quick.summary": "MyInsta kısayolları için Ana Sayfa'dan ekrana doğru kaydırın. Ana Sayfa'ya dokunma ve basılı tutma eskisi gibi çalışır.",
     "navigation.quick.swipe": "Ana Sayfa'dan kaydır",
     "navigation.quick.swipe_summary": "Bir kısayolun üzerine kaydırın ve açmak için parmağınızı kaldırın.",
     "navigation.quick.title": "Hızlı gezinme",
     "navigation.quick.unsent": "Gönderimi geri alınan mesajlar",
+    "navigation.quick.unsent_summary": "Bu telefonda saklanan silinmiş mesajlar",
     "navigation.screen.title": "Ekran türü",
     "navigation.screen.help": "Instagram, seçilen ekranın sekmelerini ve araç çubuğunu yeniden başlatmadan sonra oluşturur. Instagram varsayılanı ekran türü devflag'lerini kaldırır, böylece hesabınızın kendi ekranı geri gelir.",
     "navigation.screen.default": "Instagram varsayılanı",
@@ -2507,7 +2560,6 @@
     "analyzer.run.refuse.pages_budget": "Bugünkü liste sayfası sınırına ulaşıldı. Yarın yeniden deneyin.",
     "analyzer.run.refuse.quick_budget": "Bugünkü hızlı kontrollerinizi kullandınız. Yarın yeniden deneyin.",
     "analyzer.run.refuse.running": "Bir güncelleme zaten sürüyor.",
-    "analyzer.run.refuse.too_large": "Listeleriniz tam güncelleme için çok büyük. Liste başına 3.000 hesaba kadar çalışır.",
     "analyzer.run.stop.account": "Hesap değiştiği için güncelleme durdu.",
     "analyzer.run.stop.arm_timeout": "Liste zamanında açılmadığı için güncelleme iptal edildi.",
     "analyzer.run.stop.cancelled": "Güncelleme iptal edildi.",
@@ -2515,7 +2567,7 @@
     "analyzer.run.stop.following_timeout": "Takip zamanında açılmadı. Takipçiler kaydedildi.",
     "analyzer.run.stop.incomplete": "Liste Instagram'ın sayısıyla eşleşmedi, bu yüzden kimse kayıp olarak işaretlenmedi.",
     "analyzer.run.stop.interrupted": "Listeden ayrıldığınız için güncelleme durdu. Okunanlar kaydedildi.",
-    "analyzer.run.stop.limit": "Güncelleme günlük sınırda durdu. Okunanlar kaydedildi.",
+    "analyzer.run.stop.limit": "Güncelleme bir sınırda durdu. Okunanlar kaydedildi.",
     "analyzer.run.stop.page_timeout": "Bir sayfa 20 saniye içinde yüklenmediği için güncelleme durdu. Güncellemeler bir süre duraklatıldı.",
     "analyzer.run.stop.safety": "Hesabınızı korumak için güncelleme durduruldu. Güncellemeler bir süre duraklatıldı.",
     "analyzer.run.stop.stalled": "Liste yüklenmeyi bıraktığı için güncelleme durdu. Güncellemeler bir süre duraklatıldı.",
@@ -2681,7 +2733,7 @@
     "analyzer.outcome.done": "{list} sonuna kadar okundu.",
     "analyzer.outcome.incomplete": "{list} sonuna kadar okundu ama Instagram'ın sayısıyla eşleşmedi, bu yüzden kimse kayıp olarak işaretlenmedi.",
     "analyzer.outcome.interrupted": "Listeden ayrıldınız, bu yüzden güncelleme durdu. Okunanlar kaydedildi.",
-    "analyzer.outcome.limit": "Günlük liste sayfası sınırına ulaşıldı. Yarın devam eder.",
+    "analyzer.outcome.limit": "Bir sınıra ulaşıldı: bugünkü liste sayfaları veya bir listede 3.000 hesap. Okunanlar kaydedildi ve kimse ayrılmış olarak işaretlenmedi.",
     "analyzer.outcome.other": "Güncelleme sona erdi.",
     "analyzer.outcome.page_timeout": "{list} sayfası 20 saniye içinde yüklenmedi. Instagram liste isteklerini yavaşlatıyor olabilir, bu yüzden MyInsta hemen durdu.",
     "analyzer.outcome.quick_done": "En yeni takipçiler, bilinen hesaplar görünene kadar okundu.",
@@ -2781,6 +2833,7 @@
     "analyzer.update.none": "Şu an kullanılamıyor",
     "analyzer.update.none_left": "Bugün hak kalmadı",
     "analyzer.update.not_now": "Kullanılamıyor",
+    "analyzer.update.partial": "Bir listede 3.000'den fazla hesap var: bu güncelleme listeyi en üstten bir sınıra kadar okur. Okuduğu hesapların yeni adlarını ve kullanıcı adı değişikliklerini saklar, ancak kimin ayrıldığını veya kimin sizi takip etmediğini bilemez.",
     "analyzer.update.notify": "Kullanılabilir olunca bildir",
     "analyzer.update.quick_help": "En yenilerin olduğu Takipçiler başını, zaten bildiği hesaplara rastlayana kadar okur. Yeni takipçileri bulur.",
     "analyzer.update.quick_pages": "1-3 sayfa",
@@ -3257,6 +3310,9 @@
     "media.viewer.play": "Oynat",
     "media.center.users_sort.size": "En çok yer",
     "media.viewer.capture": "Kareyi kaydet",
+    "media.viewer.details": "Ayrıntılar",
+    "media.viewer.chat_missing": "Bu sohbet artık bu telefonda değil",
+    "media.center.select_none": "Seçimi kaldır",
     "media.viewer.captured": "Kare fotoğraf olarak kaydedildi",
     "media.viewer.capture_failed": "Bu kare kaydedilemedi",
     "media.center.empty_filter": "Bu filtreyle burada bir şey yok.",
@@ -3300,7 +3356,9 @@
     "direct.sounds.copy_failed": "Ses dosyası kopyalanamadı",
     "settings.conversation_sounds.title": "Sohbet sesleri",
     "settings.conversation_sounds.summary": "Her sohbet veya grup için farklı bir bildirim sesi; böylece Instagram'ı açmadan kimin yazdığını bilirsiniz. Bir sohbette MyInsta seçenekler düğmesinden (⋮) ayarlayın; bu liste ses atanmış sohbetleri gösterir.",
-    "settings.section.notifications": "BİLDİRİMLER"
+    "settings.section.notifications": "BİLDİRİMLER",
+    "settings.update.notes_missing": "Sürüm notları sağlanmadı.",
+    "analyzer.run.refuse.too_large": "Listeleriniz tam güncelleme için çok büyük. Liste başına 3.000 hesaba kadar çalışır."
   },
   "plurals": {
     "experiments.imported_restart": {
@@ -3395,6 +3453,74 @@
       "one": "{count} geliştirici bayrağı içe aktarıldı.",
       "other": "{count} geliştirici bayrağı içe aktarıldı."
     },
+    "settings.backup.items": {
+      "one": "{count} öğe",
+      "other": "{count} öğe"
+    },
+    "settings.backup.accounts": {
+      "one": "{count} hesap",
+      "other": "{count} hesap"
+    },
+    "settings.backup.people": {
+      "one": "Listelerde {count} kişi",
+      "other": "Listelerde {count} kişi"
+    },
+    "settings.backup.import_history": {
+      "one": "Geçmiş'inize {count} öğe ekler. Burada zaten olan öğeler korunur.",
+      "other": "Geçmiş'inize {count} öğe ekler. Burada zaten olan öğeler korunur."
+    },
+    "settings.backup.import_analyzer": {
+      "one": "{count} hesabın Analizör verilerini geri yükler. Bu telefonda zaten Analizör verisi olan hesap kendi verilerini korur.",
+      "other": "{count} hesabın Analizör verilerini geri yükler. Bu telefonda zaten Analizör verisi olan hesap kendi verilerini korur."
+    },
+    "settings.backup.imported_history": {
+      "one": "Geçmiş'e {count} öğe eklendi.",
+      "other": "Geçmiş'e {count} öğe eklendi."
+    },
+    "settings.backup.imported_previews": {
+      "one": "Geçmiş'e {count} önizleme eklendi.",
+      "other": "Geçmiş'e {count} önizleme eklendi."
+    },
+    "settings.backup.imported_analyzer": {
+      "one": "{count} hesabın Analizör verileri geri yüklendi.",
+      "other": "{count} hesabın Analizör verileri geri yüklendi."
+    },
+    "settings.backup.analyzer_kept": {
+      "one": "{count} hesabın bu telefonda zaten Analizör verisi vardı ve korundu.",
+      "other": "{count} hesabın bu telefonda zaten Analizör verisi vardı ve korundu."
+    },
+    "settings.backup.part.pins_detail": {
+      "one": "Bu telefonda sabitlenmiş {count} sohbet",
+      "other": "Bu telefonda sabitlenmiş {count} sohbet"
+    },
+    "settings.backup.messages": {
+      "one": "{count} mesaj",
+      "other": "{count} mesaj"
+    },
+    "settings.backup.files": {
+      "one": "{count} dosya",
+      "other": "{count} dosya"
+    },
+    "settings.backup.import_pins": {
+      "one": "Bu telefondakilere {count} sabitlenmiş sohbet ekler.",
+      "other": "Bu telefondakilere {count} sabitlenmiş sohbet ekler."
+    },
+    "settings.backup.import_unsent": {
+      "one": "Arşivinize {count} mesaj ekler. Burada zaten olan mesajlar korunur.",
+      "other": "Arşivinize {count} mesaj ekler. Burada zaten olan mesajlar korunur."
+    },
+    "settings.backup.imported_pins": {
+      "one": "{count} sabitlenmiş sohbet eklendi.",
+      "other": "{count} sabitlenmiş sohbet eklendi."
+    },
+    "settings.backup.imported_unsent": {
+      "one": "Gönderimi geri alınan {count} mesaj eklendi.",
+      "other": "Gönderimi geri alınan {count} mesaj eklendi."
+    },
+    "settings.backup.imported_files": {
+      "one": "Kaydedilmiş {count} fotoğraf, video veya sesli mesaj eklendi.",
+      "other": "Kaydedilmiş {count} fotoğraf, video veya sesli mesaj eklendi."
+    },
     "settings.content_filters.entries": {
       "one": "{count} öğe",
       "other": "{count} öğe"
@@ -3438,6 +3564,10 @@
     "analyzer.dashboard.following": {
       "one": "{count} takip",
       "other": "{count} takip"
+    },
+    "analyzer.dashboard.lost_at_least": {
+      "one": "{date} tarihinden beri en az {count} kişi sizi takip etmeyi bıraktı. Tüm listenin okunması için takipçiniz çok fazla, bu yüzden MyInsta kim olduklarını söyleyemez.",
+      "other": "{date} tarihinden beri en az {count} kişi sizi takip etmeyi bıraktı. Tüm listenin okunması için takipçiniz çok fazla, bu yüzden MyInsta kim olduklarını söyleyemez."
     },
     "analyzer.dashboard.mismatch": {
       "one": "Instagram {count} takipçi gösteriyor, kayıtlı listenizde {known} var. Hızlı kontrol yeni gelenleri bulur; kimin ayrıldığını yalnızca tam güncelleme söyler.",
@@ -3650,6 +3780,14 @@
     "media.center.users_count": {
       "one": "{count} kişi",
       "other": "{count} kişi"
+    },
+    "navigation.quick.new": {
+      "one": "{count} yeni",
+      "other": "{count} yeni"
+    },
+    "navigation.quick.unsent_new": {
+      "one": "Gönderimi geri alınan {count} yeni mesaj",
+      "other": "Gönderimi geri alınan {count} yeni mesaj"
     }
   }
 }
