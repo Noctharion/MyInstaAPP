@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "tl",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Kanselahin",
     "appearance.common.done": "Tapos na",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, i-tap para gamitin. Pindutin nang matagal para sa iba pang opsyon.",
     "themes.amoled_description": "Purong itim na mga background sa madilim na mode",
     "themes.amoled_override": "Pinapalitan ng AMOLED ang ipinapakitang mga background. Nananatiling naka-save ang mga kulay ng tema sa ilalim nito.",
+    "themes.media": "Tema sa madilim na screen",
+    "themes.media_description": "Ginagamit ng Story, Reels, at iba pang screen na pinananatiling madilim ng Instagram ang mga kulay ng iyong tema",
     "themes.appearance": "Hitsura",
     "themes.author": "Ni {author}",
     "themes.author_label": "May-akda",

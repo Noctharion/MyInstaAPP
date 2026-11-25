@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "vi",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Hủy",
     "appearance.common.done": "Xong",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, chạm để dùng. Nhấn giữ để xem thêm tùy chọn.",
     "themes.amoled_description": "Nền đen hoàn toàn trong chế độ tối",
     "themes.amoled_override": "AMOLED đang ghi đè nền hiển thị. Màu giao diện vẫn được lưu bên dưới.",
+    "themes.media": "Giao diện trên màn hình tối",
+    "themes.media_description": "Tin, Reels và các màn hình khác mà Instagram luôn để tối sẽ dùng màu giao diện của bạn",
     "themes.appearance": "Hiển thị",
     "themes.author": "Bởi {author}",
     "themes.author_label": "Tác giả",

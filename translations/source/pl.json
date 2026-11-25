@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "pl",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Anuluj",
     "appearance.common.done": "Gotowe",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, dotknij, aby użyć. Przytrzymaj, aby zobaczyć więcej opcji.",
     "themes.amoled_description": "Czysto czarne tła w trybie ciemnym",
     "themes.amoled_override": "AMOLED nadpisuje wyświetlane tła. Kolory motywu pozostają zapisane pod spodem.",
+    "themes.media": "Motyw na ciemnych ekranach",
+    "themes.media_description": "Relacje, rolki i inne ekrany, które Instagram utrzymuje w ciemnym wyglądzie, używają kolorów motywu",
     "themes.appearance": "Wygląd",
     "themes.author": "Autor: {author}",
     "themes.author_label": "Autor",

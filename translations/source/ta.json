@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ta",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "ரத்துசெய்",
     "appearance.common.done": "முடிந்தது",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, பயன்படுத்தத் தட்டவும். மேலும் விருப்பங்களுக்கு தொட்டு அழுத்திப் பிடிக்கவும்.",
     "themes.amoled_description": "இருண்ட முறையில் முழுக் கருப்புப் பின்னணிகள்",
     "themes.amoled_override": "AMOLED காட்டப்படும் பின்னணிகளை மாற்றுகிறது. கீழே உங்கள் தீம் நிறங்கள் சேமிக்கப்பட்டே இருக்கும்.",
+    "themes.media": "இருண்ட திரைகளில் தீம்",
+    "themes.media_description": "ஸ்டோரிகள், ரீல்ஸ் மற்றும் Instagram எப்போதும் இருண்டதாக வைத்திருக்கும் பிற திரைகள் உங்கள் தீம் நிறங்களைப் பயன்படுத்தும்",
     "themes.appearance": "தோற்றம்",
     "themes.author": "உருவாக்கியவர்: {author}",
     "themes.author_label": "ஆசிரியர்",

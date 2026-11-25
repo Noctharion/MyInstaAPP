@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "fr",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Annuler",
     "appearance.common.done": "Terminé",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, toucher pour utiliser. Maintiens le doigt appuyé pour afficher plus d’options.",
     "themes.amoled_description": "Fonds entièrement noirs en mode sombre",
     "themes.amoled_override": "AMOLED remplace les fonds affichés. Les couleurs de ton thème restent enregistrées en dessous.",
+    "themes.media": "Thème sur les écrans sombres",
+    "themes.media_description": "Les stories, les Reels et les autres écrans qu’Instagram garde sombres utilisent les couleurs de ton thème",
     "themes.appearance": "Apparence",
     "themes.author": "Par {author}",
     "themes.author_label": "Auteur",

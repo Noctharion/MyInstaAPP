@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "de",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Abbrechen",
     "appearance.common.done": "Fertig",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, zum Verwenden tippen. Berühre und halte es für weitere Optionen.",
     "themes.amoled_description": "Tiefschwarze Hintergründe im dunklen Modus",
     "themes.amoled_override": "AMOLED überschreibt die angezeigten Hintergründe. Deine Designfarben bleiben darunter gespeichert.",
+    "themes.media": "Design für dunkle Bildschirme",
+    "themes.media_description": "Stories, Reels und andere Bildschirme, die Instagram dunkel hält, verwenden deine Designfarben",
     "themes.appearance": "Erscheinungsbild",
     "themes.author": "Von {author}",
     "themes.author_label": "Autor",

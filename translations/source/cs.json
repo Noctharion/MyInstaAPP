@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "cs",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Zrušit",
     "appearance.common.done": "Hotovo",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, klepnutím použijete. Podržením zobrazíte další možnosti.",
     "themes.amoled_description": "Čistě černá pozadí v tmavém režimu",
     "themes.amoled_override": "AMOLED přepisuje zobrazovaná pozadí. Barvy motivu zůstávají uložené pod tímto překrytím.",
+    "themes.media": "Motiv na tmavých obrazovkách",
+    "themes.media_description": "Příběhy, Reels a další obrazovky, které Instagram drží tmavé, používají barvy vašeho motivu",
     "themes.appearance": "Vzhled",
     "themes.author": "Autor: {author}",
     "themes.author_label": "Autor",

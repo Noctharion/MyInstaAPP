@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "pt-PT",
-  "revision": 13,
+  "revision": 14,
   "strings": {
     "appearance.common.cancel": "Cancelar",
     "appearance.common.done": "Concluído",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, toca para usar. Toca sem soltar para ver mais opções.",
     "themes.amoled_description": "Fundos totalmente pretos no modo escuro",
     "themes.amoled_override": "O AMOLED está a substituir os fundos apresentados. As cores do teu tema continuam guardadas.",
+    "themes.media": "Tema nos ecrãs escuros",
+    "themes.media_description": "Histórias, Reels e outros ecrãs que o Instagram mantém escuros usam as cores do teu tema",
     "themes.appearance": "Aparência",
     "themes.author": "Por {author}",
     "themes.author_label": "Autor",

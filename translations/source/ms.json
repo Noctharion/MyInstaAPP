@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ms",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Batal",
     "appearance.common.done": "Selesai",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, ketik untuk digunakan. Sentuh dan tahan untuk lebih banyak pilihan.",
     "themes.amoled_description": "Latar hitam tulen dalam mod gelap",
     "themes.amoled_override": "AMOLED menggantikan latar yang dipaparkan. Warna tema kekal disimpan di bawahnya.",
+    "themes.media": "Gunakan tema pada skrin gelap",
+    "themes.media_description": "Cerita, Reels dan skrin lain yang sentiasa gelap di Instagram menggunakan warna tema anda",
     "themes.appearance": "Penampilan",
     "themes.author": "Oleh {author}",
     "themes.author_label": "Pengarang",

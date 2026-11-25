@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "th",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "ยกเลิก",
     "appearance.common.done": "เสร็จสิ้น",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, แตะเพื่อใช้ แตะค้างเพื่อดูตัวเลือกเพิ่มเติม",
     "themes.amoled_description": "พื้นหลังดำสนิทในโหมดมืด",
     "themes.amoled_override": "AMOLED กำลังแทนที่พื้นหลังที่แสดง สีธีมของคุณยังถูกบันทึกไว้เบื้องหลัง",
+    "themes.media": "ใช้ธีมกับหน้าจอมืด",
+    "themes.media_description": "สตอรี่ รีลส์ และหน้าจออื่นที่ Instagram คงไว้เป็นสีมืดจะใช้สีธีมของคุณ",
     "themes.appearance": "รูปลักษณ์",
     "themes.author": "โดย {author}",
     "themes.author_label": "ผู้สร้าง",

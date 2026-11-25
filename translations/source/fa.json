@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "fa",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "لغو",
     "appearance.common.done": "انجام شد",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}، برای استفاده بزنید. برای گزینه‌های بیشتر لمس کنید و نگه دارید.",
     "themes.amoled_description": "پس‌زمینهٔ کاملاً سیاه در حالت تیره",
     "themes.amoled_override": "AMOLED پس‌زمینه‌های نمایان را جایگزین می‌کند. رنگ‌های پوستهٔ شما زیر آن ذخیره می‌مانند.",
+    "themes.media": "پوسته در صفحه‌های تیره",
+    "themes.media_description": "داستان‌ها، Reels و دیگر صفحه‌هایی که Instagram همیشه تیره نگه می‌دارد از رنگ‌های پوستهٔ شما استفاده می‌کنند",
     "themes.appearance": "ظاهر",
     "themes.author": "از {author}",
     "themes.author_label": "نویسنده",

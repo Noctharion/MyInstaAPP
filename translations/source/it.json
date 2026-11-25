@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "it",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Annulla",
     "appearance.common.done": "Fine",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, tocca per usare. Tieni premuto per altre opzioni.",
     "themes.amoled_description": "Sfondi neri puri in modalità scura",
     "themes.amoled_override": "AMOLED ha la precedenza sugli sfondi mostrati. I colori del tema restano comunque salvati.",
+    "themes.media": "Tema sulle schermate scure",
+    "themes.media_description": "Storie, Reel e altre schermate che Instagram mantiene scure usano i colori del tuo tema",
     "themes.appearance": "Aspetto",
     "themes.author": "Di {author}",
     "themes.author_label": "Autore",

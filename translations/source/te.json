@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "te",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "రద్దు చేయండి",
     "appearance.common.done": "పూర్తయింది",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, వాడటానికి తట్టండి. మరిన్ని ఎంపికల కోసం నొక్కి పట్టుకోండి.",
     "themes.amoled_description": "డార్క్ మోడ్‌లో పూర్తిగా నల్లని నేపథ్యాలు",
     "themes.amoled_override": "చూపించే నేపథ్యాల స్థానంలో AMOLED అమలవుతోంది. మీ థీమ్ రంగులు దాని కింద సేవ్ అయి ఉంటాయి.",
+    "themes.media": "డార్క్ స్క్రీన్‌లపై థీమ్",
+    "themes.media_description": "స్టోరీలు, Reels మరియు Instagram ఎల్లప్పుడూ డార్క్‌గా ఉంచే ఇతర స్క్రీన్‌లు మీ థీమ్ రంగులను ఉపయోగిస్తాయి",
     "themes.appearance": "రూపం",
     "themes.author": "{author} రూపొందించినది",
     "themes.author_label": "రచయిత",

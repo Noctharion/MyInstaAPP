@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "fi",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Peruuta",
     "appearance.common.done": "Valmis",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, käytä napauttamalla. Lisää vaihtoehtoja painamalla pitkään.",
     "themes.amoled_description": "Täysin mustat taustat tummassa tilassa",
     "themes.amoled_override": "AMOLED ohittaa näytettävät taustat. Teemavärisi säilyvät tallennettuina niiden alla.",
+    "themes.media": "Teema tummilla näytöillä",
+    "themes.media_description": "Tarinat, Reels ja muut näytöt, jotka Instagram pitää tummina, käyttävät teemasi värejä",
     "themes.appearance": "Ulkoasu",
     "themes.author": "Tekijä: {author}",
     "themes.author_label": "Tekijä",

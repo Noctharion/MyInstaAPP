@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "uk",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Скасувати",
     "appearance.common.done": "Готово",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, натисніть для використання. Натисніть і утримуйте для інших дій.",
     "themes.amoled_description": "Цілком чорні фони в темному режимі",
     "themes.amoled_override": "AMOLED замінює показані фони. Кольори вашої теми залишаються збереженими під ним.",
+    "themes.media": "Тема на темних екранах",
+    "themes.media_description": "Історії, Reels та інші екрани, які Instagram залишає темними, використовують кольори вашої теми",
     "themes.appearance": "Оформлення",
     "themes.author": "Автор: {author}",
     "themes.author_label": "Автор",

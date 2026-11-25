@@ -15828,6 +15828,22 @@
       ],
       "placeholders": {}
     },
+    "themes.media": {
+      "kind": "strings",
+      "context": "themes",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ThemesActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.media_description": {
+      "kind": "strings",
+      "context": "themes",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ThemesActivity.java"
+      ],
+      "placeholders": {}
+    },
     "themes.appearance": {
       "kind": "strings",
       "context": "themes",

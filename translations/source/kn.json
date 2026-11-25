@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "kn",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "ರದ್ದುಮಾಡಿ",
     "appearance.common.done": "ಮುಗಿದಿದೆ",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, ಬಳಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ. ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳಿಗೆ ಒತ್ತಿಹಿಡಿಯಿರಿ.",
     "themes.amoled_description": "ಡಾರ್ಕ್ ಮೋಡ್‌ನಲ್ಲಿ ಸಂಪೂರ್ಣ ಕಪ್ಪು ಹಿನ್ನೆಲೆಗಳು",
     "themes.amoled_override": "AMOLED ಪ್ರದರ್ಶಿತ ಹಿನ್ನೆಲೆಗಳನ್ನು ಬದಲಿಸುತ್ತಿದೆ. ನಿಮ್ಮ ಥೀಮ್ ಬಣ್ಣಗಳು ಕೆಳಗೆ ಉಳಿದಿವೆ.",
+    "themes.media": "ಡಾರ್ಕ್ ಸ್ಕ್ರೀನ್‌ಗಳಲ್ಲಿ ಥೀಮ್",
+    "themes.media_description": "ಸ್ಟೋರಿಗಳು, ರೀಲ್ಸ್ ಮತ್ತು Instagram ಯಾವಾಗಲೂ ಡಾರ್ಕ್ ಆಗಿ ಇರಿಸುವ ಇತರ ಸ್ಕ್ರೀನ್‌ಗಳು ನಿಮ್ಮ ಥೀಮ್ ಬಣ್ಣಗಳನ್ನು ಬಳಸುತ್ತವೆ",
     "themes.appearance": "ನೋಟ",
     "themes.author": "{author} ಅವರಿಂದ",
     "themes.author_label": "ಲೇಖಕ",

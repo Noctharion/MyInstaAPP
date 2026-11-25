@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ko",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "취소",
     "appearance.common.done": "완료",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, 눌러서 사용. 길게 누르면 더 많은 옵션이 표시됩니다.",
     "themes.amoled_description": "다크 모드에서 완전한 검정 배경 사용",
     "themes.amoled_override": "AMOLED가 표시되는 배경을 덮어쓰고 있습니다. 테마 색상은 그대로 저장되어 있습니다.",
+    "themes.media": "어두운 화면에 테마 적용",
+    "themes.media_description": "스토리, 릴스 및 Instagram이 항상 어둡게 유지하는 다른 화면에 테마 색상을 사용합니다",
     "themes.appearance": "모양",
     "themes.author": "제작: {author}",
     "themes.author_label": "제작자",

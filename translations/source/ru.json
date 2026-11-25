@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ru",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Отмена",
     "appearance.common.done": "Готово",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, нажмите для использования. Нажмите и удерживайте для других действий.",
     "themes.amoled_description": "Чисто чёрные фоны в тёмном режиме",
     "themes.amoled_override": "AMOLED заменяет отображаемые фоны. Цвета вашей темы остаются сохранёнными под ним.",
+    "themes.media": "Тема на тёмных экранах",
+    "themes.media_description": "Истории, Reels и другие экраны, которые Instagram всегда делает тёмными, используют цвета вашей темы",
     "themes.appearance": "Оформление",
     "themes.author": "Автор: {author}",
     "themes.author_label": "Автор",

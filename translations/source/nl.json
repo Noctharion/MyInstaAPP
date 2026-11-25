@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "nl",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Annuleren",
     "appearance.common.done": "Gereed",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, tik om te gebruiken. Houd ingedrukt voor meer opties.",
     "themes.amoled_description": "Pikzwarte achtergronden in donkere modus",
     "themes.amoled_override": "AMOLED overschrijft de weergegeven achtergronden. Je themakleuren blijven bewaard.",
+    "themes.media": "Thema op donkere schermen",
+    "themes.media_description": "Verhalen, Reels en andere schermen die Instagram donker houdt, gebruiken je themakleuren",
     "themes.appearance": "Uiterlijk",
     "themes.author": "Door {author}",
     "themes.author_label": "Auteur",

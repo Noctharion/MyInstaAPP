@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "el",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Ακύρωση",
     "appearance.common.done": "Τέλος",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, πατήστε για χρήση. Αγγίξτε παρατεταμένα για περισσότερες επιλογές.",
     "themes.amoled_description": "Κατάμαυρα φόντα στη σκοτεινή λειτουργία",
     "themes.amoled_override": "Το AMOLED αντικαθιστά τα φόντα που εμφανίζονται. Τα χρώματα του θέματός σας παραμένουν αποθηκευμένα από κάτω.",
+    "themes.media": "Θέμα στις σκοτεινές οθόνες",
+    "themes.media_description": "Οι Ιστορίες, τα Reels και άλλες οθόνες που το Instagram κρατά σκοτεινές χρησιμοποιούν τα χρώματα του θέματός σας",
     "themes.appearance": "Εμφάνιση",
     "themes.author": "Από {author}",
     "themes.author_label": "Συντάκτης",

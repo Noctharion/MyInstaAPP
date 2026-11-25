@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ar",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "إلغاء",
     "appearance.common.done": "تم",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}، اضغط للاستخدام. اضغط مطولًا لمزيد من الخيارات.",
     "themes.amoled_description": "خلفيات سوداء خالصة في الوضع الداكن",
     "themes.amoled_override": "يستبدل AMOLED الخلفيات المعروضة. تبقى ألوان سمتك محفوظة تحته.",
+    "themes.media": "السمة على الشاشات الداكنة",
+    "themes.media_description": "القصص ومقاطع Reels وغيرها من الشاشات التي يُبقيها Instagram داكنة تستخدم ألوان سمتك",
     "themes.appearance": "المظهر",
     "themes.author": "بواسطة {author}",
     "themes.author_label": "المؤلف",

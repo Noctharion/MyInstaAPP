@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "gu",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "રદ કરો",
     "appearance.common.done": "થઈ ગયું",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, વાપરવા દબાવો. વધુ વિકલ્પ માટે દબાવી રાખો.",
     "themes.amoled_description": "ઘેરા મોડમાં સંપૂર્ણ કાળી પૃષ્ઠભૂમિ",
     "themes.amoled_override": "AMOLED દેખાતી પૃષ્ઠભૂમિને બદલે છે. તમારી થીમના રંગો નીચે સાચવેલા રહે છે.",
+    "themes.media": "ઘેરી સ્ક્રીન પર થીમ",
+    "themes.media_description": "સ્ટોરી, રિલ્સ અને Instagram જે અન્ય સ્ક્રીનને હંમેશાં ઘેરી રાખે છે તે તમારી થીમના રંગો વાપરે છે",
     "themes.appearance": "દેખાવ",
     "themes.author": "{author} દ્વારા",
     "themes.author_label": "લેખક",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "hr",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Odustani",
     "appearance.common.done": "Gotovo",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, dodirnite za uporabu. Dodirnite i zadržite za više opcija.",
     "themes.amoled_description": "Potpuno crne pozadine u tamnom načinu",
     "themes.amoled_override": "AMOLED nadjačava prikazane pozadine. Boje vaše teme ostaju spremljene u podlozi.",
+    "themes.media": "Tema na tamnim zaslonima",
+    "themes.media_description": "Priče, Reels i drugi zasloni koje Instagram drži tamnima koriste boje vaše teme",
     "themes.appearance": "Izgled",
     "themes.author": "Autor: {author}",
     "themes.author_label": "Autor",

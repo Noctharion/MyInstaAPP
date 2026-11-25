@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "tr",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "İptal",
     "appearance.common.done": "Bitti",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, kullanmak için dokunun. Diğer seçenekler için basılı tutun.",
     "themes.amoled_description": "Koyu modda tam siyah arka planlar",
     "themes.amoled_override": "AMOLED görüntülenen arka planları değiştiriyor. Tema renkleriniz altında kayıtlı kalır.",
+    "themes.media": "Koyu ekranlarda tema",
+    "themes.media_description": "Hikâyeler, Reels ve Instagram'ın hep koyu tuttuğu diğer ekranlar tema renklerinizi kullanır",
     "themes.appearance": "Görünüm",
     "themes.author": "{author} tarafından",
     "themes.author_label": "Yazar",

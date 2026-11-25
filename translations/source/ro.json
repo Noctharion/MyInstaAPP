@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ro",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Anulează",
     "appearance.common.done": "Gata",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, atinge pentru utilizare. Ține apăsat pentru mai multe opțiuni.",
     "themes.amoled_description": "Fundaluri negru pur în modul întunecat",
     "themes.amoled_override": "AMOLED suprascrie fundalurile afișate. Culorile temei rămân salvate dedesubt.",
+    "themes.media": "Tema pe ecrane întunecate",
+    "themes.media_description": "Poveștile, Reels și alte ecrane pe care Instagram le ține întunecate folosesc culorile temei tale",
     "themes.appearance": "Aspect",
     "themes.author": "Autor: {author}",
     "themes.author_label": "Autor",

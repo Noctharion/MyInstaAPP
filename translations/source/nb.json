@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "nb",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Avbryt",
     "appearance.common.done": "Ferdig",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, trykk for å bruke. Trykk og hold for flere alternativer.",
     "themes.amoled_description": "Helt svarte bakgrunner i mørk modus",
     "themes.amoled_override": "AMOLED overstyrer bakgrunnene som vises. Temafargene dine er fortsatt lagret under.",
+    "themes.media": "Tema på mørke skjermer",
+    "themes.media_description": "Historier, Reels og andre skjermer Instagram holder mørke, bruker temafargene dine",
     "themes.appearance": "Utseende",
     "themes.author": "Av {author}",
     "themes.author_label": "Opphavsperson",

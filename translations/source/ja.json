@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ja",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "キャンセル",
     "appearance.common.done": "完了",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}、タップして使用。長押しすると他のオプションを表示します。",
     "themes.amoled_description": "ダークモードの背景を完全な黒にします",
     "themes.amoled_override": "現在、背景にはAMOLEDの設定が優先されています。テーマの色設定は保存されたままです。",
+    "themes.media": "ダークな画面にテーマを適用",
+    "themes.media_description": "ストーリーズ、リール、およびInstagramが常にダークにしている他の画面で、テーマの色を使用します",
     "themes.appearance": "外観",
     "themes.author": "作成者: {author}",
     "themes.author_label": "作成者",

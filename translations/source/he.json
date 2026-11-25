@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "he",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "ביטול",
     "appearance.common.done": "סיום",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, הקישו לשימוש. לחצו לחיצה ארוכה לאפשרויות נוספות.",
     "themes.amoled_description": "רקעים שחורים לחלוטין במצב כהה",
     "themes.amoled_override": "AMOLED מחליף את הרקעים המוצגים. צבעי ערכת הנושא נשארים שמורים מתחתיו.",
+    "themes.media": "ערכת נושא במסכים כהים",
+    "themes.media_description": "סטוריז, Reels ומסכים אחרים ש־Instagram שומר כהים משתמשים בצבעי ערכת הנושא",
     "themes.appearance": "מראה",
     "themes.author": "מאת {author}",
     "themes.author_label": "מחבר",

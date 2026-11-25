@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "zh-CN",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "取消",
     "appearance.common.done": "完成",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}，点击使用。长按查看更多选项。",
     "themes.amoled_description": "深色模式下使用纯黑背景",
     "themes.amoled_override": "AMOLED 正在覆盖显示的背景。主题颜色仍被保留，未被改写。",
+    "themes.media": "在深色界面应用主题",
+    "themes.media_description": "快拍、Reels 以及 Instagram 始终保持深色的其他界面将使用你的主题颜色",
     "themes.appearance": "外观",
     "themes.author": "作者：{author}",
     "themes.author_label": "作者",

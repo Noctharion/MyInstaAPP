@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "mr",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "रद्द करा",
     "appearance.common.done": "झाले",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, वापरण्यासाठी टॅप करा. आणखी पर्यायांसाठी दाबून धरा.",
     "themes.amoled_description": "गडद मोडमध्ये पूर्ण काळ्या पार्श्वभूमी",
     "themes.amoled_override": "AMOLED दिसणाऱ्या पार्श्वभूमी बदलत आहे. तुमच्या थीमचे रंग खाली जतन राहतात.",
+    "themes.media": "गडद स्क्रीनवर थीम",
+    "themes.media_description": "स्टोरी, रील्स आणि Instagram नेहमी गडद ठेवते त्या इतर स्क्रीन तुमच्या थीमचे रंग वापरतात",
     "themes.appearance": "स्वरूप",
     "themes.author": "{author} यांनी तयार केलेले",
     "themes.author_label": "लेखक",

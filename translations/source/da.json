@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "da",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Annuller",
     "appearance.common.done": "Færdig",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, tryk for at bruge. Hold nede for flere indstillinger.",
     "themes.amoled_description": "Helt sorte baggrunde i mørk tilstand",
     "themes.amoled_override": "AMOLED tilsidesætter de viste baggrunde. Dine temafarver forbliver gemt.",
+    "themes.media": "Tema på mørke skærme",
+    "themes.media_description": "Historier, Reels og andre skærme, som Instagram holder mørke, bruger dine temafarver",
     "themes.appearance": "Udseende",
     "themes.author": "Af {author}",
     "themes.author_label": "Forfatter",

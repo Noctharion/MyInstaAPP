@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "hu",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Mégse",
     "appearance.common.done": "Kész",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, koppints a használathoz. Tartsd nyomva a további lehetőségekhez.",
     "themes.amoled_description": "Tiszta fekete hátterek sötét módban",
     "themes.amoled_override": "Az AMOLED felülírja a megjelenített háttereket. A témád színei alatta mentve maradnak.",
+    "themes.media": "Téma a sötét képernyőkön",
+    "themes.media_description": "A Történetek, a Reels és más, az Instagram által sötéten tartott képernyők a témád színeit használják",
     "themes.appearance": "Megjelenés",
     "themes.author": "Készítő: {author}",
     "themes.author_label": "Szerző",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "en",
-  "revision": 13,
+  "revision": 14,
   "strings": {
     "appearance.common.cancel": "Cancel",
     "appearance.common.done": "Done",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, tap to use. Touch and hold for more options.",
     "themes.amoled_description": "Pure-black backgrounds in dark mode",
     "themes.amoled_override": "AMOLED is overriding the displayed backgrounds. Your theme colors remain saved underneath.",
+    "themes.media": "Theme dark screens",
+    "themes.media_description": "Stories, Reels and other screens Instagram keeps dark use your theme colors",
     "themes.appearance": "Appearance",
     "themes.author": "By {author}",
     "themes.author_label": "Author",

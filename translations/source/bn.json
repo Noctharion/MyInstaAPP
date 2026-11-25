@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "bn",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "বাতিল",
     "appearance.common.done": "সম্পন্ন",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, ব্যবহার করতে চাপুন। আরও বিকল্পের জন্য চেপে ধরুন।",
     "themes.amoled_description": "অন্ধকার মোডে সম্পূর্ণ কালো পটভূমি",
     "themes.amoled_override": "AMOLED দেখানো পটভূমি বদলে দিচ্ছে। আপনার থিমের রং নিচে সংরক্ষিত থাকে।",
+    "themes.media": "অন্ধকার স্ক্রিনে থিম",
+    "themes.media_description": "স্টোরি, রিলস এবং Instagram সবসময় অন্ধকার রাখে এমন অন্য স্ক্রিনগুলো আপনার থিমের রং ব্যবহার করে",
     "themes.appearance": "চেহারা",
     "themes.author": "নির্মাতা: {author}",
     "themes.author_label": "নির্মাতা",

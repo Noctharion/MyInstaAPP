@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "sv",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "Avbryt",
     "appearance.common.done": "Klart",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, tryck för att använda. Tryck och håll för fler alternativ.",
     "themes.amoled_description": "Helt svarta bakgrunder i mörkt läge",
     "themes.amoled_override": "AMOLED åsidosätter bakgrunderna som visas. Dina temafärger är fortfarande sparade under.",
+    "themes.media": "Tema på mörka skärmar",
+    "themes.media_description": "Händelser, Reels och andra skärmar som Instagram håller mörka använder dina temafärger",
     "themes.appearance": "Utseende",
     "themes.author": "Av {author}",
     "themes.author_label": "Upphovsperson",

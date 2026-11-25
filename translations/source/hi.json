@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "hi",
-  "revision": 10,
+  "revision": 11,
   "strings": {
     "appearance.common.cancel": "रद्द करें",
     "appearance.common.done": "हो गया",
@@ -2013,6 +2013,8 @@
     "themes.accessibility.use_options": "{name}, इस्तेमाल करने के लिए टैप करें। और विकल्पों के लिए छूकर रखें।",
     "themes.amoled_description": "डार्क मोड में पूरी तरह काली पृष्ठभूमि",
     "themes.amoled_override": "दिख रही पृष्ठभूमि पर AMOLED की प्राथमिकता है। आपकी थीम के रंग उसके नीचे सहेजे रहते हैं।",
+    "themes.media": "गहरी स्क्रीन पर थीम",
+    "themes.media_description": "स्टोरीज़, रील्स और Instagram की हमेशा गहरी रहने वाली अन्य स्क्रीन आपकी थीम के रंग इस्तेमाल करती हैं",
     "themes.appearance": "रूप-रंग",
     "themes.author": "{author} द्वारा",
     "themes.author_label": "लेखक",
