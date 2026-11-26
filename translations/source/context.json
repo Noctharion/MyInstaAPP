@@ -2977,6 +2977,30 @@
       ],
       "placeholders": {}
     },
+    "media.instant.capture_video_audience": {
+      "kind": "strings",
+      "context": "media / instant",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/instants/CapturePreview.java"
+      ],
+      "placeholders": {}
+    },
+    "media.instant.discard": {
+      "kind": "strings",
+      "context": "media / instant",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/instants/CapturePreview.java"
+      ],
+      "placeholders": {}
+    },
+    "media.instant.preview_failed": {
+      "kind": "strings",
+      "context": "media / instant",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/instants/CapturePreview.java"
+      ],
+      "placeholders": {}
+    },
     "media.release.collapsed": {
       "kind": "strings",
       "context": "media / release",
@@ -9028,6 +9052,18 @@
       ],
       "placeholders": {}
     },
+    "settings.instants_capture_preview.summary": {
+      "kind": "strings",
+      "context": "settings / instants_capture_preview",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.instants_capture_preview.title": {
+      "kind": "strings",
+      "context": "settings / instants_capture_preview",
+      "sources": [],
+      "placeholders": {}
+    },
     "settings.typing_alerts.summary": {
       "kind": "strings",
       "context": "Summary of the toggle that shows a toast when someone starts typing to you (Instagram open only, read-only, per person in the chat options). Derived from the Node summary.",
@@ -9169,7 +9205,7 @@
     },
     "media.collection.pick_help": {
       "kind": "strings",
-      "context": "Download to collection › subtitle of the collection picker",
+      "context": "Download to collection › subtitle of the collection picker; the second sentence says that touching and holding a collection row opens its options (open, edit, delete)",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
       ],
@@ -10429,6 +10465,22 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.accurate_active_status.summary": {
+      "kind": "strings",
+      "context": "Summary of the toggle that makes Direct show Active now only while the person is really online, without Instagram's 6-minute grace after they leave. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.accurate_active_status.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that shows people as offline as soon as they leave Instagram (no Active now grace). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.exact_active_time.summary": {
       "kind": "strings",
       "context": "Summary of the exact active time toggle in Messages.",
@@ -10471,7 +10523,7 @@
     },
     "settings.exact_post_date_format.summary": {
       "kind": "strings",
-      "context": "settings / feed / exact post dates: Choose the date style and whether the time shows minutes or seconds, for every exact date and time.",
+      "context": "settings / feed / exact post dates: Choose the date style, whether the time shows minutes or seconds, and a 12 or 24-hour clock, for every exact date and time.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],
@@ -10487,7 +10539,7 @@
     },
     "settings.post_date_format.help": {
       "kind": "strings",
-      "context": "settings / feed / exact post dates: Used everywhere Exact dates and times applies, and for the Seen line and Active times in chats. Hours follow your phone's 12 or 24-hour setting.",
+      "context": "settings / feed / exact post dates: Used everywhere Exact dates and times applies, including Stories, the Seen line and Active times in chats.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -10557,6 +10609,14 @@
       ],
       "placeholders": {}
     },
+    "settings.post_date_format.date.recent_time": {
+      "kind": "strings",
+      "context": "settings / exact dates and times / date format: only the time for moments in the last 24 hours (a Story's life); older ones, such as highlights, show day, month and year with the time",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
     "settings.post_date_format.time.none": {
       "kind": "strings",
       "context": "settings / feed / exact post dates: Date only",
@@ -10576,6 +10636,38 @@
     "settings.post_date_format.time.seconds": {
       "kind": "strings",
       "context": "settings / feed / exact post dates: Hours, minutes and seconds",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.clock": {
+      "kind": "strings",
+      "context": "settings / exact dates and times / date format: heading of the 12 or 24-hour clock choices",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.clock.phone": {
+      "kind": "strings",
+      "context": "settings / exact dates and times / date format: the clock follows the phone's 12 or 24-hour setting",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.clock.24": {
+      "kind": "strings",
+      "context": "settings / exact dates and times / date format: 24-hour clock",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.post_date_format.clock.12": {
+      "kind": "strings",
+      "context": "settings / exact dates and times / date format: 12-hour clock with AM/PM",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -12240,6 +12332,22 @@
     "settings.media_center.title": {
       "kind": "strings",
       "context": "Downloads › MENU: row that opens the Media Center screen.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.media_center_by_account.summary": {
+      "kind": "strings",
+      "context": "Downloads › MENU: summary of the toggle that makes Media Center (MyInsta's library of downloaded media) show each logged-in Instagram account only its own downloads. Off and On start two sentences; keep both. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.media_center_by_account.title": {
+      "kind": "strings",
+      "context": "Downloads › MENU: name of the toggle that separates Media Center by Instagram account. Media Center is a feature name; keep it as your locale already has it. Derived from the Node title.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],
@@ -14244,70 +14352,6 @@
       ],
       "placeholders": {}
     },
-    "settings.story.timestamp12": {
-      "kind": "strings",
-      "context": "settings / story",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
-      ],
-      "placeholders": {}
-    },
-    "settings.story.timestamp24": {
-      "kind": "strings",
-      "context": "settings / story",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
-      ],
-      "placeholders": {}
-    },
-    "settings.story.timestamp_date": {
-      "kind": "strings",
-      "context": "settings / story",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
-      ],
-      "placeholders": {}
-    },
-    "settings.story.timestamp_date12": {
-      "kind": "strings",
-      "context": "Story timestamp format choice combining date and 12-hour time. Preserve its distinction from time-only and 24-hour choices.",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
-      ],
-      "placeholders": {}
-    },
-    "settings.story.timestamp_default": {
-      "kind": "strings",
-      "context": "settings / story: Story timestamp choice that follows Exact dates and times (exact when it is on, else Instagram's relative time).",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
-      ],
-      "placeholders": {}
-    },
-    "settings.story.timestamp_help": {
-      "kind": "strings",
-      "context": "settings / story",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
-      ],
-      "placeholders": {}
-    },
-    "settings.story.timestamp_relative": {
-      "kind": "strings",
-      "context": "settings / story",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
-      ],
-      "placeholders": {}
-    },
-    "settings.story.timestamp_title": {
-      "kind": "strings",
-      "context": "settings / story",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
-      ],
-      "placeholders": {}
-    },
     "settings.story_mark_seen.summary": {
       "kind": "strings",
       "context": "settings / story_mark_seen",
@@ -14453,18 +14497,6 @@
     "settings.story_seen_after_interaction.title": {
       "kind": "strings",
       "context": "settings / story_seen_after_interaction",
-      "sources": [],
-      "placeholders": {}
-    },
-    "settings.story_timestamp.summary": {
-      "kind": "strings",
-      "context": "settings / story_timestamp",
-      "sources": [],
-      "placeholders": {}
-    },
-    "settings.story_timestamp.title": {
-      "kind": "strings",
-      "context": "settings / story_timestamp",
       "sources": [],
       "placeholders": {}
     },
@@ -15150,6 +15182,14 @@
     "settings.section.text": {
       "kind": "strings",
       "context": "Appearance page section: fonts and emoji.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.section.date_time": {
+      "kind": "strings",
+      "context": "Appearance page section: exact dates and times and the date format.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -22047,6 +22087,16 @@
       ],
       "placeholders": {}
     },
+    "analyzer.reminder.switch": {
+      "kind": "strings",
+      "context": "Toast after tapping the Full update reminder of an account that is not the one open in Instagram. Analyzer cannot open another account's data, so the person has to switch accounts first.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerScreen.java"
+      ],
+      "placeholders": {
+        "username": "The Instagram username of the account the reminder is for, without the @ sign."
+      }
+    },
     "analyzer.reminder.text": {
       "kind": "strings",
       "context": "Body of the notification that says Full update can run again. Tapping it opens the update sheet; nothing starts automatically.",
@@ -23629,6 +23679,22 @@
     "history.source.explore": {
       "kind": "strings",
       "context": "Where a History item was seen: Explore.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "history.source.own_post": {
+      "kind": "strings",
+      "context": "History item label for a post of the signed-in account itself, shown after its time in place of where it was seen (for example \"07:43 · Yours\"). Keep it to one short word: the grid cells are narrow (three columns on the Reels tab). Portuguese uses the feminine for publicação.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "history.source.own_reel": {
+      "kind": "strings",
+      "context": "History item label for a Reel or video post of the signed-in account itself, shown after its time in place of where it was seen (for example \"07:43 · Yours\"). Keep it to one short word: the Reels tab grid has three narrow columns. Portuguese uses the masculine for Reel.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
       ],
@@ -26207,9 +26273,21 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.unsent_other_accounts.title": {
+      "kind": "strings",
+      "context": "settings / unsent_other_accounts",
+      "sources": [],
+      "placeholders": {}
+    },
     "settings.unsent_own.summary": {
       "kind": "strings",
       "context": "settings / unsent_own",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.unsent_other_accounts.summary": {
+      "kind": "strings",
+      "context": "settings / unsent_other_accounts",
       "sources": [],
       "placeholders": {}
     },
