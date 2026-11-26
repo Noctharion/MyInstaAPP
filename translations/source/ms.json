@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ms",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Batal",
     "appearance.common.done": "Selesai",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Menyemak kata laluan…",
     "media.release.up_to_date": "Versi anda sudah terkini",
     "media.release.update_available": "Kemas kini tersedia · {release}",
+    "media.official.welcome.title": "Selamat datang ke MyInsta",
+    "media.official.welcome.text": "Instagram anda, cara anda. Mod Hantu, muat turun, tema dan alat privasi terdapat dalam tetapan MyInsta: tekan lama menu ☰ pada profil anda, atau goncang telefon anda dan ketik ikon tetapan.",
     "media.official.title": "Sebelum anda teruskan",
     "media.official.subtitle": "Beberapa saat untuk memastikan akaun dan telefon anda selamat.",
     "media.official.source.title": "Muat turun daripada sumber rasmi",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ru",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Отмена",
     "appearance.common.done": "Готово",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Проверка пароля…",
     "media.release.up_to_date": "Установлена последняя версия",
     "media.release.update_available": "Доступно обновление · {release}",
+    "media.official.welcome.title": "Добро пожаловать в MyInsta",
+    "media.official.welcome.text": "Ваш Instagram. Ваши правила. Режим невидимки, скачивание, темы и инструменты приватности находятся в настройках MyInsta: удерживайте меню ☰ в своём профиле или встряхните телефон и нажмите значок настроек.",
     "media.official.title": "Перед тем как продолжить",
     "media.official.subtitle": "Несколько секунд для безопасности вашего аккаунта и телефона.",
     "media.official.source.title": "Скачивайте из официального источника",

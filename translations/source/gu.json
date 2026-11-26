@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "gu",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "રદ કરો",
     "appearance.common.done": "થઈ ગયું",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "પાસવર્ડ તપાસાય છે…",
     "media.release.up_to_date": "તમારી પાસે નવીનતમ સંસ્કરણ છે",
     "media.release.update_available": "અપડેટ ઉપલબ્ધ · {release}",
+    "media.official.welcome.title": "MyInsta માં સ્વાગત છે",
+    "media.official.welcome.text": "તમારું Instagram. તમારી રીતે. ઘોસ્ટ મોડ, ડાઉનલોડ, થીમ અને ગોપનીયતા ટૂલ્સ MyInsta સેટિંગ્સમાં છે: તમારી પ્રોફાઇલ પરના ☰ મેનુને દબાવી રાખો, અથવા ફોન હલાવીને સેટિંગ્સ આઇકન પર ટૅપ કરો.",
     "media.official.title": "આગળ વધતાં પહેલાં",
     "media.official.subtitle": "તમારું ખાતું અને ફોન સુરક્ષિત રાખવા માટે થોડી સેકન્ડ.",
     "media.official.source.title": "સત્તાવાર સ્રોત પરથી ડાઉનલોડ કરો",

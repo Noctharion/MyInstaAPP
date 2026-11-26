@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "fi",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Peruuta",
     "appearance.common.done": "Valmis",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Tarkistetaan salasanaa…",
     "media.release.up_to_date": "Käytössäsi on uusin versio",
     "media.release.update_available": "Päivitys saatavilla · {release}",
+    "media.official.welcome.title": "Tervetuloa MyInstaan",
+    "media.official.welcome.text": "Sinun Instagramisi. Sinun tavallasi. Haamutila, lataukset, teemat ja yksityisyystyökalut löytyvät MyInstan asetuksista: paina profiilisi ☰-valikkoa pitkään tai ravista puhelinta ja napauta asetuskuvaketta.",
     "media.official.title": "Ennen kuin jatkat",
     "media.official.subtitle": "Muutama sekunti tilisi ja puhelimesi turvallisuuden vuoksi.",
     "media.official.source.title": "Lataa virallisesta lähteestä",

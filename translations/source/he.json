@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "he",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "ביטול",
     "appearance.common.done": "סיום",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "בודק את הסיסמה…",
     "media.release.up_to_date": "הגרסה שברשותכם עדכנית",
     "media.release.update_available": "עדכון זמין · {release}",
+    "media.official.welcome.title": "ברוכים הבאים ל-MyInsta",
+    "media.official.welcome.text": "Instagram שלכם. בדרך שלכם. מצב רפאים, הורדות, ערכות נושא וכלי פרטיות נמצאים בהגדרות MyInsta: לחצו לחיצה ארוכה על תפריט ☰ בפרופיל שלכם, או נערו את הטלפון ולחצו על סמל ההגדרות.",
     "media.official.title": "לפני שממשיכים",
     "media.official.subtitle": "כמה שניות כדי לשמור על החשבון והטלפון שלכם.",
     "media.official.source.title": "הורדה מהמקור הרשמי",

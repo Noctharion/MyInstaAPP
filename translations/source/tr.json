@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "tr",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "İptal",
     "appearance.common.done": "Bitti",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Parola kontrol ediliyor…",
     "media.release.up_to_date": "Güncelsiniz",
     "media.release.update_available": "Güncelleme mevcut · {release}",
+    "media.official.welcome.title": "MyInsta'ya hoş geldiniz",
+    "media.official.welcome.text": "Sizin Instagram'ınız. Sizin tarzınız. Hayalet Modu, indirmeler, temalar ve gizlilik araçları MyInsta ayarlarında: profilinizdeki ☰ menüsüne uzun basın veya telefonunuzu sallayıp ayarlar simgesine dokunun.",
     "media.official.title": "Devam etmeden önce",
     "media.official.subtitle": "Hesabınızı ve telefonunuzu güvende tutmak için birkaç saniye.",
     "media.official.source.title": "Resmi kaynaktan indirin",

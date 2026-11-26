@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ar",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "إلغاء",
     "appearance.common.done": "تم",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "جارٍ التحقق من كلمة المرور…",
     "media.release.up_to_date": "لديك أحدث إصدار",
     "media.release.update_available": "يتوفر تحديث · {release}",
+    "media.official.welcome.title": "مرحبًا بك في MyInsta",
+    "media.official.welcome.text": "Instagram الخاص بك. بطريقتك. وضع الشبح والتنزيلات والسمات وأدوات الخصوصية موجودة في إعدادات MyInsta: اضغط مطولًا على قائمة ☰ في ملفك الشخصي، أو هزّ هاتفك واضغط على أيقونة الإعدادات.",
     "media.official.title": "قبل المتابعة",
     "media.official.subtitle": "بضع ثوانٍ للحفاظ على أمان حسابك وهاتفك.",
     "media.official.source.title": "التنزيل من المصدر الرسمي",

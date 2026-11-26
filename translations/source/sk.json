@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "sk",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Zrušiť",
     "appearance.common.done": "Hotovo",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Kontrola hesla…",
     "media.release.up_to_date": "Máte aktuálnu verziu",
     "media.release.update_available": "Dostupná aktualizácia · {release}",
+    "media.official.welcome.title": "Vitajte v MyInsta",
+    "media.official.welcome.text": "Váš Instagram. Po vašom. Režim ducha, sťahovanie, motívy a nástroje na ochranu súkromia nájdete v nastaveniach MyInsta: podržte ponuku ☰ vo svojom profile alebo zatraste telefónom a ťuknite na ikonu nastavení.",
     "media.official.title": "Skôr než budete pokračovať",
     "media.official.subtitle": "Pár sekúnd pre bezpečnosť vášho účtu a telefónu.",
     "media.official.source.title": "Sťahujte z oficiálneho zdroja",

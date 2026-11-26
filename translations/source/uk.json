@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "uk",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Скасувати",
     "appearance.common.done": "Готово",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Перевірка пароля…",
     "media.release.up_to_date": "Установлено найновішу версію",
     "media.release.update_available": "Доступне оновлення · {release}",
+    "media.official.welcome.title": "Ласкаво просимо до MyInsta",
+    "media.official.welcome.text": "Ваш Instagram. Ваші правила. Режим невидимки, завантаження, теми та інструменти приватності містяться в налаштуваннях MyInsta: утримуйте меню ☰ у своєму профілі або струсніть телефон і торкніться значка налаштувань.",
     "media.official.title": "Перш ніж продовжити",
     "media.official.subtitle": "Кілька секунд, щоб захистити ваш обліковий запис і телефон.",
     "media.official.source.title": "Завантажуйте з офіційного джерела",

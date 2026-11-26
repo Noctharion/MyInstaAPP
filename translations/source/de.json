@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "de",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Abbrechen",
     "appearance.common.done": "Fertig",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Passwort wird geprüft…",
     "media.release.up_to_date": "Du bist auf dem neuesten Stand",
     "media.release.update_available": "Update verfügbar · {release}",
+    "media.official.welcome.title": "Willkommen bei MyInsta",
+    "media.official.welcome.text": "Dein Instagram. Dein Stil. Geistermodus, Downloads, Designs und Datenschutz-Tools findest du in den MyInsta-Einstellungen: Halte das ☰-Menü in deinem Profil gedrückt oder schüttle dein Handy und tippe auf das Einstellungssymbol.",
     "media.official.title": "Bevor du fortfährst",
     "media.official.subtitle": "Ein paar Sekunden, damit dein Konto und dein Telefon sicher bleiben.",
     "media.official.source.title": "Von der offiziellen Quelle herunterladen",

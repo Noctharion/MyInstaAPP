@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "bn",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "বাতিল",
     "appearance.common.done": "সম্পন্ন",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "পাসওয়ার্ড যাচাই হচ্ছে…",
     "media.release.up_to_date": "আপনি সর্বশেষ সংস্করণে আছেন",
     "media.release.update_available": "আপডেট উপলব্ধ · {release}",
+    "media.official.welcome.title": "MyInsta-তে স্বাগতম",
+    "media.official.welcome.text": "আপনার Instagram। আপনার মতো। ঘোস্ট মোড, ডাউনলোড, থিম ও গোপনীয়তার টুল MyInsta সেটিংসে আছে: আপনার প্রোফাইলে ☰ মেনু চেপে ধরে রাখুন, অথবা ফোন ঝাঁকিয়ে সেটিংস আইকনে ট্যাপ করুন।",
     "media.official.title": "এগিয়ে যাওয়ার আগে",
     "media.official.subtitle": "আপনার অ্যাকাউন্ট ও ফোন নিরাপদ রাখতে কয়েক সেকেন্ড।",
     "media.official.source.title": "অফিসিয়াল উৎস থেকে ডাউনলোড করুন",

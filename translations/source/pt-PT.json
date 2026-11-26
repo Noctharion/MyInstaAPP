@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "pt-PT",
-  "revision": 14,
+  "revision": 15,
   "strings": {
     "appearance.common.cancel": "Cancelar",
     "appearance.common.done": "Concluído",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "A verificar a palavra-passe…",
     "media.release.up_to_date": "Tens a versão mais recente",
     "media.release.update_available": "Atualização disponível · {release}",
+    "media.official.welcome.title": "Bem-vindo ao MyInsta",
+    "media.official.welcome.text": "O teu Instagram, à tua maneira. O Modo Fantasma, as transferências, os temas e as ferramentas de privacidade estão nas definições do MyInsta: mantém premido o menu ☰ no teu perfil, ou agita o telemóvel e toca no ícone das definições.",
     "media.official.title": "Antes de continuares",
     "media.official.subtitle": "Uns segundos para manteres a tua conta e o telemóvel em segurança.",
     "media.official.source.title": "Transfere da fonte oficial",

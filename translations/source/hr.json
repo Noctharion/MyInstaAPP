@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "hr",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Odustani",
     "appearance.common.done": "Gotovo",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Provjera lozinke…",
     "media.release.up_to_date": "Imate najnoviju verziju",
     "media.release.update_available": "Dostupno je ažuriranje · {release}",
+    "media.official.welcome.title": "Dobrodošli u MyInsta",
+    "media.official.welcome.text": "Vaš Instagram. Na vaš način. Način nevidljivosti, preuzimanja, teme i alati za privatnost nalaze se u postavkama MyInsta: dugo pritisnite izbornik ☰ na svojem profilu ili protresite telefon i dodirnite ikonu postavki.",
     "media.official.title": "Prije nego što nastavite",
     "media.official.subtitle": "Nekoliko sekundi za sigurnost vašeg računa i telefona.",
     "media.official.source.title": "Preuzimajte sa službenog izvora",

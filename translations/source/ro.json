@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ro",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Anulează",
     "appearance.common.done": "Gata",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Se verifică parola…",
     "media.release.up_to_date": "Ai cea mai recentă versiune",
     "media.release.update_available": "Actualizare disponibilă · {release}",
+    "media.official.welcome.title": "Bun venit în MyInsta",
+    "media.official.welcome.text": "Instagramul tău. Așa cum vrei. Modul fantomă, descărcările, temele și instrumentele de confidențialitate sunt în setările MyInsta: ține apăsat meniul ☰ din profilul tău sau scutură telefonul și atinge pictograma setărilor.",
     "media.official.title": "Înainte să continui",
     "media.official.subtitle": "Câteva secunde pentru siguranța contului și a telefonului tău.",
     "media.official.source.title": "Descarcă din sursa oficială",

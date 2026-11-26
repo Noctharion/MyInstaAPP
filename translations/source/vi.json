@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "vi",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Hủy",
     "appearance.common.done": "Xong",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Đang kiểm tra mật khẩu…",
     "media.release.up_to_date": "Bạn đang dùng bản mới nhất",
     "media.release.update_available": "Có bản cập nhật · {release}",
+    "media.official.welcome.title": "Chào mừng đến với MyInsta",
+    "media.official.welcome.text": "Instagram của bạn, theo cách của bạn. Chế độ ẩn, tải xuống, giao diện và công cụ quyền riêng tư nằm trong cài đặt MyInsta: nhấn giữ menu ☰ trên trang cá nhân của bạn, hoặc lắc điện thoại rồi chạm vào biểu tượng cài đặt.",
     "media.official.title": "Trước khi tiếp tục",
     "media.official.subtitle": "Vài giây để giữ an toàn cho tài khoản và điện thoại của bạn.",
     "media.official.source.title": "Tải xuống từ nguồn chính thức",

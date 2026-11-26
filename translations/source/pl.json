@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "pl",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Anuluj",
     "appearance.common.done": "Gotowe",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Sprawdzanie hasła…",
     "media.release.up_to_date": "Masz aktualną wersję",
     "media.release.update_available": "Dostępna aktualizacja · {release}",
+    "media.official.welcome.title": "Witaj w MyInsta",
+    "media.official.welcome.text": "Twój Instagram. Po twojemu. Tryb ducha, pobieranie, motywy i narzędzia prywatności znajdziesz w ustawieniach MyInsta: przytrzymaj menu ☰ na swoim profilu albo potrząśnij telefonem i dotknij ikony ustawień.",
     "media.official.title": "Zanim przejdziesz dalej",
     "media.official.subtitle": "Kilka sekund dla bezpieczeństwa twojego konta i telefonu.",
     "media.official.source.title": "Pobieraj z oficjalnego źródła",

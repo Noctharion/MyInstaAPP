@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "it",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Annulla",
     "appearance.common.done": "Fine",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Controllo della password…",
     "media.release.up_to_date": "La tua versione è aggiornata",
     "media.release.update_available": "Aggiornamento disponibile · {release}",
+    "media.official.welcome.title": "Benvenuto in MyInsta",
+    "media.official.welcome.text": "Il tuo Instagram. A modo tuo. La modalità fantasma, i download, i temi e gli strumenti per la privacy si trovano nelle impostazioni di MyInsta: tieni premuto il menu ☰ sul tuo profilo, oppure scuoti il telefono e tocca l'icona delle impostazioni.",
     "media.official.title": "Prima di continuare",
     "media.official.subtitle": "Pochi secondi per proteggere il tuo account e il tuo telefono.",
     "media.official.source.title": "Scarica dalla fonte ufficiale",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "en",
-  "revision": 14,
+  "revision": 15,
   "strings": {
     "appearance.common.cancel": "Cancel",
     "appearance.common.done": "Done",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Checking the password…",
     "media.release.up_to_date": "You're up to date",
     "media.release.update_available": "Update available · {release}",
+    "media.official.welcome.title": "Welcome to MyInsta",
+    "media.official.welcome.text": "Your Instagram, your way. Ghost Mode, downloads, themes and privacy tools are in MyInsta settings: long-press the ☰ menu on your profile, or shake your phone and tap the settings icon.",
     "media.official.title": "Before you continue",
     "media.official.subtitle": "A few seconds to keep your account and phone safe.",
     "media.official.source.title": "Download from official source",

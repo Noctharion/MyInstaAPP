@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "id",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Batal",
     "appearance.common.done": "Selesai",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Memeriksa kata sandi…",
     "media.release.up_to_date": "Versi Anda sudah terbaru",
     "media.release.update_available": "Pembaruan tersedia · {release}",
+    "media.official.welcome.title": "Selamat datang di MyInsta",
+    "media.official.welcome.text": "Instagram Anda, sesuai keinginan Anda. Mode Hantu, unduhan, tema, dan alat privasi ada di pengaturan MyInsta: sentuh lama menu ☰ di profil Anda, atau goyangkan ponsel lalu ketuk ikon pengaturan.",
     "media.official.title": "Sebelum melanjutkan",
     "media.official.subtitle": "Beberapa detik untuk menjaga keamanan akun dan ponsel Anda.",
     "media.official.source.title": "Unduh dari sumber resmi",

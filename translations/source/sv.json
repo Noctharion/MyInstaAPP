@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "sv",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "Avbryt",
     "appearance.common.done": "Klart",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "Kontrollerar lösenordet…",
     "media.release.up_to_date": "Du har den senaste versionen",
     "media.release.update_available": "Uppdatering tillgänglig · {release}",
+    "media.official.welcome.title": "Välkommen till MyInsta",
+    "media.official.welcome.text": "Ditt Instagram. På ditt sätt. Spökläge, nedladdningar, teman och integritetsverktyg finns i MyInsta-inställningarna: tryck och håll på ☰-menyn på din profil, eller skaka telefonen och tryck på inställningsikonen.",
     "media.official.title": "Innan du fortsätter",
     "media.official.subtitle": "Några sekunder för att hålla ditt konto och din telefon säkra.",
     "media.official.source.title": "Ladda ned från officiell källa",

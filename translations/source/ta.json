@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ta",
-  "revision": 11,
+  "revision": 12,
   "strings": {
     "appearance.common.cancel": "ரத்துசெய்",
     "appearance.common.done": "முடிந்தது",
@@ -596,6 +596,8 @@
     "media.release.unlocking": "கடவுச்சொல்லைச் சரிபார்க்கிறது…",
     "media.release.up_to_date": "சமீபத்திய பதிப்பைப் பயன்படுத்துகிறீர்கள்",
     "media.release.update_available": "புதுப்பிப்பு கிடைக்கிறது · {release}",
+    "media.official.welcome.title": "MyInsta-க்கு வரவேற்கிறோம்",
+    "media.official.welcome.text": "உங்கள் Instagram. உங்கள் விருப்பப்படி. மறைநிலை, பதிவிறக்கங்கள், தீம்கள் மற்றும் தனியுரிமைக் கருவிகள் MyInsta அமைப்புகளில் உள்ளன: உங்கள் சுயவிவரத்தில் உள்ள ☰ மெனுவை அழுத்திப் பிடிக்கவும், அல்லது தொலைபேசியை குலுக்கி அமைப்புகள் ஐகானைத் தட்டவும்.",
     "media.official.title": "தொடர்வதற்கு முன்",
     "media.official.subtitle": "உங்கள் கணக்கையும் தொலைபேசியையும் பாதுகாப்பாக வைக்கச் சில வினாடிகள்.",
     "media.official.source.title": "அதிகாரப்பூர்வ மூலத்திலிருந்து பதிவிறக்கவும்",
