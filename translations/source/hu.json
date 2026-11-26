@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "hu",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Mégse",
     "appearance.common.done": "Kész",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Jelszó ellenőrzése…",
     "media.release.up_to_date": "A legújabb verziót használod",
     "media.release.update_available": "Frissítés érhető el · {release}",
+    "media.official.skip": "Kihagyás",
     "media.official.welcome.title": "Üdvözlünk a MyInstában",
     "media.official.welcome.text": "A te Instagramod. A te szabályaid. A Szellem mód, a letöltések, a témák és az adatvédelmi eszközök a MyInsta-beállításokban vannak: tartsd nyomva a ☰ menüt a profilodon, vagy rázd meg a telefont, és koppints a beállítások ikonjára.",
     "media.official.title": "Mielőtt folytatod",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "th",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "ยกเลิก",
     "appearance.common.done": "เสร็จสิ้น",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "กำลังตรวจสอบรหัสผ่าน…",
     "media.release.up_to_date": "เป็นเวอร์ชันล่าสุดแล้ว",
     "media.release.update_available": "มีการอัปเดต · {release}",
+    "media.official.skip": "ข้าม",
     "media.official.welcome.title": "ยินดีต้อนรับสู่ MyInsta",
     "media.official.welcome.text": "Instagram ของคุณ ในแบบของคุณ โหมดผี การดาวน์โหลด ธีม และเครื่องมือความเป็นส่วนตัวอยู่ในการตั้งค่า MyInsta: กดเมนู ☰ ค้างที่โปรไฟล์ของคุณ หรือเขย่าโทรศัพท์แล้วแตะไอคอนการตั้งค่า",
     "media.official.title": "ก่อนดำเนินการต่อ",

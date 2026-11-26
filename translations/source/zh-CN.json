@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "zh-CN",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "取消",
     "appearance.common.done": "完成",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "正在检查密码…",
     "media.release.up_to_date": "已是最新版本",
     "media.release.update_available": "有更新可用 · {release}",
+    "media.official.skip": "跳过",
     "media.official.welcome.title": "欢迎使用 MyInsta",
     "media.official.welcome.text": "你的 Instagram，由你做主。幽灵模式、下载、主题和隐私工具都在 MyInsta 设置中：长按主页上的 ☰ 菜单，或摇一摇手机并点按设置图标。",
     "media.official.title": "继续之前",

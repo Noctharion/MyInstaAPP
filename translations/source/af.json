@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "af",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Kanselleer",
     "appearance.common.done": "Klaar",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Kontroleer die wagwoord…",
     "media.release.up_to_date": "Jy is op datum",
     "media.release.update_available": "Opdatering beskikbaar · {release}",
+    "media.official.skip": "Slaan oor",
     "media.official.welcome.title": "Welkom by MyInsta",
     "media.official.welcome.text": "Jou Instagram. Jou manier. Spookmodus, aflaaie, temas en privaatheidsnutsmiddels is in MyInsta-instellings: hou die ☰-kieslys op jou profiel ingedruk, of skud jou foon en tik op die instellingsikoon.",
     "media.official.title": "Voordat jy voortgaan",

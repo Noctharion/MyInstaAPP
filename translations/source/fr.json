@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "fr",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Annuler",
     "appearance.common.done": "Terminé",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Vérification du code…",
     "media.release.up_to_date": "Tu es à jour",
     "media.release.update_available": "Mise à jour disponible · {release}",
+    "media.official.skip": "Passer",
     "media.official.welcome.title": "Bienvenue dans MyInsta",
     "media.official.welcome.text": "Ton Instagram. À ta façon. Le mode fantôme, les téléchargements, les thèmes et les outils de confidentialité sont dans les paramètres MyInsta : fais un appui long sur le menu ☰ de ton profil, ou secoue ton téléphone et touche l’icône des paramètres.",
     "media.official.title": "Avant de continuer",

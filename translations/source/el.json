@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "el",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Ακύρωση",
     "appearance.common.done": "Τέλος",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Έλεγχος κωδικού…",
     "media.release.up_to_date": "Έχετε την πιο πρόσφατη έκδοση",
     "media.release.update_available": "Διατίθεται ενημέρωση · {release}",
+    "media.official.skip": "Παράλειψη",
     "media.official.welcome.title": "Καλώς ήρθατε στο MyInsta",
     "media.official.welcome.text": "Το Instagram σας. Με τον δικό σας τρόπο. Η Λειτουργία φάντασμα, οι λήψεις, τα θέματα και τα εργαλεία απορρήτου βρίσκονται στις ρυθμίσεις του MyInsta: πατήστε παρατεταμένα το μενού ☰ στο προφίλ σας ή κουνήστε το τηλέφωνό σας και πατήστε το εικονίδιο ρυθμίσεων.",
     "media.official.title": "Πριν συνεχίσετε",

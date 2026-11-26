@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "hi",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "रद्द करें",
     "appearance.common.done": "हो गया",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "पासवर्ड जाँचा जा रहा है…",
     "media.release.up_to_date": "आपका संस्करण अप टू डेट है",
     "media.release.update_available": "अपडेट उपलब्ध है · {release}",
+    "media.official.skip": "छोड़ें",
     "media.official.welcome.title": "MyInsta में आपका स्वागत है",
     "media.official.welcome.text": "आपका Instagram। आपके तरीके से। घोस्ट मोड, डाउनलोड, थीम और निजता के टूल MyInsta सेटिंग में हैं: अपनी प्रोफ़ाइल पर ☰ मेनू को देर तक दबाएँ, या फ़ोन को हिलाएँ और सेटिंग आइकन पर टैप करें।",
     "media.official.title": "आगे बढ़ने से पहले",

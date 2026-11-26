@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "kn",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "ರದ್ದುಮಾಡಿ",
     "appearance.common.done": "ಮುಗಿದಿದೆ",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "ಪಾಸ್‌ವರ್ಡ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…",
     "media.release.up_to_date": "ನೀವು ಇತ್ತೀಚಿನ ಆವೃತ್ತಿಯಲ್ಲಿದ್ದೀರಿ",
     "media.release.update_available": "ನವೀಕರಣ ಲಭ್ಯ · {release}",
+    "media.official.skip": "ಬಿಟ್ಟುಬಿಡಿ",
     "media.official.welcome.title": "MyInsta ಗೆ ಸ್ವಾಗತ",
     "media.official.welcome.text": "ನಿಮ್ಮ Instagram. ನಿಮ್ಮ ರೀತಿಯಲ್ಲಿ. ಘೋಸ್ಟ್ ಮೋಡ್, ಡೌನ್‌ಲೋಡ್‌ಗಳು, ಥೀಮ್‌ಗಳು ಮತ್ತು ಗೌಪ್ಯತೆ ಸಾಧನಗಳು MyInsta ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿವೆ: ನಿಮ್ಮ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿರುವ ☰ ಮೆನುವನ್ನು ಒತ್ತಿಹಿಡಿಯಿರಿ, ಅಥವಾ ಫೋನ್ ಅನ್ನು ಅಲುಗಾಡಿಸಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಐಕಾನ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.",
     "media.official.title": "ಮುಂದುವರಿಯುವ ಮೊದಲು",

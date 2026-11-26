@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "te",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "రద్దు చేయండి",
     "appearance.common.done": "పూర్తయింది",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "పాస్‌వర్డ్‌ను తనిఖీ చేస్తోంది…",
     "media.release.up_to_date": "మీరు తాజా సంస్కరణ వాడుతున్నారు",
     "media.release.update_available": "నవీకరణ అందుబాటులో ఉంది · {release}",
+    "media.official.skip": "దాటవేయి",
     "media.official.welcome.title": "MyInsta కు స్వాగతం",
     "media.official.welcome.text": "మీ Instagram. మీ పద్ధతిలో. ఘోస్ట్ మోడ్, డౌన్‌లోడ్‌లు, థీమ్‌లు మరియు గోప్యతా సాధనాలు MyInsta సెట్టింగ్‌లలో ఉన్నాయి: మీ ప్రొఫైల్‌లోని ☰ మెనుని నొక్కి పట్టుకోండి, లేదా ఫోన్‌ను షేక్ చేసి సెట్టింగ్‌ల చిహ్నాన్ని నొక్కండి.",
     "media.official.title": "కొనసాగించే ముందు",

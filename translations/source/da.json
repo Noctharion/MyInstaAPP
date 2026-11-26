@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "da",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Annuller",
     "appearance.common.done": "Færdig",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Tjekker adgangskoden…",
     "media.release.up_to_date": "Du er opdateret",
     "media.release.update_available": "Opdatering tilgængelig · {release}",
+    "media.official.skip": "Spring over",
     "media.official.welcome.title": "Velkommen til MyInsta",
     "media.official.welcome.text": "Din Instagram. På din måde. Spøgelsestilstand, downloads, temaer og privatlivsværktøjer findes i MyInsta-indstillinger: tryk og hold på ☰-menuen på din profil, eller ryst din telefon og tryk på indstillingsikonet.",
     "media.official.title": "Før du fortsætter",

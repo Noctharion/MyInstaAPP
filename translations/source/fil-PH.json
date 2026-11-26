@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "fil-PH",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Kanselahin",
     "appearance.common.done": "Tapos na",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Sinusuri ang password…",
     "media.release.up_to_date": "Pinakabago na ang gamit mo",
     "media.release.update_available": "May update · {release}",
+    "media.official.skip": "Laktawan",
     "media.official.welcome.title": "Welcome sa MyInsta",
     "media.official.welcome.text": "Instagram mo, paraan mo. Ang Mode na multo, mga download, mga tema, at mga tool sa pribasiya ay nasa mga setting ng MyInsta: pindutin nang matagal ang menu na ☰ sa profile mo, o i-shake ang phone mo at i-tap ang icon ng mga setting.",
     "media.official.title": "Bago ka magpatuloy",

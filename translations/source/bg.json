@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "bg",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Отказ",
     "appearance.common.done": "Готово",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Проверка на паролата…",
     "media.release.up_to_date": "Използвате най-новата версия",
     "media.release.update_available": "Налична актуализация · {release}",
+    "media.official.skip": "Пропусни",
     "media.official.welcome.title": "Добре дошли в MyInsta",
     "media.official.welcome.text": "Вашият Instagram. По вашия начин. Режим призрак, изтеглянията, темите и инструментите за поверителност са в настройките на MyInsta: задръжте менюто ☰ в профила си или разклатете телефона и докоснете иконата за настройки.",
     "media.official.title": "Преди да продължите",

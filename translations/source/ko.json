@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ko",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "취소",
     "appearance.common.done": "완료",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "비밀번호 확인 중…",
     "media.release.up_to_date": "최신 버전입니다",
     "media.release.update_available": "업데이트 사용 가능 · {release}",
+    "media.official.skip": "건너뛰기",
     "media.official.welcome.title": "MyInsta에 오신 것을 환영합니다",
     "media.official.welcome.text": "나만의 Instagram, 내 방식대로. 고스트 모드, 다운로드, 테마, 개인정보 보호 도구는 MyInsta 설정에 있습니다. 프로필의 ☰ 메뉴를 길게 누르거나, 휴대전화를 흔든 다음 설정 아이콘을 누르세요.",
     "media.official.title": "계속하기 전에",

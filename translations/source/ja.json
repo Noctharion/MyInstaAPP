@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "ja",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "キャンセル",
     "appearance.common.done": "完了",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "パスワードを確認中…",
     "media.release.up_to_date": "最新の状態です",
     "media.release.update_available": "更新があります・{release}",
+    "media.official.skip": "スキップ",
     "media.official.welcome.title": "MyInstaへようこそ",
     "media.official.welcome.text": "Instagramを、自分らしく。ゴーストモード、ダウンロード、テーマ、プライバシー関連のツールはMyInstaの設定にあります。プロフィールの☰メニューを長押しするか、スマートフォンを振って設定アイコンをタップしてください。",
     "media.official.title": "続行する前に",

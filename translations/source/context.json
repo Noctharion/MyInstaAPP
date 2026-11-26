@@ -5014,6 +5014,14 @@
         "release": "Runtime value: release. Keep the name intact; move the placeholder to fit the translated sentence."
       }
     },
+    "media.official.skip": {
+      "kind": "strings",
+      "context": "media / official",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/OfficialSourceNotice.java"
+      ],
+      "placeholders": {}
+    },
     "media.official.welcome.title": {
       "kind": "strings",
       "context": "media / official",

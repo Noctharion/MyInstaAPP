@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "nl",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Annuleren",
     "appearance.common.done": "Gereed",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Wachtwoord controleren…",
     "media.release.up_to_date": "Je bent up-to-date",
     "media.release.update_available": "Update beschikbaar · {release}",
+    "media.official.skip": "Overslaan",
     "media.official.welcome.title": "Welkom bij MyInsta",
     "media.official.welcome.text": "Jouw Instagram. Op jouw manier. Spookmodus, downloads, thema's en privacytools vind je in de MyInsta-instellingen: houd het ☰-menu op je profiel ingedrukt, of schud je telefoon en tik op het instellingenpictogram.",
     "media.official.title": "Voordat je verdergaat",

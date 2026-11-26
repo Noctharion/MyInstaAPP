@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "fa",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "لغو",
     "appearance.common.done": "انجام شد",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "در حال بررسی گذرواژه…",
     "media.release.up_to_date": "آخرین نسخه را دارید",
     "media.release.update_available": "به‌روزرسانی موجود · {release}",
+    "media.official.skip": "رد شدن",
     "media.official.welcome.title": "به MyInsta خوش آمدید",
     "media.official.welcome.text": "Instagram شما. به روش شما. حالت روح، بارگیری‌ها، پوسته‌ها و ابزارهای حریم خصوصی در تنظیمات MyInsta هستند: منوی ☰ را در نمایهٔ خود لمس کنید و نگه دارید، یا گوشی را تکان دهید و روی نماد تنظیمات بزنید.",
     "media.official.title": "پیش از ادامه",

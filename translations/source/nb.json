@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "nb",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Avbryt",
     "appearance.common.done": "Ferdig",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Sjekker passordet…",
     "media.release.up_to_date": "Du er oppdatert",
     "media.release.update_available": "Oppdatering tilgjengelig · {release}",
+    "media.official.skip": "Hopp over",
     "media.official.welcome.title": "Velkommen til MyInsta",
     "media.official.welcome.text": "Din Instagram. På din måte. Spøkelsesmodus, nedlastinger, temaer og personvernverktøy finner du i MyInsta-innstillingene: trykk og hold på ☰-menyen på profilen din, eller rist telefonen og trykk på innstillingsikonet.",
     "media.official.title": "Før du fortsetter",

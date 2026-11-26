@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "pt-BR",
-  "revision": 12,
+  "revision": 13,
   "strings": {
     "appearance.common.cancel": "Cancelar",
     "appearance.common.done": "Concluído",
@@ -596,6 +596,7 @@
     "media.release.unlocking": "Verificando a senha…",
     "media.release.up_to_date": "Você está usando a versão mais recente",
     "media.release.update_available": "Atualização disponível · {release}",
+    "media.official.skip": "Pular",
     "media.official.welcome.title": "Boas-vindas ao MyInsta",
     "media.official.welcome.text": "Seu Instagram. Do seu jeito. O Modo Fantasma, os downloads, os temas e as ferramentas de privacidade estão nas configurações do MyInsta: toque e segure o menu ☰ no seu perfil, ou sacuda o celular e toque no ícone de configurações.",
     "media.official.title": "Antes de continuar",
