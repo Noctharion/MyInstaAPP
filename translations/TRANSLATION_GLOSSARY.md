@@ -157,13 +157,14 @@ How a limit is set (from the layout code, never from the English length): the te
 | Like animation tiles | `settings.like_animation.*` names | 15 × 2 lines |
 | Fonts emoji pack tiles | `fonts.story_emoji_default`, `fonts.story_emoji_follow` | 13 × 2 lines |
 | Unsent screen segments | `media.unsent.all_messages`, `media.unsent.conversation_tab` | 21 × 2 lines |
+| File name format chips (Settings › download file name, three per row, 14→9 sp; the first line also holds the “1 · ” order prefix) | `settings.download_name_format.token.*` | 15 × 2 lines |
 
 `context.json` is authoritative; this table is a summary. This supersedes the earlier rule of thumb (“about 1.6 × the English length”) and the 2026-11-21 note that only the five-button bars are fixed width.
 
 - Use the shortest natural term native apps use for these labels (e.g. fr "Navigation" for the Navbar segment, es "Navegación" / "Herramientas", pt-BR "Navegação" / "Ferramentas"). Descriptions and help texts keep the full term ("barre de navigation"); the segment is only its short form.
 - Never rename a feature or invent an obscure abbreviation to fit: report the label instead.
 - Do not shorten a label that a help text names as a choice (e.g. the "Instagram default" screen type in `navigation.screen.help`); change both together or neither.
-- File name format chips (Settings › download file name, three per row): a short noun or participle is fine where "date of …" does not fit ("Téléchargé le", "Publicado em", "Descargado"). On a 360 dp phone these chips are too narrow even for English with the “1 · ” order prefix; their layout is under review, so they have no `maxLength` yet.
+- File name format chips (Settings › download file name, three per row): a short noun or participle is fine where "date of …" does not fit ("Téléchargé le", "Publicado em", "Descargado"). Since 2026-11-27 a chip may wrap to two lines, so the full term usually fits.
 - Quick navigation titles keep the catalogue's full labels (2026-11-21 decision); they end in “…” on narrow phones rather than being shortened.
 - The 2026-11-02 review lists the shortened labels of that round; the [2026-11-27 record](review/2026-11-27/LENGTH.md) lists the labels shortened when the limits were introduced.
 

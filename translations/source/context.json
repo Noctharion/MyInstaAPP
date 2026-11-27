@@ -9754,6 +9754,8 @@
     },
     "settings.download_name_format.token.user": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: a row of labels the user taps to add or remove parts of the file name, an example of the resulting name, and the instruction under the title",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
@@ -9762,6 +9764,8 @@
     },
     "settings.download_name_format.token.id": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: a row of labels the user taps to add or remove parts of the file name, an example of the resulting name, and the instruction under the title",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
@@ -9770,6 +9774,8 @@
     },
     "settings.download_name_format.token.date": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: a row of labels the user taps to add or remove parts of the file name, an example of the resulting name, and the instruction under the title",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
@@ -9778,6 +9784,8 @@
     },
     "settings.download_name_format.token.posted": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: a row of labels the user taps to add or remove parts of the file name, an example of the resulting name, and the instruction under the title",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
@@ -9786,6 +9794,8 @@
     },
     "settings.download_name_format.token.code": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: label of a name part. The post's short code from its link (instagram.com/p/CODE), e.g. C9xK2mLp.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
@@ -9794,6 +9804,8 @@
     },
     "settings.download_name_format.token.index": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: label of a name part. Position of the item in a carousel, written 01, 02, ...",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
@@ -9802,6 +9814,8 @@
     },
     "settings.download_name_format.token.time": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: label of a name part. Time of the download, written HH_mm_ss; when it is picked, the download date label keeps only the date",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
@@ -9810,6 +9824,8 @@
     },
     "settings.download_name_format.token.media": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: label of a name part. Kind of the saved file: image, video or audio",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
@@ -9818,6 +9834,8 @@
     },
     "settings.download_name_format.token.size": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: label of a name part. Width x height of the saved photo or video, for example 1080x1440; left out for audio",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
@@ -9826,6 +9844,8 @@
     },
     "settings.download_name_format.token.type": {
       "kind": "strings",
+      "maxLength": 15,
+      "maxLines": 2,
       "context": "Downloads › File name format sheet: a row of labels the user taps to add or remove parts of the file name, an example of the resulting name, and the instruction under the title",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"

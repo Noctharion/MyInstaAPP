@@ -2,7 +2,7 @@
 
 Companion to the glossary's [Fixed-width labels](../../TRANSLATION_GLOSSARY.md#fixed-width-labels) section. A tester's Turkish screenshot (Navigation editor, placement segments) showed the selected “Gezinme çubuğu” segment pushed below its outline. The cause was in the app (a segment whose text sits at the edge of its width is shifted down by baseline alignment; fixed in the app), but it showed that translators had no measured limits for slots that cannot grow.
 
-Since this round, 57 keys carry `maxLength` (and 21 of them `maxLines` 2) in `context.json`, measured from the layout code on a 360 dp phone, and `Translations.ps1 -Command validate` / `prepare` reject a value that does not fit. Calibration: on the tester's own screenshot (1080 px wide, density 3.0, so a 360 dp screen) the 14 sp labels “Araç çubuğu” and “Gezinme çubuğu” measure about 85 % of their Arial width; the validator counts 0.5 em per unit, the catalogues' Arial average, which leaves about 15 % margin.
+Since this round, 67 keys carry `maxLength` (and 31 of them `maxLines` 2) in `context.json`, measured from the layout code on a 360 dp phone, and `Translations.ps1 -Command validate` / `prepare` reject a value that does not fit. Calibration: on the tester's own screenshot (1080 px wide, density 3.0, so a 360 dp screen) the 14 sp labels “Araç çubuğu” and “Gezinme çubuğu” measure about 85 % of their Arial width; the validator counts 0.5 em per unit, the catalogues' Arial average, which leaves about 15 % margin.
 
 Machine translation, not reviewed by native speakers. Shortened to fit (old → new, measured width, limit):
 
@@ -42,4 +42,4 @@ Machine translation, not reviewed by native speakers. Shortened to fit (old → 
 
 Uncertain choices, to confirm: hi “शून्य” (“zero”) for None because “कोई नहीं” does not fit the 42 dp pill; gu “24 ક” follows the narrow hour unit; kn and ta use the singular for the Profiles tab; kn “ಡೀಫಾಲ್ಟ್” and ta “இயல்பு” for “default”; bg “апликацията” instead of “приложението”; sr “Као у Instagram-у” and bg/af “like the app” phrasing; fr “Bravo”, tr “Başparmak”, fil “Hinlalaki” and ru “Неон” are shorter names of the same animation. Shortenings that fit once each capacity was rounded to the nearest unit rather than down were reverted (el Share, uk Lock, ta and fi and kn and da labels).
 
-Not limited yet: the file name format chips (Settings › download file name). On a 360 dp phone they are too narrow even for English with the “1 · ” order prefix (“1 · Carousel number”), so their layout is under review rather than 77 labels being abbreviated.
+File name format chips: on a 360 dp phone they were too narrow even for English with the “1 · ” order prefix (“1 · Carousel number”). The app now lets a chip wrap to two lines (rows stay the same height), and the 10 token keys carry 15 × 2 lines; every locale fits, so no chip label was abbreviated.
