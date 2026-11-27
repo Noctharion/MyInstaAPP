@@ -4712,6 +4712,14 @@
       ],
       "placeholders": {}
     },
+    "media.release.download_again": {
+      "kind": "strings",
+      "context": "Outlined button in the \"Installing update\" sheet. It drops the install Android is running and downloads the update again; for a person who left Android's install prompt unanswered.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseDownloads.java"
+      ],
+      "placeholders": {}
+    },
     "media.release.download_failed": {
       "kind": "strings",
       "context": "media / release",
@@ -4824,6 +4832,23 @@
         "channel": "Runtime value: channel. Keep the name intact; move the placeholder to fit the translated sentence.",
         "version": "Runtime value: version. Keep the name intact; move the placeholder to fit the translated sentence."
       }
+    },
+    "media.release.installing": {
+      "kind": "strings",
+      "context": "Title of the sheet shown after the update was handed to Android, and the Update status row in Updates while Android installs it.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseDownloads.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/UpdateService.java"
+      ],
+      "placeholders": {}
+    },
+    "media.release.installing_message": {
+      "kind": "strings",
+      "context": "Text of the \"Installing update\" sheet. After the person taps Update in Android's own install prompt, Android installs it in the background for a few minutes and MyInsta restarts. \"Update\" is the label of Android's prompt button, \"Download again\" the outlined button of this sheet (media.release.download_again).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/updates/ReleaseDownloads.java"
+      ],
+      "placeholders": {}
     },
     "media.release.no_compatible": {
       "kind": "strings",
@@ -15973,6 +15998,22 @@
       ],
       "placeholders": {}
     },
+    "themes.home_divider": {
+      "kind": "strings",
+      "context": "themes",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ThemesActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.home_divider_description": {
+      "kind": "strings",
+      "context": "themes",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ThemesActivity.java"
+      ],
+      "placeholders": {}
+    },
     "themes.appearance": {
       "kind": "strings",
       "context": "themes",
@@ -17787,70 +17828,6 @@
       "placeholders": {}
     },
     "navigation.appearance.help": {
-      "kind": "strings",
-      "context": "Global Glass and navigation bar editor",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
-      ],
-      "placeholders": {}
-    },
-    "navigation.appearance.preview_options": {
-      "kind": "strings",
-      "context": "Global Glass and navigation bar editor",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
-      ],
-      "placeholders": {}
-    },
-    "navigation.appearance.preview_compact": {
-      "kind": "strings",
-      "context": "Global Glass and navigation bar editor",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
-      ],
-      "placeholders": {}
-    },
-    "navigation.appearance.preview_expanded": {
-      "kind": "strings",
-      "context": "Global Glass and navigation bar editor",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
-      ],
-      "placeholders": {}
-    },
-    "navigation.appearance.preview_collapsed": {
-      "kind": "strings",
-      "context": "Global Glass and navigation bar editor",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
-      ],
-      "placeholders": {}
-    },
-    "navigation.appearance.preview_background": {
-      "kind": "strings",
-      "context": "Global Glass and navigation bar editor",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
-      ],
-      "placeholders": {}
-    },
-    "navigation.appearance.preview_light": {
-      "kind": "strings",
-      "context": "Global Glass and navigation bar editor",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
-      ],
-      "placeholders": {}
-    },
-    "navigation.appearance.preview_dark": {
-      "kind": "strings",
-      "context": "Global Glass and navigation bar editor",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
-      ],
-      "placeholders": {}
-    },
-    "navigation.appearance.preview_colorful": {
       "kind": "strings",
       "context": "Global Glass and navigation bar editor",
       "sources": [
@@ -22185,6 +22162,16 @@
         "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerReminder.java"
       ],
       "placeholders": {}
+    },
+    "analyzer.reminder.title_account": {
+      "kind": "strings",
+      "context": "Title of the notification posted when Analyzer's Full update can run again for one account. Each account gets its own notification; Android may stack them, so the title names the account.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerReminder.java"
+      ],
+      "placeholders": {
+        "username": "The Instagram username of the account the reminder is for, without the @ sign."
+      }
     },
     "analyzer.result.compared": {
       "kind": "strings",
