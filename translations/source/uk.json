@@ -3320,7 +3320,7 @@
     "media.viewer.rotate": "Поворот",
     "media.viewer.favorite": "Вибране",
     "media.viewer.export": "Експорт",
-    "media.viewer.vault": "Блокувати",
+    "media.viewer.vault": "Заблокувати",
     "media.viewer.delete": "Видалити",
     "media.viewer.saved": "Збережено {date}",
     "media.viewer.posted": "опубліковано {date}",

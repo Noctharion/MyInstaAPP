@@ -141,22 +141,22 @@ Some labels sit in controls that cannot grow: segments, chips, equal-width actio
 
 How a value is measured (the validator's `width`): a Latin letter is 1 unit, a space 0.5, a Cyrillic or Greek letter 1.1, a Devanagari, Bengali or Gujarati letter 1.2, a Tamil, Telugu, Kannada or Malayalam letter 1.5, a CJK, kana or Hangul character or an emoji 2, and combining marks 0. With `maxLines` 2 the value is wrapped at spaces into lines of `maxLength` units, and a word longer than a line breaks and takes more lines, so prefer short words there.
 
-How a limit is set (from the layout code, never from the English length): the text width the slot has on a 360 dp wide phone (the narrowest supported width, and the width of the tester's phone in the 2026-11-27 report), divided by the smallest text size the slot uses times 0.5 em per unit (× 1.07 for medium or bold text). 0.5 em is the catalogues' average Latin advance in Arial; a real phone's font measured about 15 % narrower, which is the safety margin. Segments and chips that shrink their text (Navigation editor 14→9 sp, History tabs 14→11 sp) are measured at their smallest size.
+How a limit is set (from the layout code, never from the English length): the text width the slot has on a 360 dp wide phone (the narrowest supported width, and the width of the tester's phone in the 2026-11-27 report), divided by the smallest text size the slot uses times 0.5 em per unit (× 1.07 for medium or bold text, also when only the selected state is medium), rounded to the nearest unit. 0.5 em is the catalogues' average Latin advance in Arial; a real phone's font measured about 15 % narrower, which is the safety margin. Segments and chips that shrink their text (Navigation editor 14→9 sp, History tabs 14→11 sp) are measured at their smallest size.
 
 | Slot | Keys | Limit |
 |---|---|---|
 | Navigation editor placement segments | `navigation.layout.zones.*` | 20 |
-| Navigation editor logo / title segments | `navigation.layout.logo_*` / `navigation.layout.title_*` | 19 / 30 |
+| Navigation editor logo / title segments | `navigation.layout.logo_*` / `navigation.layout.title_*` | 20 / 30 |
 | Analyzer lock pills | `analyzer.result.wait_day`, `wait_two_days`, `wait_none` | 7 |
-| Media Center selection bar and viewer bar (5 buttons) | `media.viewer.favorite`, `media.center.share`, `media.viewer.export`, `media.viewer.vault`, `media.vault.leave`, `media.viewer.delete` | 12 |
+| Media Center selection bar and viewer bar (5 buttons) | `media.viewer.favorite`, `media.center.share`, `media.viewer.export`, `media.viewer.vault`, `media.vault.leave`, `media.viewer.delete` | 13 |
 | Trash bar (2 buttons) | `media.trash.restore`, `media.trash.delete_forever` | 31 |
 | Media Center grid pill | `media.center.type.story`, `media.center.type.highlight` | 16 |
-| History tabs / their Off label | `history.tab.*` / `history.tab.off` | 12 / 13 |
+| History tabs / their Off label | `history.tab.*` / `history.tab.off` | 13 / 14 |
 | History user card counts | `history.tab.posts`, `reels`, `stories`, `history.filter.visits` | 12 |
-| History “seen in” pill | `history.source.*` reachable from profiles, `history.mark.highlight` | 19 |
-| Like animation tiles | `settings.like_animation.*` names | 14 × 2 lines |
-| Fonts emoji pack tiles | `fonts.story_emoji_default`, `fonts.story_emoji_follow` | 14 × 2 lines |
-| Unsent screen segments | `media.unsent.all_messages`, `media.unsent.conversation_tab` | 20 × 2 lines |
+| History “seen in” pill | `history.source.*` reachable from profiles, `history.mark.highlight` | 20 |
+| Like animation tiles | `settings.like_animation.*` names | 15 × 2 lines |
+| Fonts emoji pack tiles | `fonts.story_emoji_default`, `fonts.story_emoji_follow` | 13 × 2 lines |
+| Unsent screen segments | `media.unsent.all_messages`, `media.unsent.conversation_tab` | 21 × 2 lines |
 
 `context.json` is authoritative; this table is a summary. This supersedes the earlier rule of thumb (“about 1.6 × the English length”) and the 2026-11-21 note that only the five-button bars are fixed width.
 
