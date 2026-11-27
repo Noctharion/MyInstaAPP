@@ -27129,7 +27129,7 @@
     "media.center.type.profile": {
       "kind": "strings",
       "maxLength": 16,
-      "context": "Media Center item type: a saved profile photo.",
+      "context": "Media Center item type: a saved profile photo. One word, the same as Profile, since it is also the tag on the grid cell.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
       ],
