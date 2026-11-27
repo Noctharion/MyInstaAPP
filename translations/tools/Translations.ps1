@@ -32,5 +32,5 @@ switch($Command){
         if($Default){$arguments+='default'}
     }
 }
-& java '-Dfile.encoding=UTF-8' -cp $classes app.myinsta.tools.TranslationCatalogTool @arguments
+& java '-Dfile.encoding=UTF-8' '-Dstdout.encoding=UTF-8' '-Dstderr.encoding=UTF-8' -cp $classes app.myinsta.tools.TranslationCatalogTool @arguments
 if($LASTEXITCODE -ne 0){throw 'Translation validation/preparation failed. No publication was performed.'}

@@ -135,14 +135,37 @@ Page names became short, single words where the language allows: Ghost (was Ghos
 | zh-HK | 幽靈 | 已撤回 | 下載 | 專注 | 動態流 | 幫助 | 字體 | 表情符號 |
 | zh-TW | 幽靈 | 已收回 | 下載 | 專注 | 動態消息 | 幫助 | 字型 | 表情符號 |
 
-## Fixed-width labels (v27.0.2)
+## Fixed-width labels
 
-Some labels are drawn in controls that cannot grow: the Navbar / Toolbar / Off and Left / Centre / Right segments of the Navigation editor, the file name format chips (three per row), the In use / Use emoji chips, the Fonts tabs and the three labels of the settings dock. Segments and chips stay on one line and shrink from 14 to 9 sp, so a label more than about 1.6 times the English length (CJK counted double) can still clip.
+Some labels sit in controls that cannot grow: segments, chips, equal-width action bars, fixed pills and tiles. Each such key carries its measured limit in `context.json` as `"maxLength"` (units per line) and, for a slot with a fixed number of lines, `"maxLines"`. `Translations.ps1 -Command validate` (and `prepare`) rejects a value that does not fit and prints its measured width. Keys without `maxLength` have no length limit: rows, sheet buttons and menus wrap or stack.
+
+How a value is measured (the validator's `width`): a Latin letter is 1 unit, a space 0.5, a Cyrillic or Greek letter 1.1, a Devanagari, Bengali or Gujarati letter 1.2, a Tamil, Telugu, Kannada or Malayalam letter 1.5, a CJK, kana or Hangul character or an emoji 2, and combining marks 0. With `maxLines` 2 the value is wrapped at spaces into lines of `maxLength` units, and a word longer than a line breaks and takes more lines, so prefer short words there.
+
+How a limit is set (from the layout code, never from the English length): the text width the slot has on a 360 dp wide phone (the narrowest supported width, and the width of the tester's phone in the 2026-11-27 report), divided by the smallest text size the slot uses times 0.5 em per unit (× 1.07 for medium or bold text). 0.5 em is the catalogues' average Latin advance in Arial; a real phone's font measured about 15 % narrower, which is the safety margin. Segments and chips that shrink their text (Navigation editor 14→9 sp, History tabs 14→11 sp) are measured at their smallest size.
+
+| Slot | Keys | Limit |
+|---|---|---|
+| Navigation editor placement segments | `navigation.layout.zones.*` | 20 |
+| Navigation editor logo / title segments | `navigation.layout.logo_*` / `navigation.layout.title_*` | 19 / 30 |
+| Analyzer lock pills | `analyzer.result.wait_day`, `wait_two_days`, `wait_none` | 7 |
+| Media Center selection bar and viewer bar (5 buttons) | `media.viewer.favorite`, `media.center.share`, `media.viewer.export`, `media.viewer.vault`, `media.vault.leave`, `media.viewer.delete` | 12 |
+| Trash bar (2 buttons) | `media.trash.restore`, `media.trash.delete_forever` | 31 |
+| Media Center grid pill | `media.center.type.story`, `media.center.type.highlight` | 16 |
+| History tabs / their Off label | `history.tab.*` / `history.tab.off` | 12 / 13 |
+| History user card counts | `history.tab.posts`, `reels`, `stories`, `history.filter.visits` | 12 |
+| History “seen in” pill | `history.source.*` reachable from profiles, `history.mark.highlight` | 19 |
+| Like animation tiles | `settings.like_animation.*` names | 14 × 2 lines |
+| Fonts emoji pack tiles | `fonts.story_emoji_default`, `fonts.story_emoji_follow` | 14 × 2 lines |
+| Unsent screen segments | `media.unsent.all_messages`, `media.unsent.conversation_tab` | 20 × 2 lines |
+
+`context.json` is authoritative; this table is a summary. This supersedes the earlier rule of thumb (“about 1.6 × the English length”) and the 2026-11-21 note that only the five-button bars are fixed width.
 
 - Use the shortest natural term native apps use for these labels (e.g. fr "Navigation" for the Navbar segment, es "Navegación" / "Herramientas", pt-BR "Navegação" / "Ferramentas"). Descriptions and help texts keep the full term ("barre de navigation"); the segment is only its short form.
+- Never rename a feature or invent an obscure abbreviation to fit: report the label instead.
 - Do not shorten a label that a help text names as a choice (e.g. the "Instagram default" screen type in `navigation.screen.help`); change both together or neither.
-- File name format chips: a short noun or participle is fine where "date of …" does not fit ("Téléchargé le", "Publicado em", "Descargado").
-- The 2026-11-02 review lists every shortened label per locale.
+- File name format chips (Settings › download file name, three per row): a short noun or participle is fine where "date of …" does not fit ("Téléchargé le", "Publicado em", "Descargado"). On a 360 dp phone these chips are too narrow even for English with the “1 · ” order prefix; their layout is under review, so they have no `maxLength` yet.
+- Quick navigation titles keep the catalogue's full labels (2026-11-21 decision); they end in “…” on narrow phones rather than being shortened.
+- The 2026-11-02 review lists the shortened labels of that round; the [2026-11-27 record](review/2026-11-27/LENGTH.md) lists the labels shortened when the limits were introduced.
 
 ## Decisions recorded on 2026-11-12 (History, Analyzer, Foldable, updater)
 

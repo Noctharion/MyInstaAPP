@@ -2836,7 +2836,7 @@
     "analyzer.result.stops_heading": "నవీకరణను ఆపేవి",
     "analyzer.result.took": "దీనికి {time} పట్టింది.",
     "analyzer.result.wait_day": "24 గం",
-    "analyzer.result.wait_none": "ఏదీ లేదు",
+    "analyzer.result.wait_none": "లేదు",
     "analyzer.result.wait_two_days": "48 గం",
     "analyzer.row.description": "{name}, {details}",
     "analyzer.row.options": "{name} కోసం ఎంపికలు",

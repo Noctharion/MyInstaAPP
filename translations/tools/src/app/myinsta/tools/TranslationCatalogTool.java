@@ -55,7 +55,10 @@ public final class TranslationCatalogTool {
                 Files.write(target, code.toString().getBytes(StandardCharsets.UTF_8));
                 System.out.println("Validated complete en/pt-PT catalogues; generated " + keys.size() + " stable key constants."); break;
             }
-            case "validate": report(TranslationPack.parse(Files.readAllBytes(Paths.get(args[2])), english), english); break;
+            case "validate": {
+                TranslationPack pack = TranslationPack.parse(Files.readAllBytes(Paths.get(args[2])), english);
+                requireFits(pack, sourcePath.resolveSibling("context.json")); report(pack, english); break;
+            }
             case "export": {
                 Map<String, Object> root = StrictJson.object(TranslationPack.decode(Files.readAllBytes(sourcePath), TranslationPack.MAX_BYTES));
                 root.put("locale", TranslationPack.canonical(args.length > 4 ? args[4] : "pt-PT")); root.put("revision", 1L);
@@ -68,6 +71,7 @@ public final class TranslationCatalogTool {
                 if (args.length < 4) throw new IllegalArgumentException("prepare requires a MyInstaAPP directory");
                 byte[] bytes = publicationBytes(Files.readAllBytes(Paths.get(args[2]))); TranslationPack pack = TranslationPack.parse(bytes, english);
                 if (pack.locale.equals("en") || pack.locale.equals("pt-PT")) TranslationPack.requireComplete(pack, english);
+                requireFits(pack, sourcePath.resolveSibling("context.json"));
                 Path repo = Paths.get(args[3]).toAbsolutePath().normalize();
                 if (!Files.isDirectory(repo.resolve(".git"))) throw new IllegalArgumentException("Expected MyInstaAPP Git checkout");
                 Path indexFile = repo.resolve("translations/index.json"); Map<String, Object> root;
@@ -101,6 +105,61 @@ public final class TranslationCatalogTool {
             }
             default: throw new IllegalArgumentException("Unknown command");
         }
+    }
+    /**
+     * Rejects every value wider than the "maxLength" its key has in context.json: the measured capacity of a
+     * fixed-width slot (segment, chip, equal-width button), in the units of {@link #width}.
+     */
+    public static void requireFits(TranslationPack pack, Path context) throws Exception {
+        if (!Files.exists(context)) return;
+        Map<String, Object> entries = StrictJson.map(StrictJson.object(new String(Files.readAllBytes(context), StandardCharsets.UTF_8)).get("entries"));
+        List<String> wide = new ArrayList<>();
+        for (Map.Entry<String, Object> entry : entries.entrySet()) {
+            Object limit = StrictJson.map(entry.getValue()).get("maxLength"); if (limit == null) continue;
+            long max = StrictJson.integer(limit), lines = 1; List<String> values = new ArrayList<>();
+            Object maxLines = StrictJson.map(entry.getValue()).get("maxLines"); if (maxLines != null) lines = StrictJson.integer(maxLines);
+            if (pack.strings.containsKey(entry.getKey())) values.add(pack.strings.get(entry.getKey()));
+            if (pack.plurals.containsKey(entry.getKey())) values.addAll(pack.plurals.get(entry.getKey()).values());
+            for (String value : values) if (lines(value, max) > lines)
+                wide.add(String.format(Locale.ROOT, "%s %s \"%s\" is %.1f wide, limit %d x %d lines", pack.locale, entry.getKey(), value, width(value), max, lines));
+        }
+        if (!wide.isEmpty()) throw new IllegalArgumentException("Labels wider than their fixed-width slot:\n" + String.join("\n", wide));
+    }
+
+    /** Lines the text takes when wrapped at spaces into lines of {@code max} units; a longer word breaks across lines. */
+    public static long lines(String text, long max) {
+        long lines = 1; double line = -1;
+        for (String word : text.split(" ")) {
+            double w = width(word);
+            if (line >= 0 && line + 0.5 + w <= max) { line += 0.5 + w; continue; }
+            if (line >= 0) lines++;
+            for (line = w; line > max; line -= max) lines++;
+        }
+        return lines;
+    }
+
+    /**
+     * Display width in Latin-letter units: a letter is 1, a space 0.5, a CJK/kana/Hangul character or emoji 2, an Indic
+     * letter 1.2 (Devanagari, Bengali, Gujarati...) or 1.5 (Tamil, Telugu, Kannada, Malayalam), Cyrillic/Greek 1.1, combining marks and format characters 0. Average advances measured on the
+     * catalogues' short labels (Arial, Nirmala UI, Leelawadee UI, Yu Gothic, Malgun Gothic as stand-ins for the device fonts).
+     */
+    public static double width(String text) {
+        double total = 0;
+        for (int i = 0; i < text.length(); ) {
+            int c = text.codePointAt(i); i += Character.charCount(c);
+            int type = Character.getType(c);
+            if (type == Character.NON_SPACING_MARK || type == Character.ENCLOSING_MARK || type == Character.FORMAT) continue;
+            if (c == ' ' || c == ' ' || c == ' ') { total += 0.5; continue; }
+            if (c >= 0x1f000 || c >= 0x3000 && c <= 0x303f || c >= 0xff00 && c <= 0xff60) { total += 2; continue; }
+            switch (Character.UnicodeScript.of(c)) {
+                case HAN: case HIRAGANA: case KATAKANA: case HANGUL: case BOPOMOFO: total += 2; break;
+                case DEVANAGARI: case BENGALI: case GURMUKHI: case GUJARATI: case ORIYA: total += 1.2; break;
+                case TAMIL: case TELUGU: case KANNADA: case MALAYALAM: case SINHALA: total += 1.5; break;
+                case CYRILLIC: case GREEK: total += 1.1; break;
+                default: total += 1;
+            }
+        }
+        return total;
     }
     private static void report(TranslationPack pack, TranslationPack english) {
         int total = english.strings.size() + english.plurals.size(), count = pack.strings.size() + pack.plurals.size();

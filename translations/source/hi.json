@@ -2836,7 +2836,7 @@
     "analyzer.result.stops_heading": "अपडेट को क्या रोकता है",
     "analyzer.result.took": "इसमें {time} लगा।",
     "analyzer.result.wait_day": "24 घं",
-    "analyzer.result.wait_none": "कोई नहीं",
+    "analyzer.result.wait_none": "शून्य",
     "analyzer.result.wait_two_days": "48 घं",
     "analyzer.row.description": "{name}, {details}",
     "analyzer.row.options": "{name} के विकल्प",

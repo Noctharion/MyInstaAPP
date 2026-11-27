@@ -1,6 +1,6 @@
 {
   "catalogId": "myinsta-ui-v1",
-  "instructions": "Translate values only. Keep keys, named placeholders, brands and proper names. All plural entries require other. Only en/pt-PT bundled catalogues must be complete. See translations/CONTRIBUTING.md.",
+  "instructions": "Translate values only. Keep keys, named placeholders, brands and proper names. All plural entries require other. Only en/pt-PT bundled catalogues must be complete. An entry with maxLength (and maxLines) sits in a fixed-width slot: its value must fit, measured as in translations/TRANSLATION_GLOSSARY.md (Fixed-width labels); validate rejects wider values. See translations/CONTRIBUTING.md.",
   "entries": {
     "appearance.common.cancel": {
       "kind": "strings",
@@ -1858,6 +1858,8 @@
     },
     "fonts.story_emoji_follow": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "Fonts & Emojis › Emoji style: separate emoji pack for text written on Stories.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/typography/FontsActivity.java"
@@ -1866,6 +1868,8 @@
     },
     "fonts.story_emoji_default": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "Fonts & Emojis › Emoji style: separate emoji pack for text written on Stories.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/typography/FontsActivity.java"
@@ -2875,6 +2879,7 @@
     },
     "media.center.share": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Media Center: share the saved file.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
@@ -2915,6 +2920,7 @@
     },
     "media.center.type.highlight": {
       "kind": "strings",
+      "maxLength": 16,
       "context": "Media Center item type.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
@@ -2939,6 +2945,7 @@
     },
     "media.center.type.story": {
       "kind": "strings",
+      "maxLength": 16,
       "context": "Media Center item type.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
@@ -5419,6 +5426,8 @@
     },
     "media.unsent.all_messages": {
       "kind": "strings",
+      "maxLength": 20,
+      "maxLines": 2,
       "context": "media / unsent",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/unsent/UnsentScreen.java"
@@ -5640,6 +5649,8 @@
     },
     "media.unsent.conversation_tab": {
       "kind": "strings",
+      "maxLength": 20,
+      "maxLines": 2,
       "context": "media / unsent",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/unsent/UnsentScreen.java"
@@ -9529,6 +9540,8 @@
     },
     "settings.like_animation.custom": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "Feed › Like animation picker: an animated WebP or GIF the person imports",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -9537,6 +9550,8 @@
     },
     "settings.like_animation.import": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "Feed › Like animation picker: an animated WebP or GIF the person imports",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -9651,6 +9666,8 @@
     },
     "settings.like_animation.replace": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "Feed › Like animation picker: tile that imports another animated WebP or GIF in place of the current one (only one imported animation is kept)",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -9659,6 +9676,8 @@
     },
     "settings.like_animation.remove": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "Feed › Like animation picker: tile and confirmation button that delete the imported like animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11905,6 +11924,8 @@
     },
     "settings.like_animation.instagram": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11913,6 +11934,8 @@
     },
     "settings.like_animation.mystery_hearts": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11921,6 +11944,8 @@
     },
     "settings.like_animation.myinsta_clap": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11929,6 +11954,8 @@
     },
     "settings.like_animation.myinsta_confetti": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11937,6 +11964,8 @@
     },
     "settings.like_animation.myinsta_fire": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11945,6 +11974,8 @@
     },
     "settings.like_animation.myinsta_ghost": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11953,6 +11984,8 @@
     },
     "settings.like_animation.myinsta_hundred": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11961,6 +11994,8 @@
     },
     "settings.like_animation.myinsta_neon": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11969,6 +12004,8 @@
     },
     "settings.like_animation.myinsta_pulse": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11977,6 +12014,8 @@
     },
     "settings.like_animation.myinsta_shatter": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11985,6 +12024,8 @@
     },
     "settings.like_animation.myinsta_star": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -11993,6 +12034,8 @@
     },
     "settings.like_animation.myinsta_thumbs_up": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -12017,6 +12060,8 @@
     },
     "settings.like_animation.random": {
       "kind": "strings",
+      "maxLength": 14,
+      "maxLines": 2,
       "context": "settings / like_animation",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/LikeAnimationPicker.java"
@@ -18535,6 +18580,7 @@
     },
     "navigation.layout.zones.navbar": {
       "kind": "strings",
+      "maxLength": 20,
       "context": "Navigation › Layout editor: placement of navbar and Home toolbar items",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationLayoutEditor.java"
@@ -18543,6 +18589,7 @@
     },
     "navigation.layout.zones.toolbar": {
       "kind": "strings",
+      "maxLength": 20,
       "context": "Navigation › Layout editor: placement of navbar and Home toolbar items",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationLayoutEditor.java"
@@ -18551,6 +18598,7 @@
     },
     "navigation.layout.zones.off": {
       "kind": "strings",
+      "maxLength": 20,
       "context": "Navigation › Layout editor: placement of navbar and Home toolbar items",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationLayoutEditor.java"
@@ -18637,6 +18685,7 @@
     },
     "navigation.layout.title_feeds": {
       "kind": "strings",
+      "maxLength": 30,
       "context": "Navigation › Layout editor: Home header title: what it shows and where",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationLayoutEditor.java"
@@ -18645,6 +18694,7 @@
     },
     "navigation.layout.title_logo": {
       "kind": "strings",
+      "maxLength": 30,
       "context": "Navigation › Layout editor: Home header title: what it shows and where",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationLayoutEditor.java"
@@ -18669,6 +18719,7 @@
     },
     "navigation.layout.logo_end": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Navigation › Layout editor: Home header title: what it shows and where",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationLayoutEditor.java"
@@ -18685,6 +18736,7 @@
     },
     "navigation.layout.logo_centre": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Navigation › Layout editor: Home header title: what it shows and where",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationLayoutEditor.java"
@@ -18693,6 +18745,7 @@
     },
     "navigation.layout.logo_start": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Navigation › Layout editor: Home header title: what it shows and where",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationLayoutEditor.java"
@@ -22287,6 +22340,7 @@
     },
     "analyzer.result.wait_day": {
       "kind": "strings",
+      "maxLength": 7,
       "context": "Pause after this stop: 24 hours.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerScreen.java"
@@ -22295,6 +22349,7 @@
     },
     "analyzer.result.wait_none": {
       "kind": "strings",
+      "maxLength": 7,
       "context": "No pause after this stop.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerScreen.java"
@@ -22303,6 +22358,7 @@
     },
     "analyzer.result.wait_two_days": {
       "kind": "strings",
+      "maxLength": 7,
       "context": "Pause after this stop: 48 hours.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerScreen.java"
@@ -23205,6 +23261,7 @@
     },
     "history.tab.posts": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Tab in History that lists photo and carousel posts; also a count label.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23213,6 +23270,7 @@
     },
     "history.tab.reels": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Tab in History that lists Reels and feed videos; also a count label.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23221,6 +23279,7 @@
     },
     "history.tab.stories": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Tab in History that lists Stories; also a count label.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23229,6 +23288,7 @@
     },
     "history.tab.profiles": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Tab in History that lists visited profiles.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23237,6 +23297,7 @@
     },
     "history.tab.off": {
       "kind": "strings",
+      "maxLength": 13,
       "context": "Shown under a History tab instead of its count when recording of that type is switched off.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23334,6 +23395,7 @@
     },
     "history.filter.visits": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Profile visits, as a filter chip and as a count label in 'everything from @user'.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23662,6 +23724,7 @@
     },
     "history.source.home": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Where a History item was seen: the home feed.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23670,6 +23733,7 @@
     },
     "history.source.following": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Where a History item was seen: the Following feed.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23678,6 +23742,7 @@
     },
     "history.source.explore": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Where a History item was seen: Explore.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23702,6 +23767,7 @@
     },
     "history.source.profile": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Where a History item was seen: on a profile.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23710,6 +23776,7 @@
     },
     "history.source.reels": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Where a History item was seen: the Reels viewer.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23718,6 +23785,7 @@
     },
     "history.source.stories": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Where a History profile was opened from: a Story.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23742,6 +23810,7 @@
     },
     "history.source.search": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Where a History item was seen: search.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23750,6 +23819,7 @@
     },
     "history.source.chat": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Where a History item was seen: shared in a direct message.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
@@ -23820,6 +23890,7 @@
     },
     "history.mark.highlight": {
       "kind": "strings",
+      "maxLength": 19,
       "context": "Mark on a History Story opened from a profile highlight.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
@@ -26699,6 +26770,7 @@
     },
     "media.viewer.favorite": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Media Center action: mark or unmark as favourite.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
@@ -26707,6 +26779,7 @@
     },
     "media.viewer.export": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Media Center action (hidden mode): put a normal copy beside the hidden .mi file, which the phone's gallery shows.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
@@ -26715,6 +26788,7 @@
     },
     "media.viewer.vault": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Media Center action: move to Ocultos, the locked, encrypted vault. Daniel's word; translate as the verb 'hide away'.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
@@ -26723,6 +26797,7 @@
     },
     "media.viewer.delete": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Media Center action: move to the trash (kept 30 days).",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
@@ -26799,6 +26874,7 @@
     },
     "media.trash.restore": {
       "kind": "strings",
+      "maxLength": 31,
       "context": "Media Center trash: put the selected items back.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
@@ -26807,6 +26883,7 @@
     },
     "media.trash.delete_forever": {
       "kind": "strings",
+      "maxLength": 31,
       "context": "Media Center trash: delete files permanently.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
@@ -26940,6 +27017,7 @@
     },
     "media.vault.leave": {
       "kind": "strings",
+      "maxLength": 12,
       "context": "Vault action: take items out of Ocultos (decrypted back).",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaViewer.java"
