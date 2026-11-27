@@ -2912,6 +2912,7 @@
     },
     "media.center.type.dm": {
       "kind": "strings",
+      "maxLength": 16,
       "context": "Media Center item type: saved from a direct message.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
@@ -2929,6 +2930,7 @@
     },
     "media.center.type.post": {
       "kind": "strings",
+      "maxLength": 16,
       "context": "Media Center item type.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
@@ -2937,6 +2939,7 @@
     },
     "media.center.type.reel": {
       "kind": "strings",
+      "maxLength": 16,
       "context": "Media Center item type.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
@@ -27107,6 +27110,7 @@
     },
     "media.center.type.instant": {
       "kind": "strings",
+      "maxLength": 16,
       "context": "Media Center item type: saved from Instants.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
@@ -27115,6 +27119,7 @@
     },
     "media.center.type.comment": {
       "kind": "strings",
+      "maxLength": 16,
       "context": "Media Center item type: a picture or video attached to a comment.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
@@ -27123,6 +27128,7 @@
     },
     "media.center.type.profile": {
       "kind": "strings",
+      "maxLength": 16,
       "context": "Media Center item type: a saved profile photo.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
