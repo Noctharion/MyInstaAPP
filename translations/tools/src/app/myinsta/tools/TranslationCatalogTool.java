@@ -57,7 +57,7 @@ public final class TranslationCatalogTool {
             }
             case "validate": {
                 TranslationPack pack = TranslationPack.parse(Files.readAllBytes(Paths.get(args[2])), english);
-                requireFits(pack, sourcePath.resolveSibling("context.json")); report(pack, english); break;
+                requireFits(pack, sourcePath.resolveSibling("context.json")); requireSameHandles(pack, english); report(pack, english); break;
             }
             case "export": {
                 Map<String, Object> root = StrictJson.object(TranslationPack.decode(Files.readAllBytes(sourcePath), TranslationPack.MAX_BYTES));
@@ -71,7 +71,7 @@ public final class TranslationCatalogTool {
                 if (args.length < 4) throw new IllegalArgumentException("prepare requires a MyInstaAPP directory");
                 byte[] bytes = publicationBytes(Files.readAllBytes(Paths.get(args[2]))); TranslationPack pack = TranslationPack.parse(bytes, english);
                 if (pack.locale.equals("en") || pack.locale.equals("pt-PT")) TranslationPack.requireComplete(pack, english);
-                requireFits(pack, sourcePath.resolveSibling("context.json"));
+                requireFits(pack, sourcePath.resolveSibling("context.json")); requireSameHandles(pack, english);
                 Path repo = Paths.get(args[3]).toAbsolutePath().normalize();
                 if (!Files.isDirectory(repo.resolve(".git"))) throw new IllegalArgumentException("Expected MyInstaAPP Git checkout");
                 Path indexFile = repo.resolve("translations/index.json"); Map<String, Object> root;
@@ -106,6 +106,28 @@ public final class TranslationCatalogTool {
             default: throw new IllegalArgumentException("Unknown command");
         }
     }
+    /**
+     * Rejects a value that puts "@" before a placeholder where English does not: the code passes some handles already
+     * as "@name" (wrapped for right-to-left text), so an extra "@" in the catalogue shows "@@name".
+     */
+    public static void requireSameHandles(TranslationPack pack, TranslationPack english) {
+        List<String> wrong = new ArrayList<>();
+        for (Map.Entry<String, String> entry : pack.strings.entrySet()) {
+            String source = english.strings.get(entry.getKey());
+            if (source != null && !handles(source).containsAll(handles(entry.getValue()))) wrong.add(pack.locale + " " + entry.getKey() + " \"" + entry.getValue() + "\"");
+        }
+        for (Map.Entry<String, Map<String, String>> entry : pack.plurals.entrySet()) {
+            Map<String, String> source = english.plurals.get(entry.getKey()); if (source == null) continue;
+            for (String form : entry.getValue().values()) if (!handles(source.get("other")).containsAll(handles(form))) wrong.add(pack.locale + " " + entry.getKey() + " \"" + form + "\"");
+        }
+        if (!wrong.isEmpty()) throw new IllegalArgumentException("\"@\" before a placeholder that English does not have:\n" + String.join("\n", wrong));
+    }
+    private static Set<String> handles(String text) {
+        Set<String> names = new TreeSet<>(); Matcher m = Pattern.compile("@\\{([A-Za-z0-9_]+)\\}").matcher(text);
+        while (m.find()) names.add(m.group(1));
+        return names;
+    }
+
     /**
      * Rejects every value wider than the "maxLength" its key has in context.json: the measured capacity of a
      * fixed-width slot (segment, chip, equal-width button), in the units of {@link #width}.

@@ -22144,7 +22144,7 @@
         "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerScreen.java"
       ],
       "placeholders": {
-        "username": "The Instagram username of the account the reminder is for, without the @ sign."
+        "username": "The Instagram username of the account the reminder is for, already with its @ sign (the app adds it so it stays on the correct side in right-to-left languages). Do not add another @."
       }
     },
     "analyzer.reminder.text": {
@@ -22170,7 +22170,7 @@
         "extensions/myinsta/src/main/java/app/myinsta/runtime/analyzer/AnalyzerReminder.java"
       ],
       "placeholders": {
-        "username": "The Instagram username of the account the reminder is for, without the @ sign."
+        "username": "The Instagram username of the account the reminder is for, already with its @ sign (the app adds it so it stays on the correct side in right-to-left languages). Do not add another @."
       }
     },
     "analyzer.result.compared": {
