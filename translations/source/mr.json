@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "mr",
-  "revision": 14,
+  "revision": 15,
   "strings": {
     "appearance.common.cancel": "रद्द करा",
     "appearance.common.done": "झाले",

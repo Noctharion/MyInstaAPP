@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "zh-Hans-CN",
-  "revision": 14,
+  "revision": 15,
   "strings": {
     "appearance.common.cancel": "取消",
     "appearance.common.done": "完成",

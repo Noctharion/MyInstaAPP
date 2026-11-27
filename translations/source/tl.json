@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "myinsta-ui-v1",
   "locale": "tl",
-  "revision": 14,
+  "revision": 15,
   "strings": {
     "appearance.common.cancel": "Kanselahin",
     "appearance.common.done": "Tapos na",
