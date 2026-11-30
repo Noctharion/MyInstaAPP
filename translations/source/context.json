@@ -19022,7 +19022,7 @@
     },
     "navigation.quick.analyzer": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19030,7 +19030,7 @@
     },
     "navigation.quick.analyzer_summary": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under Analyzer in the menu; keep it short.",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card. One-line summary under Analyzer in the menu; keep it short.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19038,7 +19038,7 @@
     },
     "navigation.quick.analyzer_week": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. Screen reader text for the Analyzer badge \"+new / −lost\" (last 7 days).",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card. Screen reader text for the Analyzer badge \"+new / −lost\" (last 7 days).",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19049,7 +19049,7 @@
     },
     "navigation.quick.double_tap": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19057,7 +19057,7 @@
     },
     "navigation.quick.double_tap_summary": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19065,7 +19065,7 @@
     },
     "navigation.quick.ghost": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19073,7 +19073,7 @@
     },
     "navigation.quick.ghost_off": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19081,7 +19081,7 @@
     },
     "navigation.quick.ghost_on": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19089,7 +19089,7 @@
     },
     "navigation.quick.history": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19097,7 +19097,7 @@
     },
     "navigation.quick.history_summary": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under History in the menu; keep it short.",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card. One-line summary under History in the menu; keep it short.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19105,7 +19105,7 @@
     },
     "navigation.quick.media_center": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19113,7 +19113,7 @@
     },
     "navigation.quick.media_center_summary": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under Media Center in the menu; keep it short.",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card. One-line summary under Media Center in the menu; keep it short.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19121,7 +19121,7 @@
     },
     "navigation.quick.new": {
       "kind": "plurals",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. Small badge on Media Center: downloads finished since Media Center was last opened.",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card. Small badge on Media Center: downloads finished since Media Center was last opened.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19131,7 +19131,7 @@
     },
     "navigation.quick.opens_with": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19139,7 +19139,7 @@
     },
     "navigation.quick.settings": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19147,7 +19147,7 @@
     },
     "navigation.quick.settings_summary": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under MyInsta settings in the menu; keep it short.",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card. One-line summary under MyInsta settings in the menu; keep it short.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19155,7 +19155,7 @@
     },
     "navigation.quick.shortcuts": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19163,7 +19163,7 @@
     },
     "navigation.quick.summary": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19171,7 +19171,7 @@
     },
     "navigation.quick.swipe": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19179,7 +19179,7 @@
     },
     "navigation.quick.swipe_summary": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19187,7 +19187,7 @@
     },
     "navigation.quick.title": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19195,7 +19195,7 @@
     },
     "navigation.quick.unsent": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19203,7 +19203,7 @@
     },
     "navigation.quick.unsent_new": {
       "kind": "plurals",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. Screen reader text for the Unsent Messages count badge.",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card. Screen reader text for the Unsent Messages count badge.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
@@ -19213,7 +19213,7 @@
     },
     "navigation.quick.unsent_summary": {
       "kind": "strings",
-      "context": "Navigation › Quick navigation: menu opened from the Home button, and its settings card. One-line summary under Unsent Messages in the menu; keep it short.",
+      "context": "Navigation › Quick navigation: menu opened from the first tab of the navigation bar (whichever tab that is), and its settings card. One-line summary under Unsent Messages in the menu; keep it short.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/QuickNavigation.java"
       ],
