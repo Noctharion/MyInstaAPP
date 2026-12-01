@@ -6,7 +6,7 @@ Public release and membership metadata maintained by Spartan. Application source
 
 MyInsta builds belong to one of four channels: **Dev** (development and test builds), **Alpha**, **Beta** and **Stable**. The channel is part of the release name, for example **v27.1.0 Beta 1**; the version number no longer encodes a channel, and release candidates are no longer a separate channel. Stable and Dev builds can also be offered the latest beta. An Alpha or Beta build replaced by a newer build of its channel, or by a Beta or Stable release of the same or a newer version, asks to be updated.
 
-The latest stable release is **v27.0.2**; the next release is **v27.1.0 Beta 1**. Downloads, release notes and checksums for current releases are published on the [official website](https://myinsta.dev/releases), and the app checks `https://myinsta.dev/api/version`. The v27.0.0 record below is the stable release published in this repository. Superseded beta records (v27.2.2 to v27.2.5, from the earlier numbering in which the middle number marked a beta) and the v27.0.1 development notes were removed; they remain in the Git history.
+The latest stable release is **v27.1.1**. Downloads, release notes and checksums for current releases are published on the [official website](https://myinsta.dev/releases), and the app checks `https://myinsta.dev/api/version`. The v27.0.0 record below is the stable release published in this repository. Superseded beta records (v27.2.2 to v27.2.5, from the earlier numbering in which the middle number marked a beta) and the v27.0.1 development notes were removed; they remain in the Git history.
 
 ## Translations
 
