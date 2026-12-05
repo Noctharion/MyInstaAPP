@@ -3269,6 +3269,14 @@
       ],
       "placeholders": {}
     },
+    "media.direct.mark_opened": {
+      "kind": "strings",
+      "context": "Label and tooltip of the eye button next to Download in the view-once photo/video viewer, and the confirm row. It tells the sender the media was opened.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/VisualDownloadAction.java"
+      ],
+      "placeholders": {}
+    },
     "media.direct.mark_requested": {
       "kind": "strings",
       "context": "media / direct",
@@ -3282,6 +3290,38 @@
       "context": "media / direct",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/experience/ChatSeenHeader.java"
+      ],
+      "placeholders": {}
+    },
+    "media.direct.opened_confirm_message": {
+      "kind": "strings",
+      "context": "Confirmation shown before Mark as opened while Keep View-Once Media is on. 'View once' is Instagram's sending option (as opposed to Allow replay).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/VisualDownloadAction.java"
+      ],
+      "placeholders": {}
+    },
+    "media.direct.opened_confirm_title": {
+      "kind": "strings",
+      "context": "Title of the confirmation before Mark as opened while Keep View-Once Media is on.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/VisualDownloadAction.java"
+      ],
+      "placeholders": {}
+    },
+    "media.direct.opened_failed": {
+      "kind": "strings",
+      "context": "Short message after Mark as opened failed in the view-once viewer. The button stays hidden until the photo or video is opened again.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/VisualDownloadAction.java"
+      ],
+      "placeholders": {}
+    },
+    "media.direct.opened_requested": {
+      "kind": "strings",
+      "context": "Short message after Mark as opened sent the opened receipt for one view-once photo or video.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/VisualDownloadAction.java"
       ],
       "placeholders": {}
     },
@@ -3847,6 +3887,17 @@
       ],
       "placeholders": {}
     },
+    "media.download.photo_limited": {
+      "kind": "strings",
+      "context": "Download sheet, under the photo quality: Instagram sent this photo smaller than its original. size and original are dimensions such as 1080 × 1350.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "size": "Runtime value: size. Keep the name intact; move the placeholder to fit the translated sentence.",
+        "original": "Runtime value: original. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
     "media.download.preparing": {
       "kind": "strings",
       "context": "media / download",
@@ -4163,6 +4214,38 @@
       "context": "media / ghost",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ghost/GhostQuickToggle.java"
+      ],
+      "placeholders": {}
+    },
+    "media.ghost.live_label": {
+      "kind": "strings",
+      "context": "Pill label that replaces LIVE in the header of a live the user watches while Anonymous Live Viewing is on. Keep it to one or two words followed by the ghost emoji.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ghost/GhostMode.java"
+      ],
+      "placeholders": {}
+    },
+    "media.ghost.live_mark_seen": {
+      "kind": "strings",
+      "context": "Accessibility name of the eye button next to the Ghost Viewer label in a live header; the button sends viewing receipts for that live. A live is masculine in Portuguese (o direto).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ghost/GhostMode.java"
+      ],
+      "placeholders": {}
+    },
+    "media.ghost.live_marked": {
+      "kind": "strings",
+      "context": "Toast after the eye button in a live header was tapped: from now on this live gets the viewer heartbeats (viewing receipts) that Anonymous Live Viewing blocks.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ghost/GhostMode.java"
+      ],
+      "placeholders": {}
+    },
+    "media.ghost.live_notice": {
+      "kind": "strings",
+      "context": "Info row in a live's comments that replaces Instagram's 'Anyone watching can see that you're watching, too.' while Anonymous Live Viewing is on. Starts with the ghost emoji. Viewing receipts are the live viewer heartbeats the option blocks; anything you send means comments, likes and requests to join, which others still see.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ghost/GhostMode.java"
       ],
       "placeholders": {}
     },
@@ -5472,9 +5555,10 @@
     },
     "media.unsent.allow_replay": {
       "kind": "strings",
-      "context": "media / unsent",
+      "context": "Instagram's own name for its \"Allow replay\" option for view-once photos and videos. Shown in Unsent and, with Show how view-once media was sent, as a small line under the media in a chat. Quote Instagram's own wording in your language.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/unsent/UnsentScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/unsent/UnsentScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ViewOnceSentAs.java"
       ],
       "placeholders": {}
     },
@@ -6059,9 +6143,10 @@
     },
     "media.unsent.once": {
       "kind": "strings",
-      "context": "media / unsent",
+      "context": "Instagram's own name for its \"View once\" option for view-once photos and videos. Shown in Unsent and, with Show how view-once media was sent, as a small line under the media in a chat. Quote Instagram's own wording in your language.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/unsent/UnsentScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/unsent/UnsentScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ViewOnceSentAs.java"
       ],
       "placeholders": {}
     },
@@ -7661,6 +7746,200 @@
       ],
       "placeholders": {}
     },
+    "profile.account_info.followers": {
+      "kind": "strings",
+      "context": "Row of a profile's ⋮ menu with the account's exact number of followers, not abbreviated (1,234,567 rather than 1.2M). Tapping it copies the number.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/TextSelection.java"
+      ],
+      "placeholders": {
+        "count": "Exact number of followers, formatted in the app's locale. Do not rename."
+      }
+    },
+    "profile.account_info.following": {
+      "kind": "strings",
+      "context": "Row of a profile's ⋮ menu with the exact number of accounts this account follows (Instagram's Following count). Tapping it copies the number.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/TextSelection.java"
+      ],
+      "placeholders": {
+        "count": "Exact number of accounts followed, formatted in the app's locale. Do not rename."
+      }
+    },
+    "profile.account_info.private": {
+      "kind": "strings",
+      "context": "Row of a profile's ⋮ menu saying the account is private (only approved followers see its posts).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/TextSelection.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.account_info.public": {
+      "kind": "strings",
+      "context": "Row of a profile's ⋮ menu saying the account is public (anyone can see its posts).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/TextSelection.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.open_by_id": {
+      "kind": "strings",
+      "context": "Title of the row MyInsta shows above Instagram's search results when the search box holds only digits; the numeric user ID is shown under it. Tapping it opens the profile that has this user ID.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/SearchUserId.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.menu": {
+      "kind": "strings",
+      "context": "Row of a profile's ⋮ menu that opens the sheet to mute chosen kinds of notifications from this person.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/TextSelection.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.title": {
+      "kind": "strings",
+      "context": "Title of the sheet where the user picks which kinds of notifications from one person MyInsta stops.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.summary": {
+      "kind": "strings",
+      "context": "Explanation under the title of the per-person mute sheet. Only the phone notification is stopped; Instagram's Activity list is unchanged.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {
+        "name": "The person's @username (or their numeric id when unknown). Do not rename."
+      }
+    },
+    "profile.notification_filter.type.messages": {
+      "kind": "strings",
+      "context": "Kind of notification that can be muted for one person: their Direct messages.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.type.messages_help": {
+      "kind": "strings",
+      "context": "Detail under Messages in the per-person mute sheet: muting also covers what this person writes in group chats.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.type.likes": {
+      "kind": "strings",
+      "context": "Kind of notification that can be muted for one person: their likes on your posts, Stories and comments.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.type.comments": {
+      "kind": "strings",
+      "context": "Kind of notification that can be muted for one person: their comments and replies.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.type.mentions": {
+      "kind": "strings",
+      "context": "Kind of notification that can be muted for one person: when they mention or tag you.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.type.content": {
+      "kind": "strings",
+      "context": "Kind of notification that can be muted for one person: their new posts, Reels, Stories and live broadcasts.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.type.follows": {
+      "kind": "strings",
+      "context": "Kind of notification that can be muted for one person: when they follow you or ask to follow you.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.saved": {
+      "kind": "strings",
+      "context": "Toast after saving the per-person mute sheet with at least one kind chosen.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {
+        "name": "The person's @username (or their numeric id when unknown). Do not rename."
+      }
+    },
+    "profile.notification_filter.cleared": {
+      "kind": "strings",
+      "context": "Toast after saving the per-person mute sheet with nothing chosen.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {
+        "name": "The person's @username (or their numeric id when unknown). Do not rename."
+      }
+    },
+    "profile.notification_filter.list_title": {
+      "kind": "strings",
+      "context": "Title of the settings list of people whose notifications are muted.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.list_empty": {
+      "kind": "strings",
+      "context": "Shown when no person has muted notifications. 'Mute notifications' is the profile menu row's label.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.list_summary": {
+      "kind": "strings",
+      "context": "Help under the title of the list of people with muted notifications.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.remove_all": {
+      "kind": "strings",
+      "context": "Button and confirmation title that removes every per-person mute rule.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.remove_all_summary": {
+      "kind": "strings",
+      "context": "Confirmation text before removing every per-person mute rule.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
+    "profile.notification_filter.removed_all": {
+      "kind": "strings",
+      "context": "Toast after every per-person mute rule was removed.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/privacy/NotificationFilter.java"
+      ],
+      "placeholders": {}
+    },
     "profile.relationship.0": {
       "kind": "strings",
       "context": "profile / relationship",
@@ -9103,6 +9382,22 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.keep_disappearing_messages.summary": {
+      "kind": "strings",
+      "context": "Summary of the Direct toggle that keeps disappearing (timed) messages in the chat on this phone after their timer ends. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.keep_disappearing_messages.title": {
+      "kind": "strings",
+      "context": "Name of the Direct toggle that stops disappearing messages from vanishing from the chat on this phone. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.typing_alerts.summary": {
       "kind": "strings",
       "context": "Summary of the toggle that shows a toast when someone starts typing to you (Instagram open only, read-only, per person in the chat options). Derived from the Node summary.",
@@ -9514,6 +9809,45 @@
     "media.collection.name_taken": {
       "kind": "strings",
       "context": "Toast when the name is used by another collection",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.position": {
+      "kind": "strings",
+      "context": "Collection options (picker long press, Manage collections, Media Center ⋮) › row that opens the place chooser; its summary is media.collection.position_of",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "media.collection.position_of": {
+      "kind": "strings",
+      "context": "Where a collection is in the list, e.g. 2 of 5; also each row title of the place chooser",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/MediaCenterActivity.java"
+      ],
+      "placeholders": {
+        "position": "Place in the list, counted from 1. Do not rename.",
+        "count": "How many collections there are. Do not rename."
+      }
+    },
+    "media.collection.position_title": {
+      "kind": "strings",
+      "context": "Place chooser sheet title; {name} is the collection name",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
+      ],
+      "placeholders": {
+        "name": "The collection name the person typed. Do not rename."
+      }
+    },
+    "media.collection.position_help": {
+      "kind": "strings",
+      "context": "Place chooser sheet subtitle: picking a place moves the collection there and shifts the others",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/CollectionSheets.java"
       ],
@@ -10336,6 +10670,22 @@
       ],
       "placeholders": {}
     },
+    "settings.download_collections_recent.title": {
+      "kind": "strings",
+      "context": "Downloads › MENU: switch that puts the collection picked last at the top of the Collections picker",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_collections_recent.summary": {
+      "kind": "strings",
+      "context": "Downloads › MENU: description of Last used collection first; the manual order (Position in the list) is kept and returns when off",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.profile_select_place.title": {
       "kind": "strings",
       "context": "Downloads › MENU: label of the choice for where the profile Select (Mass Selection) control sits.",
@@ -10403,6 +10753,22 @@
     "settings.download_prefer_compatible.title": {
       "kind": "strings",
       "context": "Download Center: toggle label that prefers H.264 video with AAC audio over AV1/VP9 for compatibility.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_full_images.summary": {
+      "kind": "strings",
+      "context": "Download Center: description of the toggle that saves the whole photo file (all progressive scans and the HDR gain map) instead of the partial file Instagram's link asks for, and shows a note when Instagram sent a photo smaller than its original.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.download_full_images.title": {
+      "kind": "strings",
+      "context": "Download Center: toggle label for saving whole photo files at the best quality Instagram sent.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],
@@ -10513,6 +10879,36 @@
     "settings.duration.seconds": {
       "kind": "plurals",
       "context": "settings / duration",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.duration.minutes": {
+      "kind": "plurals",
+      "context": "A length of time in minutes, such as a Focus Lock length.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.duration.hours": {
+      "kind": "plurals",
+      "context": "A length of time in hours, such as a Focus Lock length.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "settings.duration.days": {
+      "kind": "plurals",
+      "context": "A length of time in days, such as a Focus Lock length.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -12350,6 +12746,18 @@
       ],
       "placeholders": {}
     },
+    "settings.live_mark_seen.summary": {
+      "kind": "strings",
+      "context": "Ghost Mode option under Anonymous Live Viewing: the Mark as seen eye in a live header. Quotes the label media.ghost.live_label.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.live_mark_seen.title": {
+      "kind": "strings",
+      "context": "Ghost Mode option title; quotes the button name media.ghost.live_mark_seen.",
+      "sources": [],
+      "placeholders": {}
+    },
     "settings.link_failed": {
       "kind": "strings",
       "context": "settings",
@@ -12960,6 +13368,30 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.navigation_gesture_area.summary": {
+      "kind": "strings",
+      "context": "Summary of the Navigation page switch that lets Instagram draw its bottom bar and sheets into the system gesture area (removes the empty strip below the bar). Android 15+ only; applies after a restart.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationSettingsView.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.navigation_gesture_area.title": {
+      "kind": "strings",
+      "context": "Title of the Navigation page switch that removes the empty strip below the navigation bar by using the system gesture area.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationSettingsView.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.restart.navigation_gesture_area": {
+      "kind": "strings",
+      "context": "Body of the sheet shown after turning the gesture-area switch on or off; buttons are Later and Restart now.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationSettingsView.java"
+      ],
+      "placeholders": {}
+    },
     "settings.not_available": {
       "kind": "strings",
       "context": "settings",
@@ -13286,6 +13718,70 @@
       ],
       "placeholders": {}
     },
+    "settings.profile_account_info.summary": {
+      "kind": "strings",
+      "context": "Summary of the toggle that adds account info rows to a profile's ⋮ menu: public or private, and the exact follower and following counts; tapping a count copies it.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_account_info.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that shows account info (public or private, exact follower and following counts) in a profile's ⋮ menu. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.search_user_id.summary": {
+      "kind": "strings",
+      "context": "Summary of the toggle that, in Instagram's Search, shows a row opening the profile with the typed numeric user ID (a user ID stays the same when the username changes).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.search_user_id.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that lets Instagram's Search open a profile from its numeric user ID. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_notification_filter.title": {
+      "kind": "strings",
+      "context": "Name of the toggle that adds Mute notifications to a profile's ⋮ menu. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_notification_filter.summary": {
+      "kind": "strings",
+      "context": "Description of the per-person notification mute toggle. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_notification_filter_list.title": {
+      "kind": "strings",
+      "context": "Settings row that opens the list of people whose notifications are muted. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.profile_notification_filter_list.summary": {
+      "kind": "strings",
+      "context": "Description of the settings row that opens the muted people list. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.profiles_settings.summary": {
       "kind": "strings",
       "context": "Introduction at the top of the Profiles page.",
@@ -13449,6 +13945,18 @@
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java",
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
+      "placeholders": {}
+    },
+    "settings.reels_transparent_status_bar.summary": {
+      "kind": "strings",
+      "context": "settings / reels_transparent_status_bar",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.reels_transparent_status_bar.title": {
+      "kind": "strings",
+      "context": "settings / reels_transparent_status_bar",
+      "sources": [],
       "placeholders": {}
     },
     "settings.reels_settings.summary": {
@@ -13781,6 +14289,172 @@
       "kind": "strings",
       "context": "settings / scroll_break",
       "sources": [],
+      "placeholders": {}
+    },
+    "settings.focus_lock.title": {
+      "kind": "strings",
+      "context": "Title of the Focus Lock row at the top of the Focus settings page: a lock that keeps the Focus choices on for a chosen time. Derived from the Node title.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.focus_lock.summary": {
+      "kind": "strings",
+      "context": "Description of the Focus Lock row while no lock runs. Derived from the Node summary.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.focus_lock.active": {
+      "kind": "strings",
+      "context": "Focus Lock row description and sheet title while a lock runs.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "time": "Runtime value: when Focus Lock ends, as settings.focus_lock.today (\"today 14:30\") or a date and time. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "settings.focus_lock.requested": {
+      "kind": "strings",
+      "context": "Focus Lock row description and sheet title after an early unlock was requested; the time is when the lock now ends.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "time": "Runtime value: when Focus Lock ends, as settings.focus_lock.today (\"today 14:30\") or a date and time. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "settings.focus_lock.today": {
+      "kind": "strings",
+      "context": "The {time} placeholder of the other Focus Lock texts when the lock ends today, such as \"today 14:30\".",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/distraction/FocusLock.java"
+      ],
+      "placeholders": {
+        "time": "Runtime value: a time of day. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "settings.focus_lock.duration": {
+      "kind": "strings",
+      "context": "Title of the sheet that lists lock lengths (30 minutes to 7 days).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.focus_lock.confirm_title": {
+      "kind": "strings",
+      "context": "Title of the confirmation sheet before a lock starts; a list of the choices that stay on follows.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "time": "Runtime value: when Focus Lock ends, as settings.focus_lock.today (\"today 14:30\") or a date and time. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "settings.focus_lock.confirm_message": {
+      "kind": "strings",
+      "context": "Explanation in the confirmation sheet before a lock starts. Block Reels is the Focus switch of that name.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.focus_lock.lock": {
+      "kind": "strings",
+      "context": "Confirm button that starts the lock.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.focus_lock.nothing": {
+      "kind": "strings",
+      "context": "Message when the person opens Focus Lock with no Focus choice on, so there is nothing to keep.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.focus_lock.locked_message": {
+      "kind": "strings",
+      "context": "Explanation in the sheet of a running lock, above the list of what it keeps.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.focus_lock.requested_message": {
+      "kind": "strings",
+      "context": "Explanation in the sheet of a running lock after an early unlock was requested.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.focus_lock.request": {
+      "kind": "strings",
+      "context": "Button that asks to end the lock early; it ends 24 hours later.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.focus_lock.cancel_request": {
+      "kind": "strings",
+      "context": "Button that withdraws an early unlock request.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.focus_lock.held": {
+      "kind": "strings",
+      "context": "Message when the person taps a setting that the running lock keeps.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "time": "Runtime value: when Focus Lock ends, as settings.focus_lock.today (\"today 14:30\") or a date and time. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "settings.focus_lock.list_held": {
+      "kind": "strings",
+      "context": "Message when the person removes entries from a filter list that the running lock keeps.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "time": "Runtime value: when Focus Lock ends, as settings.focus_lock.today (\"today 14:30\") or a date and time. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "settings.focus_lock.navigation": {
+      "kind": "strings",
+      "context": "Message when a Navigation change would show the Reels tab that the running lock keeps hidden.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationLayoutEditor.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationPreferences.java"
+      ],
+      "placeholders": {
+        "time": "Runtime value: when Focus Lock ends, as settings.focus_lock.today (\"today 14:30\") or a date and time. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "settings.focus_lock.import": {
+      "kind": "strings",
+      "context": "Message when the person tries to import a backup while a lock runs.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "time": "Runtime value: when Focus Lock ends, as settings.focus_lock.today (\"today 14:30\") or a date and time. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "settings.focus_lock.reels_tab": {
+      "kind": "strings",
+      "context": "A line in the list of what a lock keeps: the Reels tab is hidden in the Navigation settings.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
       "placeholders": {}
     },
     "settings.search.empty": {
@@ -15104,6 +15778,30 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.view_once_mark_opened.summary": {
+      "kind": "strings",
+      "context": "Ghost Mode option under Hide View-Once Opened Status: the Mark as opened button in the view-once viewer.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.view_once_mark_opened.title": {
+      "kind": "strings",
+      "context": "Ghost Mode option title; quotes the button label media.direct.mark_opened.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.view_once_sent_as.summary": {
+      "kind": "strings",
+      "context": "Messages settings: explains the line under view-once media; quotes media.unsent.once and media.unsent.allow_replay.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.view_once_sent_as.title": {
+      "kind": "strings",
+      "context": "Messages settings toggle title.",
+      "sources": [],
+      "placeholders": {}
+    },
     "settings.view_story_mentions.summary": {
       "kind": "strings",
       "context": "settings / view_story_mentions",
@@ -15219,6 +15917,14 @@
     "settings.section.buttons": {
       "kind": "strings",
       "context": "Feed and Reels page section: hiding the Repost and Save buttons.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.section.profile_search": {
+      "kind": "strings",
+      "context": "Upper-case section heading on the Profiles settings page above the Search by user ID toggle (finding a profile in Instagram's Search). Same style as RELATIONSHIPS, PHOTOS and TABS.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -16803,6 +17509,14 @@
       ],
       "placeholders": {}
     },
+    "themes.glass.blur_support": {
+      "kind": "strings",
+      "context": "themes / glass",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
     "themes.glass.composer": {
       "kind": "strings",
       "context": "themes / glass",
@@ -16931,6 +17645,22 @@
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java",
         "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ThemeUi.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.sharesheet": {
+      "kind": "strings",
+      "context": "themes / glass",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.sharesheet_description": {
+      "kind": "strings",
+      "context": "themes / glass",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
       ],
       "placeholders": {}
     },
@@ -19916,7 +20646,7 @@
     },
     "settings.foldable_direct_list_width.native_help": {
       "kind": "strings",
-      "context": "Help under the 'Instagram's width' list option: Instagram's own list is at most this wide.",
+      "context": "Help under the 'Instagram's width' list option: Instagram's own list takes half of the screen and is at most this wide.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -24020,8 +24750,9 @@
     },
     "history.menu.copy_id": {
       "kind": "strings",
-      "context": "History item menu.",
+      "context": "History item menu, and the native profile overflow menu row that copies the profile's numeric user ID to the clipboard.",
       "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/TextSelection.java",
         "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
       ],
       "placeholders": {}
