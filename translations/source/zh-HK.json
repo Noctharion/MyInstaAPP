@@ -2254,7 +2254,7 @@
     "themes.glass.blur_support": "在此 Android 版本上，模糊僅適用於分享面板；其他區域需要 Android 12 或以上版本。",
     "themes.glass.composer": "私訊輸入框",
     "themes.glass.contrast": "對比度提示：在這些顏色或明暗背景內容上，部分文字或圖示可能難以辨認。請增加不透明度、調整顏色，或使用簡化材質。已保留你的顏色設定。",
-    "themes.glass.details": "在 Android 12 或以上，導覽、選單、私訊輸入框、限時動態輸入控制項、Reels 按鈕和分享面板會即時模糊其後的內容；導覽在 Android 13 或以上還會加入邊緣折射。搜尋在其純色頁面上使用半透明色調。無法模糊時（舊版 Android、省電模式、降低透明度、模糊為 0、獨立視窗中的對話框），表面會變為不透明；在影片上方，Reels 和限時動態的控制項保留半透明色調。MyInsta 面板在手機支援時使用 Android 的視窗模糊，否則幾乎不透明。文字和圖示保持清晰。",
+    "themes.glass.details": "在 Android 12 或以上，導覽、選單、私訊輸入框、限時動態輸入控制項、Reels 按鈕和分享面板會即時模糊其後的內容；導覽在 Android 13 或以上還會加入邊緣折射。搜尋在其純色頁面上使用半透明色調。無法模糊時（舊版 Android、慳電模式、降低透明度、模糊為 0、獨立視窗中的對話框），表面會變為不透明；在影片上方，Reels 和限時動態的控制項保留半透明色調。MyInsta 面板在手機支援時使用 Android 的視窗模糊，否則幾乎不透明。文字和圖示保持清晰。",
     "themes.glass.enable": "啟用 Glass 和模糊",
     "themes.glass.menus": "選單和面板",
     "themes.glass.navigation": "導覽膠囊",
