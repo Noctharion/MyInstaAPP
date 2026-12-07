@@ -452,7 +452,7 @@
     "media.download.carousel.best": "端末に保存する項目を選んでください。各項目を利用可能な最高品質で保存します。",
     "media.download.channel": "MyInstaのダウンロード",
     "media.download.choose": "端末に保存する内容を選んでください。品質設定は選択した項目に適用されます。",
-    "media.download.clear": "解除",
+    "media.download.clear": "選択解除",
     "media.download.close": "ダウンロードメニューを閉じる",
     "media.download.comment_open_failed": "メディアのダウンロードメニューを開けませんでした。コメントを開き直して、もう一度お試しください",
     "media.download.complete": "ダウンロードが完了しました",

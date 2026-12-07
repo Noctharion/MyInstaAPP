@@ -452,7 +452,7 @@
     "media.download.carousel.best": "Selecciona los elementos que quieras guardar. Se usará la mejor calidad disponible para cada uno.",
     "media.download.channel": "Descargas de MyInsta",
     "media.download.choose": "Elige qué guardar. La calidad se aplica a tu selección.",
-    "media.download.clear": "Borrar",
+    "media.download.clear": "Deseleccionar todo",
     "media.download.close": "Cerrar menú de descarga",
     "media.download.comment_open_failed": "No se pudo abrir esta descarga. Vuelve a abrir el comentario e inténtalo de nuevo",
     "media.download.complete": "Descarga completada",
