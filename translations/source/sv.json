@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Gör skärmen bakom oskarp på alla Android-versioner, live på Android 12 och senare",
     "themes.glass.sheets": "MyInsta-paneler",
     "themes.glass.sheets_description": "MyInstas egna paneler och menyer, inte Instagrams. De gör skärmen bakom dem oskarp där telefonen erbjuder fönsteroskärpa (Android 12 och senare); annars förblir de nästan ogenomskinliga",
+    "themes.glass.sheets_live": "Live Glass på MyInsta-paneler",
+    "themes.glass.sheets_live_description": "På Android 12 och senare, där det inte finns någon fönsteroskärpa (vissa telefoner, Batterisparläge): MyInsta-paneler gör en live-kopia av skärmen bakom sig oskarp i stället för att förbli nästan ogenomskinliga. Skärmen kan köra med 60 Hz medan en panel är öppen",
     "themes.glass.stories": "Händelsekontroller",
     "themes.glass.summary": "Välj områden, genomskinlighet och oskärpa",
     "themes.glass.theme_description": "Gäller de valda områdena i det här temat",

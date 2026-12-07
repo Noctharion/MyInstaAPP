@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Estompează ecranul din spate pe orice versiune de Android, în timp real pe Android 12 sau mai nou",
     "themes.glass.sheets": "Panourile MyInsta",
     "themes.glass.sheets_description": "Panourile și meniurile proprii MyInsta, în afară de cele ale Instagram. Estompează ecranul din spatele lor acolo unde telefonul oferă estompare de fereastră (Android 12 sau mai nou); în rest rămân aproape opace",
+    "themes.glass.sheets_live": "Glass live pe panourile MyInsta",
+    "themes.glass.sheets_live_description": "Pe Android 12 sau mai nou, unde nu există estompare de fereastră (unele telefoane, Economisirea bateriei): panourile MyInsta estompează o copie live a ecranului din spatele lor, în loc să rămână aproape opace. Ecranul poate funcționa la 60 Hz cât timp un panou este deschis",
     "themes.glass.stories": "Comenzile poveștilor",
     "themes.glass.summary": "Alege zonele, transparența și estomparea",
     "themes.glass.theme_description": "Se aplică zonelor selectate ale acestei teme",

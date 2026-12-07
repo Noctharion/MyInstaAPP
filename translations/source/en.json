@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Blurs the screen behind it on any Android version, live on Android 12 and later",
     "themes.glass.sheets": "MyInsta sheets",
     "themes.glass.sheets_description": "MyInsta's own sheets and menus, apart from Instagram's. They blur the screen behind them where the phone offers window blur (Android 12 and later); elsewhere they stay almost opaque",
+    "themes.glass.sheets_live": "Live glass on MyInsta sheets",
+    "themes.glass.sheets_live_description": "On Android 12 and later, where there is no window blur (some phones, Battery Saver): MyInsta sheets blur a live copy of the screen behind them instead of staying almost opaque. The screen may run at 60 Hz while a sheet is open",
     "themes.glass.stories": "Story controls",
     "themes.glass.summary": "Choose areas, transparency and blur",
     "themes.glass.theme_description": "Applies to the selected areas of this theme",

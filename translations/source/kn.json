@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "ಹಿಂದಿನ ಪರದೆಯನ್ನು ಬ್ಲರ್ ಮಾಡುತ್ತದೆ, ಯಾವುದೇ Android ಆವೃತ್ತಿಯಲ್ಲಿ; Android 12 ಮತ್ತು ನಂತರದಲ್ಲಿ ಲೈವ್ ಆಗಿ",
     "themes.glass.sheets": "MyInsta ಶೀಟ್‌ಗಳು",
     "themes.glass.sheets_description": "MyInsta ನ ಸ್ವಂತ ಶೀಟ್‌ಗಳು ಮತ್ತು ಮೆನುಗಳು, Instagram ನದನ್ನು ಹೊರತುಪಡಿಸಿ. ಫೋನ್ ವಿಂಡೋ ಬ್ಲರ್ ನೀಡುವಲ್ಲಿ (Android 12 ಮತ್ತು ನಂತರ) ಅವು ಹಿಂದಿನ ಪರದೆಯನ್ನು ಮಸುಕಾಗಿಸುತ್ತವೆ; ಬೇರೆಡೆ ಬಹುತೇಕ ಅಪಾರದರ್ಶಕವಾಗಿರುತ್ತವೆ",
+    "themes.glass.sheets_live": "MyInsta ಶೀಟ್‌ಗಳಲ್ಲಿ ಲೈವ್ Glass",
+    "themes.glass.sheets_live_description": "Android 12 ಮತ್ತು ನಂತರದಲ್ಲಿ, ವಿಂಡೋ ಬ್ಲರ್ ಇಲ್ಲದಿರುವಲ್ಲಿ (ಕೆಲವು ಫೋನ್‌ಗಳು, ಬ್ಯಾಟರಿ ಸೇವರ್): MyInsta ಶೀಟ್‌ಗಳು ಬಹುತೇಕ ಅಪಾರದರ್ಶಕವಾಗಿ ಉಳಿಯುವ ಬದಲು ಹಿಂದಿನ ಪರದೆಯ ಲೈವ್ ನಕಲನ್ನು ಮಸುಕಾಗಿಸುತ್ತವೆ. ಶೀಟ್ ತೆರೆದಿರುವಾಗ ಪರದೆ 60 Hz ನಲ್ಲಿ ಚಲಿಸಬಹುದು",
     "themes.glass.stories": "ಸ್ಟೋರಿ ನಿಯಂತ್ರಣಗಳು",
     "themes.glass.summary": "ಪ್ರದೇಶಗಳು, ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಮಸುಕು ಆಯ್ಕೆ ಮಾಡಿ",
     "themes.glass.theme_description": "ಈ ಥೀಮ್‌ನ ಆಯ್ಕೆ ಮಾಡಿದ ಪ್ರದೇಶಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ",

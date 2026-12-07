@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "कोणत्याही Android आवृत्तीवर त्यामागील स्क्रीन ब्लर करतो, Android 12 आणि नंतर लाइव्ह",
     "themes.glass.sheets": "MyInsta शीट",
     "themes.glass.sheets_description": "MyInsta च्या स्वतःच्या शीट आणि मेनू, Instagram च्या शीटपेक्षा वेगळ्या. फोन विंडो ब्लर देत असेल तिथे (Android 12 आणि नंतर) त्या मागील स्क्रीन ब्लर करतात; इतरत्र त्या जवळपास अपारदर्शक राहतात",
+    "themes.glass.sheets_live": "MyInsta शीटवर लाइव्ह Glass",
+    "themes.glass.sheets_live_description": "Android 12 आणि नंतर, जिथे विंडो ब्लर नाही (काही फोन, बॅटरी सेव्‍हर): MyInsta शीट जवळपास अपारदर्शक राहण्याऐवजी त्यांच्या मागील स्क्रीनची लाइव्ह कॉपी ब्लर करतात. शीट उघडी असताना स्क्रीन 60 Hz वर चालू शकते",
     "themes.glass.stories": "स्टोरीची नियंत्रणे",
     "themes.glass.summary": "क्षेत्रे, पारदर्शकता आणि धूसरपणा निवडा",
     "themes.glass.theme_description": "या थीमच्या निवडलेल्या क्षेत्रांना लागू होते",

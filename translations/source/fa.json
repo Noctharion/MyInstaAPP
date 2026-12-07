@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "صفحهٔ پشت آن را تار می‌کند، در هر نسخهٔ Android، و در Android 12 به بالا زنده",
     "themes.glass.sheets": "برگه‌های MyInsta",
     "themes.glass.sheets_description": "برگه‌ها و منوهای خود MyInsta، جدا از Instagram. در گوشی‌هایی که تاری پنجره را دارند (Android 12 به بالا) صفحهٔ پشت آن‌ها را تار می‌کنند؛ در غیر این صورت تقریباً کدر می‌مانند",
+    "themes.glass.sheets_live": "Glass زنده در برگه‌های MyInsta",
+    "themes.glass.sheets_live_description": "در Android 12 به بالا، جایی که تاری پنجره وجود ندارد (برخی گوشی‌ها، بهینه‌سازی باتری): برگه‌های MyInsta به‌جای اینکه تقریباً کدر بمانند، یک نسخهٔ زندهٔ صفحهٔ پشت خود را تار می‌کنند. تا وقتی برگه‌ای باز است، ممکن است صفحه روی 60 Hz کار کند",
     "themes.glass.stories": "کنترل‌های داستان",
     "themes.glass.summary": "انتخاب ناحیه، شفافیت و تاری",
     "themes.glass.theme_description": "روی نواحی انتخاب‌شدهٔ این پوسته اعمال می‌شود",

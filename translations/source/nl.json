@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Vervaagt het scherm erachter op elke Android-versie, live op Android 12 en hoger",
     "themes.glass.sheets": "MyInsta-panelen",
     "themes.glass.sheets_description": "De eigen panelen en menu's van MyInsta, los van die van Instagram. Ze vervagen het scherm erachter waar de telefoon venstervervaging biedt (Android 12 en hoger); elders blijven ze bijna ondoorzichtig",
+    "themes.glass.sheets_live": "Live Glass op MyInsta-panelen",
+    "themes.glass.sheets_live_description": "Op Android 12 en hoger, waar geen venstervervaging is (sommige telefoons, Batterijbesparing): MyInsta-panelen vervagen een live kopie van het scherm erachter in plaats van bijna ondoorzichtig te blijven. Het scherm kan op 60 Hz draaien zolang een paneel open is",
     "themes.glass.stories": "Verhaalbediening",
     "themes.glass.summary": "Kies gebieden, doorzichtigheid en vervaging",
     "themes.glass.theme_description": "Van toepassing op de geselecteerde gebieden van dit thema",

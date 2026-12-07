@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "เบลอหน้าจอด้านหลังบน Android ทุกเวอร์ชัน แบบเรียลไทม์บน Android 12 ขึ้นไป",
     "themes.glass.sheets": "แผ่น MyInsta",
     "themes.glass.sheets_description": "แผ่นและเมนูของ MyInsta เอง แยกจากของ Instagram จะเบลอหน้าจอด้านหลังเมื่อโทรศัพท์รองรับการเบลอหน้าต่าง (Android 12 ขึ้นไป) ส่วนเครื่องอื่นจะเกือบทึบแสง",
+    "themes.glass.sheets_live": "Glass แบบเรียลไทม์บนแผ่น MyInsta",
+    "themes.glass.sheets_live_description": "บน Android 12 ขึ้นไปที่ไม่มีการเบลอหน้าต่าง (โทรศัพท์บางรุ่น โหมดประหยัดแบตเตอรี่) แผ่น MyInsta จะเบลอสำเนาหน้าจอด้านหลังแบบเรียลไทม์ แทนที่จะเกือบทึบแสง หน้าจออาจทำงานที่ 60 Hz ขณะที่แผ่นเปิดอยู่",
     "themes.glass.stories": "ตัวควบคุมสตอรี่",
     "themes.glass.summary": "เลือกพื้นที่ ความโปร่งใส และเบลอ",
     "themes.glass.theme_description": "ใช้กับพื้นที่ที่เลือกของธีมนี้",

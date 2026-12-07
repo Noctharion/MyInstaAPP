@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Desenfoca la pantalla que queda detrás en cualquier versión de Android, en vivo en Android 12 o posterior",
     "themes.glass.sheets": "Hojas de MyInsta",
     "themes.glass.sheets_description": "Las hojas y menús propios de MyInsta, aparte de los de Instagram. Desenfocan la pantalla que queda detrás donde el teléfono ofrece desenfoque de ventana (Android 12 o posterior); en los demás casos se quedan casi opacas",
+    "themes.glass.sheets_live": "Glass en vivo en las hojas de MyInsta",
+    "themes.glass.sheets_live_description": "En Android 12 o posterior, donde no hay desenfoque de ventana (algunos teléfonos, Ahorro de batería): las hojas de MyInsta desenfocan una copia en vivo de la pantalla que queda detrás, en lugar de quedarse casi opacas. La pantalla puede funcionar a 60 Hz mientras hay una hoja abierta",
     "themes.glass.stories": "Controles de historias",
     "themes.glass.summary": "Elegir áreas, transparencia y desenfoque",
     "themes.glass.theme_description": "Se aplica a las áreas seleccionadas de este tema",

@@ -18046,6 +18046,22 @@
       ],
       "placeholders": {}
     },
+    "themes.glass.sheets_live": {
+      "kind": "strings",
+      "context": "Themes / Glass / areas: switch title right under MyInsta sheets. Turns on a live, blurred copy of the screen under MyInsta's own sheets on phones without window blur. Keep it short.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.sheets_live_description": {
+      "kind": "strings",
+      "context": "Themes / Glass / areas: line under the Live glass on MyInsta sheets switch. Window blur is Android's own blur behind a pop-up window; some phones (for example the Galaxy S22) do not offer it, and Battery Saver turns it off. 60 Hz is the screen refresh rate.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
     "themes.glass.stories": {
       "kind": "strings",
       "context": "themes / glass",

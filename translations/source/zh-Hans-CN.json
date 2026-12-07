@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "模糊其后的屏幕，适用于任何 Android 版本，在 Android 12 及以上为实时模糊",
     "themes.glass.sheets": "MyInsta 面板",
     "themes.glass.sheets_description": "MyInsta 自带的面板和菜单，不含 Instagram 的。手机支持窗口模糊时（Android 12 及更高版本）会模糊其后的屏幕，否则几乎不透明",
+    "themes.glass.sheets_live": "MyInsta 面板实时 Glass",
+    "themes.glass.sheets_live_description": "在没有窗口模糊的 Android 12 及更高版本上（部分手机、省电模式），MyInsta 面板会模糊其后屏幕的实时副本，而不是保持几乎不透明。面板打开期间，屏幕可能以 60 Hz 运行",
     "themes.glass.stories": "快拍控件",
     "themes.glass.summary": "选择区域、透明度和模糊",
     "themes.glass.theme_description": "适用于此主题选定的区域",

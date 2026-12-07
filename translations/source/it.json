@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Sfoca lo schermo dietro su qualsiasi versione di Android, in tempo reale da Android 12",
     "themes.glass.sheets": "Fogli di MyInsta",
     "themes.glass.sheets_description": "I fogli e i menu di MyInsta, distinti da quelli di Instagram. Sfocano lo schermo dietro dove il telefono offre la sfocatura della finestra (Android 12 e successivi); altrove restano quasi opachi",
+    "themes.glass.sheets_live": "Glass dal vivo sui fogli di MyInsta",
+    "themes.glass.sheets_live_description": "Da Android 12, dove non c’è la sfocatura della finestra (alcuni telefoni, Risparmio energetico): i fogli di MyInsta sfocano una copia dal vivo dello schermo dietro invece di restare quasi opachi. Lo schermo può funzionare a 60 Hz finché un foglio è aperto",
     "themes.glass.stories": "Controlli delle storie",
     "themes.glass.summary": "Scegli aree, trasparenza e sfocatura",
     "themes.glass.theme_description": "Si applica alle aree selezionate di questo tema",

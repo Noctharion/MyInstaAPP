@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Gjør skjermen bak uskarp på alle Android-versjoner, direkte på Android 12 og nyere",
     "themes.glass.sheets": "MyInsta-ark",
     "themes.glass.sheets_description": "MyInstas egne ark og menyer, atskilt fra Instagrams. De gjør skjermen bak uskarp der telefonen støtter vinduesuskarphet (Android 12 og nyere); ellers er de nesten ugjennomsiktige",
+    "themes.glass.sheets_live": "Live Glass på MyInsta-ark",
+    "themes.glass.sheets_live_description": "På Android 12 og nyere, der det ikke finnes vinduesuskarphet (noen telefoner, Batterisparing): MyInsta-ark gjør en live kopi av skjermen bak seg uskarp i stedet for å være nesten ugjennomsiktige. Skjermen kan kjøre på 60 Hz mens et ark er åpent",
     "themes.glass.stories": "Historiekontroller",
     "themes.glass.summary": "Velg områder, gjennomsiktighet og uskarphet",
     "themes.glass.theme_description": "Gjelder de valgte områdene i dette temaet",

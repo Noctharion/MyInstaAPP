@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Floute l’écran derrière elle sur toutes les versions d’Android, en direct sur Android 12 ou version ultérieure",
     "themes.glass.sheets": "Feuilles MyInsta",
     "themes.glass.sheets_description": "Les feuilles et menus propres à MyInsta, distincts de ceux d’Instagram. Ils floutent l’écran derrière eux là où le téléphone propose le flou de fenêtre (Android 12 ou version ultérieure) ; ailleurs, ils restent presque opaques",
+    "themes.glass.sheets_live": "Glass en direct sur les feuilles MyInsta",
+    "themes.glass.sheets_live_description": "Sur Android 12 ou version ultérieure, où il n’y a pas de flou de fenêtre (certains téléphones, Économiseur de batterie) : les feuilles MyInsta floutent une copie en direct de l’écran derrière elles au lieu de rester presque opaques. L’écran peut passer à 60 Hz tant qu’une feuille est ouverte",
     "themes.glass.stories": "Commandes des stories",
     "themes.glass.summary": "Choisir les zones, la transparence et le flou",
     "themes.glass.theme_description": "S’applique aux zones sélectionnées de ce thème",

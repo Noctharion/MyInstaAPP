@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Rozmywa ekran za nim w dowolnej wersji Androida, na żywo w Androidzie 12 i nowszym",
     "themes.glass.sheets": "Panele MyInsta",
     "themes.glass.sheets_description": "Własne panele i menu MyInsta, bez menu Instagrama. Rozmywają ekran za sobą tam, gdzie telefon oferuje rozmycie okien (Android 12 i nowszy); gdzie indziej pozostają prawie nieprzezroczyste",
+    "themes.glass.sheets_live": "Glass na żywo w panelach MyInsta",
+    "themes.glass.sheets_live_description": "W Androidzie 12 i nowszym, gdzie nie ma rozmycia okien (niektóre telefony, Oszczędzanie baterii): panele MyInsta rozmywają kopię ekranu za sobą na żywo zamiast pozostawać prawie nieprzezroczyste. Ekran może działać w 60 Hz, gdy panel jest otwarty",
     "themes.glass.stories": "Elementy sterujące relacjami",
     "themes.glass.summary": "Wybierz sekcje, przezroczystość i rozmycie",
     "themes.glass.theme_description": "Dotyczy wybranych sekcji tego motywu",

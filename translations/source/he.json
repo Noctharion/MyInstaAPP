@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "מטשטש את המסך שמאחוריו בכל גרסת Android, בזמן אמת ב־Android 12 ומעלה",
     "themes.glass.sheets": "גיליונות MyInsta",
     "themes.glass.sheets_description": "הגיליונות והתפריטים של MyInsta עצמה, ללא אלה של Instagram. הם מטשטשים את המסך שמאחוריהם כשהטלפון מציע טשטוש חלונות (Android 12 ומעלה); בשאר המקרים הם נשארים כמעט אטומים",
+    "themes.glass.sheets_live": "Glass חי בגיליונות MyInsta",
+    "themes.glass.sheets_live_description": "ב־Android 12 ומעלה, כשאין טשטוש חלונות (בחלק מהטלפונים, חיסכון בסוללה): גיליונות MyInsta מטשטשים עותק חי של המסך שמאחוריהם במקום להישאר כמעט אטומים. המסך עשוי לפעול ב־60 Hz בזמן שגיליון פתוח",
     "themes.glass.stories": "פקדי סטורי",
     "themes.glass.summary": "בחירת אזורים, שקיפות וטשטוש",
     "themes.glass.theme_description": "חל על האזורים שנבחרו בערכת הנושא הזאת",

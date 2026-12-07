@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Desfoca a tela por trás em qualquer versão do Android, em tempo real no Android 12 ou posterior",
     "themes.glass.sheets": "Painéis do MyInsta",
     "themes.glass.sheets_description": "Os painéis e menus do próprio MyInsta, à parte os do Instagram. Desfocam a tela por trás onde o celular oferece desfoque de janela (Android 12 ou posterior); nos outros casos ficam quase opacos",
+    "themes.glass.sheets_live": "Glass ao vivo nos painéis do MyInsta",
+    "themes.glass.sheets_live_description": "No Android 12 ou posterior, onde não há desfoque de janela (alguns celulares, Economia de bateria): os painéis do MyInsta desfocam uma cópia ao vivo da tela por trás, em vez de ficarem quase opacos. A tela pode funcionar a 60 Hz enquanto um painel está aberto",
     "themes.glass.stories": "Controles dos Stories",
     "themes.glass.summary": "Escolher áreas, transparência e desfoque",
     "themes.glass.theme_description": "Aplica-se às áreas selecionadas deste tema",

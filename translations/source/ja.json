@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "背後の画面をぼかします。どのAndroidバージョンでも使え、Android 12以降ではリアルタイムです",
     "themes.glass.sheets": "MyInstaのシート",
     "themes.glass.sheets_description": "MyInsta独自のシートとメニューで、Instagramのものは含みません。端末がウィンドウぼかしに対応している場合（Android 12以降）は背後の画面をぼかし、それ以外ではほぼ不透明のままです",
+    "themes.glass.sheets_live": "MyInstaのシートでライブGlass",
+    "themes.glass.sheets_live_description": "ウィンドウぼかしが使えないAndroid 12以降（一部の端末、バッテリー セーバー）では、MyInstaのシートはほぼ不透明のままではなく、背後の画面のライブコピーをぼかします。シートを開いている間、画面は60 Hzで動作することがあります",
     "themes.glass.stories": "ストーリーズのコントロール",
     "themes.glass.summary": "適用領域、透明度、ぼかしを選択",
     "themes.glass.theme_description": "このテーマで選択した領域に適用します",

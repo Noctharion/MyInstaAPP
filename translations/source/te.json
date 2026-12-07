@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "వెనుక ఉన్న స్క్రీన్‌ను బ్లర్ చేస్తుంది, ఏ Android వెర్షన్‌లోనైనా; Android 12, ఆ తర్వాత వెర్షన్‌లలో లైవ్‌లో",
     "themes.glass.sheets": "MyInsta షీట్‌లు",
     "themes.glass.sheets_description": "Instagram వాటిని మినహాయించి MyInsta సొంత షీట్‌లు, మెనూలు. ఫోన్ విండో బ్లర్‌ను అందించే చోట (Android 12, ఆ తర్వాత) అవి వెనుక ఉన్న స్క్రీన్‌ను బ్లర్ చేస్తాయి; ఇతర చోట్ల దాదాపు అపారదర్శకంగా ఉంటాయి",
+    "themes.glass.sheets_live": "MyInsta షీట్‌లపై లైవ్ Glass",
+    "themes.glass.sheets_live_description": "Android 12, ఆ తర్వాత వెర్షన్‌లలో, విండో బ్లర్ లేని చోట (కొన్ని ఫోన్‌లు, బ్యాటరీ సేవర్): MyInsta షీట్‌లు దాదాపు అపారదర్శకంగా ఉండకుండా, వాటి వెనుక ఉన్న స్క్రీన్ లైవ్ కాపీని బ్లర్ చేస్తాయి. షీట్ తెరిచి ఉన్నప్పుడు స్క్రీన్ 60 Hz వద్ద నడవవచ్చు",
     "themes.glass.stories": "స్టోరీ నియంత్రణలు",
     "themes.glass.summary": "ప్రాంతాలు, పారదర్శకత, మసకను ఎంచుకోండి",
     "themes.glass.theme_description": "ఈ థీమ్‌లో ఎంచుకున్న ప్రాంతాలకు వర్తిస్తుంది",

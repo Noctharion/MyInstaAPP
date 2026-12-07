@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Mengaburkan skrin di belakangnya pada mana-mana versi Android, secara langsung pada Android 12 dan lebih baharu",
     "themes.glass.sheets": "Helaian MyInsta",
     "themes.glass.sheets_description": "Helaian dan menu MyInsta sendiri, selain daripada milik Instagram. Ia mengaburkan skrin di belakangnya jika telefon menawarkan kekaburan tetingkap (Android 12 dan lebih baharu); di tempat lain ia kekal hampir legap",
+    "themes.glass.sheets_live": "Glass langsung pada helaian MyInsta",
+    "themes.glass.sheets_live_description": "Pada Android 12 dan lebih baharu, jika tiada kekaburan tetingkap (sesetengah telefon, Penjimat Bateri): helaian MyInsta mengaburkan salinan langsung skrin di belakangnya dan bukannya kekal hampir legap. Skrin mungkin berjalan pada 60 Hz semasa helaian dibuka",
     "themes.glass.stories": "Kawalan Cerita",
     "themes.glass.summary": "Pilih kawasan, ketelusan dan kekaburan",
     "themes.glass.theme_description": "Terpakai pada kawasan dipilih bagi tema ini",

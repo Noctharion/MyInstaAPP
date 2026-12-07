@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Vervaag die skerm daaragter op enige Android-weergawe, regstreeks op Android 12 en later",
     "themes.glass.sheets": "MyInsta-blaaie",
     "themes.glass.sheets_description": "MyInsta se eie blaaie en kieslyste, apart van Instagram s'n. Hulle vervaag die skerm daaragter waar die foon venstervervaging bied (Android 12 en later); elders bly hulle byna ondeursigtig",
+    "themes.glass.sheets_live": "Regstreekse Glass op MyInsta-blaaie",
+    "themes.glass.sheets_live_description": "Op Android 12 en later, waar daar geen venstervervaging is (sommige foons, Batterybespaarder): MyInsta-blaaie vervaag 'n regstreekse kopie van die skerm agter hulle in plaas daarvan om byna ondeursigtig te bly. Die skerm kan op 60 Hz loop terwyl 'n blad oop is",
     "themes.glass.stories": "Story-kontroles",
     "themes.glass.summary": "Kies gebiede, deursigtigheid en vervaging",
     "themes.glass.theme_description": "Geld vir die gekose gebiede van hierdie tema",

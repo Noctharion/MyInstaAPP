@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Замућује екран иза себе на било којој верзији Android-а, уживо на Android-у 12 и новијем",
     "themes.glass.sheets": "MyInsta панели",
     "themes.glass.sheets_description": "Сопствени панели и менији MyInsta, одвојено од Instagram менија. Замућују екран иза себе где телефон нуди замућење прозора (Android 12 и новији); другде остају скоро непрозирни",
+    "themes.glass.sheets_live": "Glass уживо на MyInsta панелима",
+    "themes.glass.sheets_live_description": "На Android-у 12 и новијем, где нема замућења прозора (неки телефони, Уштеда батерије): MyInsta панели замућују копију екрана иза себе уживо уместо да остану скоро непрозирни. Екран може да ради на 60 Hz док је панел отворен",
     "themes.glass.stories": "Контроле прича",
     "themes.glass.summary": "Изаберите области, провидност и замућење",
     "themes.glass.theme_description": "Примењује се на изабране области ове теме",

@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Elmossa a mögötte lévő képernyőt bármely Androidverzión, élőben Android 12-től",
     "themes.glass.sheets": "MyInsta-panelek",
     "themes.glass.sheets_description": "A MyInsta saját panelei és menüi, az Instagramétól eltekintve. Elmossák a mögöttük lévő képernyőt, ahol a telefon támogatja az ablakelmosást (Android 12 és újabb); máshol szinte átlátszatlanok maradnak",
+    "themes.glass.sheets_live": "Élő Glass a MyInsta-paneleken",
+    "themes.glass.sheets_live_description": "Android 12-től, ahol nincs ablakelmosás (egyes telefonok, Akkumulátorkímélő mód): a MyInsta-panelek a mögöttük lévő képernyő élő másolatát mossák el ahelyett, hogy szinte átlátszatlanok maradnának. A képernyő 60 Hz-en futhat, amíg egy panel nyitva van",
     "themes.glass.stories": "Történetek vezérlői",
     "themes.glass.summary": "Területek, átlátszóság és elmosás kiválasztása",
     "themes.glass.theme_description": "E téma kiválasztott területeire érvényes",

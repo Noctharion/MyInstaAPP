@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Mengaburkan layar di belakangnya di semua versi Android, secara langsung di Android 12 dan lebih baru",
     "themes.glass.sheets": "Lembar MyInsta",
     "themes.glass.sheets_description": "Lembar dan menu MyInsta sendiri, terpisah dari Instagram. Lembar ini memburamkan layar di belakangnya jika ponsel menyediakan blur jendela (Android 12 dan lebih baru); di tempat lain tetap hampir tidak transparan",
+    "themes.glass.sheets_live": "Glass langsung di lembar MyInsta",
+    "themes.glass.sheets_live_description": "Di Android 12 dan lebih baru, jika tidak ada blur jendela (beberapa ponsel, Penghemat Baterai): lembar MyInsta memburamkan salinan langsung layar di belakangnya, bukan tetap hampir tidak transparan. Layar bisa berjalan pada 60 Hz selama lembar terbuka",
     "themes.glass.stories": "Kontrol Cerita",
     "themes.glass.summary": "Pilih area, transparansi, dan pemburaman",
     "themes.glass.theme_description": "Berlaku untuk area terpilih pada tema ini",

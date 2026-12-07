@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "যেকোনো Android সংস্করণে এর পেছনের স্ক্রিন ব্লার করে, Android 12 ও পরের সংস্করণে লাইভ",
     "themes.glass.sheets": "MyInsta শিট",
     "themes.glass.sheets_description": "MyInsta-র নিজের শিট ও মেনু, Instagram-এর শিট ছাড়া। ফোনে উইন্ডো ব্লার থাকলে (Android 12 ও পরের সংস্করণ) এগুলি পেছনের স্ক্রিন ব্লার করে; অন্য ক্ষেত্রে প্রায় অস্বচ্ছ থাকে",
+    "themes.glass.sheets_live": "MyInsta শিটে লাইভ Glass",
+    "themes.glass.sheets_live_description": "Android 12 ও পরের সংস্করণে, যেখানে উইন্ডো ব্লার নেই (কিছু ফোন, ব্যাটারি সেভার): MyInsta শিট প্রায় অস্বচ্ছ থাকার বদলে পেছনের স্ক্রিনের একটি লাইভ কপি ব্লার করে। শিট খোলা থাকলে স্ক্রিন 60 Hz-এ চলতে পারে",
     "themes.glass.stories": "স্টোরির নিয়ন্ত্রণ",
     "themes.glass.summary": "এলাকা, স্বচ্ছতা ও ঝাপসা বাছুন",
     "themes.glass.theme_description": "এই থিমের বাছা এলাকায় প্রযোজ্য",

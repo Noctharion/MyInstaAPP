@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Sumentaa taustalla olevan näytön kaikissa Android-versioissa, reaaliajassa Android 12:ssa ja uudemmissa",
     "themes.glass.sheets": "MyInsta-paneelit",
     "themes.glass.sheets_description": "MyInstan omat paneelit ja valikot, ei Instagramin. Ne sumentavat taustalla olevan näytön, jos puhelin tarjoaa ikkunasumennuksen (Android 12 ja uudemmat); muulloin ne pysyvät lähes peittävinä",
+    "themes.glass.sheets_live": "Live-Glass MyInsta-paneeleissa",
+    "themes.glass.sheets_live_description": "Android 12:ssa ja uudemmissa, joissa ikkunasumennusta ei ole (jotkin puhelimet, Virransäästö): MyInsta-paneelit sumentavat taustallaan olevan näytön live-kopion sen sijaan, että pysyisivät lähes peittävinä. Näyttö voi toimia 60 Hz:llä, kun paneeli on auki",
     "themes.glass.stories": "Tarinoiden säätimet",
     "themes.glass.summary": "Valitse alueet, läpinäkyvyys ja sumennus",
     "themes.glass.theme_description": "Koskee tämän teeman valittuja alueita",

@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Rozostrí obrazovku za ňou v ktorejkoľvek verzii Androidu, naživo od Androidu 12",
     "themes.glass.sheets": "Panely MyInsta",
     "themes.glass.sheets_description": "Vlastné panely a ponuky MyInsta, bez ponúk Instagramu. Rozostrujú obrazovku za sebou tam, kde telefón ponúka rozostrenie okien (Android 12 a novší); inde zostávajú takmer nepriehľadné",
+    "themes.glass.sheets_live": "Živý Glass v paneloch MyInsta",
+    "themes.glass.sheets_live_description": "Na Androide 12 a novšom, kde nie je rozostrenie okien (niektoré telefóny, Šetrič batérie): panely MyInsta rozostrujú živú kópiu obrazovky za sebou, namiesto toho aby zostávali takmer nepriehľadné. Obrazovka môže bežať na 60 Hz, kým je panel otvorený",
     "themes.glass.stories": "Ovládanie príbehov",
     "themes.glass.summary": "Vyberte oblasti, priehľadnosť a rozmazanie",
     "themes.glass.theme_description": "Platí pre vybrané oblasti tohto motívu",

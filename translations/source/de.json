@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Zeichnet den Hintergrund auf jeder Android-Version weich, live ab Android 12",
     "themes.glass.sheets": "MyInsta-Panels",
     "themes.glass.sheets_description": "Die eigenen Panels und Menüs von MyInsta, getrennt von denen von Instagram. Sie zeichnen den Bildschirm dahinter weich, wo das Smartphone Fenster-Weichzeichnung bietet (Android 12 und neuer); anderswo bleiben sie fast deckend",
+    "themes.glass.sheets_live": "Live-Glass auf MyInsta-Panels",
+    "themes.glass.sheets_live_description": "Ab Android 12, wo es keine Fenster-Weichzeichnung gibt (manche Smartphones, Energiesparmodus): MyInsta-Panels zeichnen eine Live-Kopie des Bildschirms dahinter weich, statt fast deckend zu bleiben. Der Bildschirm kann mit 60 Hz laufen, solange ein Panel geöffnet ist",
     "themes.glass.stories": "Story-Bedienelemente",
     "themes.glass.summary": "Wähle Bereiche, Transparenz und Weichzeichnung",
     "themes.glass.theme_description": "Gilt für die ausgewählten Bereiche dieses Designs",

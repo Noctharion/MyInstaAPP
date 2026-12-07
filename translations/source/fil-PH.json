@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Bina-blur nito ang screen sa likod, sa anumang bersyon ng Android, live sa Android 12 at mas bago",
     "themes.glass.sheets": "Mga sheet ng MyInsta",
     "themes.glass.sheets_description": "Ang sariling mga sheet at menu ng MyInsta, hiwalay sa mga sheet at menu ng Instagram. Pinapalabo nila ang screen sa likod nila kung may window blur ang telepono (Android 12 at mas bago); sa iba, halos opaque ang mga ito",
+    "themes.glass.sheets_live": "Live Glass sa mga sheet ng MyInsta",
+    "themes.glass.sheets_live_description": "Sa Android 12 at mas bago, kung saan walang window blur (ilang telepono, Pantipid ng Baterya): pinapalabo ng mga sheet ng MyInsta ang live na kopya ng screen sa likod nila sa halip na manatiling halos opaque. Maaaring tumakbo ang screen sa 60 Hz habang nakabukas ang isang sheet",
     "themes.glass.stories": "Mga kontrol ng Story",
     "themes.glass.summary": "Pumili ng mga bahagi, transparency at paglabo",
     "themes.glass.theme_description": "Nalalapat sa napiling mga bahagi ng temang ito",

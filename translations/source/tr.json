@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Arkasındaki ekranı her Android sürümünde bulanıklaştırır, Android 12 ve sonrasında canlı olarak",
     "themes.glass.sheets": "MyInsta panelleri",
     "themes.glass.sheets_description": "MyInsta'nın kendi panelleri ve menüleri, Instagram'ınkiler hariç. Telefon pencere bulanıklığı sunuyorsa (Android 12 ve sonrası) arkalarındaki ekranı bulanıklaştırır; aksi halde neredeyse opak kalır",
+    "themes.glass.sheets_live": "MyInsta panellerinde canlı Glass",
+    "themes.glass.sheets_live_description": "Pencere bulanıklığının olmadığı Android 12 ve sonrasında (bazı telefonlar, Pil Tasarrufu): MyInsta panelleri neredeyse opak kalmak yerine arkalarındaki ekranın canlı bir kopyasını bulanıklaştırır. Panel açıkken ekran 60 Hz'de çalışabilir",
     "themes.glass.stories": "Hikâye denetimleri",
     "themes.glass.summary": "Alanları, saydamlığı ve bulanıklığı seç",
     "themes.glass.theme_description": "Bu temanın seçilen alanlarına uygulanır",

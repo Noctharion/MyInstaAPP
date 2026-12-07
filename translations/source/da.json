@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Slører skærmen bagved på alle Android-versioner, i realtid på Android 12 og senere",
     "themes.glass.sheets": "MyInsta-ark",
     "themes.glass.sheets_description": "MyInstas egne ark og menuer, adskilt fra Instagrams. De slører skærmen bag sig, hvor telefonen tilbyder vinduessløring (Android 12 og senere); andre steder er de næsten uigennemsigtige",
+    "themes.glass.sheets_live": "Live Glass på MyInsta-ark",
+    "themes.glass.sheets_live_description": "På Android 12 og senere, hvor der ikke er vinduessløring (nogle telefoner, Batterisparefunktion): MyInsta-ark slører en live kopi af skærmen bag sig i stedet for at forblive næsten uigennemsigtige. Skærmen kan køre med 60 Hz, mens et ark er åbent",
     "themes.glass.stories": "Historiebetjening",
     "themes.glass.summary": "Vælg områder, gennemsigtighed og sløring",
     "themes.glass.theme_description": "Gælder de valgte områder i dette tema",

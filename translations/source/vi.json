@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "Làm mờ màn hình phía sau, trên mọi phiên bản Android, trực tiếp trên Android 12 trở lên",
     "themes.glass.sheets": "Bảng MyInsta",
     "themes.glass.sheets_description": "Các bảng và menu riêng của MyInsta, tách khỏi của Instagram. Chúng làm mờ màn hình phía sau khi điện thoại hỗ trợ làm mờ cửa sổ (Android 12 trở lên); ở nơi khác chúng gần như đục",
+    "themes.glass.sheets_live": "Glass trực tiếp trên bảng MyInsta",
+    "themes.glass.sheets_live_description": "Trên Android 12 trở lên, khi không có làm mờ cửa sổ (một số điện thoại, Trình tiết kiệm pin): các bảng MyInsta làm mờ bản sao trực tiếp của màn hình phía sau thay vì gần như đục. Màn hình có thể chạy ở 60 Hz khi một bảng đang mở",
     "themes.glass.stories": "Điều khiển Tin",
     "themes.glass.summary": "Chọn vùng, độ trong suốt và làm mờ",
     "themes.glass.theme_description": "Áp dụng cho vùng đã chọn của giao diện này",

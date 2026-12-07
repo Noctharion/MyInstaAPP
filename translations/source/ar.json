@@ -2271,6 +2271,8 @@
     "themes.glass.sharesheet_description": "يموّه الشاشة خلفه في أي إصدار من Android، وفي الوقت الفعلي على Android 12 فأحدث",
     "themes.glass.sheets": "أوراق MyInsta",
     "themes.glass.sheets_description": "أوراق MyInsta وقوائمها الخاصة، دون أوراق Instagram. تُموّه الشاشة خلفها حيث يوفر الهاتف تمويه النوافذ (Android 12 فأحدث)؛ وفي غير ذلك تبقى شبه معتمة",
+    "themes.glass.sheets_live": "Glass المباشر على أوراق MyInsta",
+    "themes.glass.sheets_live_description": "على Android 12 فأحدث، حيث لا يوجد تمويه للنوافذ (بعض الهواتف، توفير شحن البطارية): تُموّه أوراق MyInsta نسخة مباشرة من الشاشة خلفها بدل أن تبقى شبه معتمة. قد تعمل الشاشة بتردد 60 Hz أثناء فتح ورقة",
     "themes.glass.stories": "عناصر التحكم في القصص",
     "themes.glass.summary": "اختيار المناطق والشفافية والتمويه",
     "themes.glass.theme_description": "ينطبق على المناطق المحددة في هذه السمة",
