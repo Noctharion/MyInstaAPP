@@ -3342,6 +3342,56 @@
       ],
       "placeholders": {}
     },
+    "media.download.age.days": {
+      "kind": "strings",
+      "context": "Download sheet header of a story: how old it is in days (@user · 2 d), short as Instagram writes it over a story. count is a whole number.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.download.age.hours": {
+      "kind": "strings",
+      "context": "Download sheet header of a story: how old it is in hours (@user · 2 h), short as Instagram writes it over a story. count is a whole number.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.download.age.minutes": {
+      "kind": "strings",
+      "context": "Download sheet header of a story: how old it is in minutes (@user · 5 min), short as Instagram writes it over a story. count is a whole number.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.download.all_qualities": {
+      "kind": "strings",
+      "context": "Download sheet › Quality: accent action at the end of the section name that lists every video file in place; count is how many files there are.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.download.all_sizes": {
+      "kind": "strings",
+      "context": "Download sheet › Quality of a photo: accent action that lists every size Instagram sent; count is how many there are.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
     "media.download.already": {
       "kind": "strings",
       "context": "media / download",
@@ -3398,13 +3448,15 @@
       ],
       "placeholders": {}
     },
-    "media.download.best": {
+    "media.download.bitrate": {
       "kind": "strings",
-      "context": "media / download",
+      "context": "Download sheet: bitrate of a video file in megabits per second, after its codec (AV1 · 1.64 Mbps). bitrate is a number already formatted for the language.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadPresentation.java"
       ],
-      "placeholders": {}
+      "placeholders": {
+        "bitrate": "Runtime value: bitrate. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
     },
     "media.download.cancel": {
       "kind": "strings",
@@ -3413,6 +3465,263 @@
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadService.java"
       ],
       "placeholders": {}
+    },
+    "media.download.collections": {
+      "kind": "plurals",
+      "context": "Download settings sheet › Manage collections: how many collections there are (3 collections · Last used first is off).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.download.count": {
+      "kind": "plurals",
+      "context": "Download sheet header of a carousel or highlight: @user · how many items it has.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
+    },
+    "media.download.edit": {
+      "kind": "strings",
+      "context": "Download sheet › Selected items: action at the end of an item row that opens that item's own choices.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.fewer": {
+      "kind": "strings",
+      "context": "Download sheet › Quality: closes the full list opened by All qualities / All sizes.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.follows_video": {
+      "kind": "strings",
+      "context": "Download sheet, one carousel item's choices: note under the video quality when First frame is also checked.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.item_help": {
+      "kind": "strings",
+      "context": "Subtitle of the sheet that edits one carousel item (what to save and its quality). Apply keeps the changes, Cancel discards them.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.item_short": {
+      "kind": "strings",
+      "context": "Download sheet › Selected items: title of a chosen carousel item's row, its number then its kind (2 · Video).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "number": "Runtime value: number. Keep the name intact; move the placeholder to fit the translated sentence.",
+        "kind": "Runtime value: kind. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.download.myinsta_folder": {
+      "kind": "strings",
+      "context": "Download sheet › Save to: first chip, the usual download folder rather than a collection.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.new_collection": {
+      "kind": "strings",
+      "context": "Download sheet › Save to: last chip, after a plus sign, that creates a collection. One short word; TalkBack reads media.collection.new instead.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.on_screen": {
+      "kind": "strings",
+      "maxLength": 11,
+      "context": "Download sheet carousel grid: pill on the picture of the item that is on screen now. Bold 10 sp in a 3-column grid, beside the play mark of a video: about 58 dp of text on a 360 dp phone (4 and 5 columns show an eye instead).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.order": {
+      "kind": "strings",
+      "context": "Download sheet carousel grid with the advanced menu: note under the selection counter.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.order_best": {
+      "kind": "strings",
+      "context": "Download sheet carousel grid without the advanced menu: note under the selection counter.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.pick.best": {
+      "kind": "strings",
+      "maxLength": 19,
+      "context": "Download sheet: the file with the most pixels, then the highest bitrate. Also one half of the two-part control Best quality | Most compatible: 14 sp, medium and with a check mark when chosen, about 154 dp on a 360 dp phone.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.pick.compatible": {
+      "kind": "strings",
+      "maxLength": 19,
+      "context": "Download sheet: the best H.264 file, which plays in every gallery and editor. Also the other half of Best quality | Most compatible.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.pick.smallest": {
+      "kind": "strings",
+      "context": "Download sheet: the file with the fewest pixels, to save space.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.pill.best": {
+      "kind": "strings",
+      "maxLength": 11,
+      "context": "Download sheet › All qualities: pill after the resolution of the Best quality file. Bold 11 sp beside a resolution and a size: about 65 dp on a 360 dp phone.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.pill.compatible": {
+      "kind": "strings",
+      "maxLength": 11,
+      "context": "Download sheet › All qualities: pill after the resolution of the Most compatible file. Same slot as media.download.pill.best.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.post_date_off": {
+      "kind": "strings",
+      "context": "Download settings sheet: second line under Keep original post date while the switch is off.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.post_date_on": {
+      "kind": "strings",
+      "context": "Download settings sheet: second line under Keep original post date while the switch is on.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.recent_off": {
+      "kind": "strings",
+      "context": "Download settings sheet › Manage collections: after the number of collections (3 collections · Last used first is off). Last used first is the setting that puts the collection used last on top.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.recent_on": {
+      "kind": "strings",
+      "context": "Download settings sheet › Manage collections: after the number of collections (3 collections · Last used first is on). Last used first is the setting that puts the collection used last on top.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.reel": {
+      "kind": "strings",
+      "context": "Kind of media in the download sheet header and item names (Item 2 · Reel).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.save_to": {
+      "kind": "strings",
+      "context": "Download sheet: section name over the MyInsta folder and the collections chips.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.selected": {
+      "kind": "strings",
+      "context": "Download sheet carousel grid: how many items are chosen out of all of them.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence.",
+        "total": "Runtime value: total. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "media.download.selected_items": {
+      "kind": "strings",
+      "context": "Download sheet carousel grid with the advanced menu: section name over the chosen items, each with Edit.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.selected_videos": {
+      "kind": "strings",
+      "context": "Download sheet carousel grid with the advanced menu: section name over Best quality | Most compatible, applied to every chosen video.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.settings": {
+      "kind": "strings",
+      "context": "Download sheet: row at the end that opens a small sheet with the settings that change every download.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.settings_help": {
+      "kind": "strings",
+      "context": "Subtitle of the small Download settings sheet.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.settings_summary": {
+      "kind": "strings",
+      "context": "Download sheet: second line of the Download settings row.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.show_all": {
+      "kind": "strings",
+      "context": "Download sheet › Selected items: shows every chosen item after the first three; count is how many there are.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: count. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
     },
     "media.download.speed": {
       "kind": "strings",
@@ -3442,14 +3751,6 @@
       ],
       "placeholders": {}
     },
-    "media.download.carousel.advanced": {
-      "kind": "strings",
-      "context": "media / download / carousel",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
-      ],
-      "placeholders": {}
-    },
     "media.download.carousel.best": {
       "kind": "strings",
       "context": "media / download / carousel",
@@ -3463,14 +3764,6 @@
       "context": "media / download",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadService.java"
-      ],
-      "placeholders": {}
-    },
-    "media.download.choose": {
-      "kind": "strings",
-      "context": "media / download",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
       ],
       "placeholders": {}
     },
@@ -3537,23 +3830,6 @@
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
       ],
       "placeholders": {}
-    },
-    "media.download.current": {
-      "kind": "strings",
-      "context": "media / download",
-      "sources": [],
-      "placeholders": {}
-    },
-    "media.download.current_item": {
-      "kind": "strings",
-      "context": "media / download",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
-      ],
-      "placeholders": {
-        "kind": "Runtime value: kind. Keep the name intact; move the placeholder to fit the translated sentence.",
-        "number": "Runtime value: number. Keep the name intact; move the placeholder to fit the translated sentence."
-      }
     },
     "media.download.dimensions": {
       "kind": "strings",
@@ -3914,14 +4190,6 @@
       ],
       "placeholders": {}
     },
-    "media.download.quality_accessibility": {
-      "kind": "strings",
-      "context": "media / download",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
-      ],
-      "placeholders": {}
-    },
     "media.download.read": {
       "kind": "strings",
       "context": "media / download",
@@ -4162,6 +4430,22 @@
     "media.download.video_help": {
       "kind": "strings",
       "context": "media / download",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.video_quality": {
+      "kind": "strings",
+      "context": "Download sheet: Quality section name when the video is saved with other outputs (First frame, Audio only).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
+      ],
+      "placeholders": {}
+    },
+    "media.download.what": {
+      "kind": "strings",
+      "context": "Download sheet: section name over the output chips (Video, Original cover, First frame, Audio only).",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/download/DownloadSheet.java"
       ],
@@ -9400,7 +9684,7 @@
     },
     "settings.typing_alerts.summary": {
       "kind": "strings",
-      "context": "Summary of the toggle that shows a toast when someone starts typing to you (Instagram open only, read-only, per person in the chat options). Derived from the Node summary.",
+      "context": "Summary of the toggle that shows a toast when someone starts typing to you (Instagram open only, read-only, per person on their Chat activity page or from the chat options). Derived from the Node summary.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],
@@ -9416,7 +9700,7 @@
     },
     "settings.online_alerts.summary": {
       "kind": "strings",
-      "context": "Summary of the toggle that shows a toast when someone you talk to comes online (Instagram open only, read-only, per person in the chat options). Derived from the Node summary.",
+      "context": "Summary of the toggle that shows a toast when someone comes online (Instagram open only, read-only, per person on their Chat activity page or from the chat options). Derived from the Node summary.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],
@@ -9432,7 +9716,7 @@
     },
     "settings.activity_alerts_chosen_only.summary": {
       "kind": "strings",
-      "context": "Summary of the toggle that limits typing/online alerts to people turned on in a chat's options (⋮). Derived from the Node summary.",
+      "context": "Summary of the toggle that limits the chat activity log and its alerts to chosen people. Derived from the Node summary.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],
@@ -9440,7 +9724,7 @@
     },
     "settings.activity_alerts_chosen_only.title": {
       "kind": "strings",
-      "context": "Name of the toggle that limits typing/online alerts to chosen people. Derived from the Node title.",
+      "context": "Name of the toggle that limits the chat activity log and its alerts to chosen people. Derived from the Node title.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],
@@ -10991,6 +11275,32 @@
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
       ],
       "placeholders": {}
+    },
+    "settings.exact_post_date_reels.title": {
+      "kind": "strings",
+      "context": "settings / appearance / date and time: name of the toggle that shows a Reel's exact date and time on its own line below the caption in the Reels viewer. Off by default; it needs Exact dates and times.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.exact_post_date_reels.summary": {
+      "kind": "strings",
+      "context": "settings / appearance / date and time: In Reels, show the exact date and time on a line below the caption, without opening it. 'Opening' the caption means tapping it to expand the full text.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.exact_post_date_reels.requires": {
+      "kind": "strings",
+      "context": "Date and time: toast when the greyed Reels date row is tapped while Exact dates and times is off. {title} is that option's name.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {
+        "title": "Runtime value: title. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
     },
     "settings.post_date_format.title": {
       "kind": "strings",
@@ -13913,6 +14223,22 @@
       ],
       "placeholders": {}
     },
+    "settings.reels_comments_glass.summary": {
+      "kind": "strings",
+      "context": "Settings / Reels / Comments: what the switch does. The Reels comments sheet itself is unchanged; it opens over the full-screen Reel, which keeps playing behind a frosted panel (blurred and see-through), instead of Instagram's layout where the video shrinks into the space above the comments. Only on phone-size screens; on tablets and unfolded foldables the comments stay as Instagram shows them.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.reels_comments_glass.title": {
+      "kind": "strings",
+      "context": "Settings / Reels / Comments: switch title. Reels comments open on top of the playing video.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.reels_pinch_zoom.summary": {
       "kind": "strings",
       "context": "settings / reels_pinch_zoom",
@@ -13957,6 +14283,38 @@
       "kind": "strings",
       "context": "settings / reels_transparent_status_bar",
       "sources": [],
+      "placeholders": {}
+    },
+    "settings.reels_fit_video.summary": {
+      "kind": "strings",
+      "context": "Settings / Reels / Playback: what the switch does. Off: Instagram crops or zooms a Reel to fill the screen, cutting its sides (text written on the video can lose letters). On: the whole video shows, fitted to the screen's width and centred, with black bars above and below when its shape differs. With the separate Full screen Reels switch the system bars are hidden too, so the video can be larger.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.reels_fit_video.title": {
+      "kind": "strings",
+      "context": "Settings / Reels / Playback: switch title. Show each Reel whole, without cropping or zooming it to fill the screen.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.reels_hide_bar.summary": {
+      "kind": "strings",
+      "context": "Settings / Reels / Playback: summary of a link row (no switch of its own) that opens Navigation › Motion. There, Instagram's own navigation bar and the Glass navbar each have a \"Hide the bar on Reels\" switch: scrolling Reels hides the whole bar so the video fills the screen. The Glass navbar's switch only works with \"Compact while scrolling\" on. Use the same names as those settings: Navigation, Motion, Glass navbar, Compact while scrolling.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.reels_hide_bar.title": {
+      "kind": "strings",
+      "context": "Settings / Reels / Playback: title of a link row that opens the \"Hide the bar on Reels\" switches in Navigation › Motion. Same words as navigation.appearance.compact_reels.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
       "placeholders": {}
     },
     "settings.reels_settings.summary": {
@@ -14126,6 +14484,14 @@
       "placeholders": {}
     },
     "settings.restart.action": {
+      "kind": "strings",
+      "context": "settings / restart",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.restart.changes_help": {
       "kind": "strings",
       "context": "settings / restart",
       "sources": [
@@ -17659,6 +18025,22 @@
     "themes.glass.sharesheet_description": {
       "kind": "strings",
       "context": "themes / glass",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.sheets": {
+      "kind": "strings",
+      "context": "Themes / Glass / areas: switch title. MyInsta's own pop-up sheets and menus (Download, Analyzer, History, Unsent, text selection, playback quality), not Instagram's menus. Keep it short.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.sheets_description": {
+      "kind": "strings",
+      "context": "Themes / Glass / areas: line under the MyInsta sheets switch. Window blur is Android's own blur behind a pop-up window; some phones do not offer it, and there the sheets stay almost opaque.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
       ],
@@ -23979,7 +24361,8 @@
       "kind": "strings",
       "context": "End of the History status line: the data never leaves the phone.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {}
     },
@@ -23995,7 +24378,8 @@
       "kind": "strings",
       "context": "Accessibility label of the button that empties the History search field.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {}
     },
@@ -24186,7 +24570,8 @@
       "kind": "strings",
       "context": "Day heading in the History list.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {}
     },
@@ -24194,7 +24579,8 @@
       "kind": "strings",
       "context": "Day heading in the History list.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {}
     },
@@ -24218,7 +24604,8 @@
       "kind": "strings",
       "context": "Button in the paused banner; opens History settings where recording is switched on.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {}
     },
@@ -24338,7 +24725,8 @@
       "kind": "strings",
       "context": "History search or filters found nothing.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {}
     },
@@ -24354,7 +24742,8 @@
       "kind": "strings",
       "context": "Button that clears the History search, date and filter chips.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {}
     },
@@ -24370,7 +24759,8 @@
       "kind": "strings",
       "context": "History list failed to load from the local database. Also a toast when deleting from History failed.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {}
     },
@@ -24378,7 +24768,8 @@
       "kind": "strings",
       "context": "Button that loads the History list again.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {}
     },
@@ -24821,7 +25212,8 @@
       "kind": "strings",
       "context": "Inside a sentence: today at a time.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {
         "time": "Runtime value: a time of day or a duration such as 0:28. Keep it intact."
@@ -24831,7 +25223,8 @@
       "kind": "strings",
       "context": "Inside a sentence: yesterday at a time.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {
         "time": "Runtime value: a time of day or a duration such as 0:28. Keep it intact."
@@ -24841,7 +25234,8 @@
       "kind": "strings",
       "context": "Inside a sentence: a date and a time.",
       "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java"
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/history/HistoryScreen.java",
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
       ],
       "placeholders": {
         "date": "Runtime value: a short date formatted for the locale.",
@@ -26256,7 +26650,7 @@
     },
     "settings.section.clean_up": {
       "kind": "strings",
-      "context": "Heading on History > Storage and cleanup above the delete actions.",
+      "context": "Heading on History > Storage and cleanup and on the Chat activity settings page, above the delete actions.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -26296,7 +26690,7 @@
     },
     "settings.section.record": {
       "kind": "strings",
-      "context": "Heading on the History settings page above what History records (posts, Reels, Stories, profiles).",
+      "context": "Heading on the History settings page above what History records (posts, Reels, Stories, profiles), and on the Chat activity settings page above what the log records.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
@@ -28199,14 +28593,6 @@
       ],
       "placeholders": {}
     },
-    "direct.alerts.typing_row": {
-      "kind": "strings",
-      "context": "Row in a chat's MyInsta options menu (⋮) that turns typing alerts on or off for this person; shown inside \"{title}: on/off\".",
-      "sources": [
-        "extensions/myinsta/src/main/java/app/myinsta/runtime/experience/ChatSeenHeader.java"
-      ],
-      "placeholders": {}
-    },
     "direct.alerts.typing_toast": {
       "kind": "strings",
       "context": "Short toast, while Instagram is open, when this person starts typing to you. {name} is their username.",
@@ -28217,17 +28603,48 @@
         "name": "Runtime value: name. Keep the name intact; move the placeholder to fit the translated sentence."
       }
     },
-    "direct.alerts.online_row": {
+    "direct.alerts.online_toast": {
       "kind": "strings",
-      "context": "Row in a chat's MyInsta options menu (⋮) that turns online alerts on or off for this person; shown inside \"{title}: on/off\".",
+      "context": "Short toast, while Instagram is open, when this person comes online. {name} is their username.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ActivityAlerts.java"
+      ],
+      "placeholders": {
+        "name": "Runtime value: name. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "direct.activity.row": {
+      "kind": "strings",
+      "context": "Row in a one-to-one chat's MyInsta options menu (⋮) that opens this person's page in Chat activity.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/experience/ChatSeenHeader.java"
       ],
       "placeholders": {}
     },
-    "direct.alerts.online_toast": {
+    "direct.alerts.offline_toast": {
       "kind": "strings",
-      "context": "Short toast, while Instagram is open, when this person comes online. {name} is their username.",
+      "context": "Short toast, while Instagram is open, when this person went offline; it comes minutes later, so it says the time they left. {name} is their username.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ActivityAlerts.java"
+      ],
+      "placeholders": {
+        "name": "Runtime value: name. Keep the name intact; move the placeholder to fit the translated sentence.",
+        "time": "Runtime value: a time of day or a duration such as 0:28. Keep it intact."
+      }
+    },
+    "direct.alerts.seen_toast": {
+      "kind": "strings",
+      "context": "Short toast, while Instagram is open, when this person sees a message you sent. {name} is their username.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ActivityAlerts.java"
+      ],
+      "placeholders": {
+        "name": "Runtime value: name. Keep the name intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "direct.alerts.viewonce_toast": {
+      "kind": "strings",
+      "context": "Short toast, while Instagram is open, when this person opens view-once media you sent. {name} is their username.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/direct/ActivityAlerts.java"
       ],
@@ -28464,6 +28881,270 @@
       ],
       "placeholders": {}
     },
+    "settings.chat_activity_settings.summary": {
+      "kind": "strings",
+      "context": "Summary of the Chat activity row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.chat_activity_settings.title": {
+      "kind": "strings",
+      "context": "Name of the settings page for the private chat activity log and its alerts (Messages > Notifications). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log.summary": {
+      "kind": "strings",
+      "context": "Summary of the Log activity row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log.title": {
+      "kind": "strings",
+      "context": "Name of the switch that turns the private chat activity log on or off (off by default). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_open.summary": {
+      "kind": "strings",
+      "context": "Summary of the Open activity row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_open.title": {
+      "kind": "strings",
+      "context": "Name of the row that opens the Chat activity screen. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_online.summary": {
+      "kind": "strings",
+      "context": "Summary of the Came online row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_online.title": {
+      "kind": "strings",
+      "context": "Name of the switch that logs when people come online (under RECORD). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_offline.summary": {
+      "kind": "strings",
+      "context": "Summary of the Went offline row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_offline.title": {
+      "kind": "strings",
+      "context": "Name of the switch that logs when people go offline (under RECORD). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_typing.summary": {
+      "kind": "strings",
+      "context": "Summary of the Typing row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_typing.title": {
+      "kind": "strings",
+      "context": "Name of the switch that logs when people start typing to you (under RECORD). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_seen.summary": {
+      "kind": "strings",
+      "context": "Summary of the Seen row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_seen.title": {
+      "kind": "strings",
+      "context": "Name of the switch that logs when people see your messages (under RECORD). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_view_once.summary": {
+      "kind": "strings",
+      "context": "Summary of the View-once media row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_log_view_once.title": {
+      "kind": "strings",
+      "context": "Name of the switch that logs what people do with view-once media you sent (under RECORD). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.offline_alerts.summary": {
+      "kind": "strings",
+      "context": "Summary of the Went offline alerts row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.offline_alerts.title": {
+      "kind": "strings",
+      "context": "Name of the switch for a toast when someone went offline (needs the log). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.seen_alerts.summary": {
+      "kind": "strings",
+      "context": "Summary of the Seen alerts row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.seen_alerts.title": {
+      "kind": "strings",
+      "context": "Name of the switch for a toast when someone sees your message (needs the log). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.viewonce_alerts.summary": {
+      "kind": "strings",
+      "context": "Summary of the View-once alerts row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.viewonce_alerts.title": {
+      "kind": "strings",
+      "context": "Name of the switch for a toast when someone opens view-once media you sent (needs the log). Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_chosen.summary": {
+      "kind": "strings",
+      "context": "Summary of the Chosen people row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_chosen.title": {
+      "kind": "strings",
+      "context": "Name of the row that opens the Chat activity list on the Chosen chip. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_clear_all.summary": {
+      "kind": "strings",
+      "context": "Summary of the Delete all activity row. Derived from the Node summary.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_clear_all.title": {
+      "kind": "strings",
+      "context": "Name of the row that deletes everything Chat activity logged for this account; asks first. Derived from the Node title.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.section.alerts": {
+      "kind": "strings",
+      "context": "Heading on the Chat activity settings page above the alert switches.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.section.people": {
+      "kind": "strings",
+      "context": "Heading on the Chat activity settings page above Only chosen people and Chosen people.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_clear_all.confirm_title": {
+      "kind": "strings",
+      "context": "Confirmation title before deleting everything Chat activity logged for this account.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_clear_all.confirm_message": {
+      "kind": "strings",
+      "context": "Confirmation text before deleting everything Chat activity logged for this account.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_clear_all.confirm": {
+      "kind": "strings",
+      "context": "Button that deletes everything Chat activity logged for this account.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.chat_activity_settings.aliases": {
+      "kind": "strings",
+      "context": "Extra search words for the Chat activity settings page (space-separated, not shown).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.activity_open.aliases": {
+      "kind": "strings",
+      "context": "Extra search words for Open activity (space-separated, not shown).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java"
+      ],
+      "placeholders": {}
+    },
     "settings.conversation_sounds.summary": {
       "kind": "strings",
       "context": "Summary of the Conversation sounds settings row. Works on this phone only, no server.",
@@ -28479,6 +29160,452 @@
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
       "placeholders": {}
+    },
+    "activity.title": {
+      "kind": "strings",
+      "context": "Title of the Chat activity screen: the people a private, on-device activity log knows from the user's chats, and one person's page.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.settings": {
+      "kind": "strings",
+      "context": "Accessibility label of the settings button at the top of the Chat activity screen.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.search.hint": {
+      "kind": "strings",
+      "context": "Hint in the search box of the Chat activity people list (searches names and usernames).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.filter.all": {
+      "kind": "strings",
+      "context": "Filter chip: every person on the people list, or every kind of line on a person's page.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.filter.online_now": {
+      "kind": "strings",
+      "context": "Filter chip on the people list: people online right now, as Instagram shows them. A count may follow.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.filter.chosen": {
+      "kind": "strings",
+      "context": "Filter chip on the people list: people the user turned on for the log or an alert (people, plural). A count may follow.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.filter.online": {
+      "kind": "strings",
+      "context": "Filter chip on a person's page: only the lines when they came online.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.filter.offline": {
+      "kind": "strings",
+      "context": "Filter chip on a person's page: only the lines when they went offline.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.filter.typing": {
+      "kind": "strings",
+      "context": "Filter chip on a person's page: only the lines when they started typing to the user.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.filter.seen": {
+      "kind": "strings",
+      "context": "Filter chip on a person's page: only the lines when they saw a message the user sent.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.filter.view_once": {
+      "kind": "strings",
+      "context": "Filter chip on a person's page: only the lines about view-once media the user sent (opened, replayed, screenshot).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.status.logging": {
+      "kind": "strings",
+      "context": "Start of the Chat activity status line while Log activity is on; followed by \"on this phone only\" and a people count.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.status.paused": {
+      "kind": "strings",
+      "context": "Start of the Chat activity status line while Log activity is off.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.paused.title": {
+      "kind": "strings",
+      "context": "Banner title on the Chat activity screen while Log activity is off.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.paused.help": {
+      "kind": "strings",
+      "context": "Banner text on the Chat activity screen while Log activity is off; its button turns the log on in settings.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.error.title": {
+      "kind": "strings",
+      "context": "Title of the error card when the Chat activity screen cannot read its data.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.loading": {
+      "kind": "strings",
+      "context": "Accessibility label of the spinner while the Chat activity screen loads.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.empty.title": {
+      "kind": "strings",
+      "context": "Title of the empty Chat activity people list.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.empty.help": {
+      "kind": "strings",
+      "context": "Help under the title of the empty Chat activity people list.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.no_match.help": {
+      "kind": "strings",
+      "context": "Help when the search or the chip on the Chat activity people list leaves nobody; a Clear filters button follows.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.footer": {
+      "kind": "strings",
+      "context": "Note at the end of the Chat activity lists.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.footer_limit": {
+      "kind": "strings",
+      "context": "Note at the end of a person's page on the Chat activity screen when it shows only the newest lines (the page reads at most this many).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {
+        "count": "Runtime value: the number of lines shown (3,000), formatted for the language. Keep it intact."
+      }
+    },
+    "activity.switch_account": {
+      "kind": "strings",
+      "context": "Toast when the Chat activity screen closes because the signed-in account changed.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.state.online_now": {
+      "kind": "strings",
+      "context": "A person's state on the Chat activity screen: online right now, as Instagram shows it.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.state.active": {
+      "kind": "strings",
+      "context": "A person's state on the Chat activity screen when they are not online now.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {
+        "when": "Runtime value: when they were last active, from the history.when strings (for example today 14:05, or a date and a time). Keep it intact."
+      }
+    },
+    "activity.state.online_at": {
+      "kind": "strings",
+      "context": "A person's state on the Chat activity screen when Instagram's last update showed them online, but that update is too old to say they are online now. Instagram updates who is online mostly when the user opens their messages. Not the same as 'Online now'.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {
+        "when": "Runtime value: when Instagram last showed them online, from the history.when strings (for example today 14:05, or a date and a time). Keep it intact."
+      }
+    },
+    "activity.state.unknown": {
+      "kind": "strings",
+      "context": "A person's state on the Chat activity screen when no activity status was logged for them.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.event.typing": {
+      "kind": "strings",
+      "context": "Line on a person's Chat activity page: they started typing to the user.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.event.online": {
+      "kind": "strings",
+      "context": "Line on a person's Chat activity page: they came online.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.event.offline": {
+      "kind": "strings",
+      "context": "Line on a person's Chat activity page: they went offline (the time they left).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.event.seen": {
+      "kind": "strings",
+      "context": "Line on a person's Chat activity page: they saw a message the user sent.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.event.view_once": {
+      "kind": "strings",
+      "context": "Line on a person's Chat activity page: they opened view-once media the user sent.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.event.screenshot": {
+      "kind": "strings",
+      "context": "Line on a person's Chat activity page: they took a screenshot of view-once media the user sent.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.event.replayed": {
+      "kind": "strings",
+      "context": "Line on a person's Chat activity page: they replayed view-once media the user sent.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.event.in_group": {
+      "kind": "strings",
+      "context": "Under a line on a person's Chat activity page when it came from a group chat.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {
+        "group": "Runtime value: the name of a group chat, as in the inbox. Keep it intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "activity.person.settings": {
+      "kind": "strings",
+      "context": "Button on a person's Chat activity page that opens their own choices for the log and each alert.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.settings_title": {
+      "kind": "strings",
+      "context": "Title of the sheet with one person's own choices for the log and each alert.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {
+        "name": "Runtime value: the person's full name, @username or Instagram user. Keep it intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "activity.person.settings_help": {
+      "kind": "strings",
+      "context": "Text under the title of a person's choices sheet. \"Only chosen people\" is the name of a switch in Chat activity settings.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.kind_off": {
+      "kind": "strings",
+      "context": "Note under one choice in a person's sheet when its switch is off for everyone.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.delete": {
+      "kind": "strings",
+      "context": "Red row at the end of a person's choices sheet; asks first.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.delete_title": {
+      "kind": "strings",
+      "context": "Confirmation title before deleting what was logged about one person.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {
+        "name": "Runtime value: the person's full name, @username or Instagram user. Keep it intact; move the placeholder to fit the translated sentence."
+      }
+    },
+    "activity.person.delete_help": {
+      "kind": "strings",
+      "context": "Confirmation text before deleting what was logged about one person.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.delete_confirm": {
+      "kind": "strings",
+      "context": "Red button that deletes what was logged about one person.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.empty_title": {
+      "kind": "strings",
+      "context": "Title on a person's Chat activity page with no lines; also their state on the people list.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.empty_help": {
+      "kind": "strings",
+      "context": "Help on a person's Chat activity page with no lines. \"Log activity\" is the name of a switch.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.no_kind": {
+      "kind": "strings",
+      "context": "Title on a person's Chat activity page when the selected chip has no lines.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.no_kind_help": {
+      "kind": "strings",
+      "context": "Help on a person's Chat activity page when the selected chip has no lines; an All button follows.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.hidden_title": {
+      "kind": "strings",
+      "context": "Title on a person's Chat activity page when their one-to-one chat is hidden with MyInsta.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.person.hidden_help": {
+      "kind": "strings",
+      "context": "Help on a person's Chat activity page when their one-to-one chat is hidden with MyInsta.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.choice.default_on": {
+      "kind": "strings",
+      "context": "Choice chip in a person's sheet: follow the default, which is on (Only chosen people is off).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.choice.default_off": {
+      "kind": "strings",
+      "context": "Choice chip in a person's sheet: follow the default, which is off (Only chosen people is on).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.choice.on": {
+      "kind": "strings",
+      "context": "Choice chip in a person's sheet: always on for this person.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.choice.off": {
+      "kind": "strings",
+      "context": "Choice chip in a person's sheet: always off for this person.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {}
+    },
+    "activity.people_count": {
+      "kind": "plurals",
+      "context": "End of the Chat activity status line: how many people the list shows.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/activity/ActivityScreen.java"
+      ],
+      "placeholders": {
+        "count": "A quantity, formatted in Instagram’s effective locale. Do not rename."
+      }
     }
   }
 }
