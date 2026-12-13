@@ -7158,6 +7158,30 @@
       ],
       "placeholders": {}
     },
+    "navigation.appearance.expressive": {
+      "kind": "strings",
+      "context": "Navigation bar editor / Appearance / Style: the third choice, next to Refined and Classic. One short word in a segmented row.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.appearance.expressive_tick": {
+      "kind": "strings",
+      "context": "Navigation bar editor / Motion: a switch shown only with the Expressive style. A light haptic tick when a tap moves the pill to another tab.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
+      ],
+      "placeholders": {}
+    },
+    "navigation.appearance.expressive_tick_help": {
+      "kind": "strings",
+      "context": "Navigation bar editor / Motion help sheet: paragraph explaining the Expressive tick switch.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/personalization/NavigationAppearanceEditor.java"
+      ],
+      "placeholders": {}
+    },
     "navigation.appearance.compact": {
       "kind": "strings",
       "context": "Navbar editor. Global appearance/size preview requires Apply; Cancel never writes. Compact while scrolling",
@@ -9654,6 +9678,18 @@
       ],
       "placeholders": {}
     },
+    "settings.glass_video_copy_experimental.summary": {
+      "kind": "strings",
+      "context": "settings / glass_video_copy_experimental: developer-only switch under Advanced options > Instagram developer settings. 'Battery Saver' is Android's system feature; use its official name. 'navbar' is the app's bottom navigation bar.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.glass_video_copy_experimental.title": {
+      "kind": "strings",
+      "context": "settings / glass_video_copy_experimental: developer-only switch under Advanced options > Instagram developer settings. 'Battery Saver' is Android's system feature; use its official name. 'navbar' is the app's bottom navigation bar.",
+      "sources": [],
+      "placeholders": {}
+    },
     "settings.instants_capture_preview.summary": {
       "kind": "strings",
       "context": "settings / instants_capture_preview",
@@ -11212,6 +11248,18 @@
       "sources": [],
       "placeholders": {}
     },
+    "settings.expressive_showcase.summary": {
+      "kind": "strings",
+      "context": "settings / expressive_showcase. Developer-only row under Advanced options › Instagram developer settings that opens a preview of MyInsta's shared components. \"Expressive\" is the design style's name (Material 3 Expressive): keep it untranslated. \"Classic\" is the current style's name, as in the navigation bar style choice.",
+      "sources": [],
+      "placeholders": {}
+    },
+    "settings.expressive_showcase.title": {
+      "kind": "strings",
+      "context": "settings / expressive_showcase. Developer-only row under Advanced options › Instagram developer settings that opens a preview of MyInsta's shared components. \"Expressive\" is the design style's name (Material 3 Expressive): keep it untranslated. \"Classic\" is the current style's name, as in the navigation bar style choice.",
+      "sources": [],
+      "placeholders": {}
+    },
     "settings.accurate_active_status.summary": {
       "kind": "strings",
       "context": "Summary of the toggle that makes Direct show Active now only while the person is really online, without Instagram's 6-minute grace after they leave. Derived from the Node summary.",
@@ -11301,6 +11349,22 @@
       "placeholders": {
         "title": "Runtime value: title. Keep the name intact; move the placeholder to fit the translated sentence."
       }
+    },
+    "settings.expressive_design.title": {
+      "kind": "strings",
+      "context": "Settings: title of the switch for the optional Material 3 Expressive look. It is the name of Google's design style; keep it unchanged.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.expressive_design.summary": {
+      "kind": "strings",
+      "context": "Settings: what the Material 3 Expressive switch does. It changes only the screens MyInsta adds, not Instagram's. Glass is the feature's name (glossary).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
+      ],
+      "placeholders": {}
     },
     "settings.post_date_format.title": {
       "kind": "strings",
@@ -14220,6 +14284,14 @@
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsCatalog.java",
         "extensions/myinsta/src/main/java/app/myinsta/runtime/feed/FollowBack.java"
+      ],
+      "placeholders": {}
+    },
+    "settings.reels_comments_glass.restart": {
+      "kind": "strings",
+      "context": "Settings / Reels / Comments over the video: line in the sheet that offers a restart after the switch is turned on. The video player is chosen when a Reel opens.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/ui/SettingsActivity.java"
       ],
       "placeholders": {}
     },
@@ -17902,7 +17974,7 @@
     },
     "themes.glass.details": {
       "kind": "strings",
-      "context": "themes / glass",
+      "context": "themes / glass. The quoted name is the label of themes.glass.sheets_live: quote it exactly as translated",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ThemeUi.java"
       ],
@@ -17959,6 +18031,102 @@
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java",
         "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ThemeUi.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering": {
+      "kind": "strings",
+      "context": "Themes / Glass: section heading above the Glass quality choice. Rendering = how Glass is drawn.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering_title": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: title of the row that opens the three Glass quality choices (Adaptive, Maximum quality, Lightweight). Glass is the feature's name (glossary).",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering_adaptive": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: choice name, the default one. Keep it short.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering_adaptive_description": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: line under the Adaptive choice. Tint = the Glass colour without blur. The player is Instagram's video player.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering_maximum": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: choice name. Keep it short.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering_maximum_description": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: line under the Maximum quality choice. It warns that videos use a slower player, so the phone works harder.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering_lightweight": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: choice name. Keep it short.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering_lightweight_description": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: line under the Lightweight choice. Live blur = blur that follows the screen as it changes.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering_restart": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: status line under the Glass quality row while the saved choice waits for Instagram to restart.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.rendering_restart_now": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: button that restarts Instagram to apply the Glass quality choice. Keep it short.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.native_blur": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: switch title for an experimental Android 17 QPR2 option that blurs playing video under the navigation bar. Keep the word for experimental.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
+      ],
+      "placeholders": {}
+    },
+    "themes.glass.native_blur_description": {
+      "kind": "strings",
+      "context": "Themes / Glass / Rendering: description under the experimental native video blur switch. Android 17 QPR2 is a version name; keep it.",
+      "sources": [
+        "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
       ],
       "placeholders": {}
     },
@@ -18040,7 +18208,7 @@
     },
     "themes.glass.sheets_description": {
       "kind": "strings",
-      "context": "Themes / Glass / areas: line under the MyInsta sheets switch. Window blur is Android's own blur behind a pop-up window; some phones do not offer it, and there the sheets stay almost opaque.",
+      "context": "Themes / Glass / areas: line under the MyInsta sheets switch. Window blur is Android's own blur behind a pop-up window; some phones do not offer it, and there the sheets stay almost opaque unless the switch below is on. The quoted name is the label of themes.glass.sheets_live: quote it exactly as translated.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
       ],
@@ -18048,7 +18216,7 @@
     },
     "themes.glass.sheets_live": {
       "kind": "strings",
-      "context": "Themes / Glass / areas: switch title right under MyInsta sheets. Turns on a live, blurred copy of the screen under MyInsta's own sheets on phones without window blur. Keep it short.",
+      "context": "Themes / Glass / areas: switch title right under MyInsta sheets. Turns on a live, blurred copy of the screen under MyInsta's own sheets on phones without window blur. Keep it short. Glass is the feature's name, as in \"Glass & Blur\" (glossary).",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/theme/ModeGlassPanel.java"
       ],
