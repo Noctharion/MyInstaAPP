@@ -2273,7 +2273,7 @@
     "themes.glass.reduced_description": "Läpinäkymättömät pinnat ilman sumennusta tai taittoa. Liike määritetään erikseen.",
     "themes.glass.rendering": "Renderöinti",
     "themes.glass.rendering_title": "Glass-laatu",
-    "themes.glass.rendering_adaptive": "Mukautuva (suositus)",
+    "themes.glass.rendering_adaptive": "Mukautuva (suositeltu)",
     "themes.glass.rendering_adaptive_description": "Videot käyttävät edelleen Instagramin omaa soitinta. Toistuvan videon päällä Glass näyttää sävynsä videon sumentamisen sijaan",
     "themes.glass.rendering_maximum": "Paras laatu",
     "themes.glass.rendering_maximum_description": "Glass myös sumentaa ja heijastaa videot. Videot käyttävät silloin hitaampaa soitinta: enemmän GPU-kuormaa ja akun kulutusta",
