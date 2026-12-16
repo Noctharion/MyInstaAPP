@@ -587,7 +587,7 @@
     "media.like.undo_all": "すべて取り消す",
     "media.like.undo_all_description": "送信待ちの「いいね！」をすべて取り消す",
     "media.like.undo_description": "送信待ちの「いいね！」を取り消す",
-    "media.links.message": "MessengerやブラウザなどほかのアプリからのInstagramリンクは、Androidの設定で許可した後にのみここで開きます。「対応するリンクを開く」をオンにして、Instagramのアドレスを選択してください。",
+    "media.links.message": "MessengerやブラウザなどほかのアプリからのInstagramリンクは、Androidの設定で許可した後にのみここで開きます。「デフォルトで開く」（機種によっては「デフォルトに設定」）で、「対応するリンクを開く」をオンにして、Instagramのアドレスを選択してください。",
     "media.links.not_now": "今はしない",
     "media.links.note": "Meta App Managerなど、すでにほかのアプリが使用しているアドレスは選択できません。",
     "media.links.open_settings": "設定を開く",

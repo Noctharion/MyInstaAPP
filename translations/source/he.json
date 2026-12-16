@@ -587,7 +587,7 @@
     "media.like.undo_all": "ביטול כל הפעולות",
     "media.like.undo_all_description": "ביטול כל הלייקים הממתינים",
     "media.like.undo_description": "ביטול הלייק הממתין",
-    "media.links.message": "קישורי Instagram מאפליקציות אחרות, כמו Messenger או הדפדפן, ייפתחו כאן רק לאחר שתאשרו זאת בהגדרות Android. הפעילו את «פתיחת קישורים נתמכים» ובחרו את כתובות Instagram.",
+    "media.links.message": "קישורי Instagram מאפליקציות אחרות, כמו Messenger או הדפדפן, ייפתחו כאן רק לאחר שתאשרו זאת בהגדרות Android. ב«פתיחה כברירת מחדל» (או «הגדרה כברירת מחדל» בטלפונים מסוימים) הפעילו את «פתיחת קישורים נתמכים» ובחרו את כתובות Instagram.",
     "media.links.not_now": "לא עכשיו",
     "media.links.note": "אי אפשר לבחור כתובות שכבר תפוסות על ידי אפליקציה אחרת, כמו Meta App Manager.",
     "media.links.open_settings": "פתיחת ההגדרות",

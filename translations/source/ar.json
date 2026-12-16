@@ -587,7 +587,7 @@
     "media.like.undo_all": "التراجع عن الكل",
     "media.like.undo_all_description": "التراجع عن جميع الإعجابات المعلقة",
     "media.like.undo_description": "التراجع عن الإعجاب المعلق",
-    "media.links.message": "لا تُفتح روابط Instagram القادمة من تطبيقات أخرى، مثل Messenger أو المتصفح، هنا إلا بعد السماح بذلك في إعدادات Android. فعّل «فتح الروابط المدعومة» وحدد عناوين Instagram.",
+    "media.links.message": "لا تُفتح روابط Instagram القادمة من تطبيقات أخرى، مثل Messenger أو المتصفح، هنا إلا بعد السماح بذلك في إعدادات Android. في «الفتح تلقائيًا» (أو «تعيين كإعداد افتراضي» في بعض الهواتف)، فعّل «فتح الروابط المدعومة» وحدد عناوين Instagram.",
     "media.links.not_now": "ليس الآن",
     "media.links.note": "لا يمكن تحديد العناوين التي يستخدمها تطبيق آخر بالفعل، مثل Meta App Manager.",
     "media.links.open_settings": "فتح الإعدادات",

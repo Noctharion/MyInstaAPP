@@ -587,7 +587,7 @@
     "media.like.undo_all": "เลิกทำทั้งหมด",
     "media.like.undo_all_description": "เลิกทำการกดถูกใจที่รอส่งทั้งหมด",
     "media.like.undo_description": "เลิกทำการกดถูกใจที่รอส่ง",
-    "media.links.message": "ลิงก์ Instagram จากแอปอื่น เช่น Messenger หรือเบราว์เซอร์ จะเปิดที่นี่ได้หลังจากคุณอนุญาตในการตั้งค่า Android เท่านั้น เปิด “เปิดลิงก์ที่รองรับ” แล้วเลือกที่อยู่ของ Instagram",
+    "media.links.message": "ลิงก์ Instagram จากแอปอื่น เช่น Messenger หรือเบราว์เซอร์ จะเปิดที่นี่ได้หลังจากคุณอนุญาตในการตั้งค่า Android เท่านั้น ใน “เปิดโดยค่าเริ่มต้น” (ในโทรศัพท์บางรุ่นคือ “ตั้งเป็นค่าเริ่มต้น”) ให้เปิด “เปิดลิงก์ที่รองรับ” แล้วเลือกที่อยู่ของ Instagram",
     "media.links.not_now": "ไว้ทีหลัง",
     "media.links.note": "เลือกที่อยู่ที่แอปอื่นใช้อยู่แล้ว เช่น Meta App Manager ไม่ได้",
     "media.links.open_settings": "เปิดการตั้งค่า",

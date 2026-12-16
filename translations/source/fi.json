@@ -587,7 +587,7 @@
     "media.like.undo_all": "Kumoa kaikki",
     "media.like.undo_all_description": "Kumoa kaikki odottavat tykkäykset",
     "media.like.undo_description": "Kumoa odottava tykkäys",
-    "media.links.message": "Instagram-linkit muista sovelluksista, kuten Messengerista tai selaimesta, avautuvat täällä vasta, kun sallit sen Androidin asetuksissa. Ota käyttöön Avaa tuetut linkit ja valitse Instagram-osoitteet.",
+    "media.links.message": "Instagram-linkit muista sovelluksista, kuten Messengerista tai selaimesta, avautuvat täällä vasta, kun sallit sen Androidin asetuksissa. Kohdassa Avaa oletuksena (joissakin puhelimissa Aseta oletukseksi) ota käyttöön Avaa tuetut linkit ja valitse Instagram-osoitteet.",
     "media.links.not_now": "Ei nyt",
     "media.links.note": "Osoitteita, jotka toinen sovellus, kuten Meta App Manager, on jo varannut, ei voi valita.",
     "media.links.open_settings": "Avaa asetukset",

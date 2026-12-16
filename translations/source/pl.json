@@ -587,7 +587,7 @@
     "media.like.undo_all": "Cofnij wszystko",
     "media.like.undo_all_description": "Anuluj wszystkie oczekujące polubienia",
     "media.like.undo_description": "Anuluj oczekujące polubienie",
-    "media.links.message": "Linki do Instagramu z innych aplikacji, takich jak Messenger lub przeglądarka, otwierają się tutaj dopiero po zezwoleniu w ustawieniach Androida. Włącz Otwieraj obsługiwane linki i wybierz adresy Instagramu.",
+    "media.links.message": "Linki do Instagramu z innych aplikacji, takich jak Messenger lub przeglądarka, otwierają się tutaj dopiero po zezwoleniu w ustawieniach Androida. W opcji Otwieraj domyślnie (Ustaw jako domyślne na niektórych telefonach) włącz Otwieraj obsługiwane linki i wybierz adresy Instagramu.",
     "media.links.not_now": "Nie teraz",
     "media.links.note": "Adresów już przypisanych do innej aplikacji, takiej jak Meta App Manager, nie można wybrać.",
     "media.links.open_settings": "Otwórz ustawienia",

@@ -587,7 +587,7 @@
     "media.like.undo_all": "全部撤销",
     "media.like.undo_all_description": "撤销所有待发送的赞",
     "media.like.undo_description": "撤销待发送的赞",
-    "media.links.message": "来自其他应用（如 Messenger 或浏览器）的 Instagram 链接，只有在你于 Android 设置中允许后才会在此打开。请开启“打开支持的链接”，并选择 Instagram 地址。",
+    "media.links.message": "来自其他应用（如 Messenger 或浏览器）的 Instagram 链接，只有在你于 Android 设置中允许后才会在此打开。请在“默认打开”（部分手机上为“设为默认”）中开启“打开支持的链接”，并选择 Instagram 地址。",
     "media.links.not_now": "暂不",
     "media.links.note": "已被其他应用（如 Meta App Manager）占用的地址无法选择。",
     "media.links.open_settings": "打开设置",

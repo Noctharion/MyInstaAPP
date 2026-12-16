@@ -587,7 +587,7 @@
     "media.like.undo_all": "Tümünü geri al",
     "media.like.undo_all_description": "Bekleyen tüm beğenileri geri al",
     "media.like.undo_description": "Bekleyen beğeniyi geri al",
-    "media.links.message": "Messenger veya tarayıcınız gibi diğer uygulamalardan gelen Instagram bağlantıları, yalnızca Android ayarlarında izin verdikten sonra burada açılır. Desteklenen bağlantıları aç'ı etkinleştirin ve Instagram adreslerini seçin.",
+    "media.links.message": "Messenger veya tarayıcınız gibi diğer uygulamalardan gelen Instagram bağlantıları, yalnızca Android ayarlarında izin verdikten sonra burada açılır. \"Varsayılan olarak aç\" bölümünde (bazı telefonlarda \"Varsayılan olarak ayarla\") Desteklenen bağlantıları aç'ı etkinleştirin ve Instagram adreslerini seçin.",
     "media.links.not_now": "Şimdi değil",
     "media.links.note": "Meta App Manager gibi başka bir uygulama tarafından zaten alınmış adresler seçilemez.",
     "media.links.open_settings": "Ayarları aç",

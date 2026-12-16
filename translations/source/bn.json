@@ -587,7 +587,7 @@
     "media.like.undo_all": "সব পূর্বাবস্থায় ফেরান",
     "media.like.undo_all_description": "অপেক্ষায় থাকা সব লাইক পূর্বাবস্থায় ফেরান",
     "media.like.undo_description": "অপেক্ষায় থাকা লাইক পূর্বাবস্থায় ফেরান",
-    "media.links.message": "Messenger বা ব্রাউজারের মতো অন্য অ্যাপ থেকে আসা Instagram লিংক Android সেটিংয়ে অনুমতি দেওয়ার পরেই এখানে খুলবে। “সমর্থিত লিংক খুলুন” চালু করুন এবং Instagram ঠিকানাগুলি বেছে নিন।",
+    "media.links.message": "Messenger বা ব্রাউজারের মতো অন্য অ্যাপ থেকে আসা Instagram লিংক Android সেটিংয়ে অনুমতি দেওয়ার পরেই এখানে খুলবে। “ডিফল্ট হিসেবে খোলে” (কিছু ফোনে “ডিফল্ট হিসেবে সেট করুন”)-এ “সমর্থিত লিংক খুলুন” চালু করুন এবং Instagram ঠিকানাগুলি বেছে নিন।",
     "media.links.not_now": "এখন নয়",
     "media.links.note": "যে ঠিকানাগুলি আগে থেকেই অন্য অ্যাপের দখলে আছে, যেমন Meta App Manager, সেগুলি বাছা যায় না।",
     "media.links.open_settings": "সেটিং খুলুন",

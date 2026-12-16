@@ -587,7 +587,7 @@
     "media.like.undo_all": "सभी वापस लें",
     "media.like.undo_all_description": "सभी लंबित लाइक वापस लें",
     "media.like.undo_description": "लंबित लाइक वापस लें",
-    "media.links.message": "Messenger या ब्राउज़र जैसे दूसरे ऐप से आए Instagram लिंक यहाँ तभी खुलेंगे जब आप Android सेटिंग में इसकी अनुमति देंगे। “समर्थित लिंक खोलें” चालू करें और Instagram के पते चुनें।",
+    "media.links.message": "Messenger या ब्राउज़र जैसे दूसरे ऐप से आए Instagram लिंक यहाँ तभी खुलेंगे जब आप Android सेटिंग में इसकी अनुमति देंगे। “डिफ़ॉल्ट रूप से खुले” (कुछ फ़ोन में “डिफ़ॉल्ट के रूप में सेट करें”) में “समर्थित लिंक खोलें” चालू करें और Instagram के पते चुनें।",
     "media.links.not_now": "अभी नहीं",
     "media.links.note": "जो पते पहले से किसी दूसरे ऐप के पास हैं, जैसे Meta App Manager, उन्हें चुना नहीं जा सकता।",
     "media.links.open_settings": "सेटिंग खोलें",

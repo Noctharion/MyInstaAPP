@@ -587,7 +587,7 @@
     "media.like.undo_all": "Undo all",
     "media.like.undo_all_description": "Undo all pending likes",
     "media.like.undo_description": "Undo pending like",
-    "media.links.message": "Instagram links from other apps, like Messenger or your browser, open here only after you allow it in Android settings. Turn on Open supported links and select the Instagram addresses.",
+    "media.links.message": "Instagram links from other apps, like Messenger or your browser, open here only after you allow it in Android settings. In Open by default (Set as default on some phones), turn on Open supported links and select the Instagram addresses.",
     "media.links.not_now": "Not now",
     "media.links.note": "Addresses already taken by another app, such as Meta App Manager, cannot be selected.",
     "media.links.open_settings": "Open settings",

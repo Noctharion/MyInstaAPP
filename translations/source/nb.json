@@ -587,7 +587,7 @@
     "media.like.undo_all": "Angre alle",
     "media.like.undo_all_description": "Angre alle ventende likerklikk",
     "media.like.undo_description": "Angre ventende likerklikk",
-    "media.links.message": "Instagram-lenker fra andre apper, som Messenger eller nettleseren din, åpnes her først etter at du har tillatt det i Android-innstillingene. Slå på Åpne støttede lenker og velg Instagram-adressene.",
+    "media.links.message": "Instagram-lenker fra andre apper, som Messenger eller nettleseren din, åpnes her først etter at du har tillatt det i Android-innstillingene. Slå på Åpne støttede lenker i Åpne som standard (på noen telefoner Angi som standard) og velg Instagram-adressene.",
     "media.links.not_now": "Ikke nå",
     "media.links.note": "Adresser som allerede brukes av en annen app, for eksempel Meta App Manager, kan ikke velges.",
     "media.links.open_settings": "Åpne innstillinger",

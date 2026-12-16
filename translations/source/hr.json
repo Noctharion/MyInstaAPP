@@ -587,7 +587,7 @@
     "media.like.undo_all": "Poništi sve",
     "media.like.undo_all_description": "Poništi sve lajkove na čekanju",
     "media.like.undo_description": "Poništi lajk na čekanju",
-    "media.links.message": "Poveznice na Instagram iz drugih aplikacija, poput Messengera ili preglednika, otvaraju se ovdje tek nakon što to dopustite u postavkama Androida. Uključite Otvaraj podržane poveznice i odaberite Instagram adrese.",
+    "media.links.message": "Poveznice na Instagram iz drugih aplikacija, poput Messengera ili preglednika, otvaraju se ovdje tek nakon što to dopustite u postavkama Androida. U „Otvori prema zadanim postavkama” („Postavi kao zadano” na nekim telefonima) uključite Otvaraj podržane poveznice i odaberite Instagram adrese.",
     "media.links.not_now": "Ne sada",
     "media.links.note": "Adrese koje je već preuzela druga aplikacija, poput Meta App Managera, nije moguće odabrati.",
     "media.links.open_settings": "Otvori postavke",

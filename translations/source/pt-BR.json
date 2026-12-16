@@ -587,7 +587,7 @@
     "media.like.undo_all": "Desfazer tudo",
     "media.like.undo_all_description": "Desfazer todas as curtidas pendentes",
     "media.like.undo_description": "Desfazer curtida pendente",
-    "media.links.message": "Links do Instagram vindos de outros apps, como o Messenger ou o seu navegador, só abrem aqui depois que você permitir nas configurações do Android. Ative Abrir links compatíveis e selecione os endereços do Instagram.",
+    "media.links.message": "Links do Instagram vindos de outros apps, como o Messenger ou o seu navegador, só abrem aqui depois que você permitir nas configurações do Android. Em Abrir por padrão (Definir como padrão em alguns celulares), ative Abrir links compatíveis e selecione os endereços do Instagram.",
     "media.links.not_now": "Agora não",
     "media.links.note": "Endereços que já pertencem a outro app, como o Meta App Manager, não podem ser selecionados.",
     "media.links.open_settings": "Abrir configurações",

@@ -4897,7 +4897,7 @@
     },
     "media.links.message": {
       "kind": "strings",
-      "context": "media / links",
+      "context": "Prompt text. Below Android 13 the button opens the app's App info page, from Android 13 its Open by default page, so the text names both steps. Use Android's own wording for Open by default, Set as default (Samsung's label for the same row) and Open supported links.",
       "sources": [
         "extensions/myinsta/src/main/java/app/myinsta/runtime/links/LinkHandlingPrompt.java"
       ],

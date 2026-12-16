@@ -587,7 +587,7 @@
     "media.like.undo_all": "Alle rückgängig machen",
     "media.like.undo_all_description": "Alle ausstehenden „Gefällt mir“-Angaben rückgängig machen",
     "media.like.undo_description": "Ausstehende „Gefällt mir“-Angabe rückgängig machen",
-    "media.links.message": "Instagram-Links aus anderen Apps wie Messenger oder deinem Browser öffnen sich hier erst, nachdem du es in den Android-Einstellungen erlaubt hast. Aktiviere „Unterstützte Links öffnen“ und wähle die Instagram-Adressen aus.",
+    "media.links.message": "Instagram-Links aus anderen Apps wie Messenger oder deinem Browser öffnen sich hier erst, nachdem du es in den Android-Einstellungen erlaubt hast. Aktiviere in „Standardmäßig öffnen“ (auf manchen Smartphones „Als Standard festlegen“) „Unterstützte Links öffnen“ und wähle die Instagram-Adressen aus.",
     "media.links.not_now": "Jetzt nicht",
     "media.links.note": "Adressen, die bereits von einer anderen App belegt sind, etwa von Meta App Manager, können nicht ausgewählt werden.",
     "media.links.open_settings": "Einstellungen öffnen",

@@ -587,7 +587,7 @@
     "media.like.undo_all": "Tout annuler",
     "media.like.undo_all_description": "Annuler tous les J’aime en attente",
     "media.like.undo_description": "Annuler le J’aime en attente",
-    "media.links.message": "Les liens Instagram provenant d’autres applications, comme Messenger ou ton navigateur, s’ouvrent ici seulement si tu l’autorises dans les paramètres Android. Active Ouvrir les liens compatibles et sélectionne les adresses Instagram.",
+    "media.links.message": "Les liens Instagram provenant d’autres applications, comme Messenger ou ton navigateur, s’ouvrent ici seulement si tu l’autorises dans les paramètres Android. Dans Ouvrir par défaut (Définir par défaut sur certains téléphones), active Ouvrir les liens compatibles et sélectionne les adresses Instagram.",
     "media.links.not_now": "Pas maintenant",
     "media.links.note": "Les adresses déjà utilisées par une autre application, comme Meta App Manager, ne peuvent pas être sélectionnées.",
     "media.links.open_settings": "Ouvrir les paramètres",

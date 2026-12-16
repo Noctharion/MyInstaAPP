@@ -587,7 +587,7 @@
     "media.like.undo_all": "Vrátit vše zpět",
     "media.like.undo_all_description": "Zrušit všechny čekající lajky",
     "media.like.undo_description": "Zrušit čekající lajk",
-    "media.links.message": "Odkazy na Instagram z jiných aplikací, například Messengeru nebo prohlížeče, se tady otevřou, až to povolíte v nastavení Androidu. Zapněte Otevírat podporované odkazy a vyberte adresy Instagramu.",
+    "media.links.message": "Odkazy na Instagram z jiných aplikací, například Messengeru nebo prohlížeče, se tady otevřou, až to povolíte v nastavení Androidu. V možnosti Otevírat ve výchozím nastavení (na některých telefonech Nastavit jako výchozí) zapněte Otevírat podporované odkazy a vyberte adresy Instagramu.",
     "media.links.not_now": "Teď ne",
     "media.links.note": "Adresy, které už používá jiná aplikace, například Meta App Manager, nelze vybrat.",
     "media.links.open_settings": "Otevřít nastavení",

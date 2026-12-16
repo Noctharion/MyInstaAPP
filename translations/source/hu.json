@@ -587,7 +587,7 @@
     "media.like.undo_all": "Összes visszavonása",
     "media.like.undo_all_description": "Összes függő lájk visszavonása",
     "media.like.undo_description": "Függő lájk visszavonása",
-    "media.links.message": "Más alkalmazásokból, például a Messengerből vagy a böngészőből érkező Instagram-hivatkozások csak akkor nyílnak meg itt, ha engedélyezed az Android beállításaiban. Kapcsold be a „Támogatott hivatkozások megnyitása” beállítást, és válaszd ki az Instagram-címeket.",
+    "media.links.message": "Más alkalmazásokból, például a Messengerből vagy a böngészőből érkező Instagram-hivatkozások csak akkor nyílnak meg itt, ha engedélyezed az Android beállításaiban. A Megnyitás alapértelmezés szerint menüpontban (egyes telefonokon: Beállítás alapértelmezettként) kapcsold be a „Támogatott hivatkozások megnyitása” beállítást, és válaszd ki az Instagram-címeket.",
     "media.links.not_now": "Most nem",
     "media.links.note": "A más alkalmazás, például a Meta App Manager által már lefoglalt címek nem választhatók ki.",
     "media.links.open_settings": "Beállítások megnyitása",

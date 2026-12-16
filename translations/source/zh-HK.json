@@ -587,7 +587,7 @@
     "media.like.undo_all": "全部撤銷",
     "media.like.undo_all_description": "撤銷所有待傳送的讚好",
     "media.like.undo_description": "撤銷待傳送的讚好",
-    "media.links.message": "來自其他應用程式（如 Messenger 或瀏覽器）的 Instagram 連結，只有在你於 Android 設定中允許後才會在此開啟。請開啟「開啟支援的連結」，並選取 Instagram 位址。",
+    "media.links.message": "來自其他應用程式（如 Messenger 或瀏覽器）的 Instagram 連結，只有在你於 Android 設定中允許後才會在此開啟。請在「預設開啟」（部分手機上為「設為預設」）中開啟「開啟支援的連結」，並選取 Instagram 位址。",
     "media.links.not_now": "暫時不要",
     "media.links.note": "已被其他應用程式（如 Meta App Manager）佔用的位址無法選取。",
     "media.links.open_settings": "開啟設定",

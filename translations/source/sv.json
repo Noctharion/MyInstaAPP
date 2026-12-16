@@ -587,7 +587,7 @@
     "media.like.undo_all": "Ångra alla",
     "media.like.undo_all_description": "Ångra alla väntande gilla-markeringar",
     "media.like.undo_description": "Ångra väntande gilla-markering",
-    "media.links.message": "Instagram-länkar från andra appar, som Messenger eller webbläsaren, öppnas här först när du tillåter det i Android-inställningarna. Aktivera Öppna länkar som stöds och välj Instagram-adresserna.",
+    "media.links.message": "Instagram-länkar från andra appar, som Messenger eller webbläsaren, öppnas här först när du tillåter det i Android-inställningarna. Aktivera Öppna länkar som stöds i Öppna som standard (på vissa telefoner Ange som standard) och välj Instagram-adresserna.",
     "media.links.not_now": "Inte nu",
     "media.links.note": "Adresser som redan används av en annan app, till exempel Meta App Manager, kan inte väljas.",
     "media.links.open_settings": "Öppna inställningar",

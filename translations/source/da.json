@@ -587,7 +587,7 @@
     "media.like.undo_all": "Fortryd alle",
     "media.like.undo_all_description": "Fortryd alle afventende likes",
     "media.like.undo_description": "Fortryd afventende like",
-    "media.links.message": "Instagram-links fra andre apps, f.eks. Messenger eller din browser, åbner først her, når du tillader det i Android-indstillingerne. Slå Åbn understøttede links til, og vælg Instagram-adresserne.",
+    "media.links.message": "Instagram-links fra andre apps, f.eks. Messenger eller din browser, åbner først her, når du tillader det i Android-indstillingerne. Slå Åbn understøttede links til i Åbn som standard (på nogle telefoner Angiv som standard), og vælg Instagram-adresserne.",
     "media.links.not_now": "Ikke nu",
     "media.links.note": "Adresser, der allerede bruges af en anden app, f.eks. Meta App Manager, kan ikke vælges.",
     "media.links.open_settings": "Åbn indstillinger",
